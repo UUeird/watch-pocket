@@ -103,7 +103,7 @@ try "movement filed under the wrong maker" $D/movements/unitas/6498.yaml 's/^bra
 try "movement by a brand that does not make movements" $D/brands/unitas.yaml 's/^makes: \[movements\]$/makes: [mechanical-watches]/'
 try "movement based on one not on file" $D/movements/unitas/6498.yaml 's#^basedOn: unitas/6497$#basedOn: unitas/0000#'
 try "manual winding on a quartz movement" $D/movements/unitas/6498.yaml 's/^movementType: mechanical$/movementType: quartz/'
-try "reference naming a calibre not on file" $D/models/hamilton/khaki-aviation/khaki-pilot-pioneer-mechanical-bronze.yaml 's#calibre: unitas/6498#calibre: unitas/0000#'
-try "reference winding disagreeing with its calibre" $D/models/hamilton/khaki-aviation/khaki-pilot-pioneer-mechanical-bronze.yaml '/calibre: unitas\/6498/{n;n;s/winding: manual/winding: automatic/;}'
+try "reference naming a calibre not on file" $D/models/hamilton/khaki-aviation/khaki-pilot-pioneer-mechanical-bronze.yaml 's#calibre: eta/6498-1#calibre: unitas/0000#'
+try "reference winding disagreeing with its calibre" $D/models/hamilton/khaki-aviation/khaki-pilot-pioneer-mechanical-bronze.yaml '/calibre: eta\/6498-1/{n;n;s/winding: manual/winding: automatic/;}'
 
 exit $failures

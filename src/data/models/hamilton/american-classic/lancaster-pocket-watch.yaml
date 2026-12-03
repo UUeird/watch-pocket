@@ -14,7 +14,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6497-1"
-    calibre: unitas/6497
+    calibre: eta/6497-1
     movementType: mechanical
     winding: manual
     complications: []

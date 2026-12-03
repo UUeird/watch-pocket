@@ -1,8 +1,7 @@
 name: "6498"
 brand: unitas
 description: >-
-  The 6497 laid out for a hunter (savonnette) case, with the small seconds at 90° to the crown. Later versions are the
-  6498-1 and the faster-beating 6498-2.
+  The 6497 laid out for a hunter (savonnette) case: small seconds at 6, 90° from the crown. ETA has made it as the 6498-1 since 1967.
 movementType: mechanical
 winding: manual
 designedFor: pocket
@@ -16,3 +15,4 @@ powerReserve: 46
 basedOn: unitas/6497
 sources:
   - https://watch-wiki.org/index.php?title=Unitas_6498
+  - https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/

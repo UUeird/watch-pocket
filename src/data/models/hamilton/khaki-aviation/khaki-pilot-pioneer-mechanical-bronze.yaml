@@ -16,7 +16,7 @@ references:
     metals: [bronze, titanium]
     crystal: sapphire
     movement: "ETA 6498-1"
-    calibre: unitas/6498
+    calibre: eta/6498-1
     movementType: mechanical
     winding: manual
     complications: []

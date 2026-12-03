@@ -1,8 +1,7 @@
 name: "6497"
 brand: unitas
 description: >-
-  A hand-wound 16½-ligne pocket-watch calibre developed in the 1950s, in the open-face (lépine) layout with the small
-  seconds opposite the crown. Later versions are the 6497-1 and the faster-beating 6497-2.
+  A hand-wound 16½-ligne pocket-watch calibre from the 1950s, in the open-face (lépine) layout: small seconds at 9, opposite the crown. ETA has made it as the 6497-1 since 1967.
 movementType: mechanical
 winding: manual
 designedFor: pocket
@@ -15,5 +14,4 @@ frequency: 18000
 powerReserve: 46
 sources:
   - https://watch-wiki.org/index.php?title=Unitas_6497
-  - https://watch-wiki.org/index.php?title=Unitas_6497-1
-  - https://watch-wiki.org/index.php?title=Unitas_6497-2
+  - https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/
