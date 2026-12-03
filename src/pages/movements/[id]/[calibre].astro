@@ -1,0 +1,134 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Sources from '../../../components/Sources.astro';
+import {
+  describeComplications,
+  formatPeriods,
+  href,
+  label,
+  loadCatalog,
+  movementHref,
+  referenceName,
+  refHref,
+  type Brand,
+  type Movement,
+} from '../../../lib/catalog';
+
+export async function getStaticPaths() {
+  const { brands, movements } = await loadCatalog(null);
+  return movements.map((movement) => {
+    const [id, calibre] = movement.id.split('/');
+    return { params: { id, calibre }, props: { movement, maker: brands.find((brand) => brand.id === movement.data.brand.id)! } };
+  });
+}
+
+interface Props {
+  movement: Movement;
+  maker: Brand;
+}
+
+const { movement, maker } = Astro.props;
+const { movementsById, usersOf, versionsOf } = await loadCatalog(Astro.request);
+const { name, description, movementType, winding, designedFor, seconds, complications, diameter, height, jewels, frequency, powerReserve, basedOn, periods, website, sources } =
+  movement.data;
+const base = basedOn && movementsById.get(basedOn.id);
+const versions = versionsOf(movement.id);
+const users = usersOf(movement.id);
+const facts: [string, string | undefined][] = [
+  ['Kind', winding === 'automatic' ? 'Automatic' : winding === 'manual' ? 'Hand-wound' : label(movementType)],
+  ['Designed for', designedFor && `${label(designedFor)} watches`],
+  ['Seconds', seconds && { small: 'Small seconds', center: 'Center seconds', none: 'None' }[seconds]],
+  ['Complications', describeComplications(complications)],
+  ['Diameter', diameter === undefined ? undefined : `${diameter} mm`],
+  ['Height', height === undefined ? undefined : `${height} mm`],
+  ['Jewels', jewels?.toString()],
+  ['Frequency', frequency === undefined ? undefined : `${frequency.toLocaleString('en-US')} vph (${(frequency / 7200).toLocaleString('en-US')} Hz)`],
+  ['Power reserve', powerReserve === undefined ? undefined : `${powerReserve} hours`],
+  ['Made', formatPeriods(periods) || undefined],
+];
+---
+
+<Base title={`${maker.data.name} ${name}`}>
+  <h1>{maker.data.name} {name}</h1>
+  <p class="lede">Movement</p>
+  {description && <p class="description">{description}</p>}
+
+  <dl class="facts">
+    <dt>Maker</dt>
+    <dd>
+      <a href={href(`/brands/${maker.id}/`)}>{maker.data.name}</a>
+    </dd>
+    {
+      facts
+        .filter(([, value]) => value)
+        .map(([term, value]) => (
+          <>
+            <dt>{term}</dt>
+            <dd class="cap">{value}</dd>
+          </>
+        ))
+    }
+    {
+      base && (
+        <>
+          <dt>Version of</dt>
+          <dd>
+            <a href={movementHref(base)}>{base.data.name}</a>
+          </dd>
+        </>
+      )
+    }
+    {
+      versions.length > 0 && (
+        <>
+          <dt>Versions</dt>
+          <dd>
+            {versions.map((version, index) => (
+              <>
+                {index > 0 && ', '}
+                <a href={movementHref(version)}>{version.data.name}</a>
+              </>
+            ))}
+          </dd>
+        </>
+      )
+    }
+    {
+      website && (
+        <>
+          <dt>Website</dt>
+          <dd>
+            <a href={website}>{website}</a>
+          </dd>
+        </>
+      )
+    }
+  </dl>
+
+  <h2>Watches using it</h2>
+  {
+    users.length === 0 ? (
+      <p>No references on record use it yet.</p>
+    ) : (
+      <ul>
+        {users.map(({ reference, model, brand }) => (
+          <li>
+            <a href={refHref(model, reference)}>
+              {brand.data.name} {model.data.name} {reference.ref}
+            </a>
+            {referenceName(reference, model.data.references) && ` (${referenceName(reference, model.data.references)})`}
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  <Sources sources={sources} />
+</Base>
+
+<style>
+  .description {
+    max-width: 65ch;
+    margin: -8px 0 24px;
+  }
+</style>

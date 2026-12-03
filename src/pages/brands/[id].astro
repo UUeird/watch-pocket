@@ -9,7 +9,7 @@ import Timeline from '../../components/Timeline.astro';
 import { heldBy, ownerSection } from '../../lib/timeline';
 import { linePhotos } from '../../lib/tile-photos';
 import Sources from '../../components/Sources.astro';
-import { brandStatus, controlNames, formatPeriods, formatStake, href, label, lineHref, loadCatalog, ownerHref, plural, type Brand } from '../../lib/catalog';
+import { brandStatus, controlNames, formatPeriods, formatStake, href, label, lineHref, loadCatalog, movementHref, ownerHref, plural, type Brand } from '../../lib/catalog';
 
 export async function getStaticPaths() {
   const { brands } = await loadCatalog(null);
@@ -21,7 +21,8 @@ interface Props {
 }
 
 const { brand } = Astro.props;
-const { brands, groupsById, ownerName, brandControl, holdingsOf, linesOf, modelsOf, collaborationsOf } = await loadCatalog(Astro.request);
+const { brands, groupsById, ownerName, brandControl, holdingsOf, linesOf, modelsOf, collaborationsOf, movementsOf, usersOf } = await loadCatalog(Astro.request);
+const movements = movementsOf(brand.id);
 const self = { collection: 'brands' as const, id: brand.id };
 const holdings = holdingsOf(self);
 // The brands this one has held, and those held through them, drawn as on a group's page.
@@ -157,6 +158,25 @@ const descriptors = [segment, ...tags, copycat && 'copycat', brandStatus(brand)]
             };
           })}
         />
+      </>
+    )
+  }
+
+  {
+    movements.length > 0 && (
+      <>
+        <h2>Movements</h2>
+        <ul>
+          {movements.map((movement) => {
+            const users = usersOf(movement.id).length;
+            return (
+              <li>
+                <a href={movementHref(movement)}>{movement.data.name}</a>
+                {users > 0 && ` (${plural(users, 'reference')})`}
+              </li>
+            );
+          })}
+        </ul>
       </>
     )
   }

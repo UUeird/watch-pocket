@@ -17,6 +17,12 @@ the brand just to make the build pass.
 3. **Movement type on every reference that has a calibre.** Set `movementType`
    to `mechanical` (Spring Drive included) or `quartz` (solar, kinetic and GPS
    included), from the maker's spec page. Leave it out for smartwatches.
+   Where the calibre is one we hold in `src/data/movements/<maker>/<calibre>.yaml`
+   (Unitas 6497, say), also set `calibre: <maker>/<calibre>` so the reference
+   links to the movement's page; a later version (6497-1, ETA 6498-1) links to
+   the calibre it is a version of unless it has its own file. Its `movementType`
+   and `winding` must agree with the calibre's. To add a calibre, give it at
+   least one source; its maker needs `movements` in `makes`.
 4. **Makes agrees.** A `mechanical` reference needs `mechanical-watches` in the
    brand's `makes`, a `quartz` one `quartz-watches`, and a `style: smartwatch`
    model `smartwatches`. The build fails otherwise. If the brand's list is what's

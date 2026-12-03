@@ -13,6 +13,7 @@ import {
   formatPeriods,
   label,
   loadCatalog,
+  movementHref,
   referenceName,
   refSlug,
 } from '../../../../../lib/catalog';
@@ -26,6 +27,10 @@ export async function getStaticPaths() {
 }
 
 const { reference, model, line, brand } = Astro.props;
+const { brands, movementsById } = await loadCatalog(Astro.request);
+// The calibre's own record, where the reference names one: the movement then links to its page.
+const calibre = reference.calibre && movementsById.get(reference.calibre.id);
+const calibreMaker = calibre && brands.find((candidate) => candidate.id === calibre.data.brand.id)?.data.name;
 const { ref, periods, price, caseSize, gender, metals, caseColors, modelNumbers, bezel, crystal, complications, dials, bracelets } = reference;
 const discontinued = periods.at(-1)?.to !== undefined;
 // Each fact with whether it reads from a fixed vocabulary (`rose-gold`), which is capitalized for display.
@@ -38,7 +43,7 @@ const facts: [string, string | undefined, boolean?][] = [
   ['Case colors', caseColors.map(describeDial).join(', '), true],
   ['Bezel', describeBezel(bezel), true],
   ['Crystal', crystal, true],
-  ['Movement', describeMovement(reference)],
+  ['Movement', describeMovement({ ...reference, movement: reference.movement ?? (calibre && `${calibreMaker} ${calibre.data.name}`) })],
   ['Complications', describeComplications(complications), true],
   ['Dials', dials.map(describeDial).join(', '), true],
   ['Bracelets', bracelets.map(describeBracelet).join(', '), true],
@@ -62,7 +67,9 @@ const shown = facts.filter(([, value]) => value);
           shown.map(([term, value, vocabulary]) => (
             <>
               <dt>{term}</dt>
-              <dd class:list={{ cap: vocabulary }}>{value}</dd>
+              <dd class:list={{ cap: vocabulary }}>
+                {term === 'Movement' && calibre ? <a href={movementHref(calibre)}>{value}</a> : value}
+              </dd>
             </>
           ))
         }
