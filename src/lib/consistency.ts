@@ -6,6 +6,7 @@ import knownGaps from '../data/known-gaps.json';
 type Brand = CollectionEntry<'brands'>;
 type Model = CollectionEntry<'models'>;
 type Line = CollectionEntry<'lines'>;
+type Movement = CollectionEntry<'movements'>;
 
 // The facts every brand needs. A brand added from now on must have all of them; brands from before the rule are
 // listed in src/data/known-gaps.json with the facts they still lack, and that list may only shrink.
@@ -120,6 +121,53 @@ export function checkModelsAgreeWithBrands(models: Model[], lines: Line[], brand
       const needed = kind === 'mechanical' ? 'mechanical-watches' : kind === 'quartz' ? 'quartz-watches' : undefined;
       if (needed && !makes.includes(needed)) {
         throw new Error(`Reference ${reference.ref} of "${model.id}" is ${kind}, but ${file} does not list \`${needed}\` in \`makes\`.`);
+      }
+    }
+  }
+}
+
+// A movement is filed under its maker, which must exist, supply movements and have been founded by the time the
+// calibre was made. A reference naming a calibre must name one we hold, and its movement type and winding, where
+// given, must agree with the calibre's.
+export function checkMovements(movements: Movement[], models: Model[], brands: Brand[]) {
+  const brandsById = new Map(brands.map((brand) => [brand.id, brand]));
+  const movementsById = new Map(movements.map((movement) => [movement.id, movement]));
+  for (const movement of movements) {
+    const maker = movement.data.brand.id;
+    const brand = brandsById.get(maker);
+    if (!brand) throw new Error(`Movement "${movement.id}" names brand "${maker}", which does not exist.`);
+    if (!movement.id.startsWith(`${maker}/`)) {
+      throw new Error(`Movement "${movement.id}" names brand "${maker}" but is filed under another brand's folder.`);
+    }
+    if (!brand.data.makes.includes('movements')) {
+      throw new Error(`Movement "${movement.id}" is made by "${maker}", but src/data/brands/${maker}.yaml does not list \`movements\` in \`makes\`.`);
+    }
+    const founded = brand.data.periods[0]?.from;
+    const made = movement.data.periods[0]?.from;
+    if (founded !== undefined && made !== undefined && made < founded) {
+      throw new Error(`Movement "${movement.id}" is dated ${made}, before "${maker}" was founded in ${founded}. One of the two years is wrong.`);
+    }
+    const base = movement.data.basedOn?.id;
+    if (base !== undefined && !movementsById.has(base)) {
+      throw new Error(`Movement "${movement.id}" is based on "${base}", which is not a movement on file.`);
+    }
+    if (base === movement.id) throw new Error(`Movement "${movement.id}" is listed as based on itself.`);
+  }
+  for (const model of models) {
+    for (const reference of model.data.references) {
+      if (!reference.calibre) continue;
+      const movement = movementsById.get(reference.calibre.id);
+      if (!movement) {
+        throw new Error(`Reference ${reference.ref} of "${model.id}" names calibre "${reference.calibre.id}", which is not a movement on file.`);
+      }
+      for (const field of ['movementType', 'winding'] as const) {
+        const own = reference[field];
+        const calibre = movement.data[field];
+        if (own !== undefined && calibre !== undefined && own !== calibre) {
+          throw new Error(
+            `Reference ${reference.ref} of "${model.id}" gives \`${field}: ${own}\`, but its calibre "${movement.id}" is ${calibre}. Fix whichever is wrong.`,
+          );
+        }
       }
     }
   }

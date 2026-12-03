@@ -298,6 +298,60 @@ const photos = (image: SchemaContext['image']) =>
     })
     .default([]);
 
+// What a watch or movement does beyond hours, minutes and seconds. `[]` means it tells the time only. `flyback` and
+// `split-seconds` are kinds of chronograph, so list `chronograph` with them.
+const complications = z
+  .array(
+    z.enum([
+      'date', 'day', 'chronograph', 'flyback', 'split-seconds', 'gmt', 'world-time', 'tourbillon', 'moonphase',
+      'power-reserve', 'annual-calendar', 'perpetual-calendar', 'minute-repeater', 'alarm',
+    ]),
+  )
+  .refine((list) => new Set(list).size === list.length, { message: 'A complication is listed twice.' })
+  .refine((list) => !list.some((entry) => entry === 'flyback' || entry === 'split-seconds') || list.includes('chronograph'), {
+    message: 'A `flyback` or `split-seconds` reference also lists `chronograph`.',
+  });
+
+// A movement calibre made by a brand that supplies movements (`makes: [movements]`), e.g. Unitas 6497. Files live at
+// movements/<brand>/<calibre>.yaml. A watch reference names the one it uses in its `calibre`.
+const movements = defineCollection({
+  loader: glob({ pattern: '*/*.yaml', base: './src/data/movements' }),
+  schema: z
+    .object({
+      // The calibre number as the maker writes it, without the maker's name: "6497".
+      name: z.string(),
+      brand: reference('brands'),
+      // A sentence or two on the calibre, in our own words. Its facts are cited in `sources`.
+      description: z.string().trim().min(1).max(300, { message: 'Keep a movement description to 300 characters.' }).optional(),
+      movementType: z.enum(['mechanical', 'quartz']),
+      // As on a reference: by a rotor (`automatic`) or only by the crown (`manual`). Mechanical only.
+      winding: z.enum(['automatic', 'manual']).optional(),
+      // What it was designed for: a pocket watch or a wristwatch. Pocket calibres are often cased in large wristwatches too.
+      designedFor: z.enum(['pocket', 'wrist']).optional(),
+      // Where the seconds are shown: a small seconds subdial, a center seconds hand, or none.
+      seconds: z.enum(['small', 'center', 'none']).optional(),
+      complications: complications.optional(),
+      // Dimensions in millimeters.
+      diameter: z.number().positive().optional(),
+      height: z.number().positive().optional(),
+      jewels: z.number().int().nonnegative().optional(),
+      // Beat rate in vibrations (half-oscillations) per hour, e.g. 18000 or 28800.
+      frequency: z.number().int().positive().optional(),
+      // Power reserve in hours.
+      powerReserve: z.number().positive().optional(),
+      // The calibre this one is a version of, e.g. the 6498 is the 6497 laid out for a hunter case.
+      basedOn: reference('movements').optional(),
+      // The years it was made. A last period with no `to` is still in production.
+      periods,
+      website: z.url().optional(),
+      sources: sources.refine((list) => list.length > 0, { message: 'A movement needs at least one source.' }),
+    })
+    .refine((movement) => movement.winding === undefined || movement.movementType === 'mechanical', {
+      message: 'Only a mechanical movement can have a `winding`.',
+      path: ['winding'],
+    }),
+});
+
 // A model is one named design within a line (e.g. Submariner Date). Files live at models/<brand>/<line>/<model>.yaml.
 // Its references are the individual reference numbers, each a fixed configuration with its own on-sale periods,
 // so successive generations of a model are successive references.
@@ -377,6 +431,9 @@ const models = defineCollection({
             crystal: z.enum(['sapphire', 'acrylic', 'mineral']).optional(),
             // The calibre name: an identifier, not a category.
             movement: z.string().optional(),
+            // The calibre's own record, where we hold one (movements/<maker>/<calibre>.yaml): `unitas/6497`. Its page
+            // lists the watches that use it. `movementType` and `winding`, where given, must agree with it.
+            calibre: reference('movements').optional(),
             // Whether the movement is mechanical or quartz. Spring Drive counts as mechanical; solar, kinetic and GPS
             // quartz count as quartz. Left out for smartwatches. The brand's `makes` must agree (see src/lib/consistency.ts).
             movementType: z.enum(['mechanical', 'quartz']).optional(),
@@ -386,18 +443,7 @@ const models = defineCollection({
             // What the watch does beyond hours, minutes and seconds. `[]` means it tells the time only; leaving it
             // out means not recorded. `flyback` and `split-seconds` are kinds of chronograph, so list `chronograph`
             // with them. Left out for smartwatches, whose functions are software.
-            complications: z
-              .array(
-                z.enum([
-                  'date', 'day', 'chronograph', 'flyback', 'split-seconds', 'gmt', 'world-time', 'tourbillon', 'moonphase',
-                  'power-reserve', 'annual-calendar', 'perpetual-calendar', 'minute-repeater', 'alarm',
-                ]),
-              )
-              .refine((list) => new Set(list).size === list.length, { message: 'A complication is listed twice.' })
-              .refine((list) => !list.some((entry) => entry === 'flyback' || entry === 'split-seconds') || list.includes('chronograph'), {
-                message: 'A `flyback` or `split-seconds` reference also lists `chronograph`.',
-              })
-              .optional(),
+            complications: complications.optional(),
             // Options offered under this one reference number. Some brands give each its own reference instead.
             dials: z.array(z.object({ color, name: z.string().optional() })).default([]),
             bracelets: z
@@ -422,4 +468,4 @@ const models = defineCollection({
       }),
 });
 
-export const collections = { groups, brands, lines, models };
+export const collections = { groups, brands, lines, models, movements };

@@ -1,0 +1,19 @@
+name: "6497"
+brand: unitas
+description: >-
+  A hand-wound 16½-ligne pocket-watch calibre developed in the 1950s, in the open-face (lépine) layout with the small
+  seconds opposite the crown. Later versions are the 6497-1 and the faster-beating 6497-2.
+movementType: mechanical
+winding: manual
+designedFor: pocket
+seconds: small
+complications: []
+diameter: 36.6
+height: 4.5
+jewels: 17
+frequency: 18000
+powerReserve: 46
+sources:
+  - https://watch-wiki.org/index.php?title=Unitas_6497
+  - https://watch-wiki.org/index.php?title=Unitas_6497-1
+  - https://watch-wiki.org/index.php?title=Unitas_6497-2

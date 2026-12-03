@@ -1,0 +1,18 @@
+name: "6498"
+brand: unitas
+description: >-
+  The 6497 laid out for a hunter (savonnette) case, with the small seconds at 90° to the crown. Later versions are the
+  6498-1 and the faster-beating 6498-2.
+movementType: mechanical
+winding: manual
+designedFor: pocket
+seconds: small
+complications: []
+diameter: 36.6
+height: 4.5
+jewels: 17
+frequency: 18000
+powerReserve: 46
+basedOn: unitas/6497
+sources:
+  - https://watch-wiki.org/index.php?title=Unitas_6498
