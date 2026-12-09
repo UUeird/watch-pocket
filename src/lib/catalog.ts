@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { refSlug } from './slug';
-import { checkBrandFacts, checkModelsAgreeWithBrands } from './consistency';
+import { checkBrandFacts, checkModelsAgreeWithBrands, checkMovements } from './consistency';
 
 export { refSlug };
 
@@ -8,6 +8,7 @@ export type Brand = CollectionEntry<'brands'>;
 export type Group = CollectionEntry<'groups'>;
 export type Line = CollectionEntry<'lines'>;
 export type Model = CollectionEntry<'models'>;
+export type Movement = CollectionEntry<'movements'>;
 
 // A site path such as `/brands/rolex/`, prefixed with the base the site is served under.
 export const href = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}${path}`;
@@ -71,6 +72,9 @@ export const brandYears = (brand: Brand) => {
 export type Reference = Model['data']['references'][number];
 
 export const refHref = (model: Model, reference: Reference) => href(`/brands/${model.id}/${refSlug(reference.ref)}/`);
+
+// Movement ids are `<maker>/<calibre>`, which is also the path under /movements/.
+export const movementHref = ({ id }: { id: string }) => href(`/movements/${id}/`);
 
 // A reference's complications in words: "Time only" for an empty list, nothing when they are not recorded.
 export const describeComplications = (complications: Reference['complications']) =>
@@ -209,10 +213,21 @@ async function buildCatalog() {
   }
   checkBrandFacts(brands, lines);
   checkModelsAgreeWithBrands(models, lines, brands);
+  // Calibres in number order within each maker (6380 before 6497).
+  const movements = (await getCollection('movements')).sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }));
+  checkMovements(movements, models, brands);
+  const movementsById = new Map(movements.map((movement) => [movement.id, movement]));
+  const movementsOf = (brandId: string) => movements.filter((movement) => movement.data.brand.id === brandId);
   const references = models.flatMap((model) => {
     const line = lines.find((candidate) => candidate.id === model.data.line.id)!;
     const brand = brands.find((candidate) => candidate.id === line.data.brand.id)!;
     return model.data.references.map((reference) => ({ reference, model, line, brand }));
   });
-  return { brands, groups, groupsById, ownerName, brandControl, holdingsOf, brandsOf, licensesOf, lines, linesOf, models, modelsOf, collaborationsOf, references };
+  // The references that use a calibre, and the calibres that are versions of it.
+  const usersOf = (movementId: string) => references.filter(({ reference }) => reference.calibre?.id === movementId);
+  const versionsOf = (movementId: string) => movements.filter((movement) => movement.data.basedOn?.id === movementId);
+  return {
+    brands, groups, groupsById, ownerName, brandControl, holdingsOf, brandsOf, licensesOf, lines, linesOf, models, modelsOf, collaborationsOf,
+    references, movements, movementsById, movementsOf, usersOf, versionsOf,
+  };
 }

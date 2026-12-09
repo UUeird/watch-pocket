@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import { formatPeriods, href, label, loadCatalog, movementHref } from '../../lib/catalog';
+
+const { brands, movements, usersOf } = await loadCatalog(Astro.request);
+const makerOf = (movement: (typeof movements)[number]) => brands.find((brand) => brand.id === movement.data.brand.id)!;
+const rows = movements
+  .map((movement) => ({ movement, maker: makerOf(movement), watches: usersOf(movement.id).length }))
+  .sort((a, b) => a.maker.data.name.localeCompare(b.maker.data.name) || a.movement.data.name.localeCompare(b.movement.data.name, 'en', { numeric: true }));
+const kind = ({ data: { movementType, winding } }: (typeof movements)[number]) =>
+  winding === 'automatic' ? 'Automatic' : winding === 'manual' ? 'Hand-wound' : label(movementType);
+---
+
+<Base title="Movements">
+  <h1>Movements</h1>
+  <p class="lede">Calibres made by movement makers and fitted to other brands' watches.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Calibre</th>
+          <th>Maker</th>
+          <th>Kind</th>
+          <th>Designed for</th>
+          <th>Made</th>
+          <th>References</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map(({ movement, maker, watches }) => (
+            <tr>
+              <td>
+                <a href={movementHref(movement)}>{movement.data.name}</a>
+              </td>
+              <td>
+                <a href={href(`/brands/${maker.id}/`)}>{maker.data.name}</a>
+              </td>
+              <td class="cap">{kind(movement)}</td>
+              <td class="cap">{movement.data.designedFor && `${movement.data.designedFor} watch`}</td>
+              <td class="num">{formatPeriods(movement.data.periods)}</td>
+              <td class="num">{watches}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</Base>
