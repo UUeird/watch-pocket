@@ -1,0 +1,72 @@
+name: "Promaster Fujitsubo"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6021-17E
+  - https://www.citizenwatch.com/us/en/product/NB6021-68L
+  - https://www.citizenwatch.com/us/en/product/NB6025-59H
+  - https://www.citizenwatch.com/us/en/product/NB6026-56L
+references:
+  - ref: NB6021-17E
+    website: https://www.citizenwatch.com/us/en/product/NB6021-17E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q6xqqv7ton
+      page: https://www.citizenwatch.com/us/en/product/NB6021-17E
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [titanium]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NB6021-68L
+    website: https://www.citizenwatch.com/us/en/product/NB6021-68L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mdpwq55yve
+      page: https://www.citizenwatch.com/us/en/product/NB6021-68L
+    price: { amount: 1075, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [titanium]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6025-59H
+    website: https://www.citizenwatch.com/us/en/product/NB6025-59H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ydxvgk7if6
+      page: https://www.citizenwatch.com/us/en/product/NB6025-59H
+    price: { amount: 1250, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black DLC" }]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6026-56L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6026-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lyir02ai5j
+      page: https://www.citizenwatch.com/us/en/product/NB6026-56L
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [titanium]
+    caseColors: [{ color: silver, name: "Duratect Platinum" }]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

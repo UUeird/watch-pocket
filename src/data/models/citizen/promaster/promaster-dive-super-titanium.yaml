@@ -1,0 +1,54 @@
+name: "Promaster Dive Super Titanium"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0147-57E
+  - https://www.citizenwatch.com/us/en/product/BN0200-56E
+  - https://www.citizenwatch.com/us/en/product/BN0207-06H
+references:
+  - ref: BN0147-57E
+    name: "Royal Marines Commandos"
+    website: https://www.citizenwatch.com/us/en/product/BN0147-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xsyo5kkulh
+      page: https://www.citizenwatch.com/us/en/product/BN0147-57E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black DLC" }]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0200-56E
+    website: https://www.citizenwatch.com/us/en/product/BN0200-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1db5a7ycwb
+      page: https://www.citizenwatch.com/us/en/product/BN0200-56E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [titanium]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0207-06H
+    name: "Seahawk x Sikorsky"
+    website: https://www.citizenwatch.com/us/en/product/BN0207-06H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0hm3weqput
+      page: https://www.citizenwatch.com/us/en/product/BN0207-06H
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 43.5
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]

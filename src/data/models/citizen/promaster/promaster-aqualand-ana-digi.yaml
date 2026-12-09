@@ -1,0 +1,38 @@
+name: "Promaster Aqualand Ana-Digi"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/JP2007-09W
+  - https://www.citizenwatch.com/us/en/product/JP2008-06E
+references:
+  - ref: JP2007-09W
+    website: https://www.citizenwatch.com/us/en/product/JP2007-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qgru1zq7qt
+      page: https://www.citizenwatch.com/us/en/product/JP2007-09W
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 50.7
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "C520"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: JP2008-06E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JP2008-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/r4io4e7el0
+      page: https://www.citizenwatch.com/us/en/product/JP2008-06E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 43.5
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "C520"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

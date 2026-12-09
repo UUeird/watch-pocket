@@ -1,0 +1,38 @@
+name: "TSUYOSA 60 37mm"
+line: citizen/tsuyosa
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK0030-51E
+  - https://www.citizenwatch.com/us/en/product/NK0032-56A
+references:
+  - ref: NK0030-51E
+    website: https://www.citizenwatch.com/us/en/product/NK0030-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eesa6wvuu0
+      page: https://www.citizenwatch.com/us/en/product/NK0030-51E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK0032-56A
+    website: https://www.citizenwatch.com/us/en/product/NK0032-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oibwkmvyvz
+      page: https://www.citizenwatch.com/us/en/product/NK0032-56A
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

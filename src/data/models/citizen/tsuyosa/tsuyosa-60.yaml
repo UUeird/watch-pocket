@@ -1,0 +1,72 @@
+name: "TSUYOSA 60"
+line: citizen/tsuyosa
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK0020-55E
+  - https://www.citizenwatch.com/us/en/product/NK0022-50A
+  - https://www.citizenwatch.com/us/en/product/NK0023-57L
+  - https://www.citizenwatch.com/us/en/product/NK0024-54X
+references:
+  - ref: NK0020-55E
+    website: https://www.citizenwatch.com/us/en/product/NK0020-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ncu6zygyx5
+      page: https://www.citizenwatch.com/us/en/product/NK0020-55E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK0022-50A
+    website: https://www.citizenwatch.com/us/en/product/NK0022-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j2cqe55jo2
+      page: https://www.citizenwatch.com/us/en/product/NK0022-50A
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK0023-57L
+    website: https://www.citizenwatch.com/us/en/product/NK0023-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d2satqpynj
+      page: https://www.citizenwatch.com/us/en/product/NK0023-57L
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK0024-54X
+    website: https://www.citizenwatch.com/us/en/product/NK0024-54X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dtchqr9mi6
+      page: https://www.citizenwatch.com/us/en/product/NK0024-54X
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

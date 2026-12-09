@@ -1,0 +1,219 @@
+name: "Promaster Dive Eco-Drive"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0000-04H
+  - https://www.citizenwatch.com/us/en/product/BN0150-28E
+  - https://www.citizenwatch.com/us/en/product/BN0151-09L
+  - https://www.citizenwatch.com/us/en/product/BN0152-06E
+  - https://www.citizenwatch.com/us/en/product/BN0155-08E
+  - https://www.citizenwatch.com/us/en/product/BN0162-02X
+  - https://www.citizenwatch.com/us/en/product/BN0163-00H
+  - https://www.citizenwatch.com/us/en/product/BN0165-55L
+  - https://www.citizenwatch.com/us/en/product/BN0166-01L
+  - https://www.citizenwatch.com/us/en/product/BN0167-09W
+  - https://www.citizenwatch.com/us/en/product/BN0168-06L
+  - https://www.citizenwatch.com/us/en/product/BN0191-55L
+  - https://www.citizenwatch.com/us/en/product/BN0251-04L
+references:
+  - ref: BN0000-04H
+    photos:
+      - file: ../../../photos/citizen/promaster/promaster-dive-eco-drive-bn0000-04h.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Citizen_Promaster_Eco-Drive_BN0000-04H_Diver%27s_300_m_on_a_on_a_4-ring_NATO_strap.jpg
+          license: CC BY-SA 3.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+          author: Francis Flinch
+    website: https://www.citizenwatch.com/us/en/product/BN0000-04H
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0150-28E
+    photos:
+      - file: ../../../photos/citizen/promaster/promaster-dive-eco-drive-bn0150-28e.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:PromasterDiverIV.jpg
+          license: CC0
+          licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+          author: עמית לונן
+      - file: ../../../photos/citizen/promaster/promaster-dive-eco-drive-bn0150-28e-2.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:PromasterDiverVII.jpg
+          license: CC0
+          licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+          author: עמית לונן
+    website: https://www.citizenwatch.com/us/en/product/BN0150-28E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0151-09L
+    website: https://www.citizenwatch.com/us/en/product/BN0151-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1wzelrcvs4
+      page: https://www.citizenwatch.com/us/en/product/BN0151-09L
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0152-06E
+    website: https://www.citizenwatch.com/us/en/product/BN0152-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gl8fnrbttn
+      page: https://www.citizenwatch.com/us/en/product/BN0152-06E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0155-08E
+    website: https://www.citizenwatch.com/us/en/product/BN0155-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uuftkpdk0a
+      page: https://www.citizenwatch.com/us/en/product/BN0155-08E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0162-02X
+    website: https://www.citizenwatch.com/us/en/product/BN0162-02X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4ucx6vz3yl
+      page: https://www.citizenwatch.com/us/en/product/BN0162-02X
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0163-00H
+    website: https://www.citizenwatch.com/us/en/product/BN0163-00H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/abmmxuxmch
+      page: https://www.citizenwatch.com/us/en/product/BN0163-00H
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0165-55L
+    website: https://www.citizenwatch.com/us/en/product/BN0165-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gtpefwrt1d
+      page: https://www.citizenwatch.com/us/en/product/BN0165-55L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0166-01L
+    name: "UNITE with BLUE Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN0166-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qo6dkqvhxb
+      page: https://www.citizenwatch.com/us/en/product/BN0166-01L
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0167-09W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN0167-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lc8h7uurn1
+      page: https://www.citizenwatch.com/us/en/product/BN0167-09W
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0168-06L
+    website: https://www.citizenwatch.com/us/en/product/BN0168-06L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aqlyyqze95
+      page: https://www.citizenwatch.com/us/en/product/BN0168-06L
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0191-55L
+    website: https://www.citizenwatch.com/us/en/product/BN0191-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yph940eeal
+      page: https://www.citizenwatch.com/us/en/product/BN0191-55L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0251-04L
+    name: "Peter Miller"
+    website: https://www.citizenwatch.com/us/en/product/BN0251-04L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zliiqcs7a6
+      page: https://www.citizenwatch.com/us/en/product/BN0251-04L
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "E118"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: rubber-strap }]
