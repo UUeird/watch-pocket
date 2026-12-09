@@ -1,0 +1,23 @@
+name: "Min Max"
+line: caravelle/modern
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/45C116
+references:
+  - ref: 45C116
+    website: https://www.bulova.com/us/en/product/45C116
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bq1hom2hoj
+      page: https://www.bulova.com/us/en/product/45C116
+    periods: [{ from: 2019 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "6P23"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

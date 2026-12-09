@@ -1,0 +1,186 @@
+name: "Sea Hunter"
+line: caravelle/vintage
+style: dive
+sources:
+  - https://www.bulova.com/us/en/product/43B175
+  - https://www.bulova.com/us/en/product/43B177
+  - https://www.bulova.com/us/en/product/43B178
+  - https://www.bulova.com/us/en/product/43B179
+  - https://www.bulova.com/us/en/product/43K102
+  - https://www.bulova.com/us/en/product/43K103
+  - https://www.bulova.com/us/en/product/44B128
+  - https://www.bulova.com/us/en/product/44B129
+  - https://www.bulova.com/us/en/product/44B130
+  - https://www.bulova.com/us/en/product/44B133
+references:
+  - ref: 43B175
+    website: https://www.bulova.com/us/en/product/43B175
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wbnnretegn
+      page: https://www.bulova.com/us/en/product/43B175
+    periods: [{ from: 2025 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43B177
+    website: https://www.bulova.com/us/en/product/43B177
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u7roxx8vm6
+      page: https://www.bulova.com/us/en/product/43B177
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: orange }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43B178
+    website: https://www.bulova.com/us/en/product/43B178
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hez3xjfz0d
+      page: https://www.bulova.com/us/en/product/43B178
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Light Blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43B179
+    website: https://www.bulova.com/us/en/product/43B179
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dk7uih0hvl
+      page: https://www.bulova.com/us/en/product/43B179
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43K102
+    website: https://www.bulova.com/us/en/product/43K102
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pwd13gwg4h
+      page: https://www.bulova.com/us/en/product/43K102
+    periods: [{ from: 2025 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+  - ref: 43K103
+    website: https://www.bulova.com/us/en/product/43K103
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ulhfvfonq8
+      page: https://www.bulova.com/us/en/product/43K103
+    periods: [{ from: 2026 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+  - ref: 44B128
+    website: https://www.bulova.com/us/en/product/44B128
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zbos9t54wl
+      page: https://www.bulova.com/us/en/product/44B128
+    periods: [{ from: 2025 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44B129
+    website: https://www.bulova.com/us/en/product/44B129
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1nkhx4ajxd
+      page: https://www.bulova.com/us/en/product/44B129
+    periods: [{ from: 2025 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 44B130
+    website: https://www.bulova.com/us/en/product/44B130
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/csocmtwgnc
+      page: https://www.bulova.com/us/en/product/44B130
+    periods: [{ from: 2025 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 44B133
+    website: https://www.bulova.com/us/en/product/44B133
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u3toxelgr1
+      page: https://www.bulova.com/us/en/product/44B133
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    bracelets: [{ type: bracelet }]
