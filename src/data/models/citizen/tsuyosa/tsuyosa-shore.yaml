@@ -8,6 +8,9 @@ sources:
 references:
   - ref: NJ0230-59L
     website: https://www.citizenwatch.com/us/en/product/NJ0230-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qagn0ddkjp
+      page: https://www.citizenwatch.com/us/en/product/NJ0230-59L
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -20,6 +23,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0232-53X
     website: https://www.citizenwatch.com/us/en/product/NJ0232-53X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/faqfkikksu
+      page: https://www.citizenwatch.com/us/en/product/NJ0232-53X
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -34,6 +40,9 @@ references:
   - ref: NJ0238-57E
     name: "Time Slip Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/NJ0238-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lzdvbvmvwm
+      page: https://www.citizenwatch.com/us/en/product/NJ0238-57E
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

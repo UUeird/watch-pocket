@@ -7,6 +7,9 @@ sources:
 references:
   - ref: NB6004-83E
     website: https://www.citizenwatch.com/us/en/product/NB6004-83E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6zetclgve1
+      page: https://www.citizenwatch.com/us/en/product/NB6004-83E
     price: { amount: 1350, currency: USD, year: 2026 }
     caseSize: 46
     metals: [titanium]
@@ -19,6 +22,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NB6005-05L
     website: https://www.citizenwatch.com/us/en/product/NB6005-05L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nm2q0hvcew
+      page: https://www.citizenwatch.com/us/en/product/NB6005-05L
     price: { amount: 1125, currency: USD, year: 2026 }
     caseSize: 46
     metals: [titanium]

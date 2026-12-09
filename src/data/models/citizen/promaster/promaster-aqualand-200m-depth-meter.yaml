@@ -9,6 +9,9 @@ sources:
 references:
   - ref: BN2029-01E
     website: https://www.citizenwatch.com/us/en/product/BN2029-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i9r3ddnueu
+      page: https://www.citizenwatch.com/us/en/product/BN2029-01E
     price: { amount: 1050, currency: USD, year: 2026 }
     caseSize: 53
     metals: [steel]
@@ -22,6 +25,9 @@ references:
   - ref: BN2037-03E
     name: "Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/BN2037-03E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5djcbcuels
+      page: https://www.citizenwatch.com/us/en/product/BN2037-03E
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -34,6 +40,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN2038-01L
     website: https://www.citizenwatch.com/us/en/product/BN2038-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/stfawtzzh8
+      page: https://www.citizenwatch.com/us/en/product/BN2038-01L
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -45,6 +54,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN2039-59E
     website: https://www.citizenwatch.com/us/en/product/BN2039-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/le2mmcaqzz
+      page: https://www.citizenwatch.com/us/en/product/BN2039-59E
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]

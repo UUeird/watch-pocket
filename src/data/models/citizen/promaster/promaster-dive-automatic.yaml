@@ -17,6 +17,9 @@ sources:
 references:
   - ref: NY0130-08E
     website: https://www.citizenwatch.com/us/en/product/NY0130-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jftttwrtlq
+      page: https://www.citizenwatch.com/us/en/product/NY0130-08E
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -29,6 +32,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: NY0136-52L
     website: https://www.citizenwatch.com/us/en/product/NY0136-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/r4fk4rerhz
+      page: https://www.citizenwatch.com/us/en/product/NY0136-52L
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -41,6 +47,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NY0137-09A
     website: https://www.citizenwatch.com/us/en/product/NY0137-09A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/19ww5jmt2y
+      page: https://www.citizenwatch.com/us/en/product/NY0137-09A
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -54,6 +63,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: NY0150-51A
     website: https://www.citizenwatch.com/us/en/product/NY0150-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rohj80nc2y
+      page: https://www.citizenwatch.com/us/en/product/NY0150-51A
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -66,6 +78,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NY0151-59X
     website: https://www.citizenwatch.com/us/en/product/NY0151-59X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ewibamsbmy
+      page: https://www.citizenwatch.com/us/en/product/NY0151-59X
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -78,6 +93,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NY0154-51L
     website: https://www.citizenwatch.com/us/en/product/NY0154-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y94wplzcm3
+      page: https://www.citizenwatch.com/us/en/product/NY0154-51L
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -91,6 +109,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NY0155-07X
     website: https://www.citizenwatch.com/us/en/product/NY0155-07X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vrefjniapm
+      page: https://www.citizenwatch.com/us/en/product/NY0155-07X
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -104,6 +125,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: NY0155-58X
     website: https://www.citizenwatch.com/us/en/product/NY0155-58X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/849yyoyzp6
+      page: https://www.citizenwatch.com/us/en/product/NY0155-58X
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -117,6 +141,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NY0156-04E
     website: https://www.citizenwatch.com/us/en/product/NY0156-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o6fgzwwhre
+      page: https://www.citizenwatch.com/us/en/product/NY0156-04E
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -129,6 +156,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: NY0158-09L
     website: https://www.citizenwatch.com/us/en/product/NY0158-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3fcvyhg5vq
+      page: https://www.citizenwatch.com/us/en/product/NY0158-09L
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -142,6 +172,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: NY0159-57E
     website: https://www.citizenwatch.com/us/en/product/NY0159-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fuppidamhy
+      page: https://www.citizenwatch.com/us/en/product/NY0159-57E
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -155,6 +188,9 @@ references:
   - ref: NY0164-65X
     name: "1989 reissue Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/NY0164-65X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2q58rmoivo
+      page: https://www.citizenwatch.com/us/en/product/NY0164-65X
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]

@@ -19,6 +19,9 @@ sources:
 references:
   - ref: NJ0150-56A
     website: https://www.citizenwatch.com/us/en/product/NJ0150-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uojupvefzh
+      page: https://www.citizenwatch.com/us/en/product/NJ0150-56A
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -31,6 +34,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0150-56E
     website: https://www.citizenwatch.com/us/en/product/NJ0150-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a6jc8c860m
+      page: https://www.citizenwatch.com/us/en/product/NJ0150-56E
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -43,6 +49,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0150-56L
     website: https://www.citizenwatch.com/us/en/product/NJ0150-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/thxpu5c2rt
+      page: https://www.citizenwatch.com/us/en/product/NJ0150-56L
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -55,6 +64,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0150-56W
     website: https://www.citizenwatch.com/us/en/product/NJ0150-56W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tnprsu7bu7
+      page: https://www.citizenwatch.com/us/en/product/NJ0150-56W
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -67,6 +79,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0150-56X
     website: https://www.citizenwatch.com/us/en/product/NJ0150-56X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c155b5cxmk
+      page: https://www.citizenwatch.com/us/en/product/NJ0150-56X
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -79,6 +94,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0150-56Z
     website: https://www.citizenwatch.com/us/en/product/NJ0150-56Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/poujpqmksw
+      page: https://www.citizenwatch.com/us/en/product/NJ0150-56Z
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -91,6 +109,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0151-53M
     website: https://www.citizenwatch.com/us/en/product/NJ0151-53M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hziybi71ke
+      page: https://www.citizenwatch.com/us/en/product/NJ0151-53M
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -103,6 +124,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0151-53W
     website: https://www.citizenwatch.com/us/en/product/NJ0151-53W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9by0yquzrd
+      page: https://www.citizenwatch.com/us/en/product/NJ0151-53W
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -114,6 +138,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0151-53X
     website: https://www.citizenwatch.com/us/en/product/NJ0151-53X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/otlraa3lut
+      page: https://www.citizenwatch.com/us/en/product/NJ0151-53X
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -126,6 +153,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0151-53Z
     website: https://www.citizenwatch.com/us/en/product/NJ0151-53Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zz13mn4b8u
+      page: https://www.citizenwatch.com/us/en/product/NJ0151-53Z
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -138,6 +168,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0152-51X
     website: https://www.citizenwatch.com/us/en/product/NJ0152-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1pkrr1jwmf
+      page: https://www.citizenwatch.com/us/en/product/NJ0152-51X
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -152,6 +185,9 @@ references:
   - ref: NJ0156-50L
     name: "Mickey Mouse"
     website: https://www.citizenwatch.com/us/en/product/NJ0156-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zvh2ab1wjm
+      page: https://www.citizenwatch.com/us/en/product/NJ0156-50L
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -165,6 +201,9 @@ references:
   - ref: NJ0156-50W
     name: "Minnie Mouse"
     website: https://www.citizenwatch.com/us/en/product/NJ0156-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/33kul1wldh
+      page: https://www.citizenwatch.com/us/en/product/NJ0156-50W
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -178,6 +217,9 @@ references:
   - ref: NJ0157-81L
     name: "seconde/seconde/ Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/NJ0157-81L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i3ddv0ah4i
+      page: https://www.citizenwatch.com/us/en/product/NJ0157-81L
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

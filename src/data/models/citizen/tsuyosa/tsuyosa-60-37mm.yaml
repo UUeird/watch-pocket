@@ -7,6 +7,9 @@ sources:
 references:
   - ref: NK0030-51E
     website: https://www.citizenwatch.com/us/en/product/NK0030-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eesa6wvuu0
+      page: https://www.citizenwatch.com/us/en/product/NK0030-51E
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]
@@ -19,6 +22,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NK0032-56A
     website: https://www.citizenwatch.com/us/en/product/NK0032-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oibwkmvyvz
+      page: https://www.citizenwatch.com/us/en/product/NK0032-56A
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]

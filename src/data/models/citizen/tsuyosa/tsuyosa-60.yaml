@@ -9,6 +9,9 @@ sources:
 references:
   - ref: NK0020-55E
     website: https://www.citizenwatch.com/us/en/product/NK0020-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ncu6zygyx5
+      page: https://www.citizenwatch.com/us/en/product/NK0020-55E
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -21,6 +24,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NK0022-50A
     website: https://www.citizenwatch.com/us/en/product/NK0022-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j2cqe55jo2
+      page: https://www.citizenwatch.com/us/en/product/NK0022-50A
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -34,6 +40,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NK0023-57L
     website: https://www.citizenwatch.com/us/en/product/NK0023-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d2satqpynj
+      page: https://www.citizenwatch.com/us/en/product/NK0023-57L
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -47,6 +56,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NK0024-54X
     website: https://www.citizenwatch.com/us/en/product/NK0024-54X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dtchqr9mi6
+      page: https://www.citizenwatch.com/us/en/product/NK0024-54X
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

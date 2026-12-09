@@ -12,6 +12,9 @@ references:
   - ref: NJ0200-50E
     name: "Time Slip Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/NJ0200-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5tiu65nrte
+      page: https://www.citizenwatch.com/us/en/product/NJ0200-50E
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]
@@ -24,6 +27,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0200-50L
     website: https://www.citizenwatch.com/us/en/product/NJ0200-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/asuw0kwwux
+      page: https://www.citizenwatch.com/us/en/product/NJ0200-50L
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]
@@ -36,6 +42,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0200-50M
     website: https://www.citizenwatch.com/us/en/product/NJ0200-50M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wpjvmpoawf
+      page: https://www.citizenwatch.com/us/en/product/NJ0200-50M
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]
@@ -48,6 +57,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0200-50W
     website: https://www.citizenwatch.com/us/en/product/NJ0200-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4mihm6d9cl
+      page: https://www.citizenwatch.com/us/en/product/NJ0200-50W
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]
@@ -60,6 +72,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0200-50X
     website: https://www.citizenwatch.com/us/en/product/NJ0200-50X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/srydhd9tim
+      page: https://www.citizenwatch.com/us/en/product/NJ0200-50X
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]
@@ -72,6 +87,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NJ0200-50Z
     website: https://www.citizenwatch.com/us/en/product/NJ0200-50Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jnyg4di171
+      page: https://www.citizenwatch.com/us/en/product/NJ0200-50Z
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]

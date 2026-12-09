@@ -6,6 +6,9 @@ sources:
 references:
   - ref: BN7020-17E
     website: https://www.citizenwatch.com/us/en/product/BN7020-17E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8usvywgo7q
+      page: https://www.citizenwatch.com/us/en/product/BN7020-17E
     price: { amount: 2795, currency: USD, year: 2026 }
     caseSize: 53
     metals: [titanium]

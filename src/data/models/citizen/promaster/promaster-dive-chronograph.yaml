@@ -6,6 +6,9 @@ sources:
 references:
   - ref: CA0710-58L
     website: https://www.citizenwatch.com/us/en/product/CA0710-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ypqhcctypn
+      page: https://www.citizenwatch.com/us/en/product/CA0710-58L
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]

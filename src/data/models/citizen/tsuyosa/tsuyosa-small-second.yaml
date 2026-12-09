@@ -8,6 +8,9 @@ sources:
 references:
   - ref: NK5010-01H
     website: https://www.citizenwatch.com/us/en/product/NK5010-01H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zoll5ms9xh
+      page: https://www.citizenwatch.com/us/en/product/NK5010-01H
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -20,6 +23,9 @@ references:
     bracelets: [{ type: leather-strap }]
   - ref: NK5010-51L
     website: https://www.citizenwatch.com/us/en/product/NK5010-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lliii0fsq5
+      page: https://www.citizenwatch.com/us/en/product/NK5010-51L
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -32,6 +38,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NK5010-51X
     website: https://www.citizenwatch.com/us/en/product/NK5010-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6q8sjtsvo4
+      page: https://www.citizenwatch.com/us/en/product/NK5010-51X
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

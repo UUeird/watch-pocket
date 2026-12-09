@@ -60,6 +60,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0151-09L
     website: https://www.citizenwatch.com/us/en/product/BN0151-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1wzelrcvs4
+      page: https://www.citizenwatch.com/us/en/product/BN0151-09L
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -71,6 +74,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0152-06E
     website: https://www.citizenwatch.com/us/en/product/BN0152-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gl8fnrbttn
+      page: https://www.citizenwatch.com/us/en/product/BN0152-06E
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -83,6 +89,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0155-08E
     website: https://www.citizenwatch.com/us/en/product/BN0155-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uuftkpdk0a
+      page: https://www.citizenwatch.com/us/en/product/BN0155-08E
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -94,6 +103,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0162-02X
     website: https://www.citizenwatch.com/us/en/product/BN0162-02X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4ucx6vz3yl
+      page: https://www.citizenwatch.com/us/en/product/BN0162-02X
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -106,6 +118,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0163-00H
     website: https://www.citizenwatch.com/us/en/product/BN0163-00H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/abmmxuxmch
+      page: https://www.citizenwatch.com/us/en/product/BN0163-00H
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -118,6 +133,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0165-55L
     website: https://www.citizenwatch.com/us/en/product/BN0165-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gtpefwrt1d
+      page: https://www.citizenwatch.com/us/en/product/BN0165-55L
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -130,6 +148,9 @@ references:
   - ref: BN0166-01L
     name: "UNITE with BLUE Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/BN0166-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qo6dkqvhxb
+      page: https://www.citizenwatch.com/us/en/product/BN0166-01L
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -141,6 +162,9 @@ references:
   - ref: BN0167-09W
     name: "Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/BN0167-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lc8h7uurn1
+      page: https://www.citizenwatch.com/us/en/product/BN0167-09W
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -152,6 +176,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0168-06L
     website: https://www.citizenwatch.com/us/en/product/BN0168-06L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aqlyyqze95
+      page: https://www.citizenwatch.com/us/en/product/BN0168-06L
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -163,6 +190,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: BN0191-55L
     website: https://www.citizenwatch.com/us/en/product/BN0191-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yph940eeal
+      page: https://www.citizenwatch.com/us/en/product/BN0191-55L
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]
@@ -175,6 +205,9 @@ references:
   - ref: BN0251-04L
     name: "Peter Miller"
     website: https://www.citizenwatch.com/us/en/product/BN0251-04L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zliiqcs7a6
+      page: https://www.citizenwatch.com/us/en/product/BN0251-04L
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]

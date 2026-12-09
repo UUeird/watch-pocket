@@ -9,6 +9,9 @@ sources:
 references:
   - ref: NB6021-17E
     website: https://www.citizenwatch.com/us/en/product/NB6021-17E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q6xqqv7ton
+      page: https://www.citizenwatch.com/us/en/product/NB6021-17E
     price: { amount: 875, currency: USD, year: 2026 }
     caseSize: 41
     metals: [titanium]
@@ -21,6 +24,9 @@ references:
     bracelets: [{ type: rubber-strap }]
   - ref: NB6021-68L
     website: https://www.citizenwatch.com/us/en/product/NB6021-68L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mdpwq55yve
+      page: https://www.citizenwatch.com/us/en/product/NB6021-68L
     price: { amount: 1075, currency: USD, year: 2026 }
     caseSize: 41
     metals: [titanium]
@@ -33,6 +39,9 @@ references:
     bracelets: [{ type: bracelet }]
   - ref: NB6025-59H
     website: https://www.citizenwatch.com/us/en/product/NB6025-59H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ydxvgk7if6
+      page: https://www.citizenwatch.com/us/en/product/NB6025-59H
     price: { amount: 1250, currency: USD, year: 2026 }
     caseSize: 41
     metals: [titanium]
@@ -47,6 +56,9 @@ references:
   - ref: NB6026-56L
     name: "Limited Edition"
     website: https://www.citizenwatch.com/us/en/product/NB6026-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lyir02ai5j
+      page: https://www.citizenwatch.com/us/en/product/NB6026-56L
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 41
     metals: [titanium]
