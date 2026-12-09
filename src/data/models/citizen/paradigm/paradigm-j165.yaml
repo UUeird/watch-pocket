@@ -1,0 +1,55 @@
+name: "Paradigm J165"
+line: citizen/paradigm
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AU1070-58E
+  - https://www.citizenwatch.com/us/en/product/AU1072-52E
+  - https://www.citizenwatch.com/us/en/product/AU1077-59H
+references:
+  - ref: AU1070-58E
+    website: https://www.citizenwatch.com/us/en/product/AU1070-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nin25tbqzd
+      page: https://www.citizenwatch.com/us/en/product/AU1070-58E
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1072-52E
+    website: https://www.citizenwatch.com/us/en/product/AU1072-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mmbuhvtzfw
+      page: https://www.citizenwatch.com/us/en/product/AU1072-52E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1077-59H
+    website: https://www.citizenwatch.com/us/en/product/AU1077-59H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k9pmmbnckj
+      page: https://www.citizenwatch.com/us/en/product/AU1077-59H
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

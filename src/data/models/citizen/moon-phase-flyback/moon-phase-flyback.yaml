@@ -1,0 +1,39 @@
+name: "Moon Phase Flyback"
+line: citizen/moon-phase-flyback
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AV3006-09E
+  - https://www.citizenwatch.com/us/en/product/AV3006-50H
+references:
+  - ref: AV3006-09E
+    website: https://www.citizenwatch.com/us/en/product/AV3006-09E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ufx0d2obni
+      page: https://www.citizenwatch.com/us/en/product/AV3006-09E
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E270"
+    movementType: quartz
+    complications: [date, chronograph, moonphase]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AV3006-50H
+    website: https://www.citizenwatch.com/us/en/product/AV3006-50H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w2sr8mecht
+      page: https://www.citizenwatch.com/us/en/product/AV3006-50H
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E270"
+    movementType: quartz
+    complications: [date, chronograph, moonphase]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

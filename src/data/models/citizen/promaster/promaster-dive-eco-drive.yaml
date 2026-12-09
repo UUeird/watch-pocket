@@ -19,6 +19,8 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BN0169-03X
   - https://www.citizenwatch.com/us/en/product/BN0195-54E
   - https://www.citizenwatch.com/us/en/product/BN0196-01L
+  - https://www.citizenwatch.com/us/en/product/BN0190-07E
+  - https://www.citizenwatch.com/us/en/product/BN0198-56H
 references:
   - ref: BN0000-04H
     website: https://www.citizenwatch.com/us/en/product/BN0000-04H
@@ -285,3 +287,34 @@ references:
     complications: [date]
     dials: [{ color: blue }]
     bracelets: [{ type: rubber-strap }]
+  - ref: BN0190-07E
+    website: https://www.citizenwatch.com/us/en/product/BN0190-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b2etmzrrcc
+      page: https://www.citizenwatch.com/us/en/product/BN0190-07E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0198-56H
+    website: https://www.citizenwatch.com/us/en/product/BN0198-56H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yduo6ug9np
+      page: https://www.citizenwatch.com/us/en/product/BN0198-56H
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

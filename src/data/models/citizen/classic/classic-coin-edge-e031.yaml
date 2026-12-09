@@ -1,0 +1,21 @@
+name: "Classic Coin Edge E031"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM1050-56A
+references:
+  - ref: EM1050-56A
+    website: https://www.citizenwatch.com/us/en/product/EM1050-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/btzwndub76
+      page: https://www.citizenwatch.com/us/en/product/EM1050-56A
+    periods: [{ from: 2023 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

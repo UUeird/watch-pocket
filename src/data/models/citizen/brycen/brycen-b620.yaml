@@ -1,0 +1,192 @@
+name: "Brycen B620"
+line: citizen/brycen
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4095-04H
+  - https://www.citizenwatch.com/us/en/product/CA4098-06E
+  - https://www.citizenwatch.com/us/en/product/CA4098-14H
+  - https://www.citizenwatch.com/us/en/product/CA4203-54E
+  - https://www.citizenwatch.com/us/en/product/CA4207-53H
+  - https://www.citizenwatch.com/us/en/product/CA4240-58A
+  - https://www.citizenwatch.com/us/en/product/CA4240-82E
+  - https://www.citizenwatch.com/us/en/product/CA4240-82L
+  - https://www.citizenwatch.com/us/en/product/CA4258-87E
+  - https://www.citizenwatch.com/us/en/product/CA4358-58E
+  - https://www.citizenwatch.com/us/en/product/CA4359-55E
+references:
+  - ref: CA4095-04H
+    website: https://www.citizenwatch.com/us/en/product/CA4095-04H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4lfnzvjo3l
+      page: https://www.citizenwatch.com/us/en/product/CA4095-04H
+    price: { amount: 315, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: CA4098-06E
+    website: https://www.citizenwatch.com/us/en/product/CA4098-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/adkkcglqc5
+      page: https://www.citizenwatch.com/us/en/product/CA4098-06E
+    price: { amount: 315, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: CA4098-14H
+    website: https://www.citizenwatch.com/us/en/product/CA4098-14H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/baiac8lviz
+      page: https://www.citizenwatch.com/us/en/product/CA4098-14H
+    price: { amount: 315, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: CA4203-54E
+    website: https://www.citizenwatch.com/us/en/product/CA4203-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bqde5lochq
+      page: https://www.citizenwatch.com/us/en/product/CA4203-54E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4207-53H
+    website: https://www.citizenwatch.com/us/en/product/CA4207-53H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/axhb5x5k4r
+      page: https://www.citizenwatch.com/us/en/product/CA4207-53H
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4240-58A
+    website: https://www.citizenwatch.com/us/en/product/CA4240-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9uyy8pvxyc
+      page: https://www.citizenwatch.com/us/en/product/CA4240-58A
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4240-82E
+    website: https://www.citizenwatch.com/us/en/product/CA4240-82E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k38rsqhzwm
+      page: https://www.citizenwatch.com/us/en/product/CA4240-82E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4240-82L
+    website: https://www.citizenwatch.com/us/en/product/CA4240-82L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zhud0evzsu
+      page: https://www.citizenwatch.com/us/en/product/CA4240-82L
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4258-87E
+    website: https://www.citizenwatch.com/us/en/product/CA4258-87E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zjijt2rneg
+      page: https://www.citizenwatch.com/us/en/product/CA4258-87E
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4358-58E
+    website: https://www.citizenwatch.com/us/en/product/CA4358-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c3ifj8avcv
+      page: https://www.citizenwatch.com/us/en/product/CA4358-58E
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4359-55E
+    website: https://www.citizenwatch.com/us/en/product/CA4359-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ln5dre4onr
+      page: https://www.citizenwatch.com/us/en/product/CA4359-55E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

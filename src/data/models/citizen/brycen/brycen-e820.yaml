@@ -4,6 +4,15 @@ style: chronograph
 sources:
   - https://www.citizenwatch.com/us/en/product/BL5558-15H
   - https://www.citizenwatch.com/us/en/product/BL5558-58L
+  - https://www.citizenwatch.com/us/en/product/BL5551-14H
+  - https://www.citizenwatch.com/us/en/product/BL5259-08E
+  - https://www.citizenwatch.com/us/en/product/BL5403-54E
+  - https://www.citizenwatch.com/us/en/product/BL5405-59E
+  - https://www.citizenwatch.com/us/en/product/BL5406-56F
+  - https://www.citizenwatch.com/us/en/product/BL5435-58E
+  - https://www.citizenwatch.com/us/en/product/BL5470-57L
+  - https://www.citizenwatch.com/us/en/product/BL5476-00E
+  - https://www.citizenwatch.com/us/en/product/BL5478-55E
 references:
   - ref: BL5558-15H
     website: https://www.citizenwatch.com/us/en/product/BL5558-15H
@@ -37,4 +46,146 @@ references:
     movementType: quartz
     complications: [date, chronograph, gmt, perpetual-calendar, alarm]
     dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5551-14H
+    website: https://www.citizenwatch.com/us/en/product/BL5551-14H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7sx4siiwwe
+      page: https://www.citizenwatch.com/us/en/product/BL5551-14H
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL5259-08E
+    website: https://www.citizenwatch.com/us/en/product/BL5259-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/icuszqfulk
+      page: https://www.citizenwatch.com/us/en/product/BL5259-08E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL5403-54E
+    website: https://www.citizenwatch.com/us/en/product/BL5403-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f6fsv0rnjj
+      page: https://www.citizenwatch.com/us/en/product/BL5403-54E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5405-59E
+    website: https://www.citizenwatch.com/us/en/product/BL5405-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hshcjqkcum
+      page: https://www.citizenwatch.com/us/en/product/BL5405-59E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5406-56F
+    website: https://www.citizenwatch.com/us/en/product/BL5406-56F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lr0o4c76ic
+      page: https://www.citizenwatch.com/us/en/product/BL5406-56F
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5435-58E
+    website: https://www.citizenwatch.com/us/en/product/BL5435-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/l7i259qoaq
+      page: https://www.citizenwatch.com/us/en/product/BL5435-58E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5470-57L
+    website: https://www.citizenwatch.com/us/en/product/BL5470-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i4plqvu1b1
+      page: https://www.citizenwatch.com/us/en/product/BL5470-57L
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5476-00E
+    website: https://www.citizenwatch.com/us/en/product/BL5476-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3msxg0mkit
+      page: https://www.citizenwatch.com/us/en/product/BL5476-00E
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL5478-55E
+    website: https://www.citizenwatch.com/us/en/product/BL5478-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q3ozwbxble
+      page: https://www.citizenwatch.com/us/en/product/BL5478-55E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
     bracelets: [{ type: bracelet }]

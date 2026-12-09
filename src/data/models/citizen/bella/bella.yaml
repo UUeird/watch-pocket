@@ -1,0 +1,21 @@
+name: "Bella"
+line: citizen/bella
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0124-57B
+references:
+  - ref: EM0124-57B
+    website: https://www.citizenwatch.com/us/en/product/EM0124-57B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qpdfk96edr
+      page: https://www.citizenwatch.com/us/en/product/EM0124-57B
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

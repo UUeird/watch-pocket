@@ -7,6 +7,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EM1110-56N
   - https://www.citizenwatch.com/us/en/product/EM1098-68D
   - https://www.citizenwatch.com/us/en/product/EM1099-57L
+  - https://www.citizenwatch.com/us/en/product/EM1113-58Y
 references:
   - ref: EM0659-09E
     name: "Limited Edition"
@@ -88,4 +89,20 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1113-58Y
+    website: https://www.citizenwatch.com/us/en/product/EM1113-58Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tjhxkufnxx
+      page: https://www.citizenwatch.com/us/en/product/EM1113-58Y
+    periods: [{ from: 2024 }]
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 29.8
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: green }]
     bracelets: [{ type: bracelet }]

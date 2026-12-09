@@ -3,6 +3,7 @@ line: citizen/garrison
 style: field
 sources:
   - https://www.citizenwatch.com/us/en/product/AW1430-86A
+  - https://www.citizenwatch.com/us/en/product/AW1430-86E
 references:
   - ref: AW1430-86A
     website: https://www.citizenwatch.com/us/en/product/AW1430-86A
@@ -19,4 +20,20 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1430-86E
+    website: https://www.citizenwatch.com/us/en/product/AW1430-86E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/n2iu3hw242
+      page: https://www.citizenwatch.com/us/en/product/AW1430-86E
+    periods: [{ from: 2015 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
     bracelets: [{ type: bracelet }]

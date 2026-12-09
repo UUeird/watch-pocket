@@ -1,0 +1,38 @@
+name: "Brycen E870"
+line: citizen/brycen
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL8090-51E
+  - https://www.citizenwatch.com/us/en/product/BL8097-52E
+references:
+  - ref: BL8090-51E
+    website: https://www.citizenwatch.com/us/en/product/BL8090-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/udhjhh3mam
+      page: https://www.citizenwatch.com/us/en/product/BL8090-51E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E870"
+    movementType: quartz
+    complications: [day, date, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL8097-52E
+    website: https://www.citizenwatch.com/us/en/product/BL8097-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x4xflexsic
+      page: https://www.citizenwatch.com/us/en/product/BL8097-52E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E870"
+    movementType: quartz
+    complications: [day, date, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -3,6 +3,9 @@ line: citizen/brycen
 style: chronograph
 sources:
   - https://www.citizenwatch.com/us/en/product/AW0078-08L
+  - https://www.citizenwatch.com/us/en/product/AW0076-03X
+  - https://www.citizenwatch.com/us/en/product/AW0060-54A
+  - https://www.citizenwatch.com/us/en/product/AW0060-54H
 references:
   - ref: AW0078-08L
     website: https://www.citizenwatch.com/us/en/product/AW0078-08L
@@ -20,3 +23,49 @@ references:
     complications: [day, date]
     dials: [{ color: blue }]
     bracelets: [{ type: leather-strap }]
+  - ref: AW0076-03X
+    website: https://www.citizenwatch.com/us/en/product/AW0076-03X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uluu70n5k5
+      page: https://www.citizenwatch.com/us/en/product/AW0076-03X
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: orange }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW0060-54A
+    website: https://www.citizenwatch.com/us/en/product/AW0060-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o6d31a5z3c
+      page: https://www.citizenwatch.com/us/en/product/AW0060-54A
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW0060-54H
+    website: https://www.citizenwatch.com/us/en/product/AW0060-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zjjo05lofi
+      page: https://www.citizenwatch.com/us/en/product/AW0060-54H
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

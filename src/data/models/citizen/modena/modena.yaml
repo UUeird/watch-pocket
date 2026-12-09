@@ -1,0 +1,51 @@
+name: "Modena"
+line: citizen/modena
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0590-54A
+  - https://www.citizenwatch.com/us/en/product/EM0591-01E
+  - https://www.citizenwatch.com/us/en/product/EM0593-56A
+references:
+  - ref: EM0590-54A
+    website: https://www.citizenwatch.com/us/en/product/EM0590-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/p3ywpqdoxm
+      page: https://www.citizenwatch.com/us/en/product/EM0590-54A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0591-01E
+    website: https://www.citizenwatch.com/us/en/product/EM0591-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mmkf0g4zgp
+      page: https://www.citizenwatch.com/us/en/product/EM0591-01E
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0593-56A
+    website: https://www.citizenwatch.com/us/en/product/EM0593-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4e4ljimnca
+      page: https://www.citizenwatch.com/us/en/product/EM0593-56A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

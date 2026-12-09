@@ -1,0 +1,38 @@
+name: "Proximity W760"
+line: citizen/proximity
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT7030-05E
+  - https://www.citizenwatch.com/us/en/product/AT7035-01E
+references:
+  - ref: AT7030-05E
+    website: https://www.citizenwatch.com/us/en/product/AT7030-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/faeawiwzvy
+      page: https://www.citizenwatch.com/us/en/product/AT7030-05E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "W760"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AT7035-01E
+    website: https://www.citizenwatch.com/us/en/product/AT7035-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/agjy9n2qmt
+      page: https://www.citizenwatch.com/us/en/product/AT7035-01E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "W760"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

@@ -1,0 +1,55 @@
+name: "Courageous E820"
+line: citizen/courageous
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL5440-58E
+  - https://www.citizenwatch.com/us/en/product/BL5446-01E
+  - https://www.citizenwatch.com/us/en/product/BL5446-51H
+references:
+  - ref: BL5440-58E
+    website: https://www.citizenwatch.com/us/en/product/BL5440-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mvddgm0wph
+      page: https://www.citizenwatch.com/us/en/product/BL5440-58E
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5446-01E
+    website: https://www.citizenwatch.com/us/en/product/BL5446-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xmd8j2w3vm
+      page: https://www.citizenwatch.com/us/en/product/BL5446-01E
+    price: { amount: 975, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: BL5446-51H
+    website: https://www.citizenwatch.com/us/en/product/BL5446-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3azokzx2jc
+      page: https://www.citizenwatch.com/us/en/product/BL5446-51H
+    price: { amount: 975, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

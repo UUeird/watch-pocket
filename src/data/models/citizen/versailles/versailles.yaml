@@ -1,0 +1,36 @@
+name: "Versailles"
+line: citizen/versailles
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0370-51A
+  - https://www.citizenwatch.com/us/en/product/EM0374-50A
+references:
+  - ref: EM0370-51A
+    website: https://www.citizenwatch.com/us/en/product/EM0370-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/medmtbfzew
+      page: https://www.citizenwatch.com/us/en/product/EM0370-51A
+    price: { amount: 1695, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0374-50A
+    website: https://www.citizenwatch.com/us/en/product/EM0374-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ctzsm0mp2u
+      page: https://www.citizenwatch.com/us/en/product/EM0374-50A
+    price: { amount: 1795, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

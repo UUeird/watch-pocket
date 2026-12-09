@@ -1,0 +1,40 @@
+name: "Military"
+line: citizen/military
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT0205-01E
+  - https://www.citizenwatch.com/us/en/product/AT0205-52E
+references:
+  - ref: AT0205-01E
+    website: https://www.citizenwatch.com/us/en/product/AT0205-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jwk3qqw2n2
+      page: https://www.citizenwatch.com/us/en/product/AT0205-01E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: AT0205-52E
+    website: https://www.citizenwatch.com/us/en/product/AT0205-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xl2q6m0imp
+      page: https://www.citizenwatch.com/us/en/product/AT0205-52E
+    periods: [{ from: 2019 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

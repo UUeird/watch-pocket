@@ -1,0 +1,22 @@
+name: "Dagobah"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7417-01W
+references:
+  - ref: BM7417-01W
+    website: https://www.citizenwatch.com/us/en/product/BM7417-01W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wi6xruf4gj
+      page: https://www.citizenwatch.com/us/en/product/BM7417-01W
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

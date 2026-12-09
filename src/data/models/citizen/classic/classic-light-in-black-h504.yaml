@@ -1,0 +1,24 @@
+name: "Classic LIGHT in BLACK H504"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2576-68E
+references:
+  - ref: AT2576-68E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT2576-68E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aqzl56nohk
+      page: https://www.citizenwatch.com/us/en/product/AT2576-68E
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

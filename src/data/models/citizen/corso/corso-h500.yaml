@@ -1,0 +1,86 @@
+name: "Corso H500"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT0880-50A
+  - https://www.citizenwatch.com/us/en/product/AT0880-50E
+  - https://www.citizenwatch.com/us/en/product/AT0884-59E
+  - https://www.citizenwatch.com/us/en/product/AT0890-56E
+  - https://www.citizenwatch.com/us/en/product/AT0940-50E
+references:
+  - ref: AT0880-50A
+    website: https://www.citizenwatch.com/us/en/product/AT0880-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o8qin1kq3l
+      page: https://www.citizenwatch.com/us/en/product/AT0880-50A
+    price: { amount: 315, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT0880-50E
+    website: https://www.citizenwatch.com/us/en/product/AT0880-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y42qfhjbpl
+      page: https://www.citizenwatch.com/us/en/product/AT0880-50E
+    price: { amount: 315, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT0884-59E
+    website: https://www.citizenwatch.com/us/en/product/AT0884-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c1lwevqj8i
+      page: https://www.citizenwatch.com/us/en/product/AT0884-59E
+    price: { amount: 345, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT0890-56E
+    website: https://www.citizenwatch.com/us/en/product/AT0890-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gklnubcjdc
+      page: https://www.citizenwatch.com/us/en/product/AT0890-56E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT0940-50E
+    website: https://www.citizenwatch.com/us/en/product/AT0940-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mziyynjh91
+      page: https://www.citizenwatch.com/us/en/product/AT0940-50E
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -6,6 +6,8 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AW1236-03A
   - https://www.citizenwatch.com/us/en/product/AW1740-54H
   - https://www.citizenwatch.com/us/en/product/AW1740-54L
+  - https://www.citizenwatch.com/us/en/product/AW1231-07A
+  - https://www.citizenwatch.com/us/en/product/AW1231-58E
 references:
   - ref: AW1232-04A
     website: https://www.citizenwatch.com/us/en/product/AW1232-04A
@@ -71,4 +73,34 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1231-07A
+    website: https://www.citizenwatch.com/us/en/product/AW1231-07A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/no6ohg7cwk
+      page: https://www.citizenwatch.com/us/en/product/AW1231-07A
+    price: { amount: 165, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1231-58E
+    website: https://www.citizenwatch.com/us/en/product/AW1231-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0en5ggyjkh
+      page: https://www.citizenwatch.com/us/en/product/AW1231-58E
+    price: { amount: 149, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
     bracelets: [{ type: bracelet }]

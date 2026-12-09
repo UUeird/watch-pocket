@@ -8,6 +8,9 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BM7252-51G
   - https://www.citizenwatch.com/us/en/product/BM7256-50E
   - https://www.citizenwatch.com/us/en/product/BM7258-54H
+  - https://www.citizenwatch.com/us/en/product/BM7251-53M
+  - https://www.citizenwatch.com/us/en/product/BM7251-61E
+  - https://www.citizenwatch.com/us/en/product/BM7254-12E
 references:
   - ref: BM7251-53H
     website: https://www.citizenwatch.com/us/en/product/BM7251-53H
@@ -109,3 +112,48 @@ references:
     complications: [date]
     dials: [{ color: gray }]
     bracelets: [{ type: bracelet }]
+  - ref: BM7251-53M
+    website: https://www.citizenwatch.com/us/en/product/BM7251-53M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k2a8vruahu
+      page: https://www.citizenwatch.com/us/en/product/BM7251-53M
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7251-61E
+    website: https://www.citizenwatch.com/us/en/product/BM7251-61E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kc1vn6pznx
+      page: https://www.citizenwatch.com/us/en/product/BM7251-61E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7254-12E
+    website: https://www.citizenwatch.com/us/en/product/BM7254-12E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/swpmvkp4ym
+      page: https://www.citizenwatch.com/us/en/product/BM7254-12E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

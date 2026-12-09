@@ -8,6 +8,9 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EM0633-53A
   - https://www.citizenwatch.com/us/en/product/EM0638-50P
   - https://www.citizenwatch.com/us/en/product/EM0733-08A
+  - https://www.citizenwatch.com/us/en/product/BJ6512-56P
+  - https://www.citizenwatch.com/us/en/product/EM0732-51P
+  - https://www.citizenwatch.com/us/en/product/EM0734-56D
 references:
   - ref: BJ6510-51L
     website: https://www.citizenwatch.com/us/en/product/BJ6510-51L
@@ -56,6 +59,7 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: white }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EM0633-53A
     website: https://www.citizenwatch.com/us/en/product/EM0633-53A
     officialPhoto:
@@ -71,6 +75,7 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: silver }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EM0638-50P
     website: https://www.citizenwatch.com/us/en/product/EM0638-50P
     officialPhoto:
@@ -86,6 +91,7 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EM0733-08A
     website: https://www.citizenwatch.com/us/en/product/EM0733-08A
     officialPhoto:
@@ -102,3 +108,49 @@ references:
     complications: []
     dials: [{ color: silver }]
     bracelets: [{ type: leather-strap }]
+  - ref: BJ6512-56P
+    website: https://www.citizenwatch.com/us/en/product/BJ6512-56P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jrdtyl0sov
+      page: https://www.citizenwatch.com/us/en/product/BJ6512-56P
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0732-51P
+    website: https://www.citizenwatch.com/us/en/product/EM0732-51P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fk5tjcanse
+      page: https://www.citizenwatch.com/us/en/product/EM0732-51P
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0734-56D
+    website: https://www.citizenwatch.com/us/en/product/EM0734-56D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g4xspgnani
+      page: https://www.citizenwatch.com/us/en/product/EM0734-56D
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

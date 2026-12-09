@@ -13,6 +13,8 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EM0796-75D
   - https://www.citizenwatch.com/us/en/product/EM0952-55A
   - https://www.citizenwatch.com/us/en/product/EM0954-50E
+  - https://www.citizenwatch.com/us/en/product/EM0794-03Y
+  - https://www.citizenwatch.com/us/en/product/EM0796-08Y
 references:
   - ref: EM1161-55L
     website: https://www.citizenwatch.com/us/en/product/EM1161-55L
@@ -187,3 +189,33 @@ references:
     complications: []
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
+  - ref: EM0794-03Y
+    website: https://www.citizenwatch.com/us/en/product/EM0794-03Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/epvmgmvdoi
+      page: https://www.citizenwatch.com/us/en/product/EM0794-03Y
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0796-08Y
+    website: https://www.citizenwatch.com/us/en/product/EM0796-08Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t7ft7apimh
+      page: https://www.citizenwatch.com/us/en/product/EM0796-08Y
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

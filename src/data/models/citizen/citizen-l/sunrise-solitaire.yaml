@@ -1,0 +1,37 @@
+name: "Citizen L Sunrise Solitaire"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW5520-50E
+  - https://www.citizenwatch.com/us/en/product/EW5524-59E
+references:
+  - ref: EW5520-50E
+    website: https://www.citizenwatch.com/us/en/product/EW5520-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kek9o2n9gd
+      page: https://www.citizenwatch.com/us/en/product/EW5520-50E
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "B036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5524-59E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EW5524-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f6tx80x0lo
+      page: https://www.citizenwatch.com/us/en/product/EW5524-59E
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

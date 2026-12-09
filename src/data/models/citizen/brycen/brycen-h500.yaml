@@ -6,6 +6,14 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AT2585-08E
   - https://www.citizenwatch.com/us/en/product/AT2586-05E
   - https://www.citizenwatch.com/us/en/product/AT2587-02E
+  - https://www.citizenwatch.com/us/en/product/AT2370-55E
+  - https://www.citizenwatch.com/us/en/product/AT0361-57L
+  - https://www.citizenwatch.com/us/en/product/AT0810-12E
+  - https://www.citizenwatch.com/us/en/product/AT0810-55X
+  - https://www.citizenwatch.com/us/en/product/AT2070-59L
+  - https://www.citizenwatch.com/us/en/product/AT2090-51E
+  - https://www.citizenwatch.com/us/en/product/AT2095-07E
+  - https://www.citizenwatch.com/us/en/product/AT2380-51E
 references:
   - ref: AT2375-51E
     website: https://www.citizenwatch.com/us/en/product/AT2375-51E
@@ -40,6 +48,7 @@ references:
     movementType: quartz
     complications: [date, chronograph]
     dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
   - ref: AT2586-05E
     website: https://www.citizenwatch.com/us/en/product/AT2586-05E
     officialPhoto:
@@ -56,6 +65,7 @@ references:
     movementType: quartz
     complications: [date, chronograph]
     dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
   - ref: AT2587-02E
     website: https://www.citizenwatch.com/us/en/product/AT2587-02E
     officialPhoto:
@@ -72,3 +82,126 @@ references:
     movementType: quartz
     complications: [date, chronograph]
     dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AT2370-55E
+    website: https://www.citizenwatch.com/us/en/product/AT2370-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zetgyinfzw
+      page: https://www.citizenwatch.com/us/en/product/AT2370-55E
+    price: { amount: 400, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT0361-57L
+    website: https://www.citizenwatch.com/us/en/product/AT0361-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gwbn0touvv
+      page: https://www.citizenwatch.com/us/en/product/AT0361-57L
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT0810-12E
+    website: https://www.citizenwatch.com/us/en/product/AT0810-12E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uefuua3mxj
+      page: https://www.citizenwatch.com/us/en/product/AT0810-12E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT0810-55X
+    website: https://www.citizenwatch.com/us/en/product/AT0810-55X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/axq60pktd2
+      page: https://www.citizenwatch.com/us/en/product/AT0810-55X
+    price: { amount: 335, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2070-59L
+    website: https://www.citizenwatch.com/us/en/product/AT2070-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yqkbw8zaww
+      page: https://www.citizenwatch.com/us/en/product/AT2070-59L
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2090-51E
+    website: https://www.citizenwatch.com/us/en/product/AT2090-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5xszi23u3p
+      page: https://www.citizenwatch.com/us/en/product/AT2090-51E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2095-07E
+    website: https://www.citizenwatch.com/us/en/product/AT2095-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vfol9qiny0
+      page: https://www.citizenwatch.com/us/en/product/AT2095-07E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AT2380-51E
+    website: https://www.citizenwatch.com/us/en/product/AT2380-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8rxw1z17yw
+      page: https://www.citizenwatch.com/us/en/product/AT2380-51E
+    price: { amount: 400, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,71 @@
+name: "Chandler E820"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL5480-53A
+  - https://www.citizenwatch.com/us/en/product/BL5480-53E
+  - https://www.citizenwatch.com/us/en/product/BL5483-55E
+  - https://www.citizenwatch.com/us/en/product/BL5486-57E
+references:
+  - ref: BL5480-53A
+    website: https://www.citizenwatch.com/us/en/product/BL5480-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ebscprf6s1
+      page: https://www.citizenwatch.com/us/en/product/BL5480-53A
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5480-53E
+    website: https://www.citizenwatch.com/us/en/product/BL5480-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jibvatuwwh
+      page: https://www.citizenwatch.com/us/en/product/BL5480-53E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5483-55E
+    website: https://www.citizenwatch.com/us/en/product/BL5483-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d9q7pla8bh
+      page: https://www.citizenwatch.com/us/en/product/BL5483-55E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5486-57E
+    website: https://www.citizenwatch.com/us/en/product/BL5486-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yb4tgskste
+      page: https://www.citizenwatch.com/us/en/product/BL5486-57E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

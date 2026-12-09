@@ -3,6 +3,8 @@ line: citizen/promaster
 style: dive
 sources:
   - https://www.citizenwatch.com/us/en/product/BJ8050-08E
+  - https://www.citizenwatch.com/us/en/product/BJ8057-09X
+  - https://www.citizenwatch.com/us/en/product/BJ8058-06L
 references:
   - ref: BJ8050-08E
     website: https://www.citizenwatch.com/us/en/product/BJ8050-08E
@@ -18,4 +20,37 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ8057-09X
+    website: https://www.citizenwatch.com/us/en/product/BJ8057-09X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ipcupsm8zo
+      page: https://www.citizenwatch.com/us/en/product/BJ8057-09X
+    periods: [{ from: 2023 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B873"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ8058-06L
+    website: https://www.citizenwatch.com/us/en/product/BJ8058-06L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/34z3jkgpcn
+      page: https://www.citizenwatch.com/us/en/product/BJ8058-06L
+    periods: [{ from: 2023 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B873"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
     bracelets: [{ type: rubber-strap }]

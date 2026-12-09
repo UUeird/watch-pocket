@@ -4,6 +4,7 @@ style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/CA0760-09W
   - https://www.citizenwatch.com/us/en/product/CA0768-07W
+  - https://www.citizenwatch.com/us/en/product/CA0646-04W
 references:
   - ref: CA0760-09W
     website: https://www.citizenwatch.com/us/en/product/CA0760-09W
@@ -37,3 +38,18 @@ references:
     complications: [date, chronograph]
     dials: [{ color: blue }]
     bracelets: [{ type: leather-strap }]
+  - ref: CA0646-04W
+    website: https://www.citizenwatch.com/us/en/product/CA0646-04W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/te4emedzvt
+      page: https://www.citizenwatch.com/us/en/product/CA0646-04W
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

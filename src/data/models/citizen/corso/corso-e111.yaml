@@ -12,6 +12,37 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BM7494-51L
   - https://www.citizenwatch.com/us/en/product/BM7495-59G
   - https://www.citizenwatch.com/us/en/product/BM7496-56G
+  - https://www.citizenwatch.com/us/en/product/BM7332-53P
+  - https://www.citizenwatch.com/us/en/product/BM6734-55E
+  - https://www.citizenwatch.com/us/en/product/BM6752-02A
+  - https://www.citizenwatch.com/us/en/product/BM6758-06A
+  - https://www.citizenwatch.com/us/en/product/BM6759-03E
+  - https://www.citizenwatch.com/us/en/product/BM6788-05A
+  - https://www.citizenwatch.com/us/en/product/BM6789-02A
+  - https://www.citizenwatch.com/us/en/product/BM6842-52P
+  - https://www.citizenwatch.com/us/en/product/BM6844-57P
+  - https://www.citizenwatch.com/us/en/product/BM7090-51A
+  - https://www.citizenwatch.com/us/en/product/BM7094-50A
+  - https://www.citizenwatch.com/us/en/product/BM7106-52E
+  - https://www.citizenwatch.com/us/en/product/BM7190-05A
+  - https://www.citizenwatch.com/us/en/product/BM7190-56H
+  - https://www.citizenwatch.com/us/en/product/BM7192-51A
+  - https://www.citizenwatch.com/us/en/product/BM7192-51E
+  - https://www.citizenwatch.com/us/en/product/BM7193-07B
+  - https://www.citizenwatch.com/us/en/product/BM7262-57A
+  - https://www.citizenwatch.com/us/en/product/BM7264-51E
+  - https://www.citizenwatch.com/us/en/product/BM7314-55A
+  - https://www.citizenwatch.com/us/en/product/BM7320-52H
+  - https://www.citizenwatch.com/us/en/product/BM7320-52L
+  - https://www.citizenwatch.com/us/en/product/BM7320-87B
+  - https://www.citizenwatch.com/us/en/product/BM7322-57E
+  - https://www.citizenwatch.com/us/en/product/BM7322-81B
+  - https://www.citizenwatch.com/us/en/product/BM7323-11E
+  - https://www.citizenwatch.com/us/en/product/BM7342-50A
+  - https://www.citizenwatch.com/us/en/product/BM7344-54E
+  - https://www.citizenwatch.com/us/en/product/BM7348-53E
+  - https://www.citizenwatch.com/us/en/product/BM7375-18H
+  - https://www.citizenwatch.com/us/en/product/BM8242-08E
 references:
   - ref: BM7330-59L
     website: https://www.citizenwatch.com/us/en/product/BM7330-59L
@@ -181,3 +212,491 @@ references:
     complications: [date]
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
+  - ref: BM7332-53P
+    website: https://www.citizenwatch.com/us/en/product/BM7332-53P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oyyzkydv5l
+      page: https://www.citizenwatch.com/us/en/product/BM7332-53P
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6734-55E
+    website: https://www.citizenwatch.com/us/en/product/BM6734-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x9laihthzu
+      page: https://www.citizenwatch.com/us/en/product/BM6734-55E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6752-02A
+    website: https://www.citizenwatch.com/us/en/product/BM6752-02A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cpqfrszgrh
+      page: https://www.citizenwatch.com/us/en/product/BM6752-02A
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM6758-06A
+    website: https://www.citizenwatch.com/us/en/product/BM6758-06A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lnyydbe2jg
+      page: https://www.citizenwatch.com/us/en/product/BM6758-06A
+    price: { amount: 185, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM6759-03E
+    website: https://www.citizenwatch.com/us/en/product/BM6759-03E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9zcrccqaem
+      page: https://www.citizenwatch.com/us/en/product/BM6759-03E
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM6788-05A
+    website: https://www.citizenwatch.com/us/en/product/BM6788-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7jq7rfo4vd
+      page: https://www.citizenwatch.com/us/en/product/BM6788-05A
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM6789-02A
+    website: https://www.citizenwatch.com/us/en/product/BM6789-02A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ptz9dpqggc
+      page: https://www.citizenwatch.com/us/en/product/BM6789-02A
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM6842-52P
+    website: https://www.citizenwatch.com/us/en/product/BM6842-52P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2tmmuxergm
+      page: https://www.citizenwatch.com/us/en/product/BM6842-52P
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6844-57P
+    website: https://www.citizenwatch.com/us/en/product/BM6844-57P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/llehyhda80
+      page: https://www.citizenwatch.com/us/en/product/BM6844-57P
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7090-51A
+    website: https://www.citizenwatch.com/us/en/product/BM7090-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/54trtte0wx
+      page: https://www.citizenwatch.com/us/en/product/BM7090-51A
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7094-50A
+    website: https://www.citizenwatch.com/us/en/product/BM7094-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/whzjm1d4sw
+      page: https://www.citizenwatch.com/us/en/product/BM7094-50A
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7106-52E
+    website: https://www.citizenwatch.com/us/en/product/BM7106-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yoal0svi1i
+      page: https://www.citizenwatch.com/us/en/product/BM7106-52E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7190-05A
+    website: https://www.citizenwatch.com/us/en/product/BM7190-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/onnwdequyr
+      page: https://www.citizenwatch.com/us/en/product/BM7190-05A
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM7190-56H
+    website: https://www.citizenwatch.com/us/en/product/BM7190-56H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oslivclufs
+      page: https://www.citizenwatch.com/us/en/product/BM7190-56H
+    price: { amount: 265, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7192-51A
+    website: https://www.citizenwatch.com/us/en/product/BM7192-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vozrjrfbjj
+      page: https://www.citizenwatch.com/us/en/product/BM7192-51A
+    price: { amount: 285, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7192-51E
+    website: https://www.citizenwatch.com/us/en/product/BM7192-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fgp08ypmrt
+      page: https://www.citizenwatch.com/us/en/product/BM7192-51E
+    price: { amount: 285, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7193-07B
+    website: https://www.citizenwatch.com/us/en/product/BM7193-07B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s8vf8rw9sf
+      page: https://www.citizenwatch.com/us/en/product/BM7193-07B
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM7262-57A
+    website: https://www.citizenwatch.com/us/en/product/BM7262-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0br6apmlhg
+      page: https://www.citizenwatch.com/us/en/product/BM7262-57A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7264-51E
+    website: https://www.citizenwatch.com/us/en/product/BM7264-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sri4nyy0cu
+      page: https://www.citizenwatch.com/us/en/product/BM7264-51E
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7314-55A
+    website: https://www.citizenwatch.com/us/en/product/BM7314-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/umlnpgnjwq
+      page: https://www.citizenwatch.com/us/en/product/BM7314-55A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7320-52H
+    website: https://www.citizenwatch.com/us/en/product/BM7320-52H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c1vnpefgmo
+      page: https://www.citizenwatch.com/us/en/product/BM7320-52H
+    price: { amount: 224.99, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7320-52L
+    website: https://www.citizenwatch.com/us/en/product/BM7320-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/efvnzq1l6a
+      page: https://www.citizenwatch.com/us/en/product/BM7320-52L
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7320-87B
+    website: https://www.citizenwatch.com/us/en/product/BM7320-87B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8zqtuvp4yn
+      page: https://www.citizenwatch.com/us/en/product/BM7320-87B
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7322-57E
+    website: https://www.citizenwatch.com/us/en/product/BM7322-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hpzp6da5lg
+      page: https://www.citizenwatch.com/us/en/product/BM7322-57E
+    price: { amount: 265, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7322-81B
+    website: https://www.citizenwatch.com/us/en/product/BM7322-81B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0xoj1sxqi1
+      page: https://www.citizenwatch.com/us/en/product/BM7322-81B
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7323-11E
+    website: https://www.citizenwatch.com/us/en/product/BM7323-11E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0iupca98pw
+      page: https://www.citizenwatch.com/us/en/product/BM7323-11E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM7342-50A
+    website: https://www.citizenwatch.com/us/en/product/BM7342-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1c8w3vkips
+      page: https://www.citizenwatch.com/us/en/product/BM7342-50A
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7344-54E
+    website: https://www.citizenwatch.com/us/en/product/BM7344-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oqpgboor1u
+      page: https://www.citizenwatch.com/us/en/product/BM7344-54E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7348-53E
+    website: https://www.citizenwatch.com/us/en/product/BM7348-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o2oyevmsdu
+      page: https://www.citizenwatch.com/us/en/product/BM7348-53E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7375-18H
+    website: https://www.citizenwatch.com/us/en/product/BM7375-18H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ovum8hcxzw
+      page: https://www.citizenwatch.com/us/en/product/BM7375-18H
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 41.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM8242-08E
+    website: https://www.citizenwatch.com/us/en/product/BM8242-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vbcrflxfld
+      page: https://www.citizenwatch.com/us/en/product/BM8242-08E
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

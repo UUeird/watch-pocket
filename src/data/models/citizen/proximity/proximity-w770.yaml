@@ -1,0 +1,88 @@
+name: "Proximity W770"
+line: citizen/proximity
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BZ1000-54E
+  - https://www.citizenwatch.com/us/en/product/BZ1000-54L
+  - https://www.citizenwatch.com/us/en/product/BZ1005-51E
+  - https://www.citizenwatch.com/us/en/product/BZ1028-04E
+  - https://www.citizenwatch.com/us/en/product/BZ1044-08E
+references:
+  - ref: BZ1000-54E
+    website: https://www.citizenwatch.com/us/en/product/BZ1000-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mzkbg6ymu2
+      page: https://www.citizenwatch.com/us/en/product/BZ1000-54E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "W770"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BZ1000-54L
+    website: https://www.citizenwatch.com/us/en/product/BZ1000-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/agdehv9viy
+      page: https://www.citizenwatch.com/us/en/product/BZ1000-54L
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "W770"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BZ1005-51E
+    website: https://www.citizenwatch.com/us/en/product/BZ1005-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5gl29pmln3
+      page: https://www.citizenwatch.com/us/en/product/BZ1005-51E
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "W770"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BZ1028-04E
+    website: https://www.citizenwatch.com/us/en/product/BZ1028-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m3mpwki5vp
+      page: https://www.citizenwatch.com/us/en/product/BZ1028-04E
+    price: { amount: 800, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "W770"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BZ1044-08E
+    website: https://www.citizenwatch.com/us/en/product/BZ1044-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/blik9gci1p
+      page: https://www.citizenwatch.com/us/en/product/BZ1044-08E
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "W770"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

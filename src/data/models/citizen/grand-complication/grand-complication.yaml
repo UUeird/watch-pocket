@@ -1,0 +1,22 @@
+name: "Grand Complication"
+line: citizen/grand-complication
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BZ0016-50E
+references:
+  - ref: BZ0016-50E
+    website: https://www.citizenwatch.com/us/en/product/BZ0016-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aw3xlahith
+      page: https://www.citizenwatch.com/us/en/product/BZ0016-50E
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "G910"
+    movementType: quartz
+    complications: [day, date, chronograph, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

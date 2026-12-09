@@ -1,0 +1,20 @@
+name: "Silhouette E011"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2280-58D
+references:
+  - ref: EW2280-58D
+    website: https://www.citizenwatch.com/us/en/product/EW2280-58D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kfcvg80yob
+      page: https://www.citizenwatch.com/us/en/product/EW2280-58D
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

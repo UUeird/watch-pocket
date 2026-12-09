@@ -10,6 +10,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AU1065-07E
   - https://www.citizenwatch.com/us/en/product/AU1065-58E
   - https://www.citizenwatch.com/us/en/product/AU1065-58G
+  - https://www.citizenwatch.com/us/en/product/AU1035-08E
 references:
   - ref: AU1060-51E
     website: https://www.citizenwatch.com/us/en/product/AU1060-51E
@@ -145,3 +146,19 @@ references:
     complications: [date]
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
+  - ref: AU1035-08E
+    website: https://www.citizenwatch.com/us/en/product/AU1035-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tvwug86yob
+      page: https://www.citizenwatch.com/us/en/product/AU1035-08E
+    price: { amount: 185, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

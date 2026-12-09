@@ -1,0 +1,138 @@
+name: "Corso E101"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM8224-51E
+  - https://www.citizenwatch.com/us/en/product/BM8400-50A
+  - https://www.citizenwatch.com/us/en/product/BM8400-50L
+  - https://www.citizenwatch.com/us/en/product/BM8402-54P
+  - https://www.citizenwatch.com/us/en/product/BM8404-59L
+  - https://www.citizenwatch.com/us/en/product/BM8430-59E
+  - https://www.citizenwatch.com/us/en/product/BM8452-99P
+  - https://www.citizenwatch.com/us/en/product/BM8454-93A
+references:
+  - ref: BM8224-51E
+    website: https://www.citizenwatch.com/us/en/product/BM8224-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jbfchbkkoz
+      page: https://www.citizenwatch.com/us/en/product/BM8224-51E
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM8400-50A
+    website: https://www.citizenwatch.com/us/en/product/BM8400-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q2l8t27j7s
+      page: https://www.citizenwatch.com/us/en/product/BM8400-50A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM8400-50L
+    website: https://www.citizenwatch.com/us/en/product/BM8400-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/drnn2adafe
+      page: https://www.citizenwatch.com/us/en/product/BM8400-50L
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM8402-54P
+    website: https://www.citizenwatch.com/us/en/product/BM8402-54P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cgpodjyxxl
+      page: https://www.citizenwatch.com/us/en/product/BM8402-54P
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM8404-59L
+    website: https://www.citizenwatch.com/us/en/product/BM8404-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eyf2sa6lze
+      page: https://www.citizenwatch.com/us/en/product/BM8404-59L
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM8430-59E
+    website: https://www.citizenwatch.com/us/en/product/BM8430-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qtnldzgarx
+      page: https://www.citizenwatch.com/us/en/product/BM8430-59E
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM8452-99P
+    website: https://www.citizenwatch.com/us/en/product/BM8452-99P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ismucoz1ny
+      page: https://www.citizenwatch.com/us/en/product/BM8452-99P
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet, name: "Expansion" }]
+  - ref: BM8454-93A
+    website: https://www.citizenwatch.com/us/en/product/BM8454-93A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f9go1bkp8m
+      page: https://www.citizenwatch.com/us/en/product/BM8454-93A
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet, name: "Expansion" }]

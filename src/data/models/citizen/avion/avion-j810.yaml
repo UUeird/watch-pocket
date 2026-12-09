@@ -4,6 +4,7 @@ style: pilot
 sources:
   - https://www.citizenwatch.com/us/en/product/AW1733-09E
   - https://www.citizenwatch.com/us/en/product/AW1735-03X
+  - https://www.citizenwatch.com/us/en/product/AW1368-11X
 references:
   - ref: AW1733-09E
     website: https://www.citizenwatch.com/us/en/product/AW1733-09E
@@ -39,3 +40,19 @@ references:
     complications: [date]
     dials: [{ color: green }]
     bracelets: [{ type: leather-strap }]
+  - ref: AW1368-11X
+    website: https://www.citizenwatch.com/us/en/product/AW1368-11X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5kabsuykwj
+      page: https://www.citizenwatch.com/us/en/product/AW1368-11X
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: fabric-strap }]

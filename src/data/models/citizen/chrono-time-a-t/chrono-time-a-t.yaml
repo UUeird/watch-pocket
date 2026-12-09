@@ -1,0 +1,138 @@
+name: "Chrono Time A-T"
+line: citizen/chrono-time-a-t
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BY0000-05E
+  - https://www.citizenwatch.com/us/en/product/BY0000-56L
+  - https://www.citizenwatch.com/us/en/product/BY0005-01E
+  - https://www.citizenwatch.com/us/en/product/BY0100-51H
+  - https://www.citizenwatch.com/us/en/product/BY0103-02A
+  - https://www.citizenwatch.com/us/en/product/BY0106-55H
+  - https://www.citizenwatch.com/us/en/product/BY0108-50E
+  - https://www.citizenwatch.com/us/en/product/BY0119-02E
+references:
+  - ref: BY0000-05E
+    website: https://www.citizenwatch.com/us/en/product/BY0000-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7oklnxhkkn
+      page: https://www.citizenwatch.com/us/en/product/BY0000-05E
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BY0000-56L
+    website: https://www.citizenwatch.com/us/en/product/BY0000-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fyphvlqux7
+      page: https://www.citizenwatch.com/us/en/product/BY0000-56L
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY0005-01E
+    website: https://www.citizenwatch.com/us/en/product/BY0005-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/szpi4kdwde
+      page: https://www.citizenwatch.com/us/en/product/BY0005-01E
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BY0100-51H
+    website: https://www.citizenwatch.com/us/en/product/BY0100-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mlfs6doeqn
+      page: https://www.citizenwatch.com/us/en/product/BY0100-51H
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY0103-02A
+    website: https://www.citizenwatch.com/us/en/product/BY0103-02A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mcelty3qdi
+      page: https://www.citizenwatch.com/us/en/product/BY0103-02A
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: BY0106-55H
+    website: https://www.citizenwatch.com/us/en/product/BY0106-55H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i2tkrrlxcb
+      page: https://www.citizenwatch.com/us/en/product/BY0106-55H
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY0108-50E
+    website: https://www.citizenwatch.com/us/en/product/BY0108-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/htszz7s9ze
+      page: https://www.citizenwatch.com/us/en/product/BY0108-50E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY0119-02E
+    website: https://www.citizenwatch.com/us/en/product/BY0119-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nxvbzee4pi
+      page: https://www.citizenwatch.com/us/en/product/BY0119-02E
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H610"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

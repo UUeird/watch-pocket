@@ -1,0 +1,22 @@
+name: "Death Star"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AU1067-52W
+references:
+  - ref: AU1067-52W
+    website: https://www.citizenwatch.com/us/en/product/AU1067-52W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j8xxaoyt8c
+      page: https://www.citizenwatch.com/us/en/product/AU1067-52W
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

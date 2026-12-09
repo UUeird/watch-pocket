@@ -26,6 +26,10 @@ sources:
   - https://www.citizenwatch.com/us/en/product/JY8147-01X
   - https://www.citizenwatch.com/us/en/product/JY8148-08L
   - https://www.citizenwatch.com/us/en/product/JY8149-05E
+  - https://www.citizenwatch.com/us/en/product/JY8059-57E
+  - https://www.citizenwatch.com/us/en/product/JY8070-54E
+  - https://www.citizenwatch.com/us/en/product/JY8076-07E
+  - https://www.citizenwatch.com/us/en/product/JY8077-04H
 references:
   - ref: JY8050-51E
     website: https://www.citizenwatch.com/us/en/product/JY8050-51E
@@ -401,4 +405,68 @@ references:
     movementType: quartz
     complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
     dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: JY8059-57E
+    website: https://www.citizenwatch.com/us/en/product/JY8059-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tyodfhqw3b
+      page: https://www.citizenwatch.com/us/en/product/JY8059-57E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 47
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8070-54E
+    website: https://www.citizenwatch.com/us/en/product/JY8070-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dq2wwavg0j
+      page: https://www.citizenwatch.com/us/en/product/JY8070-54E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8076-07E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8076-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g5ny49mkhx
+      page: https://www.citizenwatch.com/us/en/product/JY8076-07E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: JY8077-04H
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8077-04H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5jbekqtnvk
+      page: https://www.citizenwatch.com/us/en/product/JY8077-04H
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
     bracelets: [{ type: leather-strap }]

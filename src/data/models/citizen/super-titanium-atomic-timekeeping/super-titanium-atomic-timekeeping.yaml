@@ -1,0 +1,24 @@
+name: "Super Titanium™ Atomic Timekeeping"
+line: citizen/super-titanium-atomic-timekeeping
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB0219-50L
+references:
+  - ref: CB0219-50L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CB0219-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ejlnbnkse0
+      page: https://www.citizenwatch.com/us/en/product/CB0219-50L
+    periods: [{ from: 2021 }]
+    price: { amount: 1100, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

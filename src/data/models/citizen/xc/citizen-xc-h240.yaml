@@ -1,0 +1,68 @@
+name: "Citizen xC H240"
+line: citizen/xc
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EC1030-50L
+  - https://www.citizenwatch.com/us/en/product/EC1114-51W
+  - https://www.citizenwatch.com/us/en/product/EC1142-05B
+  - https://www.citizenwatch.com/us/en/product/EC1144-51W
+references:
+  - ref: EC1030-50L
+    website: https://www.citizenwatch.com/us/en/product/EC1030-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mxei1di0fc
+      page: https://www.citizenwatch.com/us/en/product/EC1030-50L
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: sapphire
+    movement: "H240"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EC1114-51W
+    website: https://www.citizenwatch.com/us/en/product/EC1114-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2rfgdcdsyj
+      page: https://www.citizenwatch.com/us/en/product/EC1114-51W
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H240"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: EC1142-05B
+    website: https://www.citizenwatch.com/us/en/product/EC1142-05B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hp6ijlj20f
+      page: https://www.citizenwatch.com/us/en/product/EC1142-05B
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "H240"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EC1144-51W
+    website: https://www.citizenwatch.com/us/en/product/EC1144-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v2vs7jfbq4
+      page: https://www.citizenwatch.com/us/en/product/EC1144-51W
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "H240"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

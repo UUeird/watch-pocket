@@ -3,6 +3,9 @@ line: citizen/disney
 style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/GA1071-51W
+  - https://www.citizenwatch.com/us/en/product/EW2448-01W
+  - https://www.citizenwatch.com/us/en/product/EW2448-51W
+  - https://www.citizenwatch.com/us/en/product/FE7079-58W
 references:
   - ref: GA1071-51W
     website: https://www.citizenwatch.com/us/en/product/GA1071-51W
@@ -18,4 +21,48 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2448-01W
+    website: https://www.citizenwatch.com/us/en/product/EW2448-01W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jbynoejzeh
+      page: https://www.citizenwatch.com/us/en/product/EW2448-01W
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EW2448-51W
+    website: https://www.citizenwatch.com/us/en/product/EW2448-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zlkt8ryh6u
+      page: https://www.citizenwatch.com/us/en/product/EW2448-51W
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE7079-58W
+    website: https://www.citizenwatch.com/us/en/product/FE7079-58W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0z1ptjsbwv
+      page: https://www.citizenwatch.com/us/en/product/FE7079-58W
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
     bracelets: [{ type: bracelet }]

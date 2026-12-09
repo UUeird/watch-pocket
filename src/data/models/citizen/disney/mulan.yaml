@@ -1,0 +1,21 @@
+name: "Mulan"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1057-01W
+references:
+  - ref: GA1057-01W
+    website: https://www.citizenwatch.com/us/en/product/GA1057-01W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wowdjl6g8n
+      page: https://www.citizenwatch.com/us/en/product/GA1057-01W
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

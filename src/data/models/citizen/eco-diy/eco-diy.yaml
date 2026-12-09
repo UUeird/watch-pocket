@@ -1,0 +1,21 @@
+name: "Eco-DIY"
+line: citizen/eco-diy
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1530-65E
+references:
+  - ref: AW1530-65E
+    website: https://www.citizenwatch.com/us/en/product/AW1530-65E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yasyelqhzb
+      page: https://www.citizenwatch.com/us/en/product/AW1530-65E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

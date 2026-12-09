@@ -1,0 +1,87 @@
+name: "Octavia E820"
+line: citizen/octavia
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL5460-00E
+  - https://www.citizenwatch.com/us/en/product/BL5460-51E
+  - https://www.citizenwatch.com/us/en/product/BL5466-54E
+  - https://www.citizenwatch.com/us/en/product/BL5500-07E
+  - https://www.citizenwatch.com/us/en/product/BL5500-58E
+references:
+  - ref: BL5460-00E
+    website: https://www.citizenwatch.com/us/en/product/BL5460-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ulhsurqplw
+      page: https://www.citizenwatch.com/us/en/product/BL5460-00E
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BL5460-51E
+    website: https://www.citizenwatch.com/us/en/product/BL5460-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/khabvxkzyp
+      page: https://www.citizenwatch.com/us/en/product/BL5460-51E
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5466-54E
+    website: https://www.citizenwatch.com/us/en/product/BL5466-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y0phwr2980
+      page: https://www.citizenwatch.com/us/en/product/BL5466-54E
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5500-07E
+    website: https://www.citizenwatch.com/us/en/product/BL5500-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kqlaruwqp7
+      page: https://www.citizenwatch.com/us/en/product/BL5500-07E
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL5500-58E
+    website: https://www.citizenwatch.com/us/en/product/BL5500-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aun5uwblx1
+      page: https://www.citizenwatch.com/us/en/product/BL5500-58E
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

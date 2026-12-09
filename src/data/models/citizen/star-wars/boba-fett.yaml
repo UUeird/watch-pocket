@@ -5,6 +5,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AW1418-06W
   - https://www.citizenwatch.com/us/en/product/BU2058-00W
   - https://www.citizenwatch.com/us/en/product/JG2110-51W
+  - https://www.citizenwatch.com/us/en/product/AW1597-05W
 references:
   - ref: AW1418-06W
     website: https://www.citizenwatch.com/us/en/product/AW1418-06W
@@ -55,3 +56,19 @@ references:
     complications: [date, chronograph, gmt, perpetual-calendar]
     dials: [{ color: green }]
     bracelets: [{ type: bracelet }]
+  - ref: AW1597-05W
+    website: https://www.citizenwatch.com/us/en/product/AW1597-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/33s1l6mxqc
+      page: https://www.citizenwatch.com/us/en/product/AW1597-05W
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

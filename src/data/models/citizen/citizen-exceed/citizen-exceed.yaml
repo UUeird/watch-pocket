@@ -1,0 +1,38 @@
+name: "Citizen Exceed"
+line: citizen/citizen-exceed
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/ES9420-58A
+  - https://www.citizenwatch.com/us/en/product/ES9424-57A
+references:
+  - ref: ES9420-58A
+    website: https://www.citizenwatch.com/us/en/product/ES9420-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rqeipbnnp2
+      page: https://www.citizenwatch.com/us/en/product/ES9420-58A
+    periods: [{ from: 2020 }]
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 26
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9424-57A
+    website: https://www.citizenwatch.com/us/en/product/ES9424-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/75u6tyh10l
+      page: https://www.citizenwatch.com/us/en/product/ES9424-57A
+    periods: [{ from: 2020 }]
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 26
+    metals: [titanium]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

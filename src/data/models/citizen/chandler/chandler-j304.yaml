@@ -1,0 +1,38 @@
+name: "Chandler J304"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BR0120-07A
+  - https://www.citizenwatch.com/us/en/product/BR0123-09E
+references:
+  - ref: BR0120-07A
+    website: https://www.citizenwatch.com/us/en/product/BR0120-07A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u4dthspyt1
+      page: https://www.citizenwatch.com/us/en/product/BR0120-07A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J304"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BR0123-09E
+    website: https://www.citizenwatch.com/us/en/product/BR0123-09E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9wxr0pyfk8
+      page: https://www.citizenwatch.com/us/en/product/BR0123-09E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J304"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

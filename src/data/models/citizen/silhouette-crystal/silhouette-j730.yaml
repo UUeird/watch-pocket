@@ -1,0 +1,20 @@
+name: "Silhouette J730"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE2070-84A
+references:
+  - ref: FE2070-84A
+    website: https://www.citizenwatch.com/us/en/product/FE2070-84A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k52fbg8mfo
+      page: https://www.citizenwatch.com/us/en/product/FE2070-84A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    crystal: sapphire
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

@@ -8,6 +8,13 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EW2294-53L
   - https://www.citizenwatch.com/us/en/product/EW2299-50A
   - https://www.citizenwatch.com/us/en/product/EW2299-50E
+  - https://www.citizenwatch.com/us/en/product/BW0072-07P
+  - https://www.citizenwatch.com/us/en/product/EW2404-57A
+  - https://www.citizenwatch.com/us/en/product/EW2480-59A
+  - https://www.citizenwatch.com/us/en/product/EW2482-53A
+  - https://www.citizenwatch.com/us/en/product/EW2488-57D
+  - https://www.citizenwatch.com/us/en/product/EW2490-55A
+  - https://www.citizenwatch.com/us/en/product/EW2494-54A
 references:
   - ref: EW1264-50A
     website: https://www.citizenwatch.com/us/en/product/EW1264-50A
@@ -103,4 +110,108 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BW0072-07P
+    website: https://www.citizenwatch.com/us/en/product/BW0072-07P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bpqkkfdzk4
+      page: https://www.citizenwatch.com/us/en/product/BW0072-07P
+    price: { amount: 175, currency: USD, year: 2026 }
+    caseSize: 25
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EW2404-57A
+    website: https://www.citizenwatch.com/us/en/product/EW2404-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b5fzfsilvs
+      page: https://www.citizenwatch.com/us/en/product/EW2404-57A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2480-59A
+    website: https://www.citizenwatch.com/us/en/product/EW2480-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nw7pptg4az
+      page: https://www.citizenwatch.com/us/en/product/EW2480-59A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2482-53A
+    website: https://www.citizenwatch.com/us/en/product/EW2482-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gizz3g2dms
+      page: https://www.citizenwatch.com/us/en/product/EW2482-53A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2488-57D
+    website: https://www.citizenwatch.com/us/en/product/EW2488-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ei5hjjswnt
+      page: https://www.citizenwatch.com/us/en/product/EW2488-57D
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2490-55A
+    website: https://www.citizenwatch.com/us/en/product/EW2490-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lo3vmeiygt
+      page: https://www.citizenwatch.com/us/en/product/EW2490-55A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2494-54A
+    website: https://www.citizenwatch.com/us/en/product/EW2494-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gmc0b8inzn
+      page: https://www.citizenwatch.com/us/en/product/EW2494-54A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white, name: "Ivory" }]
     bracelets: [{ type: bracelet }]

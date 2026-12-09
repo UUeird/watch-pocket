@@ -1,0 +1,81 @@
+name: "Global Collection E031"
+line: citizen/global-collection
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0503-83X
+  - https://www.citizenwatch.com/us/en/product/EM0504-81A
+  - https://www.citizenwatch.com/us/en/product/EM0550-83N
+  - https://www.citizenwatch.com/us/en/product/EM0556-87D
+  - https://www.citizenwatch.com/us/en/product/EM0558-81Y
+references:
+  - ref: EM0503-83X
+    website: https://www.citizenwatch.com/us/en/product/EM0503-83X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w70bw8wkkl
+      page: https://www.citizenwatch.com/us/en/product/EM0503-83X
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0504-81A
+    website: https://www.citizenwatch.com/us/en/product/EM0504-81A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/orwnbvuxmt
+      page: https://www.citizenwatch.com/us/en/product/EM0504-81A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0550-83N
+    website: https://www.citizenwatch.com/us/en/product/EM0550-83N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/st7tisktgh
+      page: https://www.citizenwatch.com/us/en/product/EM0550-83N
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0556-87D
+    website: https://www.citizenwatch.com/us/en/product/EM0556-87D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ygpjkxxtxu
+      page: https://www.citizenwatch.com/us/en/product/EM0556-87D
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0558-81Y
+    website: https://www.citizenwatch.com/us/en/product/EM0558-81Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t29ptfsgyk
+      page: https://www.citizenwatch.com/us/en/product/EM0558-81Y
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]

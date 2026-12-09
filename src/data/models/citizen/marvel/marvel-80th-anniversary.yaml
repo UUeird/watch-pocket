@@ -1,0 +1,21 @@
+name: "Marvel 80th Anniversary"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1548-86W
+references:
+  - ref: AW1548-86W
+    website: https://www.citizenwatch.com/us/en/product/AW1548-86W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ywd0kgyozs
+      page: https://www.citizenwatch.com/us/en/product/AW1548-86W
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

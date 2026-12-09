@@ -1,0 +1,22 @@
+name: "Veya"
+line: citizen/veya
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE1262-03A
+references:
+  - ref: FE1262-03A
+    website: https://www.citizenwatch.com/us/en/product/FE1262-03A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/duapbzugwa
+      page: https://www.citizenwatch.com/us/en/product/FE1262-03A
+    periods: [{ from: 2026 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 33.4
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: rubber-strap }]

@@ -1,0 +1,37 @@
+name: "Silhouette Crystal 8729"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/FD2013-50A
+  - https://www.citizenwatch.com/us/en/product/FD2016-51A
+references:
+  - ref: FD2013-50A
+    website: https://www.citizenwatch.com/us/en/product/FD2013-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/p1hnyfuin8
+      page: https://www.citizenwatch.com/us/en/product/FD2013-50A
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD2016-51A
+    website: https://www.citizenwatch.com/us/en/product/FD2016-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ysmpcemubc
+      page: https://www.citizenwatch.com/us/en/product/FD2016-51A
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

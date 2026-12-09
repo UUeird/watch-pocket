@@ -4,6 +4,7 @@ style: field
 sources:
   - https://www.citizenwatch.com/us/en/product/FE7030-14A
   - https://www.citizenwatch.com/us/en/product/FE7032-51D
+  - https://www.citizenwatch.com/us/en/product/FE7030-57D
 references:
   - ref: FE7030-14A
     website: https://www.citizenwatch.com/us/en/product/FE7030-14A
@@ -30,6 +31,20 @@ references:
     caseSize: 37
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE7030-57D
+    website: https://www.citizenwatch.com/us/en/product/FE7030-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hojugglrk3
+      page: https://www.citizenwatch.com/us/en/product/FE7030-57D
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
     crystal: mineral
     movement: "J830"
     movementType: quartz

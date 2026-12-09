@@ -20,6 +20,7 @@ references:
     movement: "B642"
     movementType: quartz
     complications: [date, chronograph]
+    bracelets: [{ type: leather-strap }]
   - ref: CA7090-52A
     website: https://www.citizenwatch.com/us/en/product/CA7090-52A
     officialPhoto:

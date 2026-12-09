@@ -1,0 +1,74 @@
+name: "Grand Classic 9011"
+line: citizen/grand-classic
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB0040-07A
+  - https://www.citizenwatch.com/us/en/product/NB0040-58A
+  - https://www.citizenwatch.com/us/en/product/NB0040-58E
+  - https://www.citizenwatch.com/us/en/product/NB0046-51L
+references:
+  - ref: NB0040-07A
+    website: https://www.citizenwatch.com/us/en/product/NB0040-07A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cped5qulg1
+      page: https://www.citizenwatch.com/us/en/product/NB0040-07A
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9011"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: NB0040-58A
+    website: https://www.citizenwatch.com/us/en/product/NB0040-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mmstbsnuft
+      page: https://www.citizenwatch.com/us/en/product/NB0040-58A
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9011"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB0040-58E
+    website: https://www.citizenwatch.com/us/en/product/NB0040-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xppzez4tzb
+      page: https://www.citizenwatch.com/us/en/product/NB0040-58E
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9011"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB0046-51L
+    website: https://www.citizenwatch.com/us/en/product/NB0046-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8nirmaewpf
+      page: https://www.citizenwatch.com/us/en/product/NB0046-51L
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9011"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

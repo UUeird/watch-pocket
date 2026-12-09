@@ -1,0 +1,73 @@
+name: "Corso E870"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL8042-54E
+  - https://www.citizenwatch.com/us/en/product/BL8044-59E
+  - https://www.citizenwatch.com/us/en/product/BL8142-50E
+  - https://www.citizenwatch.com/us/en/product/BL8144-54H
+references:
+  - ref: BL8042-54E
+    website: https://www.citizenwatch.com/us/en/product/BL8042-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hv6yaqt3kr
+      page: https://www.citizenwatch.com/us/en/product/BL8042-54E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E870"
+    movementType: quartz
+    complications: [day, date, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL8044-59E
+    website: https://www.citizenwatch.com/us/en/product/BL8044-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rahfei2lgw
+      page: https://www.citizenwatch.com/us/en/product/BL8044-59E
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E870"
+    movementType: quartz
+    complications: [day, date, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL8142-50E
+    website: https://www.citizenwatch.com/us/en/product/BL8142-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5ycjlyykyz
+      page: https://www.citizenwatch.com/us/en/product/BL8142-50E
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E870"
+    movementType: quartz
+    complications: [day, date, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL8144-54H
+    website: https://www.citizenwatch.com/us/en/product/BL8144-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dxrfqtnefu
+      page: https://www.citizenwatch.com/us/en/product/BL8144-54H
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E870"
+    movementType: quartz
+    complications: [day, date, gmt, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,21 @@
+name: "Corso B690"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EV1036-51Y
+references:
+  - ref: EV1036-51Y
+    website: https://www.citizenwatch.com/us/en/product/EV1036-51Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vtdxq2f5ws
+      page: https://www.citizenwatch.com/us/en/product/EV1036-51Y
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,38 @@
+name: "Chandler 8730"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU0030-00A
+  - https://www.citizenwatch.com/us/en/product/BU0035-06E
+references:
+  - ref: BU0030-00A
+    website: https://www.citizenwatch.com/us/en/product/BU0030-00A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/auh0clj0lm
+      page: https://www.citizenwatch.com/us/en/product/BU0030-00A
+    price: { amount: 385, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU0035-06E
+    website: https://www.citizenwatch.com/us/en/product/BU0035-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/h9m6lr3xc3
+      page: https://www.citizenwatch.com/us/en/product/BU0035-06E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

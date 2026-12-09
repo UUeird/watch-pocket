@@ -1,0 +1,40 @@
+name: "Caliber 0100"
+line: citizen/the-citizen
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AQ6010-06A
+  - https://www.citizenwatch.com/us/en/product/AQ6021-51E
+references:
+  - ref: AQ6010-06A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ6010-06A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oalvdind5k
+      page: https://www.citizenwatch.com/us/en/product/AQ6010-06A
+    price: { amount: 16800, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "0100"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ6021-51E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ6021-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xsv3marhhv
+      page: https://www.citizenwatch.com/us/en/product/AQ6021-51E
+    periods: [{ from: 2019 }]
+    price: { amount: 7400, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "0100"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

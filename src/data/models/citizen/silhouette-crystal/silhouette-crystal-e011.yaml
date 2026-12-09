@@ -3,6 +3,10 @@ line: citizen/silhouette-crystal
 style: jewelry
 sources:
   - https://www.citizenwatch.com/us/en/product/EW1228-53D
+  - https://www.citizenwatch.com/us/en/product/EW1220-55D
+  - https://www.citizenwatch.com/us/en/product/EW1901-58A
+  - https://www.citizenwatch.com/us/en/product/EW1903-52A
+  - https://www.citizenwatch.com/us/en/product/EW1992-52D
 references:
   - ref: EW1228-53D
     website: https://www.citizenwatch.com/us/en/product/EW1228-53D
@@ -14,6 +18,63 @@ references:
     caseSize: 29
     metals: [steel]
     caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW1220-55D
+    website: https://www.citizenwatch.com/us/en/product/EW1220-55D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/63apvmdvly
+      page: https://www.citizenwatch.com/us/en/product/EW1220-55D
+    price: { amount: 275, currency: USD, year: 2026 }
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW1901-58A
+    website: https://www.citizenwatch.com/us/en/product/EW1901-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uqurxpllkj
+      page: https://www.citizenwatch.com/us/en/product/EW1901-58A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW1903-52A
+    website: https://www.citizenwatch.com/us/en/product/EW1903-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/idv10hzlsl
+      page: https://www.citizenwatch.com/us/en/product/EW1903-52A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW1992-52D
+    website: https://www.citizenwatch.com/us/en/product/EW1992-52D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/npjavmwokg
+      page: https://www.citizenwatch.com/us/en/product/EW1992-52D
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 26
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
     crystal: mineral
     movement: "E011"
     movementType: quartz

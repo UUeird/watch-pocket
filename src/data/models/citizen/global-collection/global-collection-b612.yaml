@@ -1,0 +1,22 @@
+name: "Global Collection B612"
+line: citizen/global-collection
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0693-04A
+references:
+  - ref: CA0693-04A
+    website: https://www.citizenwatch.com/us/en/product/CA0693-04A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/emjxwigdab
+      page: https://www.citizenwatch.com/us/en/product/CA0693-04A
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

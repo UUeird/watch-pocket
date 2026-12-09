@@ -1,0 +1,22 @@
+name: "Punisher"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1609-08W
+references:
+  - ref: AW1609-08W
+    website: https://www.citizenwatch.com/us/en/product/AW1609-08W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zsftrc6f9m
+      page: https://www.citizenwatch.com/us/en/product/AW1609-08W
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

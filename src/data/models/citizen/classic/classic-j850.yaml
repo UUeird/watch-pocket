@@ -1,0 +1,38 @@
+name: "Classic J850"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW7020-51E
+  - https://www.citizenwatch.com/us/en/product/AW7023-52A
+references:
+  - ref: AW7020-51E
+    website: https://www.citizenwatch.com/us/en/product/AW7020-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hgy19ztaul
+      page: https://www.citizenwatch.com/us/en/product/AW7020-51E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW7023-52A
+    website: https://www.citizenwatch.com/us/en/product/AW7023-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/owg3x60zx1
+      page: https://www.citizenwatch.com/us/en/product/AW7023-52A
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

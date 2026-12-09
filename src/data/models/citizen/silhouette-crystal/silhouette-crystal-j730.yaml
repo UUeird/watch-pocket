@@ -1,0 +1,67 @@
+name: "Silhouette Crystal J730"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE2060-53E
+  - https://www.citizenwatch.com/us/en/product/FE2062-58A
+  - https://www.citizenwatch.com/us/en/product/FE2080-56L
+  - https://www.citizenwatch.com/us/en/product/FE2082-51P
+references:
+  - ref: FE2060-53E
+    website: https://www.citizenwatch.com/us/en/product/FE2060-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9lbfgwzctp
+      page: https://www.citizenwatch.com/us/en/product/FE2060-53E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE2062-58A
+    website: https://www.citizenwatch.com/us/en/product/FE2062-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/altgqee0th
+      page: https://www.citizenwatch.com/us/en/product/FE2062-58A
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE2080-56L
+    website: https://www.citizenwatch.com/us/en/product/FE2080-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vkjg3gpnd5
+      page: https://www.citizenwatch.com/us/en/product/FE2080-56L
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    crystal: mineral
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE2082-51P
+    website: https://www.citizenwatch.com/us/en/product/FE2082-51P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jxluxb2lsz
+      page: https://www.citizenwatch.com/us/en/product/FE2082-51P
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

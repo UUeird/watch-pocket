@@ -1,0 +1,40 @@
+name: "Sport Chronograph"
+line: citizen/sport-chronograph
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL5600-53E
+  - https://www.citizenwatch.com/us/en/product/BL5607-54L
+references:
+  - ref: BL5600-53E
+    website: https://www.citizenwatch.com/us/en/product/BL5600-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9fagtszj2f
+      page: https://www.citizenwatch.com/us/en/product/BL5600-53E
+    periods: [{ from: 2021 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5607-54L
+    website: https://www.citizenwatch.com/us/en/product/BL5607-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ziifadusvw
+      page: https://www.citizenwatch.com/us/en/product/BL5607-54L
+    periods: [{ from: 2021 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,36 @@
+name: "Eco-Drive Bluetooth"
+line: citizen/eco-drive-bluetooth
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/EE4030-51D
+  - https://www.citizenwatch.com/us/en/product/EE4033-52A
+references:
+  - ref: EE4030-51D
+    website: https://www.citizenwatch.com/us/en/product/EE4030-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/unqmmhidam
+      page: https://www.citizenwatch.com/us/en/product/EE4030-51D
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: mineral
+    movement: "W410"
+    movementType: quartz
+    complications: [date, world-time, alarm]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EE4033-52A
+    website: https://www.citizenwatch.com/us/en/product/EE4033-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a7ukx1pkvx
+      page: https://www.citizenwatch.com/us/en/product/EE4033-52A
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "W410"
+    movementType: quartz
+    complications: [date, world-time, alarm]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

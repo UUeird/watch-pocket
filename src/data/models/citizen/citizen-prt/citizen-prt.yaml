@@ -1,0 +1,185 @@
+name: "Citizen PRT"
+line: citizen/citizen-prt
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW7014-53A
+  - https://www.citizenwatch.com/us/en/product/AW7020-00A
+  - https://www.citizenwatch.com/us/en/product/AW7020-51A
+  - https://www.citizenwatch.com/us/en/product/AW7030-06E
+  - https://www.citizenwatch.com/us/en/product/AW7030-57E
+  - https://www.citizenwatch.com/us/en/product/AW7031-54A
+  - https://www.citizenwatch.com/us/en/product/AW7038-04L
+  - https://www.citizenwatch.com/us/en/product/AW7039-01H
+  - https://www.citizenwatch.com/us/en/product/AW7045-09E
+  - https://www.citizenwatch.com/us/en/product/AW7047-54H
+  - https://www.citizenwatch.com/us/en/product/AW7048-51E
+references:
+  - ref: AW7014-53A
+    website: https://www.citizenwatch.com/us/en/product/AW7014-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hpblc5q8jm
+      page: https://www.citizenwatch.com/us/en/product/AW7014-53A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW7020-00A
+    website: https://www.citizenwatch.com/us/en/product/AW7020-00A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tockogsnlz
+      page: https://www.citizenwatch.com/us/en/product/AW7020-00A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW7020-51A
+    website: https://www.citizenwatch.com/us/en/product/AW7020-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hclcmmz67s
+      page: https://www.citizenwatch.com/us/en/product/AW7020-51A
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW7030-06E
+    website: https://www.citizenwatch.com/us/en/product/AW7030-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/amjffasria
+      page: https://www.citizenwatch.com/us/en/product/AW7030-06E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: AW7030-57E
+    website: https://www.citizenwatch.com/us/en/product/AW7030-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fisdqkk63m
+      page: https://www.citizenwatch.com/us/en/product/AW7030-57E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW7031-54A
+    website: https://www.citizenwatch.com/us/en/product/AW7031-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9rgldc1n8k
+      page: https://www.citizenwatch.com/us/en/product/AW7031-54A
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW7038-04L
+    website: https://www.citizenwatch.com/us/en/product/AW7038-04L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nlb3lzfenh
+      page: https://www.citizenwatch.com/us/en/product/AW7038-04L
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: blue }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: AW7039-01H
+    website: https://www.citizenwatch.com/us/en/product/AW7039-01H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dyeqawvawv
+      page: https://www.citizenwatch.com/us/en/product/AW7039-01H
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW7045-09E
+    website: https://www.citizenwatch.com/us/en/product/AW7045-09E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mk9nxqdvz8
+      page: https://www.citizenwatch.com/us/en/product/AW7045-09E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW7047-54H
+    website: https://www.citizenwatch.com/us/en/product/AW7047-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ayclbl636q
+      page: https://www.citizenwatch.com/us/en/product/AW7047-54H
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW7048-51E
+    website: https://www.citizenwatch.com/us/en/product/AW7048-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aywcdzdiq8
+      page: https://www.citizenwatch.com/us/en/product/AW7048-51E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J850"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,38 @@
+name: "Chandler E101"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM8471-01E
+  - https://www.citizenwatch.com/us/en/product/BM8475-00X
+references:
+  - ref: BM8471-01E
+    website: https://www.citizenwatch.com/us/en/product/BM8471-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pmuoxuiwgw
+      page: https://www.citizenwatch.com/us/en/product/BM8471-01E
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM8475-00X
+    website: https://www.citizenwatch.com/us/en/product/BM8475-00X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uc8fsuaqmy
+      page: https://www.citizenwatch.com/us/en/product/BM8475-00X
+    price: { amount: 175, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: green }]
+    bracelets: [{ type: fabric-strap }]
