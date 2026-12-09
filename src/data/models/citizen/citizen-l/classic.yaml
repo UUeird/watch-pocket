@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tth8xbdvga
       page: https://www.citizenwatch.com/us/en/product/EM0990-81E
+    periods: [{ from: 2025 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 27.7
     gender: women
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yabgbovimp
       page: https://www.citizenwatch.com/us/en/product/EM0996-84Y
+    periods: [{ from: 2025 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 27.7
     gender: women
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vlkhevlzil
       page: https://www.citizenwatch.com/us/en/product/EM1068-69W
+    periods: [{ from: 2025 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 29.5
     gender: women
@@ -63,6 +66,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/iv2gesczwl
       page: https://www.citizenwatch.com/us/en/product/EM1140-80D
+    periods: [{ from: 2026 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 33
     gender: women
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1pacivqq9b
       page: https://www.citizenwatch.com/us/en/product/EM1140-80L
+    periods: [{ from: 2025 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 33
     gender: women
@@ -93,6 +98,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sutczd0pzf
       page: https://www.citizenwatch.com/us/en/product/EM1142-84L
+    periods: [{ from: 2025 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 33
     gender: women
@@ -109,6 +115,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zquuo7t2ho
       page: https://www.citizenwatch.com/us/en/product/EM1143-81Z
+    periods: [{ from: 2025 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 33
     gender: women

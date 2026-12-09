@@ -87,6 +87,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kohcimnvan
       page: https://www.citizenwatch.com/us/en/product/BN5058-07E
+    periods: [{ from: 2017 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]

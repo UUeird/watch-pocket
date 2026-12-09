@@ -20,6 +20,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jftttwrtlq
       page: https://www.citizenwatch.com/us/en/product/NY0130-08E
+    periods: [{ from: 2023 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -35,6 +36,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/r4fk4rerhz
       page: https://www.citizenwatch.com/us/en/product/NY0136-52L
+    periods: [{ from: 2023 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -50,6 +52,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/19ww5jmt2y
       page: https://www.citizenwatch.com/us/en/product/NY0137-09A
+    periods: [{ from: 2023 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -66,6 +69,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rohj80nc2y
       page: https://www.citizenwatch.com/us/en/product/NY0150-51A
+    periods: [{ from: 2022 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -81,6 +85,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ewibamsbmy
       page: https://www.citizenwatch.com/us/en/product/NY0151-59X
+    periods: [{ from: 2022 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -96,6 +101,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/y94wplzcm3
       page: https://www.citizenwatch.com/us/en/product/NY0154-51L
+    periods: [{ from: 2022 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -112,6 +118,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vrefjniapm
       page: https://www.citizenwatch.com/us/en/product/NY0155-07X
+    periods: [{ from: 2022 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -128,6 +135,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/849yyoyzp6
       page: https://www.citizenwatch.com/us/en/product/NY0155-58X
+    periods: [{ from: 2022 }]
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -144,6 +152,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/o6fgzwwhre
       page: https://www.citizenwatch.com/us/en/product/NY0156-04E
+    periods: [{ from: 2022 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -159,6 +168,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/3fcvyhg5vq
       page: https://www.citizenwatch.com/us/en/product/NY0158-09L
+    periods: [{ from: 2022 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -175,6 +185,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fuppidamhy
       page: https://www.citizenwatch.com/us/en/product/NY0159-57E
+    periods: [{ from: 2022 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -191,6 +202,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2q58rmoivo
       page: https://www.citizenwatch.com/us/en/product/NY0164-65X
+    periods: [{ from: 2024 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]

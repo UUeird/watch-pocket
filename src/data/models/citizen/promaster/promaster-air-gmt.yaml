@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ya9o4igovr
       page: https://www.citizenwatch.com/us/en/product/NB6044-54L
+    periods: [{ from: 2025 }]
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 44.5
     metals: [steel]
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/cc4jmyeons
       page: https://www.citizenwatch.com/us/en/product/NB6045-51H
+    periods: [{ from: 2024 }]
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 44.5
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1rgonnrinj
       page: https://www.citizenwatch.com/us/en/product/NB6046-59E
+    periods: [{ from: 2024 }]
     price: { amount: 1150, currency: USD, year: 2026 }
     caseSize: 44.5
     metals: [steel]

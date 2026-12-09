@@ -28,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4hlrsp7tzh
       page: https://www.citizenwatch.com/us/en/product/EM1091-67X
+    periods: [{ from: 2024 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 31.2
     gender: women
@@ -43,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fa2ckekyis
       page: https://www.citizenwatch.com/us/en/product/EM1110-56N
+    periods: [{ from: 2024 }]
     price: { amount: 975, currency: USD, year: 2026 }
     caseSize: 29.8
     gender: women

@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4mkmvekgun
       page: https://www.citizenwatch.com/us/en/product/NB6050-01L
+    periods: [{ from: 2026 }]
     price: { amount: 1125, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -31,6 +32,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kzuos5enxr
       page: https://www.citizenwatch.com/us/en/product/NB6050-19W
+    periods: [{ from: 2026 }]
     price: { amount: 1125, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/v3mhzt5k8s
       page: https://www.citizenwatch.com/us/en/product/NB6050-51W
+    periods: [{ from: 2024 }]
     price: { amount: 1125, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/s3q5obger4
       page: https://www.citizenwatch.com/us/en/product/NB6051-59L
+    periods: [{ from: 2025 }]
     price: { amount: 1095, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -77,6 +81,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/f502ow0mwc
       page: https://www.citizenwatch.com/us/en/product/NB6052-56W
+    periods: [{ from: 2026 }]
     price: { amount: 1295, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -93,6 +98,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a4vdlvb2ss
       page: https://www.citizenwatch.com/us/en/product/NB6059-06W
+    periods: [{ from: 2026 }]
     price: { amount: 1150, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -107,6 +113,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zg1g2fk151
       page: https://www.citizenwatch.com/us/en/product/NB6059-57P
+    periods: [{ from: 2024 }]
     price: { amount: 1125, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

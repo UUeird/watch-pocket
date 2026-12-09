@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qyhu7v6cuq
       page: https://www.citizenwatch.com/us/en/product/BU0080-52X
+    periods: [{ from: 2025 }]
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 41.8
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/oh90bwve7e
       page: https://www.citizenwatch.com/us/en/product/BU0082-06P
+    periods: [{ from: 2025 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 41.8
     metals: [steel]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4gwlkcxgde
       page: https://www.citizenwatch.com/us/en/product/BU0088-51H
+    periods: [{ from: 2025 }]
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 41.8
     metals: [steel]

@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/or0hltjx6o
       page: https://www.citizenwatch.com/us/en/product/BJ7150-09L
+    periods: [{ from: 2026 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lwya3uffxe
       page: https://www.citizenwatch.com/us/en/product/BJ7150-50E
+    periods: [{ from: 2026 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/knc3x5uflu
       page: https://www.citizenwatch.com/us/en/product/BJ7150-50W
+    periods: [{ from: 2026 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -54,6 +57,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xkgoxztuyd
       page: https://www.citizenwatch.com/us/en/product/BJ7155-05X
+    periods: [{ from: 2026 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]

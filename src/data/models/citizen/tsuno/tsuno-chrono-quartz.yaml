@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pjufht56oj
       page: https://www.citizenwatch.com/us/en/product/AN3700-54E
+    periods: [{ from: 2024 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yxnnx4eyfi
       page: https://www.citizenwatch.com/us/en/product/AN3700-62A
+    periods: [{ from: 2024 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]

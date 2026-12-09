@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zoll5ms9xh
       page: https://www.citizenwatch.com/us/en/product/NK5010-01H
+    periods: [{ from: 2024 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lliii0fsq5
       page: https://www.citizenwatch.com/us/en/product/NK5010-51L
+    periods: [{ from: 2024 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/6q8sjtsvo4
       page: https://www.citizenwatch.com/us/en/product/NK5010-51X
+    periods: [{ from: 2024 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

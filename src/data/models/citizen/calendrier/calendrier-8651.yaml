@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jd248ueaax
       page: https://www.citizenwatch.com/us/en/product/FD0000-52N
+    periods: [{ from: 2021 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 37
     gender: women
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ctbvopjmt1
       page: https://www.citizenwatch.com/us/en/product/FD0002-57D
+    periods: [{ from: 2022 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 37
     gender: women
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zqsrvyxoqq
       page: https://www.citizenwatch.com/us/en/product/FD0004-51D
+    periods: [{ from: 2021 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 37
     gender: women
@@ -59,6 +62,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8zdjocamfd
       page: https://www.citizenwatch.com/us/en/product/FD0006-56D
+    periods: [{ from: 2021 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 37
     gender: women
