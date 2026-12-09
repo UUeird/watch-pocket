@@ -5,6 +5,13 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BJ8050-08E
 references:
   - ref: BJ8050-08E
+    photos:
+      - file: ../../../photos/citizen/promaster/promaster-ecozilla-bj8050-08e.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Citizen_Promaster_Eco-Drive_BJ8050-08E_Diver%27s_300_m.jpg
+          license: CC BY-SA 3.0 gr
+          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0/gr/deed.en
+          author: Naklig
     website: https://www.citizenwatch.com/us/en/product/BJ8050-08E
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 48

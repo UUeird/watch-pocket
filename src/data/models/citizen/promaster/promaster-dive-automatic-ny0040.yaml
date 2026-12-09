@@ -1,0 +1,44 @@
+name: "Promaster Dive Automatic NY0040"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.watch.co.uk/citizen-promaster-sea-automatic-black-20-atm-daydate-diver-with-rubber-strap-ny0040-09ee.htm
+  - https://www.watch.co.uk/citizen-promaster-sea-automatic-blue-20-atm-daydate-diver-with-rubber-strap-ny0040-17le.htm
+  - https://www.shoppinginjapan.net/ny0040-09w
+references:
+  - ref: NY0040-09EE
+    photos:
+      - file: ../../../photos/citizen/promaster/promaster-dive-automatic-ny0040-ny0040-09ee.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Citizen_Promaster_Automatic_NY0040-09EE_Diver_200_m.jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: Pittigrilli
+    caseSize: 42
+    metals: [steel]
+    crystal: mineral
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NY0040-17LE
+    caseSize: 42
+    metals: [steel]
+    movement: "8203"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NY0040-09W
+    name: "Full lume dial"
+    caseSize: 42
+    metals: [steel]
+    crystal: mineral
+    movement: "8203"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: yellow, name: "Luminous yellow-green" }]
+    bracelets: [{ type: rubber-strap }]
