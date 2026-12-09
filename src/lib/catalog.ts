@@ -169,6 +169,19 @@ async function buildCatalog() {
     const above = brandControl(parent);
     return above && { control: above.control, via: above.via ?? parent.data.name };
   };
+  // The companies above an owner: a brand's sole current owner, a group's parent, and so on to the top.
+  // Stops at a brand with no owner or several part-owners, where there is no single company above it.
+  const ownersAbove = (owner: Owner): Owner[] => {
+    let next: Owner | undefined;
+    if (owner.collection === 'groups') {
+      const parent = groupsById.get(owner.id)?.data.parent;
+      next = parent && { collection: 'groups', id: parent.id };
+    } else {
+      const owners = currentOwners(brandsById.get(owner.id)!);
+      next = owners.length === 1 ? owners[0] : undefined;
+    }
+    return next ? [next, ...ownersAbove(next)] : [];
+  };
   const brandsOf = (groupId: string) =>
     brands.filter((brand) => currentOwners(brand).some((owner) => owns(owner, { collection: 'groups', id: groupId })));
   // Brands a group currently makes and sells under license, without owning them.
@@ -227,7 +240,7 @@ async function buildCatalog() {
   const usersOf = (movementId: string) => references.filter(({ reference }) => reference.calibre?.id === movementId);
   const versionsOf = (movementId: string) => movements.filter((movement) => movement.data.basedOn?.id === movementId);
   return {
-    brands, groups, groupsById, ownerName, brandControl, holdingsOf, brandsOf, licensesOf, lines, linesOf, models, modelsOf, collaborationsOf,
+    brands, groups, groupsById, ownerName, ownersAbove, brandControl, holdingsOf, brandsOf, licensesOf, lines, linesOf, models, modelsOf, collaborationsOf,
     references, movements, movementsById, movementsOf, usersOf, versionsOf,
   };
 }
