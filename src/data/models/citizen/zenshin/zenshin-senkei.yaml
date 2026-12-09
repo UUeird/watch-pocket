@@ -1,0 +1,56 @@
+name: "Zenshin Senkei"
+line: citizen/zenshin
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4690-51A
+  - https://www.citizenwatch.com/us/en/product/CA4691-59L
+  - https://www.citizenwatch.com/us/en/product/CA4691-59X
+references:
+  - ref: CA4690-51A
+    website: https://www.citizenwatch.com/us/en/product/CA4690-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uwg2urbyek
+      page: https://www.citizenwatch.com/us/en/product/CA4690-51A
+    periods: [{ from: 2025 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4691-59L
+    website: https://www.citizenwatch.com/us/en/product/CA4691-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xt5ktr1jfs
+      page: https://www.citizenwatch.com/us/en/product/CA4691-59L
+    periods: [{ from: 2025 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4691-59X
+    website: https://www.citizenwatch.com/us/en/product/CA4691-59X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/skbluiy1qp
+      page: https://www.citizenwatch.com/us/en/product/CA4691-59X
+    periods: [{ from: 2025 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

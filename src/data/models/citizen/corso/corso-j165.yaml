@@ -1,0 +1,58 @@
+name: "Corso J165"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AU1040-08E
+  - https://www.citizenwatch.com/us/en/product/AU1043-00E
+  - https://www.citizenwatch.com/us/en/product/AU1044-58E
+references:
+  - ref: AU1040-08E
+    website: https://www.citizenwatch.com/us/en/product/AU1040-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jxcfo1iqvg
+      page: https://www.citizenwatch.com/us/en/product/AU1040-08E
+    periods: [{ from: 2011 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AU1043-00E
+    website: https://www.citizenwatch.com/us/en/product/AU1043-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/efqde5jsdy
+      page: https://www.citizenwatch.com/us/en/product/AU1043-00E
+    periods: [{ from: 2011 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AU1044-58E
+    website: https://www.citizenwatch.com/us/en/product/AU1044-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cutpiexpok
+      page: https://www.citizenwatch.com/us/en/product/AU1044-58E
+    periods: [{ from: 2014 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

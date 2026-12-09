@@ -1,0 +1,23 @@
+name: "ATTESA Platinum Shine F950"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC4076-65A
+references:
+  - ref: CC4076-65A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4076-65A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jotr1uhuhm
+      page: https://www.citizenwatch.com/us/en/product/CC4076-65A
+    periods: [{ from: 2025 }]
+    price: { amount: 2225, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

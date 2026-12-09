@@ -1,0 +1,111 @@
+name: "Addysen E111"
+line: citizen/addysen
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7251-53H
+  - https://www.citizenwatch.com/us/en/product/BM7251-53L
+  - https://www.citizenwatch.com/us/en/product/BM7252-51E
+  - https://www.citizenwatch.com/us/en/product/BM7252-51G
+  - https://www.citizenwatch.com/us/en/product/BM7256-50E
+  - https://www.citizenwatch.com/us/en/product/BM7258-54H
+references:
+  - ref: BM7251-53H
+    website: https://www.citizenwatch.com/us/en/product/BM7251-53H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ls0hzu0nir
+      page: https://www.citizenwatch.com/us/en/product/BM7251-53H
+    periods: [{ from: 2016 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7251-53L
+    website: https://www.citizenwatch.com/us/en/product/BM7251-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xlgbiq5ja7
+      page: https://www.citizenwatch.com/us/en/product/BM7251-53L
+    periods: [{ from: 2015 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7252-51E
+    website: https://www.citizenwatch.com/us/en/product/BM7252-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qvn8cis5dh
+      page: https://www.citizenwatch.com/us/en/product/BM7252-51E
+    periods: [{ from: 2016 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7252-51G
+    website: https://www.citizenwatch.com/us/en/product/BM7252-51G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sujuakmxc8
+      page: https://www.citizenwatch.com/us/en/product/BM7252-51G
+    periods: [{ from: 2017 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7256-50E
+    website: https://www.citizenwatch.com/us/en/product/BM7256-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k5gkgehsd7
+      page: https://www.citizenwatch.com/us/en/product/BM7256-50E
+    periods: [{ from: 2015 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7258-54H
+    website: https://www.citizenwatch.com/us/en/product/BM7258-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cfuana91l8
+      page: https://www.citizenwatch.com/us/en/product/BM7258-54H
+    periods: [{ from: 2017 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,75 @@
+name: "Carson B620"
+line: citizen/carson
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4540-54A
+  - https://www.citizenwatch.com/us/en/product/CA4540-54E
+  - https://www.citizenwatch.com/us/en/product/CA4542-59X
+  - https://www.citizenwatch.com/us/en/product/CA4544-53L
+references:
+  - ref: CA4540-54A
+    website: https://www.citizenwatch.com/us/en/product/CA4540-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eqywydtmce
+      page: https://www.citizenwatch.com/us/en/product/CA4540-54A
+    periods: [{ from: 2022 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4540-54E
+    website: https://www.citizenwatch.com/us/en/product/CA4540-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qhk37a5jdc
+      page: https://www.citizenwatch.com/us/en/product/CA4540-54E
+    periods: [{ from: 2022 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4542-59X
+    website: https://www.citizenwatch.com/us/en/product/CA4542-59X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mbkvhdp7wv
+      page: https://www.citizenwatch.com/us/en/product/CA4542-59X
+    periods: [{ from: 2022 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4544-53L
+    website: https://www.citizenwatch.com/us/en/product/CA4544-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nodgr00z4k
+      page: https://www.citizenwatch.com/us/en/product/CA4544-53L
+    periods: [{ from: 2022 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

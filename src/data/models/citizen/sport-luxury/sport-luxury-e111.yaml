@@ -1,0 +1,40 @@
+name: "Sport Luxury E111"
+line: citizen/sport-luxury
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7660-54E
+  - https://www.citizenwatch.com/us/en/product/BM7662-59L
+references:
+  - ref: BM7660-54E
+    website: https://www.citizenwatch.com/us/en/product/BM7660-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eqsecbcxln
+      page: https://www.citizenwatch.com/us/en/product/BM7660-54E
+    periods: [{ from: 2025 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7662-59L
+    website: https://www.citizenwatch.com/us/en/product/BM7662-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cdpca9r08n
+      page: https://www.citizenwatch.com/us/en/product/BM7662-59L
+    periods: [{ from: 2025 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

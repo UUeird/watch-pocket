@@ -1,0 +1,71 @@
+name: "Citizen xC E111"
+line: citizen/xc
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EO1192-59A
+  - https://www.citizenwatch.com/us/en/product/EO1200-52A
+  - https://www.citizenwatch.com/us/en/product/EO1202-57A
+  - https://www.citizenwatch.com/us/en/product/EO1204-51W
+references:
+  - ref: EO1192-59A
+    website: https://www.citizenwatch.com/us/en/product/EO1192-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/if86lwwenp
+      page: https://www.citizenwatch.com/us/en/product/EO1192-59A
+    periods: [{ from: 2022 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO1200-52A
+    website: https://www.citizenwatch.com/us/en/product/EO1200-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nycriazy0i
+      page: https://www.citizenwatch.com/us/en/product/EO1200-52A
+    periods: [{ from: 2022 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    bracelets: [{ type: bracelet }]
+  - ref: EO1202-57A
+    website: https://www.citizenwatch.com/us/en/product/EO1202-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5ixdvo4t91
+      page: https://www.citizenwatch.com/us/en/product/EO1202-57A
+    periods: [{ from: 2022 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO1204-51W
+    website: https://www.citizenwatch.com/us/en/product/EO1204-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t4svbrtavi
+      page: https://www.citizenwatch.com/us/en/product/EO1204-51W
+    periods: [{ from: 2022 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]

@@ -6,6 +6,11 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EO2023-00W
   - https://www.citizenwatch.com/us/en/product/EO2029-54A
   - https://www.citizenwatch.com/us/en/product/EO2022-02A
+  - https://www.citizenwatch.com/us/en/product/EO2020-08E
+  - https://www.citizenwatch.com/us/en/product/EO2027-09L
+  - https://www.citizenwatch.com/us/en/product/EO2027-50X
+  - https://www.citizenwatch.com/us/en/product/EO2027-50Z
+  - https://www.citizenwatch.com/us/en/product/EO2028-06L
 references:
   - ref: EO2023-00A
     website: https://www.citizenwatch.com/us/en/product/EO2023-00A
@@ -71,4 +76,79 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: silver }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: EO2020-08E
+    website: https://www.citizenwatch.com/us/en/product/EO2020-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zj0mz63r6o
+      page: https://www.citizenwatch.com/us/en/product/EO2020-08E
+    periods: [{ from: 2023 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: EO2027-09L
+    website: https://www.citizenwatch.com/us/en/product/EO2027-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/es2bzovprt
+      page: https://www.citizenwatch.com/us/en/product/EO2027-09L
+    periods: [{ from: 2025 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: EO2027-50X
+    website: https://www.citizenwatch.com/us/en/product/EO2027-50X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vepneydpx9
+      page: https://www.citizenwatch.com/us/en/product/EO2027-50X
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO2027-50Z
+    website: https://www.citizenwatch.com/us/en/product/EO2027-50Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o2trrf06sz
+      page: https://www.citizenwatch.com/us/en/product/EO2027-50Z
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO2028-06L
+    website: https://www.citizenwatch.com/us/en/product/EO2028-06L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z4iphgjlnb
+      page: https://www.citizenwatch.com/us/en/product/EO2028-06L
+    periods: [{ from: 2023 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
     bracelets: [{ type: rubber-strap }]

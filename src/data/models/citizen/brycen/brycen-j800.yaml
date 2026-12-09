@@ -1,0 +1,22 @@
+name: "Brycen J800"
+line: citizen/brycen
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0078-08L
+references:
+  - ref: AW0078-08L
+    website: https://www.citizenwatch.com/us/en/product/AW0078-08L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ze9nchd4sz
+      page: https://www.citizenwatch.com/us/en/product/AW0078-08L
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,40 @@
+name: "Sport Casual H500"
+line: citizen/sport-casual
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2440-51L
+  - https://www.citizenwatch.com/us/en/product/AT2447-01E
+references:
+  - ref: AT2440-51L
+    website: https://www.citizenwatch.com/us/en/product/AT2440-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/txtv8g1y9q
+      page: https://www.citizenwatch.com/us/en/product/AT2440-51L
+    periods: [{ from: 2019 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2447-01E
+    website: https://www.citizenwatch.com/us/en/product/AT2447-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bccbydowx9
+      page: https://www.citizenwatch.com/us/en/product/AT2447-01E
+    periods: [{ from: 2019 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

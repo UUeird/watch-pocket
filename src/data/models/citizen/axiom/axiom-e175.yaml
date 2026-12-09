@@ -1,0 +1,147 @@
+name: "Axiom E175"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AU2000-58F
+  - https://www.citizenwatch.com/us/en/product/AU2000-58G
+  - https://www.citizenwatch.com/us/en/product/AU2002-01E
+  - https://www.citizenwatch.com/us/en/product/AU2002-52E
+  - https://www.citizenwatch.com/us/en/product/AU2002-52G
+  - https://www.citizenwatch.com/us/en/product/AU2005-54E
+  - https://www.citizenwatch.com/us/en/product/AU2005-54G
+  - https://www.citizenwatch.com/us/en/product/AU2006-01E
+references:
+  - ref: AU2000-58F
+    website: https://www.citizenwatch.com/us/en/product/AU2000-58F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nt06foxkqt
+      page: https://www.citizenwatch.com/us/en/product/AU2000-58F
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU2000-58G
+    website: https://www.citizenwatch.com/us/en/product/AU2000-58G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nqmkchi7sw
+      page: https://www.citizenwatch.com/us/en/product/AU2000-58G
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU2002-01E
+    website: https://www.citizenwatch.com/us/en/product/AU2002-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/joouipxt9l
+      page: https://www.citizenwatch.com/us/en/product/AU2002-01E
+    periods: [{ from: 2026 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AU2002-52E
+    website: https://www.citizenwatch.com/us/en/product/AU2002-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/notvkq9vfo
+      page: https://www.citizenwatch.com/us/en/product/AU2002-52E
+    periods: [{ from: 2026 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU2002-52G
+    website: https://www.citizenwatch.com/us/en/product/AU2002-52G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xl9nun6kjs
+      page: https://www.citizenwatch.com/us/en/product/AU2002-52G
+    periods: [{ from: 2026 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU2005-54E
+    website: https://www.citizenwatch.com/us/en/product/AU2005-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yb2ig34mai
+      page: https://www.citizenwatch.com/us/en/product/AU2005-54E
+    periods: [{ from: 2026 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU2005-54G
+    website: https://www.citizenwatch.com/us/en/product/AU2005-54G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wemmhxmslx
+      page: https://www.citizenwatch.com/us/en/product/AU2005-54G
+    periods: [{ from: 2026 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU2006-01E
+    website: https://www.citizenwatch.com/us/en/product/AU2006-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0g6s9twfi1
+      page: https://www.citizenwatch.com/us/en/product/AU2006-01E
+    periods: [{ from: 2026 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E175"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,74 @@
+name: "Garrison E101"
+line: citizen/garrison
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM8180-03E
+  - https://www.citizenwatch.com/us/en/product/BM8475-00F
+  - https://www.citizenwatch.com/us/en/product/BM8560-02X
+  - https://www.citizenwatch.com/us/en/product/BM8560-53E
+references:
+  - ref: BM8180-03E
+    website: https://www.citizenwatch.com/us/en/product/BM8180-03E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gzoliud0hm
+      page: https://www.citizenwatch.com/us/en/product/BM8180-03E
+    periods: [{ from: 2005 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BM8475-00F
+    website: https://www.citizenwatch.com/us/en/product/BM8475-00F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ip1t49sqzy
+      page: https://www.citizenwatch.com/us/en/product/BM8475-00F
+    periods: [{ from: 2011 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BM8560-02X
+    website: https://www.citizenwatch.com/us/en/product/BM8560-02X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pwxaxkut4t
+      page: https://www.citizenwatch.com/us/en/product/BM8560-02X
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM8560-53E
+    website: https://www.citizenwatch.com/us/en/product/BM8560-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yuikivrs9e
+      page: https://www.citizenwatch.com/us/en/product/BM8560-53E
+    periods: [{ from: 2021 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

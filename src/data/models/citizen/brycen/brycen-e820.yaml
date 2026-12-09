@@ -1,0 +1,40 @@
+name: "Brycen E820"
+line: citizen/brycen
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL5558-15H
+  - https://www.citizenwatch.com/us/en/product/BL5558-58L
+references:
+  - ref: BL5558-15H
+    website: https://www.citizenwatch.com/us/en/product/BL5558-15H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bqha2lroal
+      page: https://www.citizenwatch.com/us/en/product/BL5558-15H
+    periods: [{ from: 2020 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL5558-58L
+    website: https://www.citizenwatch.com/us/en/product/BL5558-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lvy5rcbcdr
+      page: https://www.citizenwatch.com/us/en/product/BL5558-58L
+    periods: [{ from: 2018 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,22 @@
+name: "Axiom J015"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1058-16E
+references:
+  - ref: GA1058-16E
+    website: https://www.citizenwatch.com/us/en/product/GA1058-16E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/emw5sm64ox
+      page: https://www.citizenwatch.com/us/en/product/GA1058-16E
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,40 @@
+name: "Axiom H504"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2240-51E
+  - https://www.citizenwatch.com/us/en/product/AT2245-57E
+references:
+  - ref: AT2240-51E
+    website: https://www.citizenwatch.com/us/en/product/AT2240-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bbk3fpdxkr
+      page: https://www.citizenwatch.com/us/en/product/AT2240-51E
+    periods: [{ from: 2014 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2245-57E
+    website: https://www.citizenwatch.com/us/en/product/AT2245-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xu7gg3m56s
+      page: https://www.citizenwatch.com/us/en/product/AT2245-57E
+    periods: [{ from: 2013 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

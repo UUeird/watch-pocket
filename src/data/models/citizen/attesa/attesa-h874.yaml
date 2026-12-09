@@ -1,0 +1,60 @@
+name: "ATTESA H874"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BY1000-51L
+  - https://www.citizenwatch.com/us/en/product/BY1005-73Z
+  - https://www.citizenwatch.com/us/en/product/BY1007-60L
+references:
+  - ref: BY1000-51L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BY1000-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/erxrrzjoq1
+      page: https://www.citizenwatch.com/us/en/product/BY1000-51L
+    periods: [{ from: 2025 }]
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 41.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY1005-73Z
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BY1005-73Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qrecrdimx2
+      page: https://www.citizenwatch.com/us/en/product/BY1005-73Z
+    periods: [{ from: 2026 }]
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 41.5
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY1007-60L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BY1007-60L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nxolksutqd
+      page: https://www.citizenwatch.com/us/en/product/BY1007-60L
+    periods: [{ from: 2023 }]
+    price: { amount: 1450, currency: USD, year: 2026 }
+    caseSize: 41.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

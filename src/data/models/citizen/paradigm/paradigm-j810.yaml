@@ -1,0 +1,23 @@
+name: "Paradigm J810"
+line: citizen/paradigm
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1552-54E
+references:
+  - ref: AW1552-54E
+    website: https://www.citizenwatch.com/us/en/product/AW1552-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zuqfwrffmq
+      page: https://www.citizenwatch.com/us/en/product/AW1552-54E
+    periods: [{ from: 2017 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

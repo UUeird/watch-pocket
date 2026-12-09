@@ -1,0 +1,83 @@
+name: "Fio G620"
+line: citizen/fio
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EG7120-00A
+  - https://www.citizenwatch.com/us/en/product/EG7120-51A
+  - https://www.citizenwatch.com/us/en/product/EG7122-04A
+  - https://www.citizenwatch.com/us/en/product/EG7123-01A
+  - https://www.citizenwatch.com/us/en/product/EG7128-59E
+references:
+  - ref: EG7120-00A
+    website: https://www.citizenwatch.com/us/en/product/EG7120-00A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iqjafr5dl2
+      page: https://www.citizenwatch.com/us/en/product/EG7120-00A
+    periods: [{ from: 2026 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 14.3
+    metals: [steel]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EG7120-51A
+    website: https://www.citizenwatch.com/us/en/product/EG7120-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kami7aqfzr
+      page: https://www.citizenwatch.com/us/en/product/EG7120-51A
+    periods: [{ from: 2026 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 14.3
+    metals: [steel]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EG7122-04A
+    website: https://www.citizenwatch.com/us/en/product/EG7122-04A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wz3evixscr
+      page: https://www.citizenwatch.com/us/en/product/EG7122-04A
+    periods: [{ from: 2026 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 14.3
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EG7123-01A
+    website: https://www.citizenwatch.com/us/en/product/EG7123-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xnlesnff13
+      page: https://www.citizenwatch.com/us/en/product/EG7123-01A
+    periods: [{ from: 2026 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 14.3
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EG7128-59E
+    website: https://www.citizenwatch.com/us/en/product/EG7128-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tjicvtsg0h
+      page: https://www.citizenwatch.com/us/en/product/EG7128-59E
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 14.3
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

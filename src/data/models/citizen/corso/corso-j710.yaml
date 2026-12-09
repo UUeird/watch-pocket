@@ -1,0 +1,22 @@
+name: "Corso J710"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE1082-05A
+references:
+  - ref: FE1082-05A
+    website: https://www.citizenwatch.com/us/en/product/FE1082-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/59vqcoudyf
+      page: https://www.citizenwatch.com/us/en/product/FE1082-05A
+    periods: [{ from: 2015 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

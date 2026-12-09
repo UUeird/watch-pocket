@@ -1,0 +1,109 @@
+name: "Sport Luxury H800"
+line: citizen/sport-luxury
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8260-51M
+  - https://www.citizenwatch.com/us/en/product/AT8260-85A
+  - https://www.citizenwatch.com/us/en/product/AT8260-85L
+  - https://www.citizenwatch.com/us/en/product/AT8260-85X
+  - https://www.citizenwatch.com/us/en/product/AT8265-57L
+  - https://www.citizenwatch.com/us/en/product/AT8267-51X
+references:
+  - ref: AT8260-51M
+    website: https://www.citizenwatch.com/us/en/product/AT8260-51M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uteuteoose
+      page: https://www.citizenwatch.com/us/en/product/AT8260-51M
+    periods: [{ from: 2024 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8260-85A
+    website: https://www.citizenwatch.com/us/en/product/AT8260-85A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d7uua6jfxi
+      page: https://www.citizenwatch.com/us/en/product/AT8260-85A
+    periods: [{ from: 2025 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8260-85L
+    website: https://www.citizenwatch.com/us/en/product/AT8260-85L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x0csweqbdc
+      page: https://www.citizenwatch.com/us/en/product/AT8260-85L
+    periods: [{ from: 2025 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8260-85X
+    website: https://www.citizenwatch.com/us/en/product/AT8260-85X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nxor8r1awv
+      page: https://www.citizenwatch.com/us/en/product/AT8260-85X
+    periods: [{ from: 2026 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8265-57L
+    website: https://www.citizenwatch.com/us/en/product/AT8265-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xywy8y3w25
+      page: https://www.citizenwatch.com/us/en/product/AT8265-57L
+    periods: [{ from: 2024 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8267-51X
+    website: https://www.citizenwatch.com/us/en/product/AT8267-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4rptu8z00f
+      page: https://www.citizenwatch.com/us/en/product/AT8267-51X
+    periods: [{ from: 2024 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]

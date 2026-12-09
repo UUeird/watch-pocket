@@ -1,0 +1,59 @@
+name: "Satellite Wave GPS Freedom"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC3035-50E
+  - https://www.citizenwatch.com/us/en/product/CC3038-51E
+  - https://www.citizenwatch.com/us/en/product/CC3039-08E
+references:
+  - ref: CC3035-50E
+    website: https://www.citizenwatch.com/us/en/product/CC3035-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6niu212me2
+      page: https://www.citizenwatch.com/us/en/product/CC3035-50E
+    periods: [{ from: 2019 }]
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "F150"
+    movementType: quartz
+    complications: [day, date, world-time, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC3038-51E
+    website: https://www.citizenwatch.com/us/en/product/CC3038-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wahx662vot
+      page: https://www.citizenwatch.com/us/en/product/CC3038-51E
+    periods: [{ from: 2019 }]
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "F150"
+    movementType: quartz
+    complications: [day, date, world-time, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC3039-08E
+    website: https://www.citizenwatch.com/us/en/product/CC3039-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8f6qwyygqe
+      page: https://www.citizenwatch.com/us/en/product/CC3039-08E
+    periods: [{ from: 2019 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "F150"
+    movementType: quartz
+    complications: [day, date, world-time, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

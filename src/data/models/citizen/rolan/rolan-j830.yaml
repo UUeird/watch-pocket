@@ -1,0 +1,91 @@
+name: "Rolan J830"
+line: citizen/rolan
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW2110-06E
+  - https://www.citizenwatch.com/us/en/product/AW2110-14Z
+  - https://www.citizenwatch.com/us/en/product/AW2113-16X
+  - https://www.citizenwatch.com/us/en/product/FE7130-01L
+  - https://www.citizenwatch.com/us/en/product/FE7130-10D
+references:
+  - ref: AW2110-06E
+    website: https://www.citizenwatch.com/us/en/product/AW2110-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ji17cewfyk
+      page: https://www.citizenwatch.com/us/en/product/AW2110-06E
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW2110-14Z
+    website: https://www.citizenwatch.com/us/en/product/AW2110-14Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ttjf4lhhei
+      page: https://www.citizenwatch.com/us/en/product/AW2110-14Z
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink, name: "Salmon" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW2113-16X
+    website: https://www.citizenwatch.com/us/en/product/AW2113-16X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zgqa9e1kn7
+      page: https://www.citizenwatch.com/us/en/product/AW2113-16X
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FE7130-01L
+    website: https://www.citizenwatch.com/us/en/product/FE7130-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0bcw2hapda
+      page: https://www.citizenwatch.com/us/en/product/FE7130-01L
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: unisex
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FE7130-10D
+    website: https://www.citizenwatch.com/us/en/product/FE7130-10D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/txh8oqjyco
+      page: https://www.citizenwatch.com/us/en/product/FE7130-10D
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: unisex
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

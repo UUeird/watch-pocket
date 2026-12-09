@@ -1,0 +1,74 @@
+name: "Corso J810"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1232-04A
+  - https://www.citizenwatch.com/us/en/product/AW1236-03A
+  - https://www.citizenwatch.com/us/en/product/AW1740-54H
+  - https://www.citizenwatch.com/us/en/product/AW1740-54L
+references:
+  - ref: AW1232-04A
+    website: https://www.citizenwatch.com/us/en/product/AW1232-04A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bffzmktggl
+      page: https://www.citizenwatch.com/us/en/product/AW1232-04A
+    periods: [{ from: 2015 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1236-03A
+    website: https://www.citizenwatch.com/us/en/product/AW1236-03A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nzfh8zolpu
+      page: https://www.citizenwatch.com/us/en/product/AW1236-03A
+    periods: [{ from: 2015 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1740-54H
+    website: https://www.citizenwatch.com/us/en/product/AW1740-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dmr5lpsmr5
+      page: https://www.citizenwatch.com/us/en/product/AW1740-54H
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1740-54L
+    website: https://www.citizenwatch.com/us/en/product/AW1740-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yyfxhdnzun
+      page: https://www.citizenwatch.com/us/en/product/AW1740-54L
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,185 @@
+name: "ATTESA H800"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8187-75E
+  - https://www.citizenwatch.com/us/en/product/AT8188-64L
+  - https://www.citizenwatch.com/us/en/product/AT8189-61E
+  - https://www.citizenwatch.com/us/en/product/AT8286-65E
+  - https://www.citizenwatch.com/us/en/product/AT8289-67E
+  - https://www.citizenwatch.com/us/en/product/AT8294-59E
+  - https://www.citizenwatch.com/us/en/product/AT8295-56E
+  - https://www.citizenwatch.com/us/en/product/AT8296-53A
+  - https://www.citizenwatch.com/us/en/product/AT8297-51L
+  - https://www.citizenwatch.com/us/en/product/AT8314-53L
+references:
+  - ref: AT8187-75E
+    website: https://www.citizenwatch.com/us/en/product/AT8187-75E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/li5sixr2yw
+      page: https://www.citizenwatch.com/us/en/product/AT8187-75E
+    periods: [{ from: 2023 }]
+    price: { amount: 2495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8188-64L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8188-64L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dvsd373jc4
+      page: https://www.citizenwatch.com/us/en/product/AT8188-64L
+    periods: [{ from: 2023 }]
+    price: { amount: 1995, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8189-61E
+    website: https://www.citizenwatch.com/us/en/product/AT8189-61E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fysjiw3swx
+      page: https://www.citizenwatch.com/us/en/product/AT8189-61E
+    periods: [{ from: 2023 }]
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8286-65E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8286-65E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tafbynfsfy
+      page: https://www.citizenwatch.com/us/en/product/AT8286-65E
+    periods: [{ from: 2024 }]
+    price: { amount: 1495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8289-67E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8289-67E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ksoldvo597
+      page: https://www.citizenwatch.com/us/en/product/AT8289-67E
+    periods: [{ from: 2025 }]
+    price: { amount: 1350, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8294-59E
+    website: https://www.citizenwatch.com/us/en/product/AT8294-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xdaii3rgdq
+      page: https://www.citizenwatch.com/us/en/product/AT8294-59E
+    periods: [{ from: 2025 }]
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8295-56E
+    website: https://www.citizenwatch.com/us/en/product/AT8295-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oorjol2xds
+      page: https://www.citizenwatch.com/us/en/product/AT8295-56E
+    periods: [{ from: 2025 }]
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8296-53A
+    website: https://www.citizenwatch.com/us/en/product/AT8296-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fzdpncqpne
+      page: https://www.citizenwatch.com/us/en/product/AT8296-53A
+    periods: [{ from: 2026 }]
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8297-51L
+    website: https://www.citizenwatch.com/us/en/product/AT8297-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vmhwplehn9
+      page: https://www.citizenwatch.com/us/en/product/AT8297-51L
+    periods: [{ from: 2026 }]
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8314-53L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8314-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/usvtevfaop
+      page: https://www.citizenwatch.com/us/en/product/AT8314-53L
+    periods: [{ from: 2025 }]
+    price: { amount: 1375, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

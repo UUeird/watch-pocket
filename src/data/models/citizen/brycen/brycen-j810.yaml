@@ -1,0 +1,109 @@
+name: "Brycen J810"
+line: citizen/brycen
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1593-06X
+  - https://www.citizenwatch.com/us/en/product/AW1598-70X
+  - https://www.citizenwatch.com/us/en/product/AW1840-09L
+  - https://www.citizenwatch.com/us/en/product/AW1840-50E
+  - https://www.citizenwatch.com/us/en/product/AW1840-50X
+  - https://www.citizenwatch.com/us/en/product/AW1855-52E
+references:
+  - ref: AW1593-06X
+    website: https://www.citizenwatch.com/us/en/product/AW1593-06X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jwtfqbrapc
+      page: https://www.citizenwatch.com/us/en/product/AW1593-06X
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1598-70X
+    website: https://www.citizenwatch.com/us/en/product/AW1598-70X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dmig3tjsbx
+      page: https://www.citizenwatch.com/us/en/product/AW1598-70X
+    periods: [{ from: 2019 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1840-09L
+    website: https://www.citizenwatch.com/us/en/product/AW1840-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iw8jbd3hb3
+      page: https://www.citizenwatch.com/us/en/product/AW1840-09L
+    periods: [{ from: 2024 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1840-50E
+    website: https://www.citizenwatch.com/us/en/product/AW1840-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qlmelwmzuh
+      page: https://www.citizenwatch.com/us/en/product/AW1840-50E
+    periods: [{ from: 2024 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1840-50X
+    website: https://www.citizenwatch.com/us/en/product/AW1840-50X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bdfcgzzsmo
+      page: https://www.citizenwatch.com/us/en/product/AW1840-50X
+    periods: [{ from: 2024 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: orange }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1855-52E
+    website: https://www.citizenwatch.com/us/en/product/AW1855-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2swxtv8vh2
+      page: https://www.citizenwatch.com/us/en/product/AW1855-52E
+    periods: [{ from: 2025 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,21 @@
+name: "Silhouette Crystal 8635"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/FD1030-56Y
+references:
+  - ref: FD1030-56Y
+    website: https://www.citizenwatch.com/us/en/product/FD1030-56Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sblsflqisx
+      page: https://www.citizenwatch.com/us/en/product/FD1030-56Y
+    periods: [{ from: 2012 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: mineral
+    movement: "8635"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

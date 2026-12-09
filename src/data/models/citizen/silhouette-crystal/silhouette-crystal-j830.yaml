@@ -1,0 +1,38 @@
+name: "Silhouette Crystal J830"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7040-53E
+  - https://www.citizenwatch.com/us/en/product/FE7043-55A
+references:
+  - ref: FE7040-53E
+    website: https://www.citizenwatch.com/us/en/product/FE7040-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wjviipjspt
+      page: https://www.citizenwatch.com/us/en/product/FE7040-53E
+    periods: [{ from: 2018 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE7043-55A
+    website: https://www.citizenwatch.com/us/en/product/FE7043-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yvqbkqpitb
+      page: https://www.citizenwatch.com/us/en/product/FE7043-55A
+    periods: [{ from: 2018 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

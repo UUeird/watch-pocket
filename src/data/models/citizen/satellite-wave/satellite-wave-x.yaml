@@ -1,0 +1,39 @@
+name: "Satellite Wave X"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC3097-52E
+  - https://www.citizenwatch.com/us/en/product/CC3097-52L
+references:
+  - ref: CC3097-52E
+    website: https://www.citizenwatch.com/us/en/product/CC3097-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ixowdsvyrc
+      page: https://www.citizenwatch.com/us/en/product/CC3097-52E
+    periods: [{ from: 2024 }]
+    price: { amount: 1525, currency: USD, year: 2026 }
+    caseSize: 45.4
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F150"
+    movementType: quartz
+    complications: [day, date, world-time, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC3097-52L
+    website: https://www.citizenwatch.com/us/en/product/CC3097-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vasoquhye4
+      page: https://www.citizenwatch.com/us/en/product/CC3097-52L
+    periods: [{ from: 2024 }]
+    price: { amount: 1525, currency: USD, year: 2026 }
+    caseSize: 45.4
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F150"
+    movementType: quartz
+    complications: [day, date, world-time, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

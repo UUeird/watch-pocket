@@ -1,0 +1,40 @@
+name: "Corso 8729"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU2013-08E
+  - https://www.citizenwatch.com/us/en/product/BU2070-12L
+references:
+  - ref: BU2013-08E
+    website: https://www.citizenwatch.com/us/en/product/BU2013-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wmttlz75yl
+      page: https://www.citizenwatch.com/us/en/product/BU2013-08E
+    periods: [{ from: 2014 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU2070-12L
+    website: https://www.citizenwatch.com/us/en/product/BU2070-12L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u2rpjhnrqn
+      page: https://www.citizenwatch.com/us/en/product/BU2070-12L
+    periods: [{ from: 2018 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,23 @@
+name: "Ecosphere B620"
+line: citizen/ecosphere
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4184-81E
+references:
+  - ref: CA4184-81E
+    website: https://www.citizenwatch.com/us/en/product/CA4184-81E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zzmsrbybhg
+      page: https://www.citizenwatch.com/us/en/product/CA4184-81E
+    periods: [{ from: 2015 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

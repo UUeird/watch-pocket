@@ -1,0 +1,58 @@
+name: "Axiom E111"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7580-51L
+  - https://www.citizenwatch.com/us/en/product/BM7582-56E
+  - https://www.citizenwatch.com/us/en/product/BM7587-52H
+references:
+  - ref: BM7580-51L
+    website: https://www.citizenwatch.com/us/en/product/BM7580-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vwfsrfs00k
+      page: https://www.citizenwatch.com/us/en/product/BM7580-51L
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7582-56E
+    website: https://www.citizenwatch.com/us/en/product/BM7582-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cjarmjiuqp
+      page: https://www.citizenwatch.com/us/en/product/BM7582-56E
+    periods: [{ from: 2022 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7587-52H
+    website: https://www.citizenwatch.com/us/en/product/BM7587-52H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/edcmyblfwq
+      page: https://www.citizenwatch.com/us/en/product/BM7587-52H
+    periods: [{ from: 2022 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

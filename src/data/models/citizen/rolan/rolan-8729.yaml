@@ -1,0 +1,40 @@
+name: "Rolan 8729"
+line: citizen/rolan
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU2110-01A
+  - https://www.citizenwatch.com/us/en/product/BU2112-06E
+references:
+  - ref: BU2110-01A
+    website: https://www.citizenwatch.com/us/en/product/BU2110-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qqnrhev6ul
+      page: https://www.citizenwatch.com/us/en/product/BU2110-01A
+    periods: [{ from: 2024 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU2112-06E
+    website: https://www.citizenwatch.com/us/en/product/BU2112-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qbbzx4c509
+      page: https://www.citizenwatch.com/us/en/product/BU2112-06E
+    periods: [{ from: 2024 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

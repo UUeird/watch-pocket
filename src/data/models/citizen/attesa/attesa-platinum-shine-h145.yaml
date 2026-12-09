@@ -1,0 +1,23 @@
+name: "ATTESA Platinum Shine H145"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB0284-66A
+references:
+  - ref: CB0284-66A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CB0284-66A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g4bnxuwgoa
+      page: https://www.citizenwatch.com/us/en/product/CB0284-66A
+    periods: [{ from: 2025 }]
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 40.6
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

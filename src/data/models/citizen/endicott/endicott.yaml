@@ -1,0 +1,57 @@
+name: "Endicott"
+line: citizen/endicott
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1720-51E
+  - https://www.citizenwatch.com/us/en/product/AW1723-02E
+  - https://www.citizenwatch.com/us/en/product/AW1726-55L
+references:
+  - ref: AW1720-51E
+    website: https://www.citizenwatch.com/us/en/product/AW1720-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/psoeycoqdp
+      page: https://www.citizenwatch.com/us/en/product/AW1720-51E
+    periods: [{ from: 2022 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1723-02E
+    website: https://www.citizenwatch.com/us/en/product/AW1723-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/udbstfx2to
+      page: https://www.citizenwatch.com/us/en/product/AW1723-02E
+    periods: [{ from: 2022 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1726-55L
+    website: https://www.citizenwatch.com/us/en/product/AW1726-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3thgjnbgdp
+      page: https://www.citizenwatch.com/us/en/product/AW1726-55L
+    periods: [{ from: 2022 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

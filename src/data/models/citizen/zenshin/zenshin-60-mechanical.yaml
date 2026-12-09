@@ -1,0 +1,58 @@
+name: "Zenshin 60 Mechanical"
+line: citizen/zenshin
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK5020-58M
+  - https://www.citizenwatch.com/us/en/product/NK5020-58P
+  - https://www.citizenwatch.com/us/en/product/NK5020-58X
+references:
+  - ref: NK5020-58M
+    website: https://www.citizenwatch.com/us/en/product/NK5020-58M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v4oztkjmj4
+      page: https://www.citizenwatch.com/us/en/product/NK5020-58M
+    periods: [{ from: 2025 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "8322"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK5020-58P
+    website: https://www.citizenwatch.com/us/en/product/NK5020-58P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jrudhwgtzr
+      page: https://www.citizenwatch.com/us/en/product/NK5020-58P
+    periods: [{ from: 2025 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "8322"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    bracelets: [{ type: bracelet }]
+  - ref: NK5020-58X
+    website: https://www.citizenwatch.com/us/en/product/NK5020-58X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qa5rgza4ci
+      page: https://www.citizenwatch.com/us/en/product/NK5020-58X
+    periods: [{ from: 2025 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "8322"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

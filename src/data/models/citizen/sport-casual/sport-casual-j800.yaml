@@ -1,0 +1,40 @@
+name: "Sport Casual J800"
+line: citizen/sport-casual
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0080-57A
+  - https://www.citizenwatch.com/us/en/product/AW0087-58H
+references:
+  - ref: AW0080-57A
+    website: https://www.citizenwatch.com/us/en/product/AW0080-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kp6efncb22
+      page: https://www.citizenwatch.com/us/en/product/AW0080-57A
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW0087-58H
+    website: https://www.citizenwatch.com/us/en/product/AW0087-58H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xw7fhhxyek
+      page: https://www.citizenwatch.com/us/en/product/AW0087-58H
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

@@ -15,6 +15,10 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BN0168-06L
   - https://www.citizenwatch.com/us/en/product/BN0191-55L
   - https://www.citizenwatch.com/us/en/product/BN0251-04L
+  - https://www.citizenwatch.com/us/en/product/BN0167-50H
+  - https://www.citizenwatch.com/us/en/product/BN0169-03X
+  - https://www.citizenwatch.com/us/en/product/BN0195-54E
+  - https://www.citizenwatch.com/us/en/product/BN0196-01L
 references:
   - ref: BN0000-04H
     website: https://www.citizenwatch.com/us/en/product/BN0000-04H
@@ -214,4 +218,70 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0167-50H
+    website: https://www.citizenwatch.com/us/en/product/BN0167-50H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/obgeq9erzf
+      page: https://www.citizenwatch.com/us/en/product/BN0167-50H
+    periods: [{ from: 2023 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0169-03X
+    website: https://www.citizenwatch.com/us/en/product/BN0169-03X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/azdkbcux3a
+      page: https://www.citizenwatch.com/us/en/product/BN0169-03X
+    periods: [{ from: 2023 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: orange }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0195-54E
+    website: https://www.citizenwatch.com/us/en/product/BN0195-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aoos03gi3b
+      page: https://www.citizenwatch.com/us/en/product/BN0195-54E
+    periods: [{ from: 2018 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0196-01L
+    website: https://www.citizenwatch.com/us/en/product/BN0196-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vsfwjsrkhu
+      page: https://www.citizenwatch.com/us/en/product/BN0196-01L
+    periods: [{ from: 2023 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
     bracelets: [{ type: rubber-strap }]

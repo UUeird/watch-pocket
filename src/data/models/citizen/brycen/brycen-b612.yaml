@@ -1,0 +1,22 @@
+name: "Brycen B612"
+line: citizen/brycen
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0349-51L
+references:
+  - ref: CA0349-51L
+    website: https://www.citizenwatch.com/us/en/product/CA0349-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/twaezspd4i
+      page: https://www.citizenwatch.com/us/en/product/CA0349-51L
+    periods: [{ from: 2017 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,22 @@
+name: "Silhouette Crystal E011"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW1228-53D
+references:
+  - ref: EW1228-53D
+    website: https://www.citizenwatch.com/us/en/product/EW1228-53D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w3gpli5gok
+      page: https://www.citizenwatch.com/us/en/product/EW1228-53D
+    periods: [{ from: 2015 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,40 @@
+name: "Sport Casual B642"
+line: citizen/sport-casual
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA7041-07X
+  - https://www.citizenwatch.com/us/en/product/CA7048-08L
+references:
+  - ref: CA7041-07X
+    website: https://www.citizenwatch.com/us/en/product/CA7041-07X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zphbkra4ic
+      page: https://www.citizenwatch.com/us/en/product/CA7041-07X
+    periods: [{ from: 2025 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA7048-08L
+    website: https://www.citizenwatch.com/us/en/product/CA7048-08L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/da1j8wjybs
+      page: https://www.citizenwatch.com/us/en/product/CA7048-08L
+    periods: [{ from: 2025 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

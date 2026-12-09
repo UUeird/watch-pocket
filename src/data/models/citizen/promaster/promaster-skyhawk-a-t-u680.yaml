@@ -21,6 +21,11 @@ sources:
   - https://www.citizenwatch.com/us/en/product/JY8101-52L
   - https://www.citizenwatch.com/us/en/product/JY8128-56L
   - https://www.citizenwatch.com/us/en/product/JY8156-00L
+  - https://www.citizenwatch.com/us/en/product/JY8120-58E
+  - https://www.citizenwatch.com/us/en/product/JY8127-59E
+  - https://www.citizenwatch.com/us/en/product/JY8147-01X
+  - https://www.citizenwatch.com/us/en/product/JY8148-08L
+  - https://www.citizenwatch.com/us/en/product/JY8149-05E
 references:
   - ref: JY8050-51E
     website: https://www.citizenwatch.com/us/en/product/JY8050-51E
@@ -316,3 +321,84 @@ references:
     complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
     dials: [{ color: blue }]
     bracelets: [{ type: rubber-strap }]
+  - ref: JY8120-58E
+    website: https://www.citizenwatch.com/us/en/product/JY8120-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gtlr4447ig
+      page: https://www.citizenwatch.com/us/en/product/JY8120-58E
+    periods: [{ from: 2023 }]
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8127-59E
+    website: https://www.citizenwatch.com/us/en/product/JY8127-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xhbmjnpjnt
+      page: https://www.citizenwatch.com/us/en/product/JY8127-59E
+    periods: [{ from: 2022 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8147-01X
+    website: https://www.citizenwatch.com/us/en/product/JY8147-01X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kozevk0izq
+      page: https://www.citizenwatch.com/us/en/product/JY8147-01X
+    periods: [{ from: 2023 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
+  - ref: JY8148-08L
+    website: https://www.citizenwatch.com/us/en/product/JY8148-08L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/inmxnspe6o
+      page: https://www.citizenwatch.com/us/en/product/JY8148-08L
+    periods: [{ from: 2023 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: JY8149-05E
+    website: https://www.citizenwatch.com/us/en/product/JY8149-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a3uzsgzjm4
+      page: https://www.citizenwatch.com/us/en/product/JY8149-05E
+    periods: [{ from: 2023 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

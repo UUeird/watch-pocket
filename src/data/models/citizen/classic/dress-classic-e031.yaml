@@ -1,0 +1,72 @@
+name: "Dress Classic E031"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0682-74A
+  - https://www.citizenwatch.com/us/en/product/EM1190-06L
+  - https://www.citizenwatch.com/us/en/product/EM1192-01E
+  - https://www.citizenwatch.com/us/en/product/EM1193-08D
+references:
+  - ref: EM0682-74A
+    website: https://www.citizenwatch.com/us/en/product/EM0682-74A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lept6kulut
+      page: https://www.citizenwatch.com/us/en/product/EM0682-74A
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1190-06L
+    website: https://www.citizenwatch.com/us/en/product/EM1190-06L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9idjk0nfyr
+      page: https://www.citizenwatch.com/us/en/product/EM1190-06L
+    periods: [{ from: 2025 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 23.5
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM1192-01E
+    website: https://www.citizenwatch.com/us/en/product/EM1192-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pf59sdnsyl
+      page: https://www.citizenwatch.com/us/en/product/EM1192-01E
+    periods: [{ from: 2025 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 23.5
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM1193-08D
+    website: https://www.citizenwatch.com/us/en/product/EM1193-08D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/srskqe4ugk
+      page: https://www.citizenwatch.com/us/en/product/EM1193-08D
+    periods: [{ from: 2025 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 23.5
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

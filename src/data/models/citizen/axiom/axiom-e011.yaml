@@ -1,0 +1,38 @@
+name: "Axiom E011"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2670-53L
+  - https://www.citizenwatch.com/us/en/product/EW2672-58E
+references:
+  - ref: EW2670-53L
+    website: https://www.citizenwatch.com/us/en/product/EW2670-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/shzud0jd48
+      page: https://www.citizenwatch.com/us/en/product/EW2670-53L
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2672-58E
+    website: https://www.citizenwatch.com/us/en/product/EW2672-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a3oykdd8qd
+      page: https://www.citizenwatch.com/us/en/product/EW2672-58E
+    periods: [{ from: 2022 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

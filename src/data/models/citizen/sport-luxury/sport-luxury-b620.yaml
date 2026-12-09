@@ -1,0 +1,40 @@
+name: "Sport Luxury B620"
+line: citizen/sport-luxury
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4680-55L
+  - https://www.citizenwatch.com/us/en/product/CA4684-54X
+references:
+  - ref: CA4680-55L
+    website: https://www.citizenwatch.com/us/en/product/CA4680-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/phbijruyc8
+      page: https://www.citizenwatch.com/us/en/product/CA4680-55L
+    periods: [{ from: 2025 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4684-54X
+    website: https://www.citizenwatch.com/us/en/product/CA4684-54X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lduusawlk4
+      page: https://www.citizenwatch.com/us/en/product/CA4684-54X
+    periods: [{ from: 2025 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

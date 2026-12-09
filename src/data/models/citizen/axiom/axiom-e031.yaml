@@ -1,0 +1,104 @@
+name: "Axiom E031"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ6510-51L
+  - https://www.citizenwatch.com/us/en/product/BJ6517-52E
+  - https://www.citizenwatch.com/us/en/product/EM0630-51D
+  - https://www.citizenwatch.com/us/en/product/EM0633-53A
+  - https://www.citizenwatch.com/us/en/product/EM0638-50P
+  - https://www.citizenwatch.com/us/en/product/EM0733-08A
+references:
+  - ref: BJ6510-51L
+    website: https://www.citizenwatch.com/us/en/product/BJ6510-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o1bpviy7ft
+      page: https://www.citizenwatch.com/us/en/product/BJ6510-51L
+    periods: [{ from: 2018 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ6517-52E
+    website: https://www.citizenwatch.com/us/en/product/BJ6517-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1vjxt1pi3o
+      page: https://www.citizenwatch.com/us/en/product/BJ6517-52E
+    periods: [{ from: 2018 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0630-51D
+    website: https://www.citizenwatch.com/us/en/product/EM0630-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ombgxojem4
+      page: https://www.citizenwatch.com/us/en/product/EM0630-51D
+    periods: [{ from: 2018 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+  - ref: EM0633-53A
+    website: https://www.citizenwatch.com/us/en/product/EM0633-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lesuflch3x
+      page: https://www.citizenwatch.com/us/en/product/EM0633-53A
+    periods: [{ from: 2018 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+  - ref: EM0638-50P
+    website: https://www.citizenwatch.com/us/en/product/EM0638-50P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/82xtbhezkp
+      page: https://www.citizenwatch.com/us/en/product/EM0638-50P
+    periods: [{ from: 2018 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+  - ref: EM0733-08A
+    website: https://www.citizenwatch.com/us/en/product/EM0733-08A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dl0epoxmsr
+      page: https://www.citizenwatch.com/us/en/product/EM0733-08A
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

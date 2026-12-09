@@ -1,0 +1,39 @@
+name: "Classic J810"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1780-09L
+  - https://www.citizenwatch.com/us/en/product/AW1780-25A
+references:
+  - ref: AW1780-09L
+    website: https://www.citizenwatch.com/us/en/product/AW1780-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ovqio2p9ll
+      page: https://www.citizenwatch.com/us/en/product/AW1780-09L
+    periods: [{ from: 2023 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1780-25A
+    website: https://www.citizenwatch.com/us/en/product/AW1780-25A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cbzpebcvc7
+      page: https://www.citizenwatch.com/us/en/product/AW1780-25A
+    periods: [{ from: 2023 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

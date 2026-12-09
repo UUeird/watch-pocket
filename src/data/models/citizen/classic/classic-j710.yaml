@@ -1,0 +1,21 @@
+name: "Classic J710"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE1087-28A
+references:
+  - ref: FE1087-28A
+    website: https://www.citizenwatch.com/us/en/product/FE1087-28A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/luoa7jbqcp
+      page: https://www.citizenwatch.com/us/en/product/FE1087-28A
+    periods: [{ from: 2023 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

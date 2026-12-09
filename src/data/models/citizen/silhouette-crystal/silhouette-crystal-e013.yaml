@@ -1,0 +1,54 @@
+name: "Silhouette Crystal E013"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2340-58A
+  - https://www.citizenwatch.com/us/en/product/EW2344-57A
+  - https://www.citizenwatch.com/us/en/product/EW2348-56A
+references:
+  - ref: EW2340-58A
+    website: https://www.citizenwatch.com/us/en/product/EW2340-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vzn0kw1uis
+      page: https://www.citizenwatch.com/us/en/product/EW2340-58A
+    periods: [{ from: 2016 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2344-57A
+    website: https://www.citizenwatch.com/us/en/product/EW2344-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wofojxnzni
+      page: https://www.citizenwatch.com/us/en/product/EW2344-57A
+    periods: [{ from: 2016 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2348-56A
+    website: https://www.citizenwatch.com/us/en/product/EW2348-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wqzif5csqj
+      page: https://www.citizenwatch.com/us/en/product/EW2348-56A
+    periods: [{ from: 2016 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

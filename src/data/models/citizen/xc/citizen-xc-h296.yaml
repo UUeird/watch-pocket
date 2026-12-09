@@ -1,0 +1,41 @@
+name: "Citizen xC H296"
+line: citizen/xc
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EE1007-75L
+  - https://www.citizenwatch.com/us/en/product/EE1008-56E
+references:
+  - ref: EE1007-75L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EE1007-75L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sd6giptgqe
+      page: https://www.citizenwatch.com/us/en/product/EE1007-75L
+    periods: [{ from: 2023 }]
+    price: { amount: 1425, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H296"
+    movementType: quartz
+    complications: [world-time, moonphase]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: EE1008-56E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EE1008-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eqy1ozcme0
+      page: https://www.citizenwatch.com/us/en/product/EE1008-56E
+    periods: [{ from: 2024 }]
+    price: { amount: 1325, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H296"
+    movementType: quartz
+    complications: [world-time, moonphase]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

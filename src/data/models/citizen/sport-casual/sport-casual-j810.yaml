@@ -1,0 +1,267 @@
+name: "Sport Casual J810"
+line: citizen/sport-casual
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1146-55H
+  - https://www.citizenwatch.com/us/en/product/AW1147-52L
+  - https://www.citizenwatch.com/us/en/product/AW1150-07E
+  - https://www.citizenwatch.com/us/en/product/AW1151-04E
+  - https://www.citizenwatch.com/us/en/product/AW1158-05L
+  - https://www.citizenwatch.com/us/en/product/AW1585-04E
+  - https://www.citizenwatch.com/us/en/product/AW1585-55L
+  - https://www.citizenwatch.com/us/en/product/AW1608-01E
+  - https://www.citizenwatch.com/us/en/product/AW1655-01E
+  - https://www.citizenwatch.com/us/en/product/AW1658-02E
+  - https://www.citizenwatch.com/us/en/product/FE1213-50A
+  - https://www.citizenwatch.com/us/en/product/FE6081-51A
+  - https://www.citizenwatch.com/us/en/product/FE6083-72A
+  - https://www.citizenwatch.com/us/en/product/FE6086-74A
+  - https://www.citizenwatch.com/us/en/product/FE6110-55A
+references:
+  - ref: AW1146-55H
+    website: https://www.citizenwatch.com/us/en/product/AW1146-55H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/py5j2rbkna
+      page: https://www.citizenwatch.com/us/en/product/AW1146-55H
+    periods: [{ from: 2012 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1147-52L
+    website: https://www.citizenwatch.com/us/en/product/AW1147-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lu7ptubmc1
+      page: https://www.citizenwatch.com/us/en/product/AW1147-52L
+    periods: [{ from: 2019 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1150-07E
+    website: https://www.citizenwatch.com/us/en/product/AW1150-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fy9zas6lfs
+      page: https://www.citizenwatch.com/us/en/product/AW1150-07E
+    periods: [{ from: 2012 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AW1151-04E
+    website: https://www.citizenwatch.com/us/en/product/AW1151-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o0eotdbs6n
+      page: https://www.citizenwatch.com/us/en/product/AW1151-04E
+    periods: [{ from: 2012 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AW1158-05L
+    website: https://www.citizenwatch.com/us/en/product/AW1158-05L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wyyenh9kla
+      page: https://www.citizenwatch.com/us/en/product/AW1158-05L
+    periods: [{ from: 2018 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AW1585-04E
+    website: https://www.citizenwatch.com/us/en/product/AW1585-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8qmvaaxcoi
+      page: https://www.citizenwatch.com/us/en/product/AW1585-04E
+    periods: [{ from: 2018 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1585-55L
+    website: https://www.citizenwatch.com/us/en/product/AW1585-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8kcam1btce
+      page: https://www.citizenwatch.com/us/en/product/AW1585-55L
+    periods: [{ from: 2018 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1608-01E
+    website: https://www.citizenwatch.com/us/en/product/AW1608-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ndn04cidi3
+      page: https://www.citizenwatch.com/us/en/product/AW1608-01E
+    periods: [{ from: 2019 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+  - ref: AW1655-01E
+    website: https://www.citizenwatch.com/us/en/product/AW1655-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x49opo2l09
+      page: https://www.citizenwatch.com/us/en/product/AW1655-01E
+    periods: [{ from: 2021 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AW1658-02E
+    website: https://www.citizenwatch.com/us/en/product/AW1658-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y1rf5xvvdx
+      page: https://www.citizenwatch.com/us/en/product/AW1658-02E
+    periods: [{ from: 2021 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: FE1213-50A
+    website: https://www.citizenwatch.com/us/en/product/FE1213-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ampgk91b0o
+      page: https://www.citizenwatch.com/us/en/product/FE1213-50A
+    periods: [{ from: 2020 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE6081-51A
+    website: https://www.citizenwatch.com/us/en/product/FE6081-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/do3v8xqnqm
+      page: https://www.citizenwatch.com/us/en/product/FE6081-51A
+    periods: [{ from: 2016 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE6083-72A
+    website: https://www.citizenwatch.com/us/en/product/FE6083-72A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ablolf5j74
+      page: https://www.citizenwatch.com/us/en/product/FE6083-72A
+    periods: [{ from: 2016 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE6086-74A
+    website: https://www.citizenwatch.com/us/en/product/FE6086-74A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kakfbilynk
+      page: https://www.citizenwatch.com/us/en/product/FE6086-74A
+    periods: [{ from: 2018 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE6110-55A
+    website: https://www.citizenwatch.com/us/en/product/FE6110-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dkurujuquf
+      page: https://www.citizenwatch.com/us/en/product/FE6110-55A
+    periods: [{ from: 2017 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

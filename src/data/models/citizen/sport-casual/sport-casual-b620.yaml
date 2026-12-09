@@ -1,0 +1,22 @@
+name: "Sport Casual B620"
+line: citizen/sport-casual
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4190-54E
+references:
+  - ref: CA4190-54E
+    website: https://www.citizenwatch.com/us/en/product/CA4190-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4a9eecquqx
+      page: https://www.citizenwatch.com/us/en/product/CA4190-54E
+    periods: [{ from: 2015 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,23 @@
+name: "Satellite Wave GPS"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC4004-58E
+references:
+  - ref: CC4004-58E
+    website: https://www.citizenwatch.com/us/en/product/CC4004-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xpyyffk89d
+      page: https://www.citizenwatch.com/us/en/product/CC4004-58E
+    periods: [{ from: 2020 }]
+    price: { amount: 2495, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

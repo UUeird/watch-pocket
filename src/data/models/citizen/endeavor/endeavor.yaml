@@ -1,0 +1,40 @@
+name: "Endeavor"
+line: citizen/endeavor
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ7140-53E
+  - https://www.citizenwatch.com/us/en/product/BJ7144-52L
+references:
+  - ref: BJ7140-53E
+    website: https://www.citizenwatch.com/us/en/product/BJ7140-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qyzit7jhmk
+      page: https://www.citizenwatch.com/us/en/product/BJ7140-53E
+    periods: [{ from: 2021 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ7144-52L
+    website: https://www.citizenwatch.com/us/en/product/BJ7144-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/p4yx56j6wz
+      page: https://www.citizenwatch.com/us/en/product/BJ7144-52L
+    periods: [{ from: 2021 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

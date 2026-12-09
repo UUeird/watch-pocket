@@ -1,0 +1,59 @@
+name: "Sport Automatic"
+line: citizen/sport-automatic
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/NH7530-52L
+  - https://www.citizenwatch.com/us/en/product/NH7530-52M
+  - https://www.citizenwatch.com/us/en/product/NH7531-50E
+references:
+  - ref: NH7530-52L
+    website: https://www.citizenwatch.com/us/en/product/NH7530-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dj9eloegcg
+      page: https://www.citizenwatch.com/us/en/product/NH7530-52L
+    periods: [{ from: 2023 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8200"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: NH7530-52M
+    website: https://www.citizenwatch.com/us/en/product/NH7530-52M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vmpaiynpiw
+      page: https://www.citizenwatch.com/us/en/product/NH7530-52M
+    periods: [{ from: 2024 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8200"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NH7531-50E
+    website: https://www.citizenwatch.com/us/en/product/NH7531-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/axlaselr6k
+      page: https://www.citizenwatch.com/us/en/product/NH7531-50E
+    periods: [{ from: 2024 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8200"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

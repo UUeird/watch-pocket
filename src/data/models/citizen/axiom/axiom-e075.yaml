@@ -1,0 +1,55 @@
+name: "Axiom E075"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA2000-53F
+  - https://www.citizenwatch.com/us/en/product/GA2002-07E
+  - https://www.citizenwatch.com/us/en/product/GA2002-58E
+references:
+  - ref: GA2000-53F
+    website: https://www.citizenwatch.com/us/en/product/GA2000-53F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k7gjnpv45h
+      page: https://www.citizenwatch.com/us/en/product/GA2000-53F
+    periods: [{ from: 2026 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "E075"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: GA2002-07E
+    website: https://www.citizenwatch.com/us/en/product/GA2002-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mynoaojkdj
+      page: https://www.citizenwatch.com/us/en/product/GA2002-07E
+    periods: [{ from: 2026 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E075"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: GA2002-58E
+    website: https://www.citizenwatch.com/us/en/product/GA2002-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/njhfgb180z
+      page: https://www.citizenwatch.com/us/en/product/GA2002-58E
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E075"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
