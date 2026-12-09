@@ -17,6 +17,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xyt27kzgdd
       page: https://www.citizenwatch.com/us/en/product/BN0260-54L
+    periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 41
     metals: [steel]
@@ -31,6 +32,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/x6uzs0fvez
       page: https://www.citizenwatch.com/us/en/product/BN0261-51E
+    periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 41
     metals: [steel]
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kyc6sxnr9y
       page: https://www.citizenwatch.com/us/en/product/BN0262-59W
+    periods: [{ from: 2025 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 41
     metals: [steel]
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/6jdkbgbd0g
       page: https://www.citizenwatch.com/us/en/product/BN0264-53E
+    periods: [{ from: 2026 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 40.6
     metals: [steel]
@@ -76,6 +80,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/n54lh0efwx
       page: https://www.citizenwatch.com/us/en/product/BN0266-07E
+    periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 40.6
     metals: [steel]
@@ -90,6 +95,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/irroqxlxz0
       page: https://www.citizenwatch.com/us/en/product/BN0267-04L
+    periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 40.6
     metals: [steel]
@@ -105,6 +111,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/b8a1ovkjlm
       page: https://www.citizenwatch.com/us/en/product/BN0270-51E
+    periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 40.6
     metals: [steel]
@@ -120,6 +127,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pf8ggtxkoi
       page: https://www.citizenwatch.com/us/en/product/BN0276-54L
+    periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 40.6
     metals: [steel]
@@ -134,6 +142,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/onzvs1e4j4
       page: https://www.citizenwatch.com/us/en/product/BN0265-00A
+    periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 40.6
     metals: [steel]

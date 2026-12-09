@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ijhd4ruruu
       page: https://www.citizenwatch.com/us/en/product/CB5840-59E
+    periods: [{ from: 2019 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]

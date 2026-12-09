@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uorxpeicnw
       page: https://www.citizenwatch.com/us/en/product/CB5921-59E
+    periods: [{ from: 2021 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2o2bzhakdc
       page: https://www.citizenwatch.com/us/en/product/CB5921-59X
+    periods: [{ from: 2021 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 43
     metals: [steel]

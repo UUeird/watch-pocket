@@ -14,6 +14,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ctpmce8iux
       page: https://www.citizenwatch.com/us/en/product/EX1540-58L
+    periods: [{ from: 2026 }]
     price: { amount: 925, currency: USD, year: 2026 }
     caseSize: 20
     gender: women
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dalpc8dece
       page: https://www.citizenwatch.com/us/en/product/EX1550-54A
+    periods: [{ from: 2026 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 20
     gender: women
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/isthsot97w
       page: https://www.citizenwatch.com/us/en/product/EX1550-54E
+    periods: [{ from: 2026 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 20
     gender: women
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/acezolkt2t
       page: https://www.citizenwatch.com/us/en/product/EX1552-59A
+    periods: [{ from: 2026 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 20
     gender: women
@@ -71,6 +75,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fsvsiuqwog
       page: https://www.citizenwatch.com/us/en/product/EX1553-56X
+    periods: [{ from: 2026 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 20
     gender: women

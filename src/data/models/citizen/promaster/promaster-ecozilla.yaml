@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ypjh7e8sug
       page: https://www.citizenwatch.com/us/en/product/BJ8050-08E
+    periods: [{ from: 2004 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]

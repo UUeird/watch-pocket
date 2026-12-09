@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ihasmrgod8
       page: https://www.citizenwatch.com/us/en/product/EM1161-55L
+    periods: [{ from: 2026 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 31.5
     gender: women
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sndxr1foh0
       page: https://www.citizenwatch.com/us/en/product/EM1162-52A
+    periods: [{ from: 2025 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 31.5
     gender: women

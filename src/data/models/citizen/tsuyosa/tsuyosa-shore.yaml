@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qagn0ddkjp
       page: https://www.citizenwatch.com/us/en/product/NJ0230-59L
+    periods: [{ from: 2026 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/faqfkikksu
       page: https://www.citizenwatch.com/us/en/product/NJ0232-53X
+    periods: [{ from: 2026 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lzdvbvmvwm
       page: https://www.citizenwatch.com/us/en/product/NJ0238-57E
+    periods: [{ from: 2026 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

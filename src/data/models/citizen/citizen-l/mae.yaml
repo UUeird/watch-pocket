@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/98tekkfhsl
       page: https://www.citizenwatch.com/us/en/product/EM1123-62X
+    periods: [{ from: 2024 }]
     price: { amount: 1050, currency: USD, year: 2026 }
     caseSize: 26
     gender: women

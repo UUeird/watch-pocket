@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/j1go0djxqo
       page: https://www.citizenwatch.com/us/en/product/EO2023-00A
+    periods: [{ from: 2023 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a4xgbglzjx
       page: https://www.citizenwatch.com/us/en/product/EO2023-00W
+    periods: [{ from: 2026 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lqlkglysah
       page: https://www.citizenwatch.com/us/en/product/EO2029-54A
+    periods: [{ from: 2026 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]
@@ -58,6 +61,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/un6ie8lgpz
       page: https://www.citizenwatch.com/us/en/product/EO2022-02A
+    periods: [{ from: 2025 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]

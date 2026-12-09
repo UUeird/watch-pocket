@@ -153,6 +153,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/7lexizezgb
       page: https://www.citizenwatch.com/us/en/product/BJ2167-03E
+    periods: [{ from: 2021 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -167,6 +168,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rpmll2zp0o
       page: https://www.citizenwatch.com/us/en/product/BJ2168-01E
+    periods: [{ from: 2021 }]
     price: { amount: 925, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -181,6 +183,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/47akz549vj
       page: https://www.citizenwatch.com/us/en/product/BJ2169-08E
+    periods: [{ from: 2021 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
