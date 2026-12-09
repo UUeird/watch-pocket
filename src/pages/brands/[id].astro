@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
 import CountryLink from '../../components/CountryLink.astro';
 import Holdings from '../../components/Holdings.astro';
 import Logo from '../../components/Logo.astro';
@@ -44,6 +45,7 @@ const descriptors = [segment, ...tags, copycat && 'copycat', brandStatus(brand)]
 ---
 
 <Base title={name}>
+  <Breadcrumb brand={brand} self />
   <Logo name={name} record={brand} />
   <h1>{name}</h1>
   <p class="lede cap">{descriptors.filter((value) => typeof value === 'string').map(label).join(' · ')}</p>

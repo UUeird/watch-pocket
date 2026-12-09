@@ -1,33 +1,48 @@
 ---
-import { href, type Brand, type Line, type Model } from '../lib/catalog';
+import { currentOwners, href, loadCatalog, ownerHref, type Brand, type Line, type Model } from '../lib/catalog';
 
 interface Props {
   brand: Brand;
   line?: Line;
   model?: Model;
+  // On the brand's own page, the trail stops at its owners and leaves the brand out.
+  self?: boolean;
 }
 
-const { brand, line, model } = Astro.props;
+const { brand, line, model, self = false } = Astro.props;
+const { ownerName, ownersAbove } = await loadCatalog(Astro.request);
+// The trail starts at the company at the top: the brand's sole current owner and the companies above it, topmost
+// first. A brand with several part-owners has no single chain, so its trail starts at the brand.
+const owners = currentOwners(brand);
+const chain = owners.length === 1 ? [...ownersAbove(owners[0])].reverse().concat(owners[0]) : [];
 // Each crumb names its level, since a line and a model can share a name (Submariner / Submariner).
 const crumbs = [
-  { level: 'Brand', entry: brand },
-  { level: 'Line', entry: line },
-  { level: 'Model', entry: model },
-].flatMap(({ level, entry }) => (entry ? [{ level, name: entry.data.name, href: href(`/brands/${entry.id}/`) }] : []));
+  ...chain.map((owner) => ({ level: owner.collection === 'groups' ? 'Group' : 'Brand', name: ownerName(owner)!, href: ownerHref(owner) })),
+  ...[
+    { level: 'Brand', entry: self ? undefined : brand },
+    { level: 'Line', entry: line },
+    { level: 'Model', entry: model },
+  ].flatMap(({ level, entry }) => (entry ? [{ level, name: entry.data.name, href: href(`/brands/${entry.id}/`) }] : [])),
+];
 ---
 
-<nav class="crumbs" aria-label="Breadcrumb">
-  <ol>
-    {
-      crumbs.map((crumb) => (
-        <li>
-          <span class="level">{crumb.level}</span>
-          <a href={crumb.href}>{crumb.name}</a>
-        </li>
-      ))
-    }
-  </ol>
-</nav>
+
+{
+  crumbs.length > 0 && (
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        {
+          crumbs.map((crumb) => (
+            <li>
+              <span class="level">{crumb.level}</span>
+              <a href={crumb.href}>{crumb.name}</a>
+            </li>
+          ))
+        }
+      </ol>
+    </nav>
+  )
+}
 
 <style>
   ol {
