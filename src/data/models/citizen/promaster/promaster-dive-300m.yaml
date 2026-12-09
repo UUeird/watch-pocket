@@ -1,0 +1,35 @@
+name: "Promaster Dive 300M"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0085-01E
+  - https://www.citizenwatch.com/us/en/product/BN0088-03E
+references:
+  - ref: BN0085-01E
+    website: https://www.citizenwatch.com/us/en/product/BN0085-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ql9kjhpfbt
+      page: https://www.citizenwatch.com/us/en/product/BN0085-01E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0088-03E
+    website: https://www.citizenwatch.com/us/en/product/BN0088-03E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jeqjsdbnyf
+      page: https://www.citizenwatch.com/us/en/product/BN0088-03E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

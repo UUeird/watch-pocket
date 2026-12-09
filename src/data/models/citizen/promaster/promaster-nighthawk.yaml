@@ -7,6 +7,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BJ7008-51E
   - https://www.citizenwatch.com/us/en/product/BJ7135-02E
   - https://www.citizenwatch.com/us/en/product/BJ7138-04E
+  - https://www.citizenwatch.com/us/en/product/BJ7004-43H
 references:
   - ref: BJ7006-56L
     website: https://www.citizenwatch.com/us/en/product/BJ7006-56L
@@ -82,3 +83,18 @@ references:
     complications: [date, gmt]
     dials: [{ color: black }]
     bracelets: [{ type: leather-strap }]
+  - ref: BJ7004-43H
+    name: "Sikorsky"
+    website: https://www.citizenwatch.com/us/en/product/BJ7004-43H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pzkqvwdqie
+      page: https://www.citizenwatch.com/us/en/product/BJ7004-43H
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 42.4
+    metals: [steel]
+    crystal: mineral
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]

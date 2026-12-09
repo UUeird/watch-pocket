@@ -1,0 +1,50 @@
+name: "Promaster WaveTracker"
+line: citizen/promaster
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/JV3000-13E
+  - https://www.citizenwatch.com/us/en/product/JV3002-51E
+  - https://www.citizenwatch.com/us/en/product/JV3006-50L
+references:
+  - ref: JV3000-13E
+    website: https://www.citizenwatch.com/us/en/product/JV3000-13E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cfwuhbaivo
+      page: https://www.citizenwatch.com/us/en/product/JV3000-13E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movement: "U812"
+    movementType: quartz
+    complications: [date, chronograph, moonphase, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: JV3002-51E
+    website: https://www.citizenwatch.com/us/en/product/JV3002-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/esvs06icee
+      page: https://www.citizenwatch.com/us/en/product/JV3002-51E
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movement: "U812"
+    movementType: quartz
+    complications: [date, chronograph, moonphase, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JV3006-50L
+    website: https://www.citizenwatch.com/us/en/product/JV3006-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tagsxirc7u
+      page: https://www.citizenwatch.com/us/en/product/JV3006-50L
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movement: "U812"
+    movementType: quartz
+    complications: [date, chronograph, moonphase, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

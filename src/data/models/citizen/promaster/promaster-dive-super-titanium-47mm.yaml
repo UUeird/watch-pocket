@@ -1,0 +1,70 @@
+name: "Promaster Dive Super Titanium 47mm"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0225-04L
+  - https://www.citizenwatch.com/us/en/product/BN0227-09L
+  - https://www.citizenwatch.com/us/en/product/BN0227-25X
+  - https://www.citizenwatch.com/us/en/product/BN0228-06W
+references:
+  - ref: BN0225-04L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN0225-04L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vntlounbgr
+      page: https://www.citizenwatch.com/us/en/product/BN0225-04L
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0227-09L
+    website: https://www.citizenwatch.com/us/en/product/BN0227-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d7yb6j7aba
+      page: https://www.citizenwatch.com/us/en/product/BN0227-09L
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0227-25X
+    website: https://www.citizenwatch.com/us/en/product/BN0227-25X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a9i95ivebl
+      page: https://www.citizenwatch.com/us/en/product/BN0227-25X
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: yellow }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0228-06W
+    website: https://www.citizenwatch.com/us/en/product/BN0228-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mjfxoaknto
+      page: https://www.citizenwatch.com/us/en/product/BN0228-06W
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: rubber-strap }]

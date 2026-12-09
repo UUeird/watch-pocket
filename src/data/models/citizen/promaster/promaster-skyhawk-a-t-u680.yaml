@@ -15,6 +15,12 @@ sources:
   - https://www.citizenwatch.com/us/en/product/JY8125-54L
   - https://www.citizenwatch.com/us/en/product/JY8144-50E
   - https://www.citizenwatch.com/us/en/product/JY8146-54E
+  - https://www.citizenwatch.com/us/en/product/JY8058-50L
+  - https://www.citizenwatch.com/us/en/product/JY8068-56E
+  - https://www.citizenwatch.com/us/en/product/JY8097-58L
+  - https://www.citizenwatch.com/us/en/product/JY8101-52L
+  - https://www.citizenwatch.com/us/en/product/JY8128-56L
+  - https://www.citizenwatch.com/us/en/product/JY8156-00L
 references:
   - ref: JY8050-51E
     website: https://www.citizenwatch.com/us/en/product/JY8050-51E
@@ -210,3 +216,92 @@ references:
     complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
+  - ref: JY8058-50L
+    website: https://www.citizenwatch.com/us/en/product/JY8058-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gqqwfzmzvg
+      page: https://www.citizenwatch.com/us/en/product/JY8058-50L
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8068-56E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8068-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hg0vr4xlz7
+      page: https://www.citizenwatch.com/us/en/product/JY8068-56E
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [titanium]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8097-58L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8097-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bwoxfabym6
+      page: https://www.citizenwatch.com/us/en/product/JY8097-58L
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8101-52L
+    website: https://www.citizenwatch.com/us/en/product/JY8101-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c3k8qbnpkx
+      page: https://www.citizenwatch.com/us/en/product/JY8101-52L
+    price: { amount: 975, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [titanium]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8128-56L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8128-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/781embtioq
+      page: https://www.citizenwatch.com/us/en/product/JY8128-56L
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8156-00L
+    name: "Sikorsky"
+    website: https://www.citizenwatch.com/us/en/product/JY8156-00L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c1xckqji40
+      page: https://www.citizenwatch.com/us/en/product/JY8156-00L
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

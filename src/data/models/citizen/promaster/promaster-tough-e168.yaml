@@ -6,6 +6,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BN0211-50E
   - https://www.citizenwatch.com/us/en/product/BN0241-59H
   - https://www.citizenwatch.com/us/en/product/BN0241-59W
+  - https://www.citizenwatch.com/us/en/product/BN0217-02E
 references:
   - ref: BN0211-09X
     website: https://www.citizenwatch.com/us/en/product/BN0211-09X
@@ -63,3 +64,18 @@ references:
     complications: [date]
     dials: [{ color: green }]
     bracelets: [{ type: bracelet }]
+  - ref: BN0217-02E
+    website: https://www.citizenwatch.com/us/en/product/BN0217-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yymbcjtfs0
+      page: https://www.citizenwatch.com/us/en/product/BN0217-02E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

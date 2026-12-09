@@ -3,6 +3,10 @@ line: citizen/promaster
 style: dive
 sources:
   - https://www.citizenwatch.com/us/en/product/CA0710-58L
+  - https://www.citizenwatch.com/us/en/product/CA0715-03E
+  - https://www.citizenwatch.com/us/en/product/CA0716-19E
+  - https://www.citizenwatch.com/us/en/product/CA0719-53E
+  - https://www.citizenwatch.com/us/en/product/CA0820-50X
 references:
   - ref: CA0710-58L
     website: https://www.citizenwatch.com/us/en/product/CA0710-58L
@@ -17,4 +21,62 @@ references:
     movementType: quartz
     complications: [date, chronograph]
     dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0715-03E
+    website: https://www.citizenwatch.com/us/en/product/CA0715-03E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wuh7oo7gr9
+      page: https://www.citizenwatch.com/us/en/product/CA0715-03E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0716-19E
+    name: "100th Anniversary Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CA0716-19E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/syzzcesblg
+      page: https://www.citizenwatch.com/us/en/product/CA0716-19E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0719-53E
+    website: https://www.citizenwatch.com/us/en/product/CA0719-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qhbqqiuxks
+      page: https://www.citizenwatch.com/us/en/product/CA0719-53E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0820-50X
+    website: https://www.citizenwatch.com/us/en/product/CA0820-50X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ibrkcraipe
+      page: https://www.citizenwatch.com/us/en/product/CA0820-50X
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
     bracelets: [{ type: bracelet }]
