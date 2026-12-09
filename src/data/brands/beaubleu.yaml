@@ -1,4 +1,9 @@
 name: Beaubleu
+logo: ../logos/beaubleu.svg
+logomark: ../logos/beaubleu-logomark.svg
+logoCredit:
+  source: https://commons.wikimedia.org/wiki/File:Beaubleu_logo.svg
+  license: Public domain
 origin: France
 periods: [{ from: 2017 }]
 segment: mid-range
