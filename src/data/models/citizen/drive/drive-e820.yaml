@@ -1,0 +1,21 @@
+name: "Drive E820"
+line: citizen/drive
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2180-00L
+references:
+  - ref: AT2180-00L
+    website: https://www.citizenwatch.com/us/en/product/AT2180-00L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9x02codjlr
+      page: https://www.citizenwatch.com/us/en/product/AT2180-00L
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

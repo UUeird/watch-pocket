@@ -1,0 +1,69 @@
+name: "Drive J830"
+line: citizen/drive
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7053-51X
+  - https://www.citizenwatch.com/us/en/product/FE7056-02D
+  - https://www.citizenwatch.com/us/en/product/FE7073-54A
+  - https://www.citizenwatch.com/us/en/product/FE7073-71A
+references:
+  - ref: FE7053-51X
+    website: https://www.citizenwatch.com/us/en/product/FE7053-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k6ri172xqa
+      page: https://www.citizenwatch.com/us/en/product/FE7053-51X
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 35
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE7056-02D
+    website: https://www.citizenwatch.com/us/en/product/FE7056-02D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4mtkzm2c9h
+      page: https://www.citizenwatch.com/us/en/product/FE7056-02D
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 35
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: FE7073-54A
+    website: https://www.citizenwatch.com/us/en/product/FE7073-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/brhqx9jhto
+      page: https://www.citizenwatch.com/us/en/product/FE7073-54A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE7073-71A
+    website: https://www.citizenwatch.com/us/en/product/FE7073-71A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/osdkyylqlq
+      page: https://www.citizenwatch.com/us/en/product/FE7073-71A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

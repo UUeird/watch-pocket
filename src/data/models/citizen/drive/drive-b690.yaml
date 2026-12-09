@@ -1,0 +1,55 @@
+name: "Drive B690"
+line: citizen/drive
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BV1110-51L
+  - https://www.citizenwatch.com/us/en/product/BV1112-05A
+  - https://www.citizenwatch.com/us/en/product/BV1112-56E
+references:
+  - ref: BV1110-51L
+    website: https://www.citizenwatch.com/us/en/product/BV1110-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sbft1btabe
+      page: https://www.citizenwatch.com/us/en/product/BV1110-51L
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BV1112-05A
+    website: https://www.citizenwatch.com/us/en/product/BV1112-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8zsdlxc7ro
+      page: https://www.citizenwatch.com/us/en/product/BV1112-05A
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BV1112-56E
+    website: https://www.citizenwatch.com/us/en/product/BV1112-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iclmmnxvog
+      page: https://www.citizenwatch.com/us/en/product/BV1112-56E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

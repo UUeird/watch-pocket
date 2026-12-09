@@ -1,0 +1,175 @@
+name: "Drive H504"
+line: citizen/drive
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2185-06E
+  - https://www.citizenwatch.com/us/en/product/AT2187-51E
+  - https://www.citizenwatch.com/us/en/product/AT2205-01E
+  - https://www.citizenwatch.com/us/en/product/AT2225-03E
+  - https://www.citizenwatch.com/us/en/product/AT2227-08H
+  - https://www.citizenwatch.com/us/en/product/AT2232-08A
+  - https://www.citizenwatch.com/us/en/product/AT2233-05E
+  - https://www.citizenwatch.com/us/en/product/AT2235-00E
+  - https://www.citizenwatch.com/us/en/product/AT2275-56X
+  - https://www.citizenwatch.com/us/en/product/AT2278-58H
+references:
+  - ref: AT2185-06E
+    website: https://www.citizenwatch.com/us/en/product/AT2185-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tgkcj3q9ca
+      page: https://www.citizenwatch.com/us/en/product/AT2185-06E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2187-51E
+    website: https://www.citizenwatch.com/us/en/product/AT2187-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i3zxtbpqzk
+      page: https://www.citizenwatch.com/us/en/product/AT2187-51E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2205-01E
+    website: https://www.citizenwatch.com/us/en/product/AT2205-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dpr7ezibv4
+      page: https://www.citizenwatch.com/us/en/product/AT2205-01E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2225-03E
+    website: https://www.citizenwatch.com/us/en/product/AT2225-03E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z0xirvjmbm
+      page: https://www.citizenwatch.com/us/en/product/AT2225-03E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2227-08H
+    website: https://www.citizenwatch.com/us/en/product/AT2227-08H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0jenbsrk0q
+      page: https://www.citizenwatch.com/us/en/product/AT2227-08H
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2232-08A
+    website: https://www.citizenwatch.com/us/en/product/AT2232-08A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x1alqnk5u7
+      page: https://www.citizenwatch.com/us/en/product/AT2232-08A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2233-05E
+    website: https://www.citizenwatch.com/us/en/product/AT2233-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/atmzexlabk
+      page: https://www.citizenwatch.com/us/en/product/AT2233-05E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2235-00E
+    website: https://www.citizenwatch.com/us/en/product/AT2235-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s3kvuzymuy
+      page: https://www.citizenwatch.com/us/en/product/AT2235-00E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2275-56X
+    website: https://www.citizenwatch.com/us/en/product/AT2275-56X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hsmdtgao8a
+      page: https://www.citizenwatch.com/us/en/product/AT2275-56X
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2278-58H
+    website: https://www.citizenwatch.com/us/en/product/AT2278-58H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jqc6hbktcd
+      page: https://www.citizenwatch.com/us/en/product/AT2278-58H
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,69 @@
+name: "Drive 8729"
+line: citizen/drive
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FD2050-53L
+  - https://www.citizenwatch.com/us/en/product/FD2052-07A
+  - https://www.citizenwatch.com/us/en/product/FD2052-58A
+  - https://www.citizenwatch.com/us/en/product/FD2053-04A
+references:
+  - ref: FD2050-53L
+    website: https://www.citizenwatch.com/us/en/product/FD2050-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/di15x89usi
+      page: https://www.citizenwatch.com/us/en/product/FD2050-53L
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD2052-07A
+    website: https://www.citizenwatch.com/us/en/product/FD2052-07A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gwurdmtchn
+      page: https://www.citizenwatch.com/us/en/product/FD2052-07A
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FD2052-58A
+    website: https://www.citizenwatch.com/us/en/product/FD2052-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iaeqrze7rg
+      page: https://www.citizenwatch.com/us/en/product/FD2052-58A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD2053-04A
+    website: https://www.citizenwatch.com/us/en/product/FD2053-04A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ivk9q2jo6e
+      page: https://www.citizenwatch.com/us/en/product/FD2053-04A
+    periods: [{ from: 2017 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
