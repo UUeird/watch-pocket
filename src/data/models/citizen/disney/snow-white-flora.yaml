@@ -1,0 +1,22 @@
+name: "Snow White Flora"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1079-41W
+references:
+  - ref: GA1079-41W
+    website: https://www.citizenwatch.com/us/en/product/GA1079-41W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vm857oze5m
+      page: https://www.citizenwatch.com/us/en/product/GA1079-41W
+    periods: [{ from: 2024 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne, name: "Beige" }]
+    bracelets: [{ type: leather-strap }]

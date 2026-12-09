@@ -1,0 +1,40 @@
+name: "Hulk, Green Goliath"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1351-56W
+  - https://www.citizenwatch.com/us/en/product/BM7675-57W
+references:
+  - ref: AW1351-56W
+    website: https://www.citizenwatch.com/us/en/product/AW1351-56W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8iyc8ivqsn
+      page: https://www.citizenwatch.com/us/en/product/AW1351-56W
+    periods: [{ from: 2021 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7675-57W
+    website: https://www.citizenwatch.com/us/en/product/BM7675-57W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bwljuef4ll
+      page: https://www.citizenwatch.com/us/en/product/BM7675-57W
+    periods: [{ from: 2025 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

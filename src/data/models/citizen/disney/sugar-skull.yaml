@@ -1,0 +1,22 @@
+name: "Sugar Skull"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM1175-51W
+references:
+  - ref: EM1175-51W
+    website: https://www.citizenwatch.com/us/en/product/EM1175-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pfulf7kapf
+      page: https://www.citizenwatch.com/us/en/product/EM1175-51W
+    periods: [{ from: 2024 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 36.9
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

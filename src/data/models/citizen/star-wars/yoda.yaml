@@ -1,0 +1,41 @@
+name: "Yoda"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1513-05W
+  - https://www.citizenwatch.com/us/en/product/BM6839-06W
+references:
+  - ref: AW1513-05W
+    website: https://www.citizenwatch.com/us/en/product/AW1513-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7nuyy2x1vs
+      page: https://www.citizenwatch.com/us/en/product/AW1513-05W
+    periods: [{ from: 2020 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM6839-06W
+    website: https://www.citizenwatch.com/us/en/product/BM6839-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yeqhqjseto
+      page: https://www.citizenwatch.com/us/en/product/BM6839-06W
+    periods: [{ from: 2022 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: fabric-strap }]

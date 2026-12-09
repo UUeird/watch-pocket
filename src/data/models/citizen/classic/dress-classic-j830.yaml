@@ -1,0 +1,22 @@
+name: "Dress Classic J830"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7096-08A
+references:
+  - ref: FE7096-08A
+    website: https://www.citizenwatch.com/us/en/product/FE7096-08A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5eieasabki
+      page: https://www.citizenwatch.com/us/en/product/FE7096-08A
+    periods: [{ from: 2021 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

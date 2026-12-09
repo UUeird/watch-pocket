@@ -1,0 +1,55 @@
+name: "Addysen E037"
+line: citizen/addysen
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ6570-50E
+  - https://www.citizenwatch.com/us/en/product/BJ6572-54X
+  - https://www.citizenwatch.com/us/en/product/BJ6574-59E
+references:
+  - ref: BJ6570-50E
+    website: https://www.citizenwatch.com/us/en/product/BJ6570-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cf2wh2wdru
+      page: https://www.citizenwatch.com/us/en/product/BJ6570-50E
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 26.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E037"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ6572-54X
+    website: https://www.citizenwatch.com/us/en/product/BJ6572-54X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ppfvr2kmig
+      page: https://www.citizenwatch.com/us/en/product/BJ6572-54X
+    periods: [{ from: 2026 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 26.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E037"
+    movementType: quartz
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ6574-59E
+    website: https://www.citizenwatch.com/us/en/product/BJ6574-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vou9vhbl47
+      page: https://www.citizenwatch.com/us/en/product/BJ6574-59E
+    periods: [{ from: 2026 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 26.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E037"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

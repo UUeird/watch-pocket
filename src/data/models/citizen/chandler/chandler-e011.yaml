@@ -1,0 +1,21 @@
+name: "Chandler E011"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2440-53A
+references:
+  - ref: EW2440-53A
+    website: https://www.citizenwatch.com/us/en/product/EW2440-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ysqygtgafz
+      page: https://www.citizenwatch.com/us/en/product/EW2440-53A
+    periods: [{ from: 2017 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

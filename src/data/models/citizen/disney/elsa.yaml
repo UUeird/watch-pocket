@@ -1,0 +1,21 @@
+name: "Elsa"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0580-58N
+references:
+  - ref: EM0580-58N
+    website: https://www.citizenwatch.com/us/en/product/EM0580-58N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nojgvkpjvc
+      page: https://www.citizenwatch.com/us/en/product/EM0580-58N
+    periods: [{ from: 2019 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

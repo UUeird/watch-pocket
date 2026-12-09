@@ -1,0 +1,20 @@
+name: "Ariel Diamond"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EX1499-50W
+references:
+  - ref: EX1499-50W
+    website: https://www.citizenwatch.com/us/en/product/EX1499-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m4rss3izkd
+      page: https://www.citizenwatch.com/us/en/product/EX1499-50W
+    periods: [{ from: 2021 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,52 @@
+name: "Corso E015"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2291-51L
+  - https://www.citizenwatch.com/us/en/product/EW2291-51X
+  - https://www.citizenwatch.com/us/en/product/EW2291-51Z
+references:
+  - ref: EW2291-51L
+    website: https://www.citizenwatch.com/us/en/product/EW2291-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qafbus7cyl
+      page: https://www.citizenwatch.com/us/en/product/EW2291-51L
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [steel]
+    crystal: mineral
+    movement: "E015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2291-51X
+    website: https://www.citizenwatch.com/us/en/product/EW2291-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tgzr9cmp5h
+      page: https://www.citizenwatch.com/us/en/product/EW2291-51X
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [steel]
+    crystal: mineral
+    movement: "E015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2291-51Z
+    website: https://www.citizenwatch.com/us/en/product/EW2291-51Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8icsjbwqmv
+      page: https://www.citizenwatch.com/us/en/product/EW2291-51Z
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [steel]
+    crystal: mineral
+    movement: "E015"
+    movementType: quartz
+    complications: [date]
+    bracelets: [{ type: bracelet }]

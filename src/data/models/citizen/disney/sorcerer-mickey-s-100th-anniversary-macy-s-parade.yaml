@@ -1,0 +1,24 @@
+name: "Sorcerer Mickey's 100th Anniversary Macy's Parade"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1696-03W
+references:
+  - ref: AW1696-03W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AW1696-03W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wsvcy5krd8
+      page: https://www.citizenwatch.com/us/en/product/AW1696-03W
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

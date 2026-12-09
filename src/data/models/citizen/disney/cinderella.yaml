@@ -1,0 +1,55 @@
+name: "Cinderella"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0798-02D
+  - https://www.citizenwatch.com/us/en/product/EW5510-53N
+  - https://www.citizenwatch.com/us/en/product/FE7041-51W
+references:
+  - ref: EM0798-02D
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EM0798-02D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aytbejnjmc
+      page: https://www.citizenwatch.com/us/en/product/EM0798-02D
+    periods: [{ from: 2020 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EW5510-53N
+    website: https://www.citizenwatch.com/us/en/product/EW5510-53N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/brpwih4faf
+      page: https://www.citizenwatch.com/us/en/product/EW5510-53N
+    periods: [{ from: 2019 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "B036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE7041-51W
+    website: https://www.citizenwatch.com/us/en/product/FE7041-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dj6mjqnnyv
+      page: https://www.citizenwatch.com/us/en/product/FE7041-51W
+    periods: [{ from: 2023 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,22 @@
+name: "Mickey Crystal"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7044-52W
+references:
+  - ref: FE7044-52W
+    website: https://www.citizenwatch.com/us/en/product/FE7044-52W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6gxzxyylgi
+      page: https://www.citizenwatch.com/us/en/product/FE7044-52W
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

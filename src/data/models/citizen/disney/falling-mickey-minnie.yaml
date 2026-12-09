@@ -1,0 +1,22 @@
+name: "Falling Mickey & Minnie"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0754-59W
+references:
+  - ref: EM0754-59W
+    website: https://www.citizenwatch.com/us/en/product/EM0754-59W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rmbbl5hs8h
+      page: https://www.citizenwatch.com/us/en/product/EM0754-59W
+    periods: [{ from: 2021 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 35
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,40 @@
+name: "Classic E820"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL5563-58E
+  - https://www.citizenwatch.com/us/en/product/BL5568-54L
+references:
+  - ref: BL5563-58E
+    website: https://www.citizenwatch.com/us/en/product/BL5563-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4zw2enmzqe
+      page: https://www.citizenwatch.com/us/en/product/BL5563-58E
+    periods: [{ from: 2019 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL5568-54L
+    website: https://www.citizenwatch.com/us/en/product/BL5568-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v5uc7nlft7
+      page: https://www.citizenwatch.com/us/en/product/BL5568-54L
+    periods: [{ from: 2019 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

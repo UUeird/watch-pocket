@@ -1,0 +1,19 @@
+name: "Mickey Mouse Icon"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7090-55LDY22
+references:
+  - ref: FE7090-55LDY22
+    website: https://www.citizenwatch.com/us/en/product/FE7090-55LDY22
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3hgedj38uf
+      page: https://www.citizenwatch.com/us/en/product/FE7090-55LDY22
+    periods: [{ from: 2022 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    metals: [steel]
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

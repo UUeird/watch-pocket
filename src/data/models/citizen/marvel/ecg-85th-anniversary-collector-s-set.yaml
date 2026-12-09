@@ -1,0 +1,24 @@
+name: "ECG 85th Anniversary Collector’s Set"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/HVC-MARVEL-ECG
+references:
+  - ref: HVC-MARVEL-ECG
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/HVC-MARVEL-ECG
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hrmbrbkuhx
+      page: https://www.citizenwatch.com/us/en/product/HVC-MARVEL-ECG
+    periods: [{ from: 2024 }]
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

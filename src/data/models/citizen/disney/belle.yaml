@@ -1,0 +1,22 @@
+name: "Belle"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0823-58D
+references:
+  - ref: EM0823-58D
+    website: https://www.citizenwatch.com/us/en/product/EM0823-58D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/apygrcr5ax
+      page: https://www.citizenwatch.com/us/en/product/EM0823-58D
+    periods: [{ from: 2019 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,21 @@
+name: "Maleficent's Charm"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1080-41Y
+references:
+  - ref: GA1080-41Y
+    website: https://www.citizenwatch.com/us/en/product/GA1080-41Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xbgwb3zmxv
+      page: https://www.citizenwatch.com/us/en/product/GA1080-41Y
+    periods: [{ from: 2024 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,43 @@
+name: "Satellite Wave GPS F950"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC4015-86L
+  - https://www.citizenwatch.com/us/en/product/CC4025-82E
+references:
+  - ref: CC4015-86L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4015-86L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gq29ryrtlc
+      page: https://www.citizenwatch.com/us/en/product/CC4015-86L
+    periods: [{ from: 2021 }]
+    price: { amount: 2900, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4025-82E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4025-82E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/couj0hm3cl
+      page: https://www.citizenwatch.com/us/en/product/CC4025-82E
+    periods: [{ from: 2021 }]
+    price: { amount: 5000, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

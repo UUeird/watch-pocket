@@ -1,0 +1,22 @@
+name: "Avengers Legacy"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1721-08W
+references:
+  - ref: AW1721-08W
+    website: https://www.citizenwatch.com/us/en/product/AW1721-08W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2bbjuxbrem
+      page: https://www.citizenwatch.com/us/en/product/AW1721-08W
+    periods: [{ from: 2024 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

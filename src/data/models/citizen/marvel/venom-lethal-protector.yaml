@@ -1,0 +1,23 @@
+name: "Venom \"Lethal Protector\""
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW2065-41W
+references:
+  - ref: AW2065-41W
+    website: https://www.citizenwatch.com/us/en/product/AW2065-41W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cnnnqvvtke
+      page: https://www.citizenwatch.com/us/en/product/AW2065-41W
+    periods: [{ from: 2025 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

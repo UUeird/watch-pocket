@@ -1,0 +1,23 @@
+name: "Soaring High Minnie Mouse"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7102-07W
+references:
+  - ref: FE7102-07W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/FE7102-07W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mrrwsrlzvy
+      page: https://www.citizenwatch.com/us/en/product/FE7102-07W
+    periods: [{ from: 2024 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 36.6
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

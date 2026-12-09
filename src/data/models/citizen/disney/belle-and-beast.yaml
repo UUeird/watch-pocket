@@ -1,0 +1,22 @@
+name: "Belle and Beast"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7048-51D
+references:
+  - ref: FE7048-51D
+    website: https://www.citizenwatch.com/us/en/product/FE7048-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/beuwrkbvuz
+      page: https://www.citizenwatch.com/us/en/product/FE7048-51D
+    periods: [{ from: 2022 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: gold }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,21 @@
+name: "Mickey Mouse and Minnie Mouse Picnic Pedal"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7097-05W
+references:
+  - ref: FE7097-05W
+    website: https://www.citizenwatch.com/us/en/product/FE7097-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hfe1ip4ubw
+      page: https://www.citizenwatch.com/us/en/product/FE7097-05W
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,41 @@
+name: "Avion J810"
+line: citizen/avion
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1733-09E
+  - https://www.citizenwatch.com/us/en/product/AW1735-03X
+references:
+  - ref: AW1733-09E
+    website: https://www.citizenwatch.com/us/en/product/AW1733-09E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xtdvupsx9o
+      page: https://www.citizenwatch.com/us/en/product/AW1733-09E
+    periods: [{ from: 2022 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1735-03X
+    website: https://www.citizenwatch.com/us/en/product/AW1735-03X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t4ywg63j5r
+      page: https://www.citizenwatch.com/us/en/product/AW1735-03X
+    periods: [{ from: 2022 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

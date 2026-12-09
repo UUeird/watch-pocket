@@ -1,0 +1,23 @@
+name: "PCAT E650"
+line: citizen/pcat
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT4127-52H
+references:
+  - ref: AT4127-52H
+    website: https://www.citizenwatch.com/us/en/product/AT4127-52H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qjompjoti0
+      page: https://www.citizenwatch.com/us/en/product/AT4127-52H
+    periods: [{ from: 2017 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "E650"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

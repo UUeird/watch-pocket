@@ -1,0 +1,22 @@
+name: "Rebel Starfighter"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0870-43W
+references:
+  - ref: CA0870-43W
+    website: https://www.citizenwatch.com/us/en/product/CA0870-43W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/11sor0kfev
+      page: https://www.citizenwatch.com/us/en/product/CA0870-43W
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

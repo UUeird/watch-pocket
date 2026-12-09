@@ -1,0 +1,23 @@
+name: "Mickey Fiesta"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AU1095-57W
+references:
+  - ref: AU1095-57W
+    website: https://www.citizenwatch.com/us/en/product/AU1095-57W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5hq6kew9wo
+      page: https://www.citizenwatch.com/us/en/product/AU1095-57W
+    periods: [{ from: 2022 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: unisex
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

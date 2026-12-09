@@ -1,0 +1,56 @@
+name: "Promaster GMT"
+line: citizen/promaster
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ7128-59E
+  - https://www.citizenwatch.com/us/en/product/BJ7128-59G
+  - https://www.citizenwatch.com/us/en/product/BJ7129-56E
+references:
+  - ref: BJ7128-59E
+    website: https://www.citizenwatch.com/us/en/product/BJ7128-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kwndsficxa
+      page: https://www.citizenwatch.com/us/en/product/BJ7128-59E
+    periods: [{ from: 2019 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ7128-59G
+    website: https://www.citizenwatch.com/us/en/product/BJ7128-59G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fdtobdryux
+      page: https://www.citizenwatch.com/us/en/product/BJ7128-59G
+    periods: [{ from: 2019 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ7129-56E
+    website: https://www.citizenwatch.com/us/en/product/BJ7129-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j268mcvzrv
+      page: https://www.citizenwatch.com/us/en/product/BJ7129-56E
+    periods: [{ from: 2019 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

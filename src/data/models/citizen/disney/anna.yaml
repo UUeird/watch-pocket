@@ -1,0 +1,22 @@
+name: "Anna"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0586-51Y
+references:
+  - ref: EM0586-51Y
+    website: https://www.citizenwatch.com/us/en/product/EM0586-51Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a4ac2ewgfo
+      page: https://www.citizenwatch.com/us/en/product/EM0586-51Y
+    periods: [{ from: 2019 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]

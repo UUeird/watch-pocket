@@ -1,0 +1,23 @@
+name: "Touchdown Mickey"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1739-02W
+references:
+  - ref: AW1739-02W
+    website: https://www.citizenwatch.com/us/en/product/AW1739-02W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7i2qehqew5
+      page: https://www.citizenwatch.com/us/en/product/AW1739-02W
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44.3
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

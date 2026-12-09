@@ -1,0 +1,58 @@
+name: "Eco-Drive 365"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN1010-05E
+  - https://www.citizenwatch.com/us/en/product/BN1014-55E
+  - https://www.citizenwatch.com/us/en/product/BN1015-52E
+references:
+  - ref: BN1010-05E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN1010-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xamqckcuwn
+      page: https://www.citizenwatch.com/us/en/product/BN1010-05E
+    periods: [{ from: 2023 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E365"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BN1014-55E
+    website: https://www.citizenwatch.com/us/en/product/BN1014-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/th72pp0dsd
+      page: https://www.citizenwatch.com/us/en/product/BN1014-55E
+    periods: [{ from: 2023 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E365"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN1015-52E
+    website: https://www.citizenwatch.com/us/en/product/BN1015-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vqzvpm6qt7
+      page: https://www.citizenwatch.com/us/en/product/BN1015-52E
+    periods: [{ from: 2023 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E365"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

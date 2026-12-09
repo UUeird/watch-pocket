@@ -1,0 +1,198 @@
+name: "Peyten E111"
+line: citizen/peyten
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7100-59H
+  - https://www.citizenwatch.com/us/en/product/BM7103-51L
+  - https://www.citizenwatch.com/us/en/product/BM7107-50E
+  - https://www.citizenwatch.com/us/en/product/BM7530-50X
+  - https://www.citizenwatch.com/us/en/product/BM7532-54L
+  - https://www.citizenwatch.com/us/en/product/BM7532-54P
+  - https://www.citizenwatch.com/us/en/product/BM7534-59A
+  - https://www.citizenwatch.com/us/en/product/BM7536-53X
+  - https://www.citizenwatch.com/us/en/product/EO1222-50P
+  - https://www.citizenwatch.com/us/en/product/EO1224-54D
+  - https://www.citizenwatch.com/us/en/product/EO1226-59X
+references:
+  - ref: BM7100-59H
+    website: https://www.citizenwatch.com/us/en/product/BM7100-59H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bjytcwfs9x
+      page: https://www.citizenwatch.com/us/en/product/BM7100-59H
+    periods: [{ from: 2019 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7103-51L
+    website: https://www.citizenwatch.com/us/en/product/BM7103-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/glswaewy6c
+      page: https://www.citizenwatch.com/us/en/product/BM7103-51L
+    periods: [{ from: 2019 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7107-50E
+    website: https://www.citizenwatch.com/us/en/product/BM7107-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ye7zqz0mdi
+      page: https://www.citizenwatch.com/us/en/product/BM7107-50E
+    periods: [{ from: 2019 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7530-50X
+    website: https://www.citizenwatch.com/us/en/product/BM7530-50X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oy7v2mop2c
+      page: https://www.citizenwatch.com/us/en/product/BM7530-50X
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7532-54L
+    website: https://www.citizenwatch.com/us/en/product/BM7532-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x2dflpqc1b
+      page: https://www.citizenwatch.com/us/en/product/BM7532-54L
+    periods: [{ from: 2023 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7532-54P
+    website: https://www.citizenwatch.com/us/en/product/BM7532-54P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/er4rhdlnh1
+      page: https://www.citizenwatch.com/us/en/product/BM7532-54P
+    periods: [{ from: 2023 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7534-59A
+    website: https://www.citizenwatch.com/us/en/product/BM7534-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rfpjhf7hnu
+      page: https://www.citizenwatch.com/us/en/product/BM7534-59A
+    periods: [{ from: 2021 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7536-53X
+    website: https://www.citizenwatch.com/us/en/product/BM7536-53X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uxktl5fqyk
+      page: https://www.citizenwatch.com/us/en/product/BM7536-53X
+    periods: [{ from: 2021 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO1222-50P
+    website: https://www.citizenwatch.com/us/en/product/EO1222-50P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0iuwj0habq
+      page: https://www.citizenwatch.com/us/en/product/EO1222-50P
+    periods: [{ from: 2023 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO1224-54D
+    website: https://www.citizenwatch.com/us/en/product/EO1224-54D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xtsjzdtx4q
+      page: https://www.citizenwatch.com/us/en/product/EO1224-54D
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO1226-59X
+    website: https://www.citizenwatch.com/us/en/product/EO1226-59X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jkgycid7sf
+      page: https://www.citizenwatch.com/us/en/product/EO1226-59X
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]

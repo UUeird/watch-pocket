@@ -1,0 +1,23 @@
+name: "ATTESA Platinum Shine H800"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8284-61A
+references:
+  - ref: AT8284-61A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8284-61A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nhb2vpk47a
+      page: https://www.citizenwatch.com/us/en/product/AT8284-61A
+    periods: [{ from: 2025 }]
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

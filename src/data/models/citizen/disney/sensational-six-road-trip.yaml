@@ -1,0 +1,22 @@
+name: "Sensational Six Road Trip"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7110-09W
+references:
+  - ref: FE7110-09W
+    website: https://www.citizenwatch.com/us/en/product/FE7110-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/molydwygv2
+      page: https://www.citizenwatch.com/us/en/product/FE7110-09W
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

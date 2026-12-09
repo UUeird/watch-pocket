@@ -1,0 +1,23 @@
+name: "Sorcerer's Apprentice Mickey"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7064-71W
+references:
+  - ref: FE7064-71W
+    website: https://www.citizenwatch.com/us/en/product/FE7064-71W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rgvrksksgd
+      page: https://www.citizenwatch.com/us/en/product/FE7064-71W
+    periods: [{ from: 2023 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,21 @@
+name: "Minnie Mouse"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1071-51W
+references:
+  - ref: GA1071-51W
+    website: https://www.citizenwatch.com/us/en/product/GA1071-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hbi7qhccxp
+      page: https://www.citizenwatch.com/us/en/product/GA1071-51W
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

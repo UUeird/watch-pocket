@@ -1,0 +1,22 @@
+name: "Aladdin 30th Anniversary"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1072-07D
+references:
+  - ref: GA1072-07D
+    website: https://www.citizenwatch.com/us/en/product/GA1072-07D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lnh5vzw4q0
+      page: https://www.citizenwatch.com/us/en/product/GA1072-07D
+    periods: [{ from: 2022 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

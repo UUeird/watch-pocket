@@ -1,0 +1,55 @@
+name: "Zenshin Chrono"
+line: citizen/zenshin
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4610-85A
+  - https://www.citizenwatch.com/us/en/product/CA4610-85M
+  - https://www.citizenwatch.com/us/en/product/CA4610-85Z
+references:
+  - ref: CA4610-85A
+    website: https://www.citizenwatch.com/us/en/product/CA4610-85A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ao6awdqob9
+      page: https://www.citizenwatch.com/us/en/product/CA4610-85A
+    periods: [{ from: 2024 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4610-85M
+    website: https://www.citizenwatch.com/us/en/product/CA4610-85M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zgxebslyrc
+      page: https://www.citizenwatch.com/us/en/product/CA4610-85M
+    periods: [{ from: 2024 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4610-85Z
+    website: https://www.citizenwatch.com/us/en/product/CA4610-85Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dtrn2zveav
+      page: https://www.citizenwatch.com/us/en/product/CA4610-85Z
+    periods: [{ from: 2024 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: pink, name: "Salmon" }]
+    bracelets: [{ type: bracelet }]

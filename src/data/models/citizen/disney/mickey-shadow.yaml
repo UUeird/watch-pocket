@@ -1,0 +1,40 @@
+name: "Mickey Shadow"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BV1130-03W
+  - https://www.citizenwatch.com/us/en/product/BV1132-08W
+references:
+  - ref: BV1130-03W
+    website: https://www.citizenwatch.com/us/en/product/BV1130-03W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tpzshfurri
+      page: https://www.citizenwatch.com/us/en/product/BV1130-03W
+    periods: [{ from: 2022 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: unisex
+    metals: [steel]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BV1132-08W
+    website: https://www.citizenwatch.com/us/en/product/BV1132-08W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4fznemaqeo
+      page: https://www.citizenwatch.com/us/en/product/BV1132-08W
+    periods: [{ from: 2022 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: unisex
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

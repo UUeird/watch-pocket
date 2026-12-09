@@ -1,0 +1,22 @@
+name: "Sensational Six"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1235-06W
+references:
+  - ref: AW1235-06W
+    website: https://www.citizenwatch.com/us/en/product/AW1235-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/56ptykntbo
+      page: https://www.citizenwatch.com/us/en/product/AW1235-06W
+    periods: [{ from: 2021 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: unisex
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

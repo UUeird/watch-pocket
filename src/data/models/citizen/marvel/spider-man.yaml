@@ -1,0 +1,74 @@
+name: "Spider-Man"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1680-03W
+  - https://www.citizenwatch.com/us/en/product/AW2050-49W
+  - https://www.citizenwatch.com/us/en/product/BM7610-52W
+  - https://www.citizenwatch.com/us/en/product/CA0429-53W
+references:
+  - ref: AW1680-03W
+    website: https://www.citizenwatch.com/us/en/product/AW1680-03W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5ze1dgdhrd
+      page: https://www.citizenwatch.com/us/en/product/AW1680-03W
+    periods: [{ from: 2021 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW2050-49W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AW2050-49W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pvkic2qv4h
+      page: https://www.citizenwatch.com/us/en/product/AW2050-49W
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BM7610-52W
+    website: https://www.citizenwatch.com/us/en/product/BM7610-52W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/h4c6uryflq
+      page: https://www.citizenwatch.com/us/en/product/BM7610-52W
+    periods: [{ from: 2023 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0429-53W
+    website: https://www.citizenwatch.com/us/en/product/CA0429-53W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2l9moq1jup
+      page: https://www.citizenwatch.com/us/en/product/CA0429-53W
+    periods: [{ from: 2019 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

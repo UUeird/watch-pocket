@@ -1,0 +1,36 @@
+name: "Axiom G620"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EG7051-51A
+  - https://www.citizenwatch.com/us/en/product/EG7052-59P
+references:
+  - ref: EG7051-51A
+    website: https://www.citizenwatch.com/us/en/product/EG7051-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uo7338hagu
+      page: https://www.citizenwatch.com/us/en/product/EG7051-51A
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 14.3
+    metals: [steel]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EG7052-59P
+    website: https://www.citizenwatch.com/us/en/product/EG7052-59P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/teosensaye
+      page: https://www.citizenwatch.com/us/en/product/EG7052-59P
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 14.3
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: gold }]
+    bracelets: [{ type: bracelet }]

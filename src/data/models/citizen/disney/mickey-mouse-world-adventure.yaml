@@ -1,0 +1,23 @@
+name: "Mickey Mouse World Adventure"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/HVC-LIFESTYLE
+references:
+  - ref: HVC-LIFESTYLE
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/HVC-LIFESTYLE
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8gzhztx0cf
+      page: https://www.citizenwatch.com/us/en/product/HVC-LIFESTYLE
+    periods: [{ from: 2024 }]
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: unisex
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

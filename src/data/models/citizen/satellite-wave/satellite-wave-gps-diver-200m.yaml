@@ -1,0 +1,40 @@
+name: "Satellite Wave GPS Diver 200M"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC5001-00W
+  - https://www.citizenwatch.com/us/en/product/CC5006-06L
+references:
+  - ref: CC5001-00W
+    website: https://www.citizenwatch.com/us/en/product/CC5001-00W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z6gpjn60wq
+      page: https://www.citizenwatch.com/us/en/product/CC5001-00W
+    periods: [{ from: 2020 }]
+    price: { amount: 1350, currency: USD, year: 2026 }
+    caseSize: 47
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F158"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: green }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CC5006-06L
+    website: https://www.citizenwatch.com/us/en/product/CC5006-06L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kpb1oslxcl
+      page: https://www.citizenwatch.com/us/en/product/CC5006-06L
+    periods: [{ from: 2020 }]
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 47
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "F158"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

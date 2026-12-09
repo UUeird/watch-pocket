@@ -1,0 +1,52 @@
+name: "Petite Palidoro"
+line: citizen/palidoro
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EG7110-54Y
+  - https://www.citizenwatch.com/us/en/product/EG7112-59D
+  - https://www.citizenwatch.com/us/en/product/EG7112-59E
+references:
+  - ref: EG7110-54Y
+    website: https://www.citizenwatch.com/us/en/product/EG7110-54Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fbdgokcesu
+      page: https://www.citizenwatch.com/us/en/product/EG7110-54Y
+    periods: [{ from: 2025 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 14
+    metals: [steel]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: EG7112-59D
+    website: https://www.citizenwatch.com/us/en/product/EG7112-59D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s40msewspe
+      page: https://www.citizenwatch.com/us/en/product/EG7112-59D
+    periods: [{ from: 2025 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 14
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EG7112-59E
+    website: https://www.citizenwatch.com/us/en/product/EG7112-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uo6mgq0zb7
+      page: https://www.citizenwatch.com/us/en/product/EG7112-59E
+    periods: [{ from: 2025 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 14
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

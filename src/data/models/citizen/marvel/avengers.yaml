@@ -1,0 +1,56 @@
+name: "Avengers"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1155-03W
+  - https://www.citizenwatch.com/us/en/product/AW1651-52W
+  - https://www.citizenwatch.com/us/en/product/AW2080-64W
+references:
+  - ref: AW1155-03W
+    website: https://www.citizenwatch.com/us/en/product/AW1155-03W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pohbljnv58
+      page: https://www.citizenwatch.com/us/en/product/AW1155-03W
+    periods: [{ from: 2019 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: AW1651-52W
+    website: https://www.citizenwatch.com/us/en/product/AW1651-52W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tnoxecfoui
+      page: https://www.citizenwatch.com/us/en/product/AW1651-52W
+    periods: [{ from: 2021 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW2080-64W
+    website: https://www.citizenwatch.com/us/en/product/AW2080-64W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7oqqh1hwpp
+      page: https://www.citizenwatch.com/us/en/product/AW2080-64W
+    periods: [{ from: 2023 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    bracelets: [{ type: bracelet }]

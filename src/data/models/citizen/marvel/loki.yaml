@@ -1,0 +1,23 @@
+name: "Loki"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1363-06W
+references:
+  - ref: AW1363-06W
+    website: https://www.citizenwatch.com/us/en/product/AW1363-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wq5zkq0nce
+      page: https://www.citizenwatch.com/us/en/product/AW1363-06W
+    periods: [{ from: 2023 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

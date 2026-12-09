@@ -1,0 +1,40 @@
+name: "Crystal H500"
+line: citizen/crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2450-58E
+  - https://www.citizenwatch.com/us/en/product/AT2452-52E
+references:
+  - ref: AT2450-58E
+    website: https://www.citizenwatch.com/us/en/product/AT2450-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/n6f7u4cicv
+      page: https://www.citizenwatch.com/us/en/product/AT2450-58E
+    periods: [{ from: 2019 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2452-52E
+    website: https://www.citizenwatch.com/us/en/product/AT2452-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mq4v2qzcsp
+      page: https://www.citizenwatch.com/us/en/product/AT2452-52E
+    periods: [{ from: 2019 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

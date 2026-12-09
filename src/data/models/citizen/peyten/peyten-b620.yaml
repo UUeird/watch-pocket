@@ -1,0 +1,58 @@
+name: "Peyten B620"
+line: citizen/peyten
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4510-55L
+  - https://www.citizenwatch.com/us/en/product/CA4512-50E
+  - https://www.citizenwatch.com/us/en/product/CA4516-59A
+references:
+  - ref: CA4510-55L
+    website: https://www.citizenwatch.com/us/en/product/CA4510-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cvquygsu1x
+      page: https://www.citizenwatch.com/us/en/product/CA4510-55L
+    periods: [{ from: 2022 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4512-50E
+    website: https://www.citizenwatch.com/us/en/product/CA4512-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kw0ytep1to
+      page: https://www.citizenwatch.com/us/en/product/CA4512-50E
+    periods: [{ from: 2022 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4516-59A
+    website: https://www.citizenwatch.com/us/en/product/CA4516-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hszfaz5nwz
+      page: https://www.citizenwatch.com/us/en/product/CA4516-59A
+    periods: [{ from: 2022 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

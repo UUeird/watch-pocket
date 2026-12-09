@@ -1,0 +1,22 @@
+name: "Luke Skywalker, Jedi Master"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1910-48W
+references:
+  - ref: AW1910-48W
+    website: https://www.citizenwatch.com/us/en/product/AW1910-48W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qxsrjx9mpn
+      page: https://www.citizenwatch.com/us/en/product/AW1910-48W
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

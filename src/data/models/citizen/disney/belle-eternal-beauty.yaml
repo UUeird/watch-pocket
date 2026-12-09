@@ -1,0 +1,22 @@
+name: "Belle, Eternal Beauty"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1083-43D
+references:
+  - ref: GA1083-43D
+    website: https://www.citizenwatch.com/us/en/product/GA1083-43D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f3godv4edg
+      page: https://www.citizenwatch.com/us/en/product/GA1083-43D
+    periods: [{ from: 2025 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

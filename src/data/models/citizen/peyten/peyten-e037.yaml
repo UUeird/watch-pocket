@@ -1,0 +1,52 @@
+name: "Peyten E037"
+line: citizen/peyten
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM1230-54X
+  - https://www.citizenwatch.com/us/en/product/EM1232-59D
+  - https://www.citizenwatch.com/us/en/product/EM1234-53L
+references:
+  - ref: EM1230-54X
+    website: https://www.citizenwatch.com/us/en/product/EM1230-54X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/spvvmkmo4m
+      page: https://www.citizenwatch.com/us/en/product/EM1230-54X
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "E037"
+    movementType: quartz
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1232-59D
+    website: https://www.citizenwatch.com/us/en/product/EM1232-59D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tigppdr2rz
+      page: https://www.citizenwatch.com/us/en/product/EM1232-59D
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E037"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1234-53L
+    website: https://www.citizenwatch.com/us/en/product/EM1234-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/p1qng28yrw
+      page: https://www.citizenwatch.com/us/en/product/EM1234-53L
+    periods: [{ from: 2026 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E037"
+    movementType: quartz
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

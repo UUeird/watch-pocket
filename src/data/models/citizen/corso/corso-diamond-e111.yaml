@@ -1,0 +1,41 @@
+name: "Corso Diamond E111"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7644-51E
+  - https://www.citizenwatch.com/us/en/product/BM7646-55H
+references:
+  - ref: BM7644-51E
+    website: https://www.citizenwatch.com/us/en/product/BM7644-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xdhx1jlbd8
+      page: https://www.citizenwatch.com/us/en/product/BM7644-51E
+    periods: [{ from: 2024 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7646-55H
+    website: https://www.citizenwatch.com/us/en/product/BM7646-55H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a1j3psaeun
+      page: https://www.citizenwatch.com/us/en/product/BM7646-55H
+    periods: [{ from: 2024 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

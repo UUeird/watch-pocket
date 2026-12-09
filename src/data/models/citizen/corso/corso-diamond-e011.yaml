@@ -1,0 +1,37 @@
+name: "Corso Diamond E011"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2710-51X
+  - https://www.citizenwatch.com/us/en/product/EW2712-55E
+references:
+  - ref: EW2710-51X
+    website: https://www.citizenwatch.com/us/en/product/EW2710-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tmcistrp7r
+      page: https://www.citizenwatch.com/us/en/product/EW2710-51X
+    periods: [{ from: 2024 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2712-55E
+    website: https://www.citizenwatch.com/us/en/product/EW2712-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rblsbimjfg
+      page: https://www.citizenwatch.com/us/en/product/EW2712-55E
+    periods: [{ from: 2024 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

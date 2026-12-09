@@ -1,0 +1,23 @@
+name: "Alpine Mickey Mouse"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0148-47W
+references:
+  - ref: AW0148-47W
+    website: https://www.citizenwatch.com/us/en/product/AW0148-47W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gr6cvck2jy
+      page: https://www.citizenwatch.com/us/en/product/AW0148-47W
+    periods: [{ from: 2024 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 42.3
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: green }]
+    bracelets: [{ type: fabric-strap }]

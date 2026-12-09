@@ -1,0 +1,21 @@
+name: "Mickey Mouse and Minnie Mouse Tango"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE2101-58W
+references:
+  - ref: FE2101-58W
+    website: https://www.citizenwatch.com/us/en/product/FE2101-58W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f1xsnroklw
+      page: https://www.citizenwatch.com/us/en/product/FE2101-58W
+    periods: [{ from: 2024 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 29.2
+    metals: [steel]
+    crystal: mineral
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

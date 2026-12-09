@@ -1,0 +1,54 @@
+name: "Stiletto G870"
+line: citizen/stiletto
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AR3072-09A
+  - https://www.citizenwatch.com/us/en/product/AR3075-51E
+  - https://www.citizenwatch.com/us/en/product/AR3076-08A
+references:
+  - ref: AR3072-09A
+    website: https://www.citizenwatch.com/us/en/product/AR3072-09A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cqhlkf2pcp
+      page: https://www.citizenwatch.com/us/en/product/AR3072-09A
+    periods: [{ from: 2019 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AR3075-51E
+    website: https://www.citizenwatch.com/us/en/product/AR3075-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dajf1on64w
+      page: https://www.citizenwatch.com/us/en/product/AR3075-51E
+    periods: [{ from: 2017 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3076-08A
+    website: https://www.citizenwatch.com/us/en/product/AR3076-08A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/utqxce1mhy
+      page: https://www.citizenwatch.com/us/en/product/AR3076-08A
+    periods: [{ from: 2019 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

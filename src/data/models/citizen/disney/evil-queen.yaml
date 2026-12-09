@@ -1,0 +1,39 @@
+name: "Evil Queen"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0739-52W
+  - https://www.citizenwatch.com/us/en/product/FE6107-68W
+references:
+  - ref: EM0739-52W
+    website: https://www.citizenwatch.com/us/en/product/EM0739-52W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3oxcsr3hi9
+      page: https://www.citizenwatch.com/us/en/product/EM0739-52W
+    periods: [{ from: 2019 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE6107-68W
+    website: https://www.citizenwatch.com/us/en/product/FE6107-68W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jzedfrndrp
+      page: https://www.citizenwatch.com/us/en/product/FE6107-68W
+    periods: [{ from: 2022 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

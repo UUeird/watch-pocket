@@ -1,0 +1,128 @@
+name: "Rolan J800"
+line: citizen/rolan
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0090-02X
+  - https://www.citizenwatch.com/us/en/product/AW0090-11Z
+  - https://www.citizenwatch.com/us/en/product/AW0092-07Q
+  - https://www.citizenwatch.com/us/en/product/AW0096-06L
+  - https://www.citizenwatch.com/us/en/product/AW0150-53L
+  - https://www.citizenwatch.com/us/en/product/AW0152-58H
+  - https://www.citizenwatch.com/us/en/product/AW0156-57X
+references:
+  - ref: AW0090-02X
+    website: https://www.citizenwatch.com/us/en/product/AW0090-02X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/itu33uqfi6
+      page: https://www.citizenwatch.com/us/en/product/AW0090-02X
+    periods: [{ from: 2021 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW0090-11Z
+    website: https://www.citizenwatch.com/us/en/product/AW0090-11Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3zxg6mdnwj
+      page: https://www.citizenwatch.com/us/en/product/AW0090-11Z
+    periods: [{ from: 2021 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW0092-07Q
+    website: https://www.citizenwatch.com/us/en/product/AW0092-07Q
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3ck7zrvuur
+      page: https://www.citizenwatch.com/us/en/product/AW0092-07Q
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW0096-06L
+    website: https://www.citizenwatch.com/us/en/product/AW0096-06L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fmnco0jviv
+      page: https://www.citizenwatch.com/us/en/product/AW0096-06L
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW0150-53L
+    website: https://www.citizenwatch.com/us/en/product/AW0150-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9bzg3jcd3t
+      page: https://www.citizenwatch.com/us/en/product/AW0150-53L
+    periods: [{ from: 2025 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW0152-58H
+    website: https://www.citizenwatch.com/us/en/product/AW0152-58H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fozlwyz3tb
+      page: https://www.citizenwatch.com/us/en/product/AW0152-58H
+    periods: [{ from: 2025 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW0156-57X
+    website: https://www.citizenwatch.com/us/en/product/AW0156-57X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bugqygmntg
+      page: https://www.citizenwatch.com/us/en/product/AW0156-57X
+    periods: [{ from: 2025 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]

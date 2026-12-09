@@ -1,0 +1,38 @@
+name: "Chandler J830"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7030-14A
+  - https://www.citizenwatch.com/us/en/product/FE7032-51D
+references:
+  - ref: FE7030-14A
+    website: https://www.citizenwatch.com/us/en/product/FE7030-14A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uju8aokmbn
+      page: https://www.citizenwatch.com/us/en/product/FE7030-14A
+    periods: [{ from: 2018 }]
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FE7032-51D
+    website: https://www.citizenwatch.com/us/en/product/FE7032-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fyckwssiwq
+      page: https://www.citizenwatch.com/us/en/product/FE7032-51D
+    periods: [{ from: 2018 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

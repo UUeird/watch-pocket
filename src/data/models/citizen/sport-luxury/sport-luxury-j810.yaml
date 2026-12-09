@@ -1,0 +1,22 @@
+name: "Sport Luxury J810"
+line: citizen/sport-luxury
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1429-00E
+references:
+  - ref: AW1429-00E
+    website: https://www.citizenwatch.com/us/en/product/AW1429-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gjm9kopfhv
+      page: https://www.citizenwatch.com/us/en/product/AW1429-00E
+    periods: [{ from: 2023 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

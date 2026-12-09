@@ -1,0 +1,21 @@
+name: "Avion E784"
+line: citizen/avion
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/BX1010-02E
+references:
+  - ref: BX1010-02E
+    website: https://www.citizenwatch.com/us/en/product/BX1010-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/flhggql26f
+      page: https://www.citizenwatch.com/us/en/product/BX1010-02E
+    periods: [{ from: 2019 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E784"
+    movementType: quartz
+    complications: [date, world-time, perpetual-calendar]
+    dials: [{ color: black }]

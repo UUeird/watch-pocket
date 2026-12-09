@@ -1,0 +1,24 @@
+name: "Avengers Doctor Doom"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW5027-44W
+references:
+  - ref: AW5027-44W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AW5027-44W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/erklvkylzy
+      page: https://www.citizenwatch.com/us/en/product/AW5027-44W
+    periods: [{ from: 2026 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]

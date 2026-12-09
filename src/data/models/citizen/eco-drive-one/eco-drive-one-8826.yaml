@@ -1,0 +1,185 @@
+name: "Eco-Drive One 8826"
+line: citizen/eco-drive-one
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AR5020-52A
+  - https://www.citizenwatch.com/us/en/product/AR5024-01E
+  - https://www.citizenwatch.com/us/en/product/AR5026-05A
+  - https://www.citizenwatch.com/us/en/product/AR5026-56A
+  - https://www.citizenwatch.com/us/en/product/AR5050-51L
+  - https://www.citizenwatch.com/us/en/product/AR5054-51E
+  - https://www.citizenwatch.com/us/en/product/AR5055-58E
+  - https://www.citizenwatch.com/us/en/product/AR5060-58E
+  - https://www.citizenwatch.com/us/en/product/AR5064-57L
+  - https://www.citizenwatch.com/us/en/product/AR5065-54W
+  - https://www.citizenwatch.com/us/en/product/AR5075-69E
+references:
+  - ref: AR5020-52A
+    website: https://www.citizenwatch.com/us/en/product/AR5020-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jmchwtmo4r
+      page: https://www.citizenwatch.com/us/en/product/AR5020-52A
+    periods: [{ from: 2022 }]
+    price: { amount: 3295, currency: USD, year: 2026 }
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5024-01E
+    website: https://www.citizenwatch.com/us/en/product/AR5024-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pf3degp64y
+      page: https://www.citizenwatch.com/us/en/product/AR5024-01E
+    periods: [{ from: 2017 }]
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AR5026-05A
+    website: https://www.citizenwatch.com/us/en/product/AR5026-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4yvikopw3v
+      page: https://www.citizenwatch.com/us/en/product/AR5026-05A
+    periods: [{ from: 2017 }]
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AR5026-56A
+    website: https://www.citizenwatch.com/us/en/product/AR5026-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/husecdxxgf
+      page: https://www.citizenwatch.com/us/en/product/AR5026-56A
+    periods: [{ from: 2022 }]
+    price: { amount: 3295, currency: USD, year: 2026 }
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5050-51L
+    website: https://www.citizenwatch.com/us/en/product/AR5050-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/moy7bkemxt
+      page: https://www.citizenwatch.com/us/en/product/AR5050-51L
+    periods: [{ from: 2022 }]
+    price: { amount: 3495, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5054-51E
+    website: https://www.citizenwatch.com/us/en/product/AR5054-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yuvkddntag
+      page: https://www.citizenwatch.com/us/en/product/AR5054-51E
+    periods: [{ from: 2022 }]
+    price: { amount: 3995, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5055-58E
+    website: https://www.citizenwatch.com/us/en/product/AR5055-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lgzkzgk04h
+      page: https://www.citizenwatch.com/us/en/product/AR5055-58E
+    periods: [{ from: 2022 }]
+    price: { amount: 3750, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5060-58E
+    website: https://www.citizenwatch.com/us/en/product/AR5060-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/exvw1e7ez0
+      page: https://www.citizenwatch.com/us/en/product/AR5060-58E
+    periods: [{ from: 2022 }]
+    price: { amount: 4750, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5064-57L
+    website: https://www.citizenwatch.com/us/en/product/AR5064-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fnrdsnumtn
+      page: https://www.citizenwatch.com/us/en/product/AR5064-57L
+    periods: [{ from: 2024 }]
+    price: { amount: 4995, currency: USD, year: 2026 }
+    caseSize: 38.6
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5065-54W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AR5065-54W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bzxrjmpjki
+      page: https://www.citizenwatch.com/us/en/product/AR5065-54W
+    periods: [{ from: 2026 }]
+    price: { amount: 3395, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR5075-69E
+    website: https://www.citizenwatch.com/us/en/product/AR5075-69E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bpkuadttjy
+      page: https://www.citizenwatch.com/us/en/product/AR5075-69E
+    periods: [{ from: 2022 }]
+    price: { amount: 3750, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8826"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

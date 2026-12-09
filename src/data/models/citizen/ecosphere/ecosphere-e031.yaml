@@ -1,0 +1,55 @@
+name: "Ecosphere E031"
+line: citizen/ecosphere
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM1003-05X
+  - https://www.citizenwatch.com/us/en/product/EM1005-00L
+  - https://www.citizenwatch.com/us/en/product/EM1006-07A
+references:
+  - ref: EM1003-05X
+    website: https://www.citizenwatch.com/us/en/product/EM1003-05X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vqfv0d9bjw
+      page: https://www.citizenwatch.com/us/en/product/EM1003-05X
+    periods: [{ from: 2020 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 34
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: brown }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: EM1005-00L
+    website: https://www.citizenwatch.com/us/en/product/EM1005-00L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/aadogbuslq
+      page: https://www.citizenwatch.com/us/en/product/EM1005-00L
+    periods: [{ from: 2022 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 34
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: EM1006-07A
+    website: https://www.citizenwatch.com/us/en/product/EM1006-07A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lgsepuuj7w
+      page: https://www.citizenwatch.com/us/en/product/EM1006-07A
+    periods: [{ from: 2020 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 34
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: fabric-strap }]

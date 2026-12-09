@@ -1,0 +1,39 @@
+name: "Crystal J710"
+line: citizen/crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE1146-71A
+  - https://www.citizenwatch.com/us/en/product/FE1147-79P
+references:
+  - ref: FE1146-71A
+    website: https://www.citizenwatch.com/us/en/product/FE1146-71A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s6va6pqh5p
+      page: https://www.citizenwatch.com/us/en/product/FE1146-71A
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE1147-79P
+    website: https://www.citizenwatch.com/us/en/product/FE1147-79P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bixxpucva3
+      page: https://www.citizenwatch.com/us/en/product/FE1147-79P
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

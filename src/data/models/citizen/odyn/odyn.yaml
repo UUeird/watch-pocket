@@ -1,0 +1,58 @@
+name: "Odyn"
+line: citizen/odyn
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7630-80L
+  - https://www.citizenwatch.com/us/en/product/BM7633-81X
+  - https://www.citizenwatch.com/us/en/product/BM7637-81H
+references:
+  - ref: BM7630-80L
+    website: https://www.citizenwatch.com/us/en/product/BM7630-80L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b6imnxm7to
+      page: https://www.citizenwatch.com/us/en/product/BM7630-80L
+    periods: [{ from: 2024 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7633-81X
+    website: https://www.citizenwatch.com/us/en/product/BM7633-81X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cvtsnah9cd
+      page: https://www.citizenwatch.com/us/en/product/BM7633-81X
+    periods: [{ from: 2024 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7637-81H
+    website: https://www.citizenwatch.com/us/en/product/BM7637-81H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6aopny4jtm
+      page: https://www.citizenwatch.com/us/en/product/BM7637-81H
+    periods: [{ from: 2024 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

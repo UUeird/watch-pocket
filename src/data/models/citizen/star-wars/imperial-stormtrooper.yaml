@@ -1,0 +1,23 @@
+name: "Imperial Stormtrooper"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1659-00W
+references:
+  - ref: AW1659-00W
+    website: https://www.citizenwatch.com/us/en/product/AW1659-00W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/86p5qmxd4s
+      page: https://www.citizenwatch.com/us/en/product/AW1659-00W
+    periods: [{ from: 2024 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

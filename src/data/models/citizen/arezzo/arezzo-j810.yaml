@@ -1,0 +1,40 @@
+name: "Arezzo J810"
+line: citizen/arezzo
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1690-51E
+  - https://www.citizenwatch.com/us/en/product/AW1694-50A
+references:
+  - ref: AW1690-51E
+    website: https://www.citizenwatch.com/us/en/product/AW1690-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bqvsmg8z1l
+      page: https://www.citizenwatch.com/us/en/product/AW1690-51E
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1694-50A
+    website: https://www.citizenwatch.com/us/en/product/AW1694-50A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iss3yqrrjt
+      page: https://www.citizenwatch.com/us/en/product/AW1694-50A
+    periods: [{ from: 2021 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

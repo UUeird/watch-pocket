@@ -1,0 +1,22 @@
+name: "Maleficent"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0595-51W
+references:
+  - ref: EM0595-51W
+    website: https://www.citizenwatch.com/us/en/product/EM0595-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hg8cj6jsyh
+      page: https://www.citizenwatch.com/us/en/product/EM0595-51W
+    periods: [{ from: 2019 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 34
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

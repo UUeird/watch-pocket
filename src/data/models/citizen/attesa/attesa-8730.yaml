@@ -1,0 +1,57 @@
+name: "ATTESA 8730"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU0060-09H
+  - https://www.citizenwatch.com/us/en/product/BU0060-68E
+  - https://www.citizenwatch.com/us/en/product/BU0065-64E
+references:
+  - ref: BU0060-09H
+    website: https://www.citizenwatch.com/us/en/product/BU0060-09H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kwsf64xfmj
+      page: https://www.citizenwatch.com/us/en/product/BU0060-09H
+    periods: [{ from: 2023 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU0060-68E
+    website: https://www.citizenwatch.com/us/en/product/BU0060-68E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c4sjmqvhti
+      page: https://www.citizenwatch.com/us/en/product/BU0060-68E
+    periods: [{ from: 2022 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU0065-64E
+    website: https://www.citizenwatch.com/us/en/product/BU0065-64E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nwjjmcoizj
+      page: https://www.citizenwatch.com/us/en/product/BU0065-64E
+    periods: [{ from: 2023 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

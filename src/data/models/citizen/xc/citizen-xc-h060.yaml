@@ -1,0 +1,236 @@
+name: "Citizen xC H060"
+line: citizen/xc
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/ES9004-52A
+  - https://www.citizenwatch.com/us/en/product/ES9005-50W
+  - https://www.citizenwatch.com/us/en/product/ES9360-58L
+  - https://www.citizenwatch.com/us/en/product/ES9440-51L
+  - https://www.citizenwatch.com/us/en/product/ES9440-51W
+  - https://www.citizenwatch.com/us/en/product/ES9440-51X
+  - https://www.citizenwatch.com/us/en/product/ES9442-04W
+  - https://www.citizenwatch.com/us/en/product/ES9442-55A
+  - https://www.citizenwatch.com/us/en/product/ES9445-06A
+  - https://www.citizenwatch.com/us/en/product/ES9446-54W
+  - https://www.citizenwatch.com/us/en/product/ES9447-51A
+  - https://www.citizenwatch.com/us/en/product/ES9460-61L
+  - https://www.citizenwatch.com/us/en/product/ES9490-95L
+  - https://www.citizenwatch.com/us/en/product/ES9492-57D
+references:
+  - ref: ES9004-52A
+    website: https://www.citizenwatch.com/us/en/product/ES9004-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z9d92i8jc7
+      page: https://www.citizenwatch.com/us/en/product/ES9004-52A
+    periods: [{ from: 2022 }]
+    price: { amount: 975, currency: USD, year: 2026 }
+    caseSize: 25
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9005-50W
+    website: https://www.citizenwatch.com/us/en/product/ES9005-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yawc0g90az
+      page: https://www.citizenwatch.com/us/en/product/ES9005-50W
+    periods: [{ from: 2022 }]
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 25
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9360-58L
+    website: https://www.citizenwatch.com/us/en/product/ES9360-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qsqix3ki28
+      page: https://www.citizenwatch.com/us/en/product/ES9360-58L
+    periods: [{ from: 2020 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 24.9
+    metals: [steel]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9440-51L
+    website: https://www.citizenwatch.com/us/en/product/ES9440-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uh6hp4twmd
+      page: https://www.citizenwatch.com/us/en/product/ES9440-51L
+    periods: [{ from: 2020 }]
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9440-51W
+    website: https://www.citizenwatch.com/us/en/product/ES9440-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ec9kycfgu8
+      page: https://www.citizenwatch.com/us/en/product/ES9440-51W
+    periods: [{ from: 2020 }]
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9440-51X
+    website: https://www.citizenwatch.com/us/en/product/ES9440-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xasb7df87z
+      page: https://www.citizenwatch.com/us/en/product/ES9440-51X
+    periods: [{ from: 2022 }]
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9442-04W
+    website: https://www.citizenwatch.com/us/en/product/ES9442-04W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nnclqcrxnl
+      page: https://www.citizenwatch.com/us/en/product/ES9442-04W
+    periods: [{ from: 2020 }]
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: ES9442-55A
+    website: https://www.citizenwatch.com/us/en/product/ES9442-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/er8kai4keo
+      page: https://www.citizenwatch.com/us/en/product/ES9442-55A
+    periods: [{ from: 2022 }]
+    price: { amount: 1425, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9445-06A
+    website: https://www.citizenwatch.com/us/en/product/ES9445-06A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2fcgstdgxu
+      page: https://www.citizenwatch.com/us/en/product/ES9445-06A
+    periods: [{ from: 2022 }]
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: ES9446-54W
+    website: https://www.citizenwatch.com/us/en/product/ES9446-54W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oi0xqwlsvq
+      page: https://www.citizenwatch.com/us/en/product/ES9446-54W
+    periods: [{ from: 2022 }]
+    price: { amount: 1325, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9447-51A
+    website: https://www.citizenwatch.com/us/en/product/ES9447-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kunystwnhl
+      page: https://www.citizenwatch.com/us/en/product/ES9447-51A
+    periods: [{ from: 2022 }]
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9460-61L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/ES9460-61L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nynqlo9f3z
+      page: https://www.citizenwatch.com/us/en/product/ES9460-61L
+    periods: [{ from: 2023 }]
+    price: { amount: 1495, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9490-95L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/ES9490-95L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kwn1iedlk8
+      page: https://www.citizenwatch.com/us/en/product/ES9490-95L
+    periods: [{ from: 2025 }]
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: ES9492-57D
+    website: https://www.citizenwatch.com/us/en/product/ES9492-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z1mxssuvrs
+      page: https://www.citizenwatch.com/us/en/product/ES9492-57D
+    periods: [{ from: 2025 }]
+    price: { amount: 1025, currency: USD, year: 2026 }
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

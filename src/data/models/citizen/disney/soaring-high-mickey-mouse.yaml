@@ -1,0 +1,24 @@
+name: "Soaring High Mickey Mouse"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1862-06W
+references:
+  - ref: AW1862-06W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AW1862-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jeikbewcre
+      page: https://www.citizenwatch.com/us/en/product/AW1862-06W
+    periods: [{ from: 2025 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

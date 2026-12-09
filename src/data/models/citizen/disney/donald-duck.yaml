@@ -1,0 +1,39 @@
+name: "Donald Duck"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0075-06W
+  - https://www.citizenwatch.com/us/en/product/AW1790-05W
+references:
+  - ref: AW0075-06W
+    website: https://www.citizenwatch.com/us/en/product/AW0075-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pdmozgce15
+      page: https://www.citizenwatch.com/us/en/product/AW0075-06W
+    periods: [{ from: 2020 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1790-05W
+    website: https://www.citizenwatch.com/us/en/product/AW1790-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lrfksmdfif
+      page: https://www.citizenwatch.com/us/en/product/AW1790-05W
+    periods: [{ from: 2023 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,22 @@
+name: "Moana's Ocean Adventure"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE6182-46Y
+references:
+  - ref: FE6182-46Y
+    website: https://www.citizenwatch.com/us/en/product/FE6182-46Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2nsn5xlji4
+      page: https://www.citizenwatch.com/us/en/product/FE6182-46Y
+    periods: [{ from: 2026 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: leather-strap }]

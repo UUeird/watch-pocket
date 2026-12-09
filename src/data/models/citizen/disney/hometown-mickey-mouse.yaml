@@ -1,0 +1,23 @@
+name: "Hometown Mickey Mouse"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0088-04W
+references:
+  - ref: AW0088-04W
+    website: https://www.citizenwatch.com/us/en/product/AW0088-04W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eyppcaqwqn
+      page: https://www.citizenwatch.com/us/en/product/AW0088-04W
+    periods: [{ from: 2025 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: champagne, name: "Beige" }]
+    bracelets: [{ type: leather-strap }]

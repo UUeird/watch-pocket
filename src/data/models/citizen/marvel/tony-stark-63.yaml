@@ -1,0 +1,23 @@
+name: "Tony Stark '63"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW2075-05W
+references:
+  - ref: AW2075-05W
+    website: https://www.citizenwatch.com/us/en/product/AW2075-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7cohjvchwx
+      page: https://www.citizenwatch.com/us/en/product/AW2075-05W
+    periods: [{ from: 2023 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

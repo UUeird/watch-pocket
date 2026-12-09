@@ -1,0 +1,24 @@
+name: "Legends 85th Anniversary"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW2085-61W
+references:
+  - ref: AW2085-61W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AW2085-61W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6vceyyg8te
+      page: https://www.citizenwatch.com/us/en/product/AW2085-61W
+    periods: [{ from: 2024 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

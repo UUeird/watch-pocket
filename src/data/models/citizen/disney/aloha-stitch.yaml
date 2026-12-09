@@ -1,0 +1,22 @@
+name: "Aloha, Stitch!"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE2108-59W
+references:
+  - ref: FE2108-59W
+    website: https://www.citizenwatch.com/us/en/product/FE2108-59W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fmvm39bum0
+      page: https://www.citizenwatch.com/us/en/product/FE2108-59W
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 29.2
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

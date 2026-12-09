@@ -1,0 +1,22 @@
+name: "Empowered Minnie Mouse"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE6084-70W
+references:
+  - ref: FE6084-70W
+    website: https://www.citizenwatch.com/us/en/product/FE6084-70W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ditbkqq2ic
+      page: https://www.citizenwatch.com/us/en/product/FE6084-70W
+    periods: [{ from: 2024 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

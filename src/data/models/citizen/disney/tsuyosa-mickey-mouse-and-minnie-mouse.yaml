@@ -1,0 +1,23 @@
+name: "TSUYOSA Mickey Mouse and Minnie Mouse"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/PAIRS-DIS-TSUYOSA
+references:
+  - ref: PAIRS-DIS-TSUYOSA
+    website: https://www.citizenwatch.com/us/en/product/PAIRS-DIS-TSUYOSA
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kb3fmodzw2
+      page: https://www.citizenwatch.com/us/en/product/PAIRS-DIS-TSUYOSA
+    periods: [{ from: 2025 }]
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: unisex
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

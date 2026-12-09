@@ -1,0 +1,22 @@
+name: "Stormtrooper Icon watch"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1430-86ESY22
+references:
+  - ref: AW1430-86ESY22
+    website: https://www.citizenwatch.com/us/en/product/AW1430-86ESY22
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d7gj8clcmp
+      page: https://www.citizenwatch.com/us/en/product/AW1430-86ESY22
+    periods: [{ from: 2022 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

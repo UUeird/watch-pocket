@@ -1,0 +1,22 @@
+name: "Corso E001"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW3144-51A
+references:
+  - ref: EW3144-51A
+    website: https://www.citizenwatch.com/us/en/product/EW3144-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fhamz3rwqq
+      page: https://www.citizenwatch.com/us/en/product/EW3144-51A
+    periods: [{ from: 2008 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 27
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E001"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

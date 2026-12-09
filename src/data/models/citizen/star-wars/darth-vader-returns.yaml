@@ -1,0 +1,24 @@
+name: "Darth Vader Returns"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7255-61W
+references:
+  - ref: BM7255-61W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BM7255-61W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4sryavpdxq
+      page: https://www.citizenwatch.com/us/en/product/BM7255-61W
+    periods: [{ from: 2024 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

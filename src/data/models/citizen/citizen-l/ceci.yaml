@@ -4,6 +4,15 @@ style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/EM1161-55L
   - https://www.citizenwatch.com/us/en/product/EM1162-52A
+  - https://www.citizenwatch.com/us/en/product/EM1160-58E
+  - https://www.citizenwatch.com/us/en/product/EM1163-09X
+  - https://www.citizenwatch.com/us/en/product/EM1166-01Z
+  - https://www.citizenwatch.com/us/en/product/EM0790-55N
+  - https://www.citizenwatch.com/us/en/product/EM0794-54D
+  - https://www.citizenwatch.com/us/en/product/EM0796-59Y
+  - https://www.citizenwatch.com/us/en/product/EM0796-75D
+  - https://www.citizenwatch.com/us/en/product/EM0952-55A
+  - https://www.citizenwatch.com/us/en/product/EM0954-50E
 references:
   - ref: EM1161-55L
     website: https://www.citizenwatch.com/us/en/product/EM1161-55L
@@ -37,4 +46,144 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1160-58E
+    website: https://www.citizenwatch.com/us/en/product/EM1160-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9trcdos2zc
+      page: https://www.citizenwatch.com/us/en/product/EM1160-58E
+    periods: [{ from: 2025 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 31.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1163-09X
+    website: https://www.citizenwatch.com/us/en/product/EM1163-09X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tg4p6qd9nn
+      page: https://www.citizenwatch.com/us/en/product/EM1163-09X
+    periods: [{ from: 2024 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap, name: "Apple leather" }]
+  - ref: EM1166-01Z
+    website: https://www.citizenwatch.com/us/en/product/EM1166-01Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tdc2fm9i1f
+      page: https://www.citizenwatch.com/us/en/product/EM1166-01Z
+    periods: [{ from: 2024 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+  - ref: EM0790-55N
+    website: https://www.citizenwatch.com/us/en/product/EM0790-55N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uvmc4g5okx
+      page: https://www.citizenwatch.com/us/en/product/EM0790-55N
+    periods: [{ from: 2019 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0794-54D
+    website: https://www.citizenwatch.com/us/en/product/EM0794-54D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2pjem0vjaa
+      page: https://www.citizenwatch.com/us/en/product/EM0794-54D
+    periods: [{ from: 2019 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0796-59Y
+    website: https://www.citizenwatch.com/us/en/product/EM0796-59Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5dtd6pi0ul
+      page: https://www.citizenwatch.com/us/en/product/EM0796-59Y
+    periods: [{ from: 2019 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0796-75D
+    website: https://www.citizenwatch.com/us/en/product/EM0796-75D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2ffferlusi
+      page: https://www.citizenwatch.com/us/en/product/EM0796-75D
+    periods: [{ from: 2019 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0952-55A
+    website: https://www.citizenwatch.com/us/en/product/EM0952-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v3mflh4ql6
+      page: https://www.citizenwatch.com/us/en/product/EM0952-55A
+    periods: [{ from: 2021 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0954-50E
+    website: https://www.citizenwatch.com/us/en/product/EM0954-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rvnbvvbcus
+      page: https://www.citizenwatch.com/us/en/product/EM0954-50E
+    periods: [{ from: 2021 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
     bracelets: [{ type: bracelet }]

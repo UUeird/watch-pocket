@@ -1,0 +1,91 @@
+name: "Avion B620"
+line: citizen/avion
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4210-24E
+  - https://www.citizenwatch.com/us/en/product/CA4211-72L
+  - https://www.citizenwatch.com/us/en/product/CA4213-18L
+  - https://www.citizenwatch.com/us/en/product/CA4477-08X
+  - https://www.citizenwatch.com/us/en/product/CA4478-56L
+references:
+  - ref: CA4210-24E
+    website: https://www.citizenwatch.com/us/en/product/CA4210-24E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wh6zbiprbo
+      page: https://www.citizenwatch.com/us/en/product/CA4210-24E
+    periods: [{ from: 2015 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA4211-72L
+    website: https://www.citizenwatch.com/us/en/product/CA4211-72L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x7o2fkse9w
+      page: https://www.citizenwatch.com/us/en/product/CA4211-72L
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4213-18L
+    website: https://www.citizenwatch.com/us/en/product/CA4213-18L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rokpchl8y0
+      page: https://www.citizenwatch.com/us/en/product/CA4213-18L
+    periods: [{ from: 2019 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA4477-08X
+    website: https://www.citizenwatch.com/us/en/product/CA4477-08X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eipmex7yuo
+      page: https://www.citizenwatch.com/us/en/product/CA4477-08X
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA4478-56L
+    website: https://www.citizenwatch.com/us/en/product/CA4478-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iogluan4gg
+      page: https://www.citizenwatch.com/us/en/product/CA4478-56L
+    periods: [{ from: 2022 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

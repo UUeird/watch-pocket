@@ -1,0 +1,39 @@
+name: "Luke Skywalker"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0760-09W
+  - https://www.citizenwatch.com/us/en/product/CA0768-07W
+references:
+  - ref: CA0760-09W
+    website: https://www.citizenwatch.com/us/en/product/CA0760-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/efgzb2s4qc
+      page: https://www.citizenwatch.com/us/en/product/CA0760-09W
+    periods: [{ from: 2020 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: champagne, name: "Beige" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA0768-07W
+    website: https://www.citizenwatch.com/us/en/product/CA0768-07W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4tybmcxf62
+      page: https://www.citizenwatch.com/us/en/product/CA0768-07W
+    periods: [{ from: 2023 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

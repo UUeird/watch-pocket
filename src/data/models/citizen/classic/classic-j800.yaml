@@ -1,0 +1,58 @@
+name: "Classic J800"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0081-54L
+  - https://www.citizenwatch.com/us/en/product/AW0082-01A
+  - https://www.citizenwatch.com/us/en/product/AW0089-52E
+references:
+  - ref: AW0081-54L
+    website: https://www.citizenwatch.com/us/en/product/AW0081-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wukmpzvlvw
+      page: https://www.citizenwatch.com/us/en/product/AW0081-54L
+    periods: [{ from: 2021 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW0082-01A
+    website: https://www.citizenwatch.com/us/en/product/AW0082-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qwkqti8srk
+      page: https://www.citizenwatch.com/us/en/product/AW0082-01A
+    periods: [{ from: 2021 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW0089-52E
+    website: https://www.citizenwatch.com/us/en/product/AW0089-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rwqryfvle2
+      page: https://www.citizenwatch.com/us/en/product/AW0089-52E
+    periods: [{ from: 2026 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

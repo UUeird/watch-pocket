@@ -1,0 +1,36 @@
+name: "Fio G626"
+line: citizen/fio
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EG7081-51L
+  - https://www.citizenwatch.com/us/en/product/EG7086-57P
+references:
+  - ref: EG7081-51L
+    website: https://www.citizenwatch.com/us/en/product/EG7081-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/momdyhvhjm
+      page: https://www.citizenwatch.com/us/en/product/EG7081-51L
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 18.4
+    metals: [steel]
+    crystal: mineral
+    movement: "G626"
+    movementType: quartz
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: EG7086-57P
+    website: https://www.citizenwatch.com/us/en/product/EG7086-57P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qo3evbzra4
+      page: https://www.citizenwatch.com/us/en/product/EG7086-57P
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 18.4
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "G626"
+    movementType: quartz
+    dials: [{ color: gold }]
+    bracelets: [{ type: bracelet }]

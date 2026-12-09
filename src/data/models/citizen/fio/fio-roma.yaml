@@ -1,0 +1,51 @@
+name: "Fio Roma"
+line: citizen/fio
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EG2790-12A
+  - https://www.citizenwatch.com/us/en/product/EG2797-13A
+  - https://www.citizenwatch.com/us/en/product/EG2799-18W
+references:
+  - ref: EG2790-12A
+    website: https://www.citizenwatch.com/us/en/product/EG2790-12A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1sz9bq8axq
+      page: https://www.citizenwatch.com/us/en/product/EG2790-12A
+    periods: [{ from: 2026 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 24.5
+    metals: [steel]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EG2797-13A
+    website: https://www.citizenwatch.com/us/en/product/EG2797-13A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5hfrd7vpcj
+      page: https://www.citizenwatch.com/us/en/product/EG2797-13A
+    periods: [{ from: 2026 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 24.5
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EG2799-18W
+    website: https://www.citizenwatch.com/us/en/product/EG2799-18W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/heqch0gv0l
+      page: https://www.citizenwatch.com/us/en/product/EG2799-18W
+    periods: [{ from: 2026 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 24.5
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    bracelets: [{ type: leather-strap }]

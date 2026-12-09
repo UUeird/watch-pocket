@@ -1,0 +1,22 @@
+name: "Celestial Mickey"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE6098-08W
+references:
+  - ref: FE6098-08W
+    website: https://www.citizenwatch.com/us/en/product/FE6098-08W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vmen1vqjik
+      page: https://www.citizenwatch.com/us/en/product/FE6098-08W
+    periods: [{ from: 2021 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 35
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

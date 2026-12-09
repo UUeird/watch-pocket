@@ -1,0 +1,76 @@
+name: "Crystal B612"
+line: citizen/crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0750-53E
+  - https://www.citizenwatch.com/us/en/product/CA0752-58L
+  - https://www.citizenwatch.com/us/en/product/CA0753-55E
+  - https://www.citizenwatch.com/us/en/product/FB3002-53P
+references:
+  - ref: CA0750-53E
+    website: https://www.citizenwatch.com/us/en/product/CA0750-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v7woeikquv
+      page: https://www.citizenwatch.com/us/en/product/CA0750-53E
+    periods: [{ from: 2020 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0752-58L
+    website: https://www.citizenwatch.com/us/en/product/CA0752-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pqjhrf4lzn
+      page: https://www.citizenwatch.com/us/en/product/CA0752-58L
+    periods: [{ from: 2020 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0753-55E
+    website: https://www.citizenwatch.com/us/en/product/CA0753-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z16c65rfjc
+      page: https://www.citizenwatch.com/us/en/product/CA0753-55E
+    periods: [{ from: 2020 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: FB3002-53P
+    website: https://www.citizenwatch.com/us/en/product/FB3002-53P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rtiq5awqvl
+      page: https://www.citizenwatch.com/us/en/product/FB3002-53P
+    periods: [{ from: 2014 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

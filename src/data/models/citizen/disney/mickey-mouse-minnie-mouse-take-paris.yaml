@@ -1,0 +1,22 @@
+name: "Mickey Mouse & Minnie Mouse Take Paris"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE2103-52D
+references:
+  - ref: FE2103-52D
+    website: https://www.citizenwatch.com/us/en/product/FE2103-52D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ahyrrfddie
+      page: https://www.citizenwatch.com/us/en/product/FE2103-52D
+    periods: [{ from: 2025 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 29.2
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J730"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

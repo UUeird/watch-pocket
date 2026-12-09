@@ -1,0 +1,22 @@
+name: "Princess Leia"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2251-81W
+references:
+  - ref: EW2251-81W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EW2251-81W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/juz3hp6f0w
+      page: https://www.citizenwatch.com/us/en/product/EW2251-81W
+    periods: [{ from: 2019 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: sapphire
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

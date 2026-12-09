@@ -1,0 +1,91 @@
+name: "Promaster Dive 46mm"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0230-04E
+  - https://www.citizenwatch.com/us/en/product/BN0231-01L
+  - https://www.citizenwatch.com/us/en/product/BN0231-52L
+  - https://www.citizenwatch.com/us/en/product/BN0235-01E
+  - https://www.citizenwatch.com/us/en/product/BN0238-02L
+references:
+  - ref: BN0230-04E
+    website: https://www.citizenwatch.com/us/en/product/BN0230-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nsphhndpnr
+      page: https://www.citizenwatch.com/us/en/product/BN0230-04E
+    periods: [{ from: 2022 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0231-01L
+    website: https://www.citizenwatch.com/us/en/product/BN0231-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gmwy8btt9k
+      page: https://www.citizenwatch.com/us/en/product/BN0231-01L
+    periods: [{ from: 2022 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0231-52L
+    website: https://www.citizenwatch.com/us/en/product/BN0231-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bmqtavyapx
+      page: https://www.citizenwatch.com/us/en/product/BN0231-52L
+    periods: [{ from: 2023 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0235-01E
+    website: https://www.citizenwatch.com/us/en/product/BN0235-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oggf0j8ute
+      page: https://www.citizenwatch.com/us/en/product/BN0235-01E
+    periods: [{ from: 2022 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0238-02L
+    website: https://www.citizenwatch.com/us/en/product/BN0238-02L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9ldlcxgoot
+      page: https://www.citizenwatch.com/us/en/product/BN0238-02L
+    periods: [{ from: 2023 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

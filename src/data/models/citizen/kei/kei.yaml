@@ -1,0 +1,59 @@
+name: "Kei"
+line: citizen/kei
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK0051-51J
+  - https://www.citizenwatch.com/us/en/product/NK0051-51M
+  - https://www.citizenwatch.com/us/en/product/NK0055-51Q
+references:
+  - ref: NK0051-51J
+    website: https://www.citizenwatch.com/us/en/product/NK0051-51J
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lxkuh6445z
+      page: https://www.citizenwatch.com/us/en/product/NK0051-51J
+    periods: [{ from: 2026 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK0051-51M
+    website: https://www.citizenwatch.com/us/en/product/NK0051-51M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/41zi9ve96r
+      page: https://www.citizenwatch.com/us/en/product/NK0051-51M
+    periods: [{ from: 2026 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK0055-51Q
+    website: https://www.citizenwatch.com/us/en/product/NK0055-51Q
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qpjptznjxu
+      page: https://www.citizenwatch.com/us/en/product/NK0055-51Q
+    periods: [{ from: 2026 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

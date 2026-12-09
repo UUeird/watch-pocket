@@ -1,0 +1,56 @@
+name: "Corso E013"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2582-59A
+  - https://www.citizenwatch.com/us/en/product/EW2584-53L
+  - https://www.citizenwatch.com/us/en/product/EW2586-58E
+references:
+  - ref: EW2582-59A
+    website: https://www.citizenwatch.com/us/en/product/EW2582-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zyfyhsrwue
+      page: https://www.citizenwatch.com/us/en/product/EW2582-59A
+    periods: [{ from: 2020 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2584-53L
+    website: https://www.citizenwatch.com/us/en/product/EW2584-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0kuscx6ucp
+      page: https://www.citizenwatch.com/us/en/product/EW2584-53L
+    periods: [{ from: 2020 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2586-58E
+    website: https://www.citizenwatch.com/us/en/product/EW2586-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nwapd2gedk
+      page: https://www.citizenwatch.com/us/en/product/EW2586-58E
+    periods: [{ from: 2020 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,38 @@
+name: "Ariel"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0820-56N
+  - https://www.citizenwatch.com/us/en/product/GA1073-63W
+references:
+  - ref: EM0820-56N
+    website: https://www.citizenwatch.com/us/en/product/EM0820-56N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zpqsdy4d18
+      page: https://www.citizenwatch.com/us/en/product/EM0820-56N
+    periods: [{ from: 2019 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: green, name: "Teal" }]
+    bracelets: [{ type: bracelet }]
+  - ref: GA1073-63W
+    website: https://www.citizenwatch.com/us/en/product/GA1073-63W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/okqiy2yy3w
+      page: https://www.citizenwatch.com/us/en/product/GA1073-63W
+    periods: [{ from: 2023 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

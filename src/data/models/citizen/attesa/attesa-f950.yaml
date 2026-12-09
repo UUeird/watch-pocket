@@ -1,0 +1,313 @@
+name: "ATTESA F950"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC4016-67E
+  - https://www.citizenwatch.com/us/en/product/CC4050-18L
+  - https://www.citizenwatch.com/us/en/product/CC4054-68L
+  - https://www.citizenwatch.com/us/en/product/CC4055-14H
+  - https://www.citizenwatch.com/us/en/product/CC4055-65E
+  - https://www.citizenwatch.com/us/en/product/CC4056-62W
+  - https://www.citizenwatch.com/us/en/product/CC4057-60E
+  - https://www.citizenwatch.com/us/en/product/CC4058-67X
+  - https://www.citizenwatch.com/us/en/product/CC4059-64L
+  - https://www.citizenwatch.com/us/en/product/CC4066-69E
+  - https://www.citizenwatch.com/us/en/product/CC4074-61W
+  - https://www.citizenwatch.com/us/en/product/CC4075-50L
+  - https://www.citizenwatch.com/us/en/product/CC4077-71Z
+  - https://www.citizenwatch.com/us/en/product/CC4104-53E
+  - https://www.citizenwatch.com/us/en/product/CC4105-69E
+  - https://www.citizenwatch.com/us/en/product/CC4106-74E
+  - https://www.citizenwatch.com/us/en/product/CC4107-80H
+references:
+  - ref: CC4016-67E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4016-67E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8b1k0i858k
+      page: https://www.citizenwatch.com/us/en/product/CC4016-67E
+    periods: [{ from: 2022 }]
+    price: { amount: 3395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4050-18L
+    website: https://www.citizenwatch.com/us/en/product/CC4050-18L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/szsshzcdy6
+      page: https://www.citizenwatch.com/us/en/product/CC4050-18L
+    periods: [{ from: 2025 }]
+    price: { amount: 2025, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CC4054-68L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4054-68L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/girh4yhuca
+      page: https://www.citizenwatch.com/us/en/product/CC4054-68L
+    periods: [{ from: 2023 }]
+    price: { amount: 2395, currency: USD, year: 2026 }
+    caseSize: 44.5
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4055-14H
+    website: https://www.citizenwatch.com/us/en/product/CC4055-14H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mr5yzyhanw
+      page: https://www.citizenwatch.com/us/en/product/CC4055-14H
+    periods: [{ from: 2023 }]
+    price: { amount: 2275, currency: USD, year: 2026 }
+    caseSize: 44.5
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CC4055-65E
+    website: https://www.citizenwatch.com/us/en/product/CC4055-65E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/shigfv2eqr
+      page: https://www.citizenwatch.com/us/en/product/CC4055-65E
+    periods: [{ from: 2023 }]
+    price: { amount: 2225, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4056-62W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4056-62W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/casqlwh4hc
+      page: https://www.citizenwatch.com/us/en/product/CC4056-62W
+    periods: [{ from: 2023 }]
+    price: { amount: 3395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: red, name: "Burgundy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4057-60E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4057-60E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rqnsjptnvp
+      page: https://www.citizenwatch.com/us/en/product/CC4057-60E
+    periods: [{ from: 2024 }]
+    price: { amount: 2295, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4058-67X
+    website: https://www.citizenwatch.com/us/en/product/CC4058-67X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ep43aveclz
+      page: https://www.citizenwatch.com/us/en/product/CC4058-67X
+    periods: [{ from: 2024 }]
+    price: { amount: 2225, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4059-64L
+    website: https://www.citizenwatch.com/us/en/product/CC4059-64L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/onrw9ptrhx
+      page: https://www.citizenwatch.com/us/en/product/CC4059-64L
+    periods: [{ from: 2024 }]
+    price: { amount: 2225, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4066-69E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4066-69E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qwlufrtkxs
+      page: https://www.citizenwatch.com/us/en/product/CC4066-69E
+    periods: [{ from: 2022 }]
+    price: { amount: 3550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4074-61W
+    website: https://www.citizenwatch.com/us/en/product/CC4074-61W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sctcsohs5c
+      page: https://www.citizenwatch.com/us/en/product/CC4074-61W
+    periods: [{ from: 2024 }]
+    price: { amount: 2225, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4075-50L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4075-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/osqacfynzi
+      page: https://www.citizenwatch.com/us/en/product/CC4075-50L
+    periods: [{ from: 2025 }]
+    price: { amount: 2025, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4077-71Z
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4077-71Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cplo3v8ogq
+      page: https://www.citizenwatch.com/us/en/product/CC4077-71Z
+    periods: [{ from: 2026 }]
+    price: { amount: 2195, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4104-53E
+    website: https://www.citizenwatch.com/us/en/product/CC4104-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1idrym3kis
+      page: https://www.citizenwatch.com/us/en/product/CC4104-53E
+    periods: [{ from: 2025 }]
+    price: { amount: 2025, currency: USD, year: 2026 }
+    caseSize: 43.2
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4105-69E
+    website: https://www.citizenwatch.com/us/en/product/CC4105-69E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kcuget42lz
+      page: https://www.citizenwatch.com/us/en/product/CC4105-69E
+    periods: [{ from: 2025 }]
+    price: { amount: 2025, currency: USD, year: 2026 }
+    caseSize: 43.2
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4106-74E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4106-74E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pmimdnaoi9
+      page: https://www.citizenwatch.com/us/en/product/CC4106-74E
+    periods: [{ from: 2025 }]
+    price: { amount: 2125, currency: USD, year: 2026 }
+    caseSize: 43.2
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC4107-80H
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4107-80H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zxfdgkrhby
+      page: https://www.citizenwatch.com/us/en/product/CC4107-80H
+    periods: [{ from: 2026 }]
+    price: { amount: 2195, currency: USD, year: 2026 }
+    caseSize: 43.2
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

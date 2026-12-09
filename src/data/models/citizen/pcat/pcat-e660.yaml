@@ -1,0 +1,200 @@
+name: "PCAT E660"
+line: citizen/pcat
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB5874-81L
+  - https://www.citizenwatch.com/us/en/product/CB5876-60E
+  - https://www.citizenwatch.com/us/en/product/CB5878-56E
+  - https://www.citizenwatch.com/us/en/product/CB5880-54L
+  - https://www.citizenwatch.com/us/en/product/CB5886-58H
+  - https://www.citizenwatch.com/us/en/product/CB5887-55H
+  - https://www.citizenwatch.com/us/en/product/CB5896-54X
+  - https://www.citizenwatch.com/us/en/product/CB5912-50E
+  - https://www.citizenwatch.com/us/en/product/CB5916-59L
+  - https://www.citizenwatch.com/us/en/product/CB5918-02L
+  - https://www.citizenwatch.com/us/en/product/CB5919-00X
+references:
+  - ref: CB5874-81L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CB5874-81L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wwzsflhnsr
+      page: https://www.citizenwatch.com/us/en/product/CB5874-81L
+    periods: [{ from: 2025 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5876-60E
+    website: https://www.citizenwatch.com/us/en/product/CB5876-60E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/awim7tqj7e
+      page: https://www.citizenwatch.com/us/en/product/CB5876-60E
+    periods: [{ from: 2023 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5878-56E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CB5878-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/omqjitbklp
+      page: https://www.citizenwatch.com/us/en/product/CB5878-56E
+    periods: [{ from: 2024 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5880-54L
+    website: https://www.citizenwatch.com/us/en/product/CB5880-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tobd6aeyhc
+      page: https://www.citizenwatch.com/us/en/product/CB5880-54L
+    periods: [{ from: 2019 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5886-58H
+    website: https://www.citizenwatch.com/us/en/product/CB5886-58H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tfyuqndtbh
+      page: https://www.citizenwatch.com/us/en/product/CB5886-58H
+    periods: [{ from: 2020 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5887-55H
+    website: https://www.citizenwatch.com/us/en/product/CB5887-55H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9w4vnbnncl
+      page: https://www.citizenwatch.com/us/en/product/CB5887-55H
+    periods: [{ from: 2019 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5896-54X
+    website: https://www.citizenwatch.com/us/en/product/CB5896-54X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4gxos7iij1
+      page: https://www.citizenwatch.com/us/en/product/CB5896-54X
+    periods: [{ from: 2019 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5912-50E
+    website: https://www.citizenwatch.com/us/en/product/CB5912-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2pccwmisnl
+      page: https://www.citizenwatch.com/us/en/product/CB5912-50E
+    periods: [{ from: 2021 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5916-59L
+    website: https://www.citizenwatch.com/us/en/product/CB5916-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ofnfnpois9
+      page: https://www.citizenwatch.com/us/en/product/CB5916-59L
+    periods: [{ from: 2021 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5918-02L
+    website: https://www.citizenwatch.com/us/en/product/CB5918-02L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zkelh7nizj
+      page: https://www.citizenwatch.com/us/en/product/CB5918-02L
+    periods: [{ from: 2021 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CB5919-00X
+    website: https://www.citizenwatch.com/us/en/product/CB5919-00X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/crpdzsekuv
+      page: https://www.citizenwatch.com/us/en/product/CB5919-00X
+    periods: [{ from: 2021 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

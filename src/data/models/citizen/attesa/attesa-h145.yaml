@@ -1,0 +1,60 @@
+name: "ATTESA H145"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB0215-18L
+  - https://www.citizenwatch.com/us/en/product/CB0217-71E
+  - https://www.citizenwatch.com/us/en/product/CB0288-65L
+references:
+  - ref: CB0215-18L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CB0215-18L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xoi8rlnpas
+      page: https://www.citizenwatch.com/us/en/product/CB0215-18L
+    periods: [{ from: 2023 }]
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CB0217-71E
+    website: https://www.citizenwatch.com/us/en/product/CB0217-71E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g0htdjluya
+      page: https://www.citizenwatch.com/us/en/product/CB0217-71E
+    periods: [{ from: 2023 }]
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 42.5
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB0288-65L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CB0288-65L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3vtanp8tmi
+      page: https://www.citizenwatch.com/us/en/product/CB0288-65L
+    periods: [{ from: 2025 }]
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 40.6
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

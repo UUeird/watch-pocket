@@ -1,0 +1,38 @@
+name: "Silhouette Crystal E033"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM1020-57L
+  - https://www.citizenwatch.com/us/en/product/EM1022-51D
+references:
+  - ref: EM1020-57L
+    website: https://www.citizenwatch.com/us/en/product/EM1020-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bczzkejx3f
+      page: https://www.citizenwatch.com/us/en/product/EM1020-57L
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 34
+    metals: [steel]
+    crystal: mineral
+    movement: "E033"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1022-51D
+    website: https://www.citizenwatch.com/us/en/product/EM1022-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oc4idbmmks
+      page: https://www.citizenwatch.com/us/en/product/EM1022-51D
+    periods: [{ from: 2022 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 34
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E033"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -9,6 +9,10 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EM1140-80L
   - https://www.citizenwatch.com/us/en/product/EM1142-84L
   - https://www.citizenwatch.com/us/en/product/EM1143-81Z
+  - https://www.citizenwatch.com/us/en/product/EM1060-52N
+  - https://www.citizenwatch.com/us/en/product/EM1060-87L
+  - https://www.citizenwatch.com/us/en/product/EM1062-57D
+  - https://www.citizenwatch.com/us/en/product/EM1067-53E
 references:
   - ref: EM0990-81E
     website: https://www.citizenwatch.com/us/en/product/EM0990-81E
@@ -126,4 +130,68 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1060-52N
+    website: https://www.citizenwatch.com/us/en/product/EM1060-52N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3lyxms4uvb
+      page: https://www.citizenwatch.com/us/en/product/EM1060-52N
+    periods: [{ from: 2023 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1060-87L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EM1060-87L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hzrcn3qvrj
+      page: https://www.citizenwatch.com/us/en/product/EM1060-87L
+    periods: [{ from: 2025 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1062-57D
+    website: https://www.citizenwatch.com/us/en/product/EM1062-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/causqwr82c
+      page: https://www.citizenwatch.com/us/en/product/EM1062-57D
+    periods: [{ from: 2023 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1067-53E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EM1067-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fx3ifxypez
+      page: https://www.citizenwatch.com/us/en/product/EM1067-53E
+    periods: [{ from: 2024 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]

@@ -1,0 +1,22 @@
+name: "Millennium Falcon Hyperdrive"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7581-59W
+references:
+  - ref: BM7581-59W
+    website: https://www.citizenwatch.com/us/en/product/BM7581-59W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uheliadd9l
+      page: https://www.citizenwatch.com/us/en/product/BM7581-59W
+    periods: [{ from: 2024 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

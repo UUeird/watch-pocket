@@ -1,0 +1,22 @@
+name: "Duel"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1140-51W
+references:
+  - ref: AW1140-51W
+    website: https://www.citizenwatch.com/us/en/product/AW1140-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/szj1ovhnn6
+      page: https://www.citizenwatch.com/us/en/product/AW1140-51W
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

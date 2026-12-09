@@ -1,0 +1,111 @@
+name: "Eco-Drive One 8845"
+line: citizen/eco-drive-one
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AQ5010-01A
+  - https://www.citizenwatch.com/us/en/product/AQ5010-01E
+  - https://www.citizenwatch.com/us/en/product/AQ5022-02E
+  - https://www.citizenwatch.com/us/en/product/AQ5022-02L
+  - https://www.citizenwatch.com/us/en/product/AQ5022-02W
+  - https://www.citizenwatch.com/us/en/product/AQ5024-07A
+references:
+  - ref: AQ5010-01A
+    website: https://www.citizenwatch.com/us/en/product/AQ5010-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pft18oelyz
+      page: https://www.citizenwatch.com/us/en/product/AQ5010-01A
+    periods: [{ from: 2025 }]
+    price: { amount: 2395, currency: USD, year: 2026 }
+    caseSize: 36.6
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8845"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ5010-01E
+    website: https://www.citizenwatch.com/us/en/product/AQ5010-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y42glrcj1y
+      page: https://www.citizenwatch.com/us/en/product/AQ5010-01E
+    periods: [{ from: 2022 }]
+    price: { amount: 2995, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8845"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AQ5022-02E
+    website: https://www.citizenwatch.com/us/en/product/AQ5022-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rovcyx7qtt
+      page: https://www.citizenwatch.com/us/en/product/AQ5022-02E
+    periods: [{ from: 2025 }]
+    price: { amount: 3025, currency: USD, year: 2026 }
+    caseSize: 36.6
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8845"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ5022-02L
+    website: https://www.citizenwatch.com/us/en/product/AQ5022-02L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ymyk2joeh8
+      page: https://www.citizenwatch.com/us/en/product/AQ5022-02L
+    periods: [{ from: 2025 }]
+    price: { amount: 2425, currency: USD, year: 2026 }
+    caseSize: 36.6
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8845"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ5022-02W
+    website: https://www.citizenwatch.com/us/en/product/AQ5022-02W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4mxd5bkzut
+      page: https://www.citizenwatch.com/us/en/product/AQ5022-02W
+    periods: [{ from: 2025 }]
+    price: { amount: 3025, currency: USD, year: 2026 }
+    caseSize: 36.6
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8845"
+    movementType: quartz
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ5024-07A
+    website: https://www.citizenwatch.com/us/en/product/AQ5024-07A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/offp3eqwll
+      page: https://www.citizenwatch.com/us/en/product/AQ5024-07A
+    periods: [{ from: 2025 }]
+    price: { amount: 3275, currency: USD, year: 2026 }
+    caseSize: 36.6
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "8845"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]

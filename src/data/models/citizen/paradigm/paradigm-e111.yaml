@@ -1,0 +1,57 @@
+name: "Paradigm E111"
+line: citizen/paradigm
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM6550-58E
+  - https://www.citizenwatch.com/us/en/product/BM6552-52E
+  - https://www.citizenwatch.com/us/en/product/BM7431-51L
+references:
+  - ref: BM6550-58E
+    website: https://www.citizenwatch.com/us/en/product/BM6550-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gxcg9ccvcd
+      page: https://www.citizenwatch.com/us/en/product/BM6550-58E
+    periods: [{ from: 2008 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6552-52E
+    website: https://www.citizenwatch.com/us/en/product/BM6552-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rnafxxirg8
+      page: https://www.citizenwatch.com/us/en/product/BM6552-52E
+    periods: [{ from: 2008 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7431-51L
+    website: https://www.citizenwatch.com/us/en/product/BM7431-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w7j2hc1far
+      page: https://www.citizenwatch.com/us/en/product/BM7431-51L
+    periods: [{ from: 2018 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

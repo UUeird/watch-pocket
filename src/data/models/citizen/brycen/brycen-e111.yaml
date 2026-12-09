@@ -1,0 +1,22 @@
+name: "Brycen E111"
+line: citizen/brycen
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM6929-56L
+references:
+  - ref: BM6929-56L
+    website: https://www.citizenwatch.com/us/en/product/BM6929-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/esrdb5n3tu
+      page: https://www.citizenwatch.com/us/en/product/BM6929-56L
+    periods: [{ from: 2017 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

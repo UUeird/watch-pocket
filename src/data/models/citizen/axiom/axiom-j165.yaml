@@ -1,0 +1,147 @@
+name: "Axiom J165"
+line: citizen/axiom
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AU1060-51E
+  - https://www.citizenwatch.com/us/en/product/AU1060-51G
+  - https://www.citizenwatch.com/us/en/product/AU1062-05E
+  - https://www.citizenwatch.com/us/en/product/AU1062-56E
+  - https://www.citizenwatch.com/us/en/product/AU1062-56G
+  - https://www.citizenwatch.com/us/en/product/AU1065-07E
+  - https://www.citizenwatch.com/us/en/product/AU1065-58E
+  - https://www.citizenwatch.com/us/en/product/AU1065-58G
+references:
+  - ref: AU1060-51E
+    website: https://www.citizenwatch.com/us/en/product/AU1060-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zdohgnr8kj
+      page: https://www.citizenwatch.com/us/en/product/AU1060-51E
+    periods: [{ from: 2014 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1060-51G
+    website: https://www.citizenwatch.com/us/en/product/AU1060-51G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/flbhgqt67s
+      page: https://www.citizenwatch.com/us/en/product/AU1060-51G
+    periods: [{ from: 2015 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1062-05E
+    website: https://www.citizenwatch.com/us/en/product/AU1062-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/e0tz0mkwb2
+      page: https://www.citizenwatch.com/us/en/product/AU1062-05E
+    periods: [{ from: 2019 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AU1062-56E
+    website: https://www.citizenwatch.com/us/en/product/AU1062-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iqoo6wqsnk
+      page: https://www.citizenwatch.com/us/en/product/AU1062-56E
+    periods: [{ from: 2014 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1062-56G
+    website: https://www.citizenwatch.com/us/en/product/AU1062-56G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/knukfijpnk
+      page: https://www.citizenwatch.com/us/en/product/AU1062-56G
+    periods: [{ from: 2015 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1065-07E
+    website: https://www.citizenwatch.com/us/en/product/AU1065-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tmntsd9l7t
+      page: https://www.citizenwatch.com/us/en/product/AU1065-07E
+    periods: [{ from: 2013 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AU1065-58E
+    website: https://www.citizenwatch.com/us/en/product/AU1065-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9fnmf3bryk
+      page: https://www.citizenwatch.com/us/en/product/AU1065-58E
+    periods: [{ from: 2013 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1065-58G
+    website: https://www.citizenwatch.com/us/en/product/AU1065-58G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nbsc4iqda3
+      page: https://www.citizenwatch.com/us/en/product/AU1065-58G
+    periods: [{ from: 2015 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

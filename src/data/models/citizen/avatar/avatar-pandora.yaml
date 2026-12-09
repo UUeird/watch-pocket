@@ -1,0 +1,21 @@
+name: "Avatar Pandora"
+line: citizen/avatar
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW2060-02W
+references:
+  - ref: AW2060-02W
+    website: https://www.citizenwatch.com/us/en/product/AW2060-02W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/maqqkuoxcy
+      page: https://www.citizenwatch.com/us/en/product/AW2060-02W
+    periods: [{ from: 2022 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    bracelets: [{ type: leather-strap }]

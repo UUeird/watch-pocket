@@ -1,0 +1,23 @@
+name: "Imperial Battle"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1857-57W
+references:
+  - ref: AW1857-57W
+    website: https://www.citizenwatch.com/us/en/product/AW1857-57W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lwyk7nlgca
+      page: https://www.citizenwatch.com/us/en/product/AW1857-57W
+    periods: [{ from: 2026 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
