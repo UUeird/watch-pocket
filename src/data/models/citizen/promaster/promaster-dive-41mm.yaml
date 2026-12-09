@@ -10,6 +10,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BN0267-04L
   - https://www.citizenwatch.com/us/en/product/BN0270-51E
   - https://www.citizenwatch.com/us/en/product/BN0276-54L
+  - https://www.citizenwatch.com/us/en/product/BN0265-00A
 references:
   - ref: BN0260-54L
     website: https://www.citizenwatch.com/us/en/product/BN0260-54L
@@ -128,3 +129,17 @@ references:
     complications: [date]
     dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]
+  - ref: BN0265-00A
+    website: https://www.citizenwatch.com/us/en/product/BN0265-00A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/onzvs1e4j4
+      page: https://www.citizenwatch.com/us/en/product/BN0265-00A
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "E118"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]

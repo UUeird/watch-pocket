@@ -1,0 +1,36 @@
+name: "Nighthawk B620"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4370-52E
+  - https://www.citizenwatch.com/us/en/product/CA4377-53H
+references:
+  - ref: CA4370-52E
+    website: https://www.citizenwatch.com/us/en/product/CA4370-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dkstbwynhc
+      page: https://www.citizenwatch.com/us/en/product/CA4370-52E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4377-53H
+    website: https://www.citizenwatch.com/us/en/product/CA4377-53H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/scylddrkc8
+      page: https://www.citizenwatch.com/us/en/product/CA4377-53H
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,82 @@
+name: "Promaster SST"
+line: citizen/promaster
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/JW0110-58E
+  - https://www.citizenwatch.com/us/en/product/JW0111-55E
+  - https://www.citizenwatch.com/us/en/product/JW0137-51E
+  - https://www.citizenwatch.com/us/en/product/JW0138-08L
+  - https://www.citizenwatch.com/us/en/product/JW0139-05L
+references:
+  - ref: JW0110-58E
+    website: https://www.citizenwatch.com/us/en/product/JW0110-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ri9yfo3p3x
+      page: https://www.citizenwatch.com/us/en/product/JW0110-58E
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "U706"
+    movementType: quartz
+    complications: [date, chronograph, world-time, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JW0111-55E
+    website: https://www.citizenwatch.com/us/en/product/JW0111-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gdca2icwmf
+      page: https://www.citizenwatch.com/us/en/product/JW0111-55E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "U706"
+    movementType: quartz
+    complications: [date, chronograph, world-time, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JW0137-51E
+    website: https://www.citizenwatch.com/us/en/product/JW0137-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/swui6t8jnl
+      page: https://www.citizenwatch.com/us/en/product/JW0137-51E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "U706"
+    movementType: quartz
+    complications: [date, chronograph, world-time, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JW0138-08L
+    website: https://www.citizenwatch.com/us/en/product/JW0138-08L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kitw5s4vd5
+      page: https://www.citizenwatch.com/us/en/product/JW0138-08L
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "U706"
+    movementType: quartz
+    complications: [date, chronograph, world-time, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: JW0139-05L
+    website: https://www.citizenwatch.com/us/en/product/JW0139-05L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wlofhroccc
+      page: https://www.citizenwatch.com/us/en/product/JW0139-05L
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "U706"
+    movementType: quartz
+    complications: [date, chronograph, world-time, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,83 @@
+name: "Citizen L Rainell B023"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EX1540-58L
+  - https://www.citizenwatch.com/us/en/product/EX1550-54A
+  - https://www.citizenwatch.com/us/en/product/EX1550-54E
+  - https://www.citizenwatch.com/us/en/product/EX1552-59A
+  - https://www.citizenwatch.com/us/en/product/EX1553-56X
+references:
+  - ref: EX1540-58L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EX1540-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ctpmce8iux
+      page: https://www.citizenwatch.com/us/en/product/EX1540-58L
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 20
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1550-54A
+    website: https://www.citizenwatch.com/us/en/product/EX1550-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dalpc8dece
+      page: https://www.citizenwatch.com/us/en/product/EX1550-54A
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 20
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1550-54E
+    website: https://www.citizenwatch.com/us/en/product/EX1550-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/isthsot97w
+      page: https://www.citizenwatch.com/us/en/product/EX1550-54E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 20
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1552-59A
+    website: https://www.citizenwatch.com/us/en/product/EX1552-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/acezolkt2t
+      page: https://www.citizenwatch.com/us/en/product/EX1552-59A
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 20
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1553-56X
+    website: https://www.citizenwatch.com/us/en/product/EX1553-56X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fsvsiuqwog
+      page: https://www.citizenwatch.com/us/en/product/EX1553-56X
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 20
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: rose-gold }]
+    bracelets: [{ type: bracelet }]

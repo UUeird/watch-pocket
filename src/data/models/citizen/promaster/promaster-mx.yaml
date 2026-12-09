@@ -1,0 +1,51 @@
+name: "Promaster MX"
+line: citizen/promaster
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL5570-01E
+  - https://www.citizenwatch.com/us/en/product/BL5571-09L
+  - https://www.citizenwatch.com/us/en/product/BL5578-51E
+references:
+  - ref: BL5570-01E
+    website: https://www.citizenwatch.com/us/en/product/BL5570-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k4u07izmgx
+      page: https://www.citizenwatch.com/us/en/product/BL5570-01E
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL5571-09L
+    website: https://www.citizenwatch.com/us/en/product/BL5571-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/onl8bzmeq7
+      page: https://www.citizenwatch.com/us/en/product/BL5571-09L
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL5578-51E
+    website: https://www.citizenwatch.com/us/en/product/BL5578-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ieqslmr61e
+      page: https://www.citizenwatch.com/us/en/product/BL5578-51E
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E820"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

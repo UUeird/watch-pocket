@@ -1,0 +1,66 @@
+name: "Promaster Land GMT"
+line: citizen/promaster
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ7150-09L
+  - https://www.citizenwatch.com/us/en/product/BJ7150-50E
+  - https://www.citizenwatch.com/us/en/product/BJ7150-50W
+  - https://www.citizenwatch.com/us/en/product/BJ7155-05X
+references:
+  - ref: BJ7150-09L
+    website: https://www.citizenwatch.com/us/en/product/BJ7150-09L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/or0hltjx6o
+      page: https://www.citizenwatch.com/us/en/product/BJ7150-09L
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 39.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "B878"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BJ7150-50E
+    website: https://www.citizenwatch.com/us/en/product/BJ7150-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lwya3uffxe
+      page: https://www.citizenwatch.com/us/en/product/BJ7150-50E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 39.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "B878"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ7150-50W
+    website: https://www.citizenwatch.com/us/en/product/BJ7150-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/knc3x5uflu
+      page: https://www.citizenwatch.com/us/en/product/BJ7150-50W
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 39.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "B878"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ7155-05X
+    website: https://www.citizenwatch.com/us/en/product/BJ7155-05X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xkgoxztuyd
+      page: https://www.citizenwatch.com/us/en/product/BJ7155-05X
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 39.5
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "B878"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: green, name: "Khaki" }]
+    bracelets: [{ type: fabric-strap }]

@@ -17,14 +17,10 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BN0251-04L
 references:
   - ref: BN0000-04H
-    photos:
-      - file: ../../../photos/citizen/promaster/promaster-dive-eco-drive-bn0000-04h.jpg
-        credit:
-          source: https://commons.wikimedia.org/wiki/File:Citizen_Promaster_Eco-Drive_BN0000-04H_Diver%27s_300_m_on_a_on_a_4-ring_NATO_strap.jpg
-          license: CC BY-SA 3.0
-          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-          author: Francis Flinch
     website: https://www.citizenwatch.com/us/en/product/BN0000-04H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/60rwfcaild
+      page: https://www.citizenwatch.com/us/en/product/BN0000-04H
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 43
     metals: [steel]
@@ -35,20 +31,10 @@ references:
     dials: [{ color: black }]
     bracelets: [{ type: rubber-strap }]
   - ref: BN0150-28E
-    photos:
-      - file: ../../../photos/citizen/promaster/promaster-dive-eco-drive-bn0150-28e.jpg
-        credit:
-          source: https://commons.wikimedia.org/wiki/File:PromasterDiverIV.jpg
-          license: CC0
-          licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-          author: עמית לונן
-      - file: ../../../photos/citizen/promaster/promaster-dive-eco-drive-bn0150-28e-2.jpg
-        credit:
-          source: https://commons.wikimedia.org/wiki/File:PromasterDiverVII.jpg
-          license: CC0
-          licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
-          author: עמית לונן
     website: https://www.citizenwatch.com/us/en/product/BN0150-28E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t0dosari4z
+      page: https://www.citizenwatch.com/us/en/product/BN0150-28E
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]

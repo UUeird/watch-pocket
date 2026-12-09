@@ -1,0 +1,119 @@
+name: "Series8 831"
+line: citizen/series-8
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6050-01L
+  - https://www.citizenwatch.com/us/en/product/NB6050-19W
+  - https://www.citizenwatch.com/us/en/product/NB6050-51W
+  - https://www.citizenwatch.com/us/en/product/NB6051-59L
+  - https://www.citizenwatch.com/us/en/product/NB6052-56W
+  - https://www.citizenwatch.com/us/en/product/NB6059-06W
+  - https://www.citizenwatch.com/us/en/product/NB6059-57P
+references:
+  - ref: NB6050-01L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6050-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4mkmvekgun
+      page: https://www.citizenwatch.com/us/en/product/NB6050-01L
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: NB6050-19W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6050-19W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kzuos5enxr
+      page: https://www.citizenwatch.com/us/en/product/NB6050-19W
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: red, name: "Burgundy" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: NB6050-51W
+    website: https://www.citizenwatch.com/us/en/product/NB6050-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v3mhzt5k8s
+      page: https://www.citizenwatch.com/us/en/product/NB6050-51W
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6051-59L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6051-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s3q5obger4
+      page: https://www.citizenwatch.com/us/en/product/NB6051-59L
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Light blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6052-56W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6052-56W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f502ow0mwc
+      page: https://www.citizenwatch.com/us/en/product/NB6052-56W
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6059-06W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6059-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a4vdlvb2ss
+      page: https://www.citizenwatch.com/us/en/product/NB6059-06W
+    price: { amount: 1150, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: NB6059-57P
+    website: https://www.citizenwatch.com/us/en/product/NB6059-57P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zg1g2fk151
+      page: https://www.citizenwatch.com/us/en/product/NB6059-57P
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

@@ -17,7 +17,6 @@ references:
     movement: "9051"
     movementType: mechanical
     winding: automatic
-    complications: []
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
   - ref: NB6005-05L
@@ -33,6 +32,5 @@ references:
     movement: "9051"
     movementType: mechanical
     winding: automatic
-    complications: []
     dials: [{ color: blue }]
     bracelets: [{ type: rubber-strap }]

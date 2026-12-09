@@ -1,0 +1,117 @@
+name: "Promaster Skyhawk A-T U600"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/JY0000-02E
+  - https://www.citizenwatch.com/us/en/product/JY0005-50E
+  - https://www.citizenwatch.com/us/en/product/JY0010-50E
+  - https://www.citizenwatch.com/us/en/product/JY0040-59L
+  - https://www.citizenwatch.com/us/en/product/JY0041-05L
+  - https://www.citizenwatch.com/us/en/product/JY0050-55L
+  - https://www.citizenwatch.com/us/en/product/JY0064-00L
+references:
+  - ref: JY0000-02E
+    website: https://www.citizenwatch.com/us/en/product/JY0000-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4luqpcfmrr
+      page: https://www.citizenwatch.com/us/en/product/JY0000-02E
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "U600"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: JY0005-50E
+    website: https://www.citizenwatch.com/us/en/product/JY0005-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/83m2dryzql
+      page: https://www.citizenwatch.com/us/en/product/JY0005-50E
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "U600"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY0010-50E
+    website: https://www.citizenwatch.com/us/en/product/JY0010-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u5ux5psuyh
+      page: https://www.citizenwatch.com/us/en/product/JY0010-50E
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "U600"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY0040-59L
+    website: https://www.citizenwatch.com/us/en/product/JY0040-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eytuaes0gg
+      page: https://www.citizenwatch.com/us/en/product/JY0040-59L
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "U600"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY0041-05L
+    website: https://www.citizenwatch.com/us/en/product/JY0041-05L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zgy7tqnng9
+      page: https://www.citizenwatch.com/us/en/product/JY0041-05L
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "U600"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: JY0050-55L
+    website: https://www.citizenwatch.com/us/en/product/JY0050-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dntcn4i9kk
+      page: https://www.citizenwatch.com/us/en/product/JY0050-55L
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "U600"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY0064-00L
+    website: https://www.citizenwatch.com/us/en/product/JY0064-00L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8ki5bsikxl
+      page: https://www.citizenwatch.com/us/en/product/JY0064-00L
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "U600"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

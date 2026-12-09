@@ -1,0 +1,33 @@
+name: "The CITIZEN A010"
+line: citizen/the-citizen
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AQ1030-57H
+  - https://www.citizenwatch.com/us/en/product/AQ1040-53A
+references:
+  - ref: AQ1030-57H
+    website: https://www.citizenwatch.com/us/en/product/AQ1030-57H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pwtsnfaxyh
+      page: https://www.citizenwatch.com/us/en/product/AQ1030-57H
+    price: { amount: 2900, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "A010"
+    movementType: quartz
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ1040-53A
+    website: https://www.citizenwatch.com/us/en/product/AQ1040-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u0iddto2bq
+      page: https://www.citizenwatch.com/us/en/product/AQ1040-53A
+    price: { amount: 3600, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A010"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

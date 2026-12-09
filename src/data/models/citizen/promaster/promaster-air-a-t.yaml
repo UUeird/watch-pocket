@@ -1,0 +1,36 @@
+name: "Promaster Air A-T"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB5004-59W
+  - https://www.citizenwatch.com/us/en/product/CB5006-02L
+references:
+  - ref: CB5004-59W
+    website: https://www.citizenwatch.com/us/en/product/CB5004-59W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iifap9givf
+      page: https://www.citizenwatch.com/us/en/product/CB5004-59W
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5006-02L
+    website: https://www.citizenwatch.com/us/en/product/CB5006-02L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/erodbujsun
+      page: https://www.citizenwatch.com/us/en/product/CB5006-02L
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

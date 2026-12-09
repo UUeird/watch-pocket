@@ -1,0 +1,36 @@
+name: "Promaster Dive E365"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN1024-01Z
+  - https://www.citizenwatch.com/us/en/product/BN1025-08L
+references:
+  - ref: BN1024-01Z
+    website: https://www.citizenwatch.com/us/en/product/BN1024-01Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w5ic8ovz2t
+      page: https://www.citizenwatch.com/us/en/product/BN1024-01Z
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "E365"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN1025-08L
+    name: "UNITE with BLUE Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN1025-08L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a2fvej0mji
+      page: https://www.citizenwatch.com/us/en/product/BN1025-08L
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "E365"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

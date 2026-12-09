@@ -1,0 +1,36 @@
+name: "Promaster Navihawk A-T H800"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8300-58L
+  - https://www.citizenwatch.com/us/en/product/AT8304-57A
+references:
+  - ref: AT8300-58L
+    website: https://www.citizenwatch.com/us/en/product/AT8300-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9dig7bdimu
+      page: https://www.citizenwatch.com/us/en/product/AT8300-58L
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8304-57A
+    website: https://www.citizenwatch.com/us/en/product/AT8304-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tct04w9p4t
+      page: https://www.citizenwatch.com/us/en/product/AT8304-57A
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

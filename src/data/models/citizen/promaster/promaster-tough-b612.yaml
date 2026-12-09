@@ -1,0 +1,52 @@
+name: "Promaster Tough B612"
+line: citizen/promaster
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0720-54H
+  - https://www.citizenwatch.com/us/en/product/CA0727-04E
+  - https://www.citizenwatch.com/us/en/product/CA0727-12E
+references:
+  - ref: CA0720-54H
+    website: https://www.citizenwatch.com/us/en/product/CA0720-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/powcsbhcsg
+      page: https://www.citizenwatch.com/us/en/product/CA0720-54H
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0727-04E
+    website: https://www.citizenwatch.com/us/en/product/CA0727-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ziatgiiz0k
+      page: https://www.citizenwatch.com/us/en/product/CA0727-04E
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: CA0727-12E
+    website: https://www.citizenwatch.com/us/en/product/CA0727-12E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3l27nqo0to
+      page: https://www.citizenwatch.com/us/en/product/CA0727-12E
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

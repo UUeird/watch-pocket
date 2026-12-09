@@ -1,0 +1,114 @@
+name: "Nighthawk B612"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0290-51E
+  - https://www.citizenwatch.com/us/en/product/CA0295-58E
+  - https://www.citizenwatch.com/us/en/product/CA0500-51L
+  - https://www.citizenwatch.com/us/en/product/CA0505-57L
+  - https://www.citizenwatch.com/us/en/product/CA0805-53X
+  - https://www.citizenwatch.com/us/en/product/CA0890-54H
+  - https://www.citizenwatch.com/us/en/product/CA0897-04H
+references:
+  - ref: CA0290-51E
+    website: https://www.citizenwatch.com/us/en/product/CA0290-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/26gvwhw84c
+      page: https://www.citizenwatch.com/us/en/product/CA0290-51E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0295-58E
+    website: https://www.citizenwatch.com/us/en/product/CA0295-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ylxtse6pty
+      page: https://www.citizenwatch.com/us/en/product/CA0295-58E
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0500-51L
+    website: https://www.citizenwatch.com/us/en/product/CA0500-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/re7unwi3np
+      page: https://www.citizenwatch.com/us/en/product/CA0500-51L
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [titanium]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0505-57L
+    website: https://www.citizenwatch.com/us/en/product/CA0505-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/frmwl1bqd2
+      page: https://www.citizenwatch.com/us/en/product/CA0505-57L
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0805-53X
+    website: https://www.citizenwatch.com/us/en/product/CA0805-53X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qhztrfqlni
+      page: https://www.citizenwatch.com/us/en/product/CA0805-53X
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0890-54H
+    website: https://www.citizenwatch.com/us/en/product/CA0890-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/27daqsmaz6
+      page: https://www.citizenwatch.com/us/en/product/CA0890-54H
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0897-04H
+    website: https://www.citizenwatch.com/us/en/product/CA0897-04H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3fretnjvzr
+      page: https://www.citizenwatch.com/us/en/product/CA0897-04H
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: fabric-strap }]

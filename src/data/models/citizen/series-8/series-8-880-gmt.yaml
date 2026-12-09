@@ -1,0 +1,142 @@
+name: "Series8 880 GMT"
+line: citizen/series-8
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6030-59L
+  - https://www.citizenwatch.com/us/en/product/NB6031-56E
+  - https://www.citizenwatch.com/us/en/product/NB6032-53P
+  - https://www.citizenwatch.com/us/en/product/NB6033-51E
+  - https://www.citizenwatch.com/us/en/product/NB6034-58L
+  - https://www.citizenwatch.com/us/en/product/NB6035-55H
+  - https://www.citizenwatch.com/us/en/product/NB6036-52N
+  - https://www.citizenwatch.com/us/en/product/NB6092-01E
+references:
+  - ref: NB6030-59L
+    website: https://www.citizenwatch.com/us/en/product/NB6030-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sbygflwmnz
+      page: https://www.citizenwatch.com/us/en/product/NB6030-59L
+    price: { amount: 1525, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6031-56E
+    website: https://www.citizenwatch.com/us/en/product/NB6031-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1nn6rxnfnf
+      page: https://www.citizenwatch.com/us/en/product/NB6031-56E
+    price: { amount: 1525, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6032-53P
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6032-53P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/reranum8lu
+      page: https://www.citizenwatch.com/us/en/product/NB6032-53P
+    price: { amount: 1795, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: gold }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6033-51E
+    website: https://www.citizenwatch.com/us/en/product/NB6033-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gzqbyto2za
+      page: https://www.citizenwatch.com/us/en/product/NB6033-51E
+    price: { amount: 1645, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6034-58L
+    website: https://www.citizenwatch.com/us/en/product/NB6034-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/atzwxwb7bk
+      page: https://www.citizenwatch.com/us/en/product/NB6034-58L
+    price: { amount: 1525, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6035-55H
+    name: "The Seasons Winter Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6035-55H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dpto8mzxpj
+      page: https://www.citizenwatch.com/us/en/product/NB6035-55H
+    price: { amount: 1725, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6036-52N
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6036-52N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jfkthufylb
+      page: https://www.citizenwatch.com/us/en/product/NB6036-52N
+    price: { amount: 2045, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6092-01E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6092-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hmnomqrkzi
+      page: https://www.citizenwatch.com/us/en/product/NB6092-01E
+    price: { amount: 2195, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

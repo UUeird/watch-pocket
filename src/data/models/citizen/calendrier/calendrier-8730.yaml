@@ -1,0 +1,72 @@
+name: "Calendrier 8730"
+line: citizen/calendrier
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU0050-02L
+  - https://www.citizenwatch.com/us/en/product/BU0054-52L
+  - https://www.citizenwatch.com/us/en/product/BU0056-57A
+  - https://www.citizenwatch.com/us/en/product/BU0057-54E
+references:
+  - ref: BU0050-02L
+    website: https://www.citizenwatch.com/us/en/product/BU0050-02L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/igh0sd1cdb
+      page: https://www.citizenwatch.com/us/en/product/BU0050-02L
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU0054-52L
+    website: https://www.citizenwatch.com/us/en/product/BU0054-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yawpgzdz1t
+      page: https://www.citizenwatch.com/us/en/product/BU0054-52L
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU0056-57A
+    website: https://www.citizenwatch.com/us/en/product/BU0056-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/scqgpmtkdw
+      page: https://www.citizenwatch.com/us/en/product/BU0056-57A
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU0057-54E
+    website: https://www.citizenwatch.com/us/en/product/BU0057-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/idadvueaod
+      page: https://www.citizenwatch.com/us/en/product/BU0057-54E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

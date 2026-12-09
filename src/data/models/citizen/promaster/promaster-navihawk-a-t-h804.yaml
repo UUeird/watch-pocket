@@ -1,0 +1,69 @@
+name: "Promaster Navihawk A-T H804"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8220-55L
+  - https://www.citizenwatch.com/us/en/product/AT8220-55W
+  - https://www.citizenwatch.com/us/en/product/AT8225-51L
+  - https://www.citizenwatch.com/us/en/product/AT8227-56X
+references:
+  - ref: AT8220-55L
+    website: https://www.citizenwatch.com/us/en/product/AT8220-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zdiyoas54e
+      page: https://www.citizenwatch.com/us/en/product/AT8220-55L
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    crystal: sapphire
+    movement: "H804"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8220-55W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8220-55W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7skujzyeb3
+      page: https://www.citizenwatch.com/us/en/product/AT8220-55W
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    crystal: sapphire
+    movement: "H804"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8225-51L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8225-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/scg6nqu5aq
+      page: https://www.citizenwatch.com/us/en/product/AT8225-51L
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H804"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8227-56X
+    website: https://www.citizenwatch.com/us/en/product/AT8227-56X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0ixmlnrjn7
+      page: https://www.citizenwatch.com/us/en/product/AT8227-56X
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H804"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

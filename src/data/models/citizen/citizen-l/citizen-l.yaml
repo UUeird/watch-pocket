@@ -1,0 +1,38 @@
+name: "Citizen L"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0550-59D
+  - https://www.citizenwatch.com/us/en/product/EM0554-58N
+references:
+  - ref: EM0550-59D
+    website: https://www.citizenwatch.com/us/en/product/EM0550-59D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ybkvswd60j
+      page: https://www.citizenwatch.com/us/en/product/EM0550-59D
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0554-58N
+    website: https://www.citizenwatch.com/us/en/product/EM0554-58N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mjc6tyd6vs
+      page: https://www.citizenwatch.com/us/en/product/EM0554-58N
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

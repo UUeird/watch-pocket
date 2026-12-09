@@ -1,0 +1,55 @@
+name: "Citizen L Ambiluna"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0640-58D
+  - https://www.citizenwatch.com/us/en/product/EM0642-52P
+  - https://www.citizenwatch.com/us/en/product/EM0643-50X
+references:
+  - ref: EM0640-58D
+    website: https://www.citizenwatch.com/us/en/product/EM0640-58D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i9mycif4oc
+      page: https://www.citizenwatch.com/us/en/product/EM0640-58D
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0642-52P
+    website: https://www.citizenwatch.com/us/en/product/EM0642-52P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bol8bymvnh
+      page: https://www.citizenwatch.com/us/en/product/EM0642-52P
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0643-50X
+    website: https://www.citizenwatch.com/us/en/product/EM0643-50X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yzlfwd6bvo
+      page: https://www.citizenwatch.com/us/en/product/EM0643-50X
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: rose-gold }]
+    bracelets: [{ type: bracelet }]

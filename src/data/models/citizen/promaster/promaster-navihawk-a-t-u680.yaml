@@ -1,0 +1,84 @@
+name: "Promaster Navihawk A-T U680"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/JY8031-56L
+  - https://www.citizenwatch.com/us/en/product/JY8033-51E
+  - https://www.citizenwatch.com/us/en/product/JY8034-58E
+  - https://www.citizenwatch.com/us/en/product/JY8035-55E
+  - https://www.citizenwatch.com/us/en/product/JY8039-54E
+references:
+  - ref: JY8031-56L
+    website: https://www.citizenwatch.com/us/en/product/JY8031-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u7tesigibe
+      page: https://www.citizenwatch.com/us/en/product/JY8031-56L
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8033-51E
+    website: https://www.citizenwatch.com/us/en/product/JY8033-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rhajqkie1x
+      page: https://www.citizenwatch.com/us/en/product/JY8033-51E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8034-58E
+    website: https://www.citizenwatch.com/us/en/product/JY8034-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4tfhbjjfow
+      page: https://www.citizenwatch.com/us/en/product/JY8034-58E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8035-55E
+    website: https://www.citizenwatch.com/us/en/product/JY8035-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rcb5vhnmix
+      page: https://www.citizenwatch.com/us/en/product/JY8035-55E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8039-54E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8039-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cx48vseprs
+      page: https://www.citizenwatch.com/us/en/product/JY8039-54E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

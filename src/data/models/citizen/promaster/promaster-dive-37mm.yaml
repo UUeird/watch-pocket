@@ -5,6 +5,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EO2023-00A
   - https://www.citizenwatch.com/us/en/product/EO2023-00W
   - https://www.citizenwatch.com/us/en/product/EO2029-54A
+  - https://www.citizenwatch.com/us/en/product/EO2022-02A
 references:
   - ref: EO2023-00A
     website: https://www.citizenwatch.com/us/en/product/EO2023-00A
@@ -52,3 +53,18 @@ references:
     complications: [date]
     dials: [{ color: white }]
     bracelets: [{ type: bracelet }]
+  - ref: EO2022-02A
+    website: https://www.citizenwatch.com/us/en/product/EO2022-02A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/un6ie8lgpz
+      page: https://www.citizenwatch.com/us/en/product/EO2022-02A
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: rubber-strap }]

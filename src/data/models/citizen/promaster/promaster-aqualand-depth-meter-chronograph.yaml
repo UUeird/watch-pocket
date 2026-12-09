@@ -133,6 +133,7 @@ references:
     dials: [{ color: black }]
     bracelets: [{ type: rubber-strap }]
   - ref: BJ2145-06E
+    name: "Carbon"
     website: https://www.citizenwatch.com/us/en/product/BJ2145-06E
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hlrcdo8sga

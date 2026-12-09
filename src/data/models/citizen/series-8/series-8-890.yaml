@@ -1,0 +1,122 @@
+name: "Series8 890"
+line: citizen/series-8
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6060-07A
+  - https://www.citizenwatch.com/us/en/product/NB6060-58H
+  - https://www.citizenwatch.com/us/en/product/NB6060-58L
+  - https://www.citizenwatch.com/us/en/product/NB6060-58X
+  - https://www.citizenwatch.com/us/en/product/NB6062-52P
+  - https://www.citizenwatch.com/us/en/product/NB6066-51W
+  - https://www.citizenwatch.com/us/en/product/NB6069-53H
+references:
+  - ref: NB6060-07A
+    website: https://www.citizenwatch.com/us/en/product/NB6060-07A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/olacaejxnj
+      page: https://www.citizenwatch.com/us/en/product/NB6060-07A
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 42.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NB6060-58H
+    name: "City Lights Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6060-58H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4qnpsrlr6s
+      page: https://www.citizenwatch.com/us/en/product/NB6060-58H
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 42.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6060-58L
+    website: https://www.citizenwatch.com/us/en/product/NB6060-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ez3z1s2bf6
+      page: https://www.citizenwatch.com/us/en/product/NB6060-58L
+    price: { amount: 1425, currency: USD, year: 2026 }
+    caseSize: 42.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6060-58X
+    website: https://www.citizenwatch.com/us/en/product/NB6060-58X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/abl4qz5bpz
+      page: https://www.citizenwatch.com/us/en/product/NB6060-58X
+    price: { amount: 1425, currency: USD, year: 2026 }
+    caseSize: 42.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6062-52P
+    name: "City Lights Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6062-52P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xzigqt0lnx
+      page: https://www.citizenwatch.com/us/en/product/NB6062-52P
+    price: { amount: 1545, currency: USD, year: 2026 }
+    caseSize: 42.6
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: gold }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6066-51W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6066-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s43xpxw2uh
+      page: https://www.citizenwatch.com/us/en/product/NB6066-51W
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 42.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: pink, name: "Salmon" }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6069-53H
+    website: https://www.citizenwatch.com/us/en/product/NB6069-53H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5k5zalembo
+      page: https://www.citizenwatch.com/us/en/product/NB6069-53H
+    price: { amount: 1545, currency: USD, year: 2026 }
+    caseSize: 42.6
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

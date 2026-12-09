@@ -1,0 +1,37 @@
+name: "Tsuno Chrono Quartz"
+line: citizen/tsuno
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AN3700-54E
+  - https://www.citizenwatch.com/us/en/product/AN3700-62A
+references:
+  - ref: AN3700-54E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AN3700-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pjufht56oj
+      page: https://www.citizenwatch.com/us/en/product/AN3700-54E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    crystal: mineral
+    movement: "0510"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AN3700-62A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AN3700-62A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yxnnx4eyfi
+      page: https://www.citizenwatch.com/us/en/product/AN3700-62A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    crystal: mineral
+    movement: "0510"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

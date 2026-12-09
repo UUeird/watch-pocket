@@ -1,0 +1,51 @@
+name: "Calendrier Moonphase"
+line: citizen/calendrier
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU0080-52X
+  - https://www.citizenwatch.com/us/en/product/BU0082-06P
+  - https://www.citizenwatch.com/us/en/product/BU0088-51H
+references:
+  - ref: BU0080-52X
+    website: https://www.citizenwatch.com/us/en/product/BU0080-52X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qyhu7v6cuq
+      page: https://www.citizenwatch.com/us/en/product/BU0080-52X
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 41.8
+    metals: [steel]
+    crystal: sapphire
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: pink, name: "Salmon" }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU0082-06P
+    website: https://www.citizenwatch.com/us/en/product/BU0082-06P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oh90bwve7e
+      page: https://www.citizenwatch.com/us/en/product/BU0082-06P
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 41.8
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU0088-51H
+    website: https://www.citizenwatch.com/us/en/product/BU0088-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4gwlkcxgde
+      page: https://www.citizenwatch.com/us/en/product/BU0088-51H
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 41.8
+    metals: [steel]
+    crystal: sapphire
+    movement: "8730"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
