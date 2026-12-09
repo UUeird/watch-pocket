@@ -2,7 +2,6 @@
 import BrandLogo from '../../components/BrandLogo.astro';
 import CountryLink from '../../components/CountryLink.astro';
 import Filters from '../../components/Filters.astro';
-import FoundingChart from '../../components/FoundingChart.astro';
 import Owners from '../../components/Owners.astro';
 import Base from '../../layouts/Base.astro';
 import { activeGroups, brandYears, controlNames, currentOwners, href, label, loadCatalog } from '../../lib/catalog';
@@ -31,6 +30,18 @@ const groupOwnerIds = (brand: (typeof brands)[number]) =>
     : currentOwners(brand)
         .filter((owner) => owner.collection === 'groups')
         .map((owner) => owner.id);
+// The letter a brand is filed under in the A–Z bar: its first letter without accents, or # for a digit or symbol.
+const letterOf = (name: string) => {
+  const first = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').charAt(0).toUpperCase();
+  return /[A-Z]/.test(first) ? first : '#';
+};
+const letters = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
+// Each letter's first row, which its link jumps to when no filter or sort is on.
+const firstOf = new Map<string, string>();
+for (const brand of brands) {
+  const letter = letterOf(brand.data.name);
+  if (!firstOf.has(letter)) firstOf.set(letter, `brand-${brand.id}`);
+}
 const options = (values: string[]) => values.map((value) => ({ value, label: label(value) }));
 ---
 
@@ -59,10 +70,19 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     ]}
   />
 
-  <FoundingChart
-    brands={brands.map((brand) => ({ id: brand.id, name: brand.data.name, founded: brand.data.periods[0]?.from }))}
-    follow="brands"
-  />
+  <nav class="az" aria-label="Jump to letter">
+    {
+      letters.map((letter) =>
+        firstOf.has(letter) ? (
+          <a href={`#${firstOf.get(letter)}`} data-letter={letter}>
+            {letter}
+          </a>
+        ) : (
+          <span aria-disabled="true">{letter}</span>
+        ),
+      )
+    }
+  </nav>
 
   <div class="table-wrap">
     <table>
@@ -92,7 +112,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
             const lineNames = linesOf(brand.id).map((line) => line.data.name);
             return (
               <tr
+                id={`brand-${brand.id}`}
                 data-id={brand.id}
+                data-letter={letterOf(brand.data.name)}
                 data-q={[brand.data.name, ...lineNames].join(' ').toLowerCase()}
                 data-owner={groupOwnerIds(brand).join('|')}
                 data-control={brandControl(brand)?.control}
@@ -178,14 +200,76 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
       : rows;
     body.append(...order);
   };
+  // The A–Z bar jumps to the first row showing under a letter, so it still works with a filter or a sort on, and
+  // greys out letters with none showing.
+  const az = [...document.querySelectorAll<HTMLAnchorElement>('.az a[data-letter]')];
+  const firstShowing = (letter: string) =>
+    [...body.querySelectorAll<HTMLTableRowElement>('tr[data-letter]')].find((row) => !row.hidden && row.dataset.letter === letter);
+  const markLetters = () => {
+    for (const link of az) link.toggleAttribute('data-none', !firstShowing(link.dataset.letter!));
+  };
+  for (const link of az) {
+    link.addEventListener('click', (event) => {
+      const row = firstShowing(link.dataset.letter!);
+      event.preventDefault();
+      if (!row) return;
+      row.scrollIntoView({ block: 'start' });
+      history.replaceState(null, '', `#${row.id}`);
+    });
+  }
+  document.addEventListener('filters:applied', (event) => {
+    if ((event as CustomEvent).detail?.target === 'brands') markLetters();
+  });
+
   select.addEventListener('change', draw);
   sort.addEventListener('click', () => {
     sort.setAttribute('aria-pressed', String(sort.getAttribute('aria-pressed') !== 'true'));
     draw();
+    markLetters();
   });
 </script>
 
 <style>
+  .az {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    margin: 0 0 12px;
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .az a,
+  .az span {
+    min-width: 1.6em;
+    padding: 2px 0;
+    text-align: center;
+    border-radius: 4px;
+  }
+
+  .az a {
+    text-decoration: none;
+  }
+
+  .az a:hover {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+  }
+
+  .az span,
+  .az a[data-none] {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+
+  .az a[data-none] {
+    pointer-events: none;
+  }
+
+  /* Rows jumped to from the A–Z bar land below the sticky site header and column labels. */
+  tr[data-letter] {
+    scroll-margin-top: calc(var(--header-height, 0px) + 44px);
+  }
+
   .measure-head {
     min-width: 180px;
   }

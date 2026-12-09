@@ -1,4 +1,5 @@
 ---
+import FoundingChart from '../../components/FoundingChart.astro';
 import Base from '../../layouts/Base.astro';
 import { loadCatalog } from '../../lib/catalog';
 import { chartPayload } from '../../lib/chart-data';
@@ -6,11 +7,14 @@ import { SORTS } from '../../scripts/chart/tree';
 
 const catalog = await loadCatalog(Astro.request);
 const payload = await chartPayload(catalog);
+const { brands } = catalog;
 ---
 
 <Base title="Chart">
   <h1>Owners, brands, lines, models, references</h1>
   <p class="lede">The whole catalog as one tree. Filter which brands to show, group them, pick the levels to see, and click any box to zoom in.</p>
+
+  <FoundingChart brands={brands.map((brand) => ({ id: brand.id, name: brand.data.name, founded: brand.data.periods[0]?.from }))} />
 
   <div class="chart">
     <div class="bar">
