@@ -1,0 +1,13 @@
+name: "Classic Rectangular"
+line: citizen/classic
+style: dress
+sources:
+  - https://www.watchstraponline.com/Citizen-Watch-Strap-BH1671-55E/
+references:
+  - ref: BH1671-55E
+    metals: [steel]
+    movement: "1012"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
