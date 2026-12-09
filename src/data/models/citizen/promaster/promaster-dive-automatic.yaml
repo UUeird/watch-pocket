@@ -1,0 +1,167 @@
+name: "Promaster Dive Automatic"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/NY0130-08E
+  - https://www.citizenwatch.com/us/en/product/NY0136-52L
+  - https://www.citizenwatch.com/us/en/product/NY0137-09A
+  - https://www.citizenwatch.com/us/en/product/NY0150-51A
+  - https://www.citizenwatch.com/us/en/product/NY0151-59X
+  - https://www.citizenwatch.com/us/en/product/NY0154-51L
+  - https://www.citizenwatch.com/us/en/product/NY0155-07X
+  - https://www.citizenwatch.com/us/en/product/NY0155-58X
+  - https://www.citizenwatch.com/us/en/product/NY0156-04E
+  - https://www.citizenwatch.com/us/en/product/NY0158-09L
+  - https://www.citizenwatch.com/us/en/product/NY0159-57E
+  - https://www.citizenwatch.com/us/en/product/NY0164-65X
+references:
+  - ref: NY0130-08E
+    website: https://www.citizenwatch.com/us/en/product/NY0130-08E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NY0136-52L
+    website: https://www.citizenwatch.com/us/en/product/NY0136-52L
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NY0137-09A
+    website: https://www.citizenwatch.com/us/en/product/NY0137-09A
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NY0150-51A
+    website: https://www.citizenwatch.com/us/en/product/NY0150-51A
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: NY0151-59X
+    website: https://www.citizenwatch.com/us/en/product/NY0151-59X
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: NY0154-51L
+    website: https://www.citizenwatch.com/us/en/product/NY0154-51L
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NY0155-07X
+    website: https://www.citizenwatch.com/us/en/product/NY0155-07X
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: green }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NY0155-58X
+    website: https://www.citizenwatch.com/us/en/product/NY0155-58X
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: yellow }]
+    bracelets: [{ type: bracelet }]
+  - ref: NY0156-04E
+    website: https://www.citizenwatch.com/us/en/product/NY0156-04E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NY0158-09L
+    website: https://www.citizenwatch.com/us/en/product/NY0158-09L
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: NY0159-57E
+    website: https://www.citizenwatch.com/us/en/product/NY0159-57E
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NY0164-65X
+    name: "1989 reissue Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NY0164-65X
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: mineral
+    movement: "8204"
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,17 @@
+name: "Promaster Dive \"Ecozilla\""
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ8050-08E
+references:
+  - ref: BJ8050-08E
+    website: https://www.citizenwatch.com/us/en/product/BJ8050-08E
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    crystal: mineral
+    movement: "B873"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

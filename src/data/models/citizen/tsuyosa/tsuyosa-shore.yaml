@@ -1,0 +1,46 @@
+name: "TSUYOSA Shore"
+line: citizen/tsuyosa
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NJ0230-59L
+  - https://www.citizenwatch.com/us/en/product/NJ0232-53X
+  - https://www.citizenwatch.com/us/en/product/NJ0238-57E
+references:
+  - ref: NJ0230-59L
+    website: https://www.citizenwatch.com/us/en/product/NJ0230-59L
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: NJ0232-53X
+    website: https://www.citizenwatch.com/us/en/product/NJ0232-53X
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: NJ0238-57E
+    name: "Time Slip Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NJ0238-57E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

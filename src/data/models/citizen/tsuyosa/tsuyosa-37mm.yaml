@@ -1,0 +1,84 @@
+name: "TSUYOSA 37mm"
+line: citizen/tsuyosa
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NJ0200-50E
+  - https://www.citizenwatch.com/us/en/product/NJ0200-50L
+  - https://www.citizenwatch.com/us/en/product/NJ0200-50M
+  - https://www.citizenwatch.com/us/en/product/NJ0200-50W
+  - https://www.citizenwatch.com/us/en/product/NJ0200-50X
+  - https://www.citizenwatch.com/us/en/product/NJ0200-50Z
+references:
+  - ref: NJ0200-50E
+    name: "Time Slip Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NJ0200-50E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NJ0200-50L
+    website: https://www.citizenwatch.com/us/en/product/NJ0200-50L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Ice blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: NJ0200-50M
+    website: https://www.citizenwatch.com/us/en/product/NJ0200-50M
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NJ0200-50W
+    website: https://www.citizenwatch.com/us/en/product/NJ0200-50W
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: NJ0200-50X
+    website: https://www.citizenwatch.com/us/en/product/NJ0200-50X
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: NJ0200-50Z
+    website: https://www.citizenwatch.com/us/en/product/NJ0200-50Z
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movement: "8210"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]

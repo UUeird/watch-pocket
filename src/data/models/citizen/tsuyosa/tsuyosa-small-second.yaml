@@ -1,0 +1,44 @@
+name: "TSUYOSA Small Second"
+line: citizen/tsuyosa
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK5010-01H
+  - https://www.citizenwatch.com/us/en/product/NK5010-51L
+  - https://www.citizenwatch.com/us/en/product/NK5010-51X
+references:
+  - ref: NK5010-01H
+    website: https://www.citizenwatch.com/us/en/product/NK5010-01H
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "8322"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: NK5010-51L
+    website: https://www.citizenwatch.com/us/en/product/NK5010-51L
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "8322"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK5010-51X
+    website: https://www.citizenwatch.com/us/en/product/NK5010-51X
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "8322"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

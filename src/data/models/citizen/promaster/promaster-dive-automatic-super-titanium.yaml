@@ -1,0 +1,32 @@
+name: "Promaster Dive Automatic Super Titanium"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6004-83E
+  - https://www.citizenwatch.com/us/en/product/NB6005-05L
+references:
+  - ref: NB6004-83E
+    website: https://www.citizenwatch.com/us/en/product/NB6004-83E
+    price: { amount: 1350, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [titanium]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6005-05L
+    website: https://www.citizenwatch.com/us/en/product/NB6005-05L
+    price: { amount: 1125, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "9051"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

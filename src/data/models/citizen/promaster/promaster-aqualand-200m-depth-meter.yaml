@@ -1,0 +1,56 @@
+name: "Promaster Aqualand 200M Depth Meter"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN2029-01E
+  - https://www.citizenwatch.com/us/en/product/BN2037-03E
+  - https://www.citizenwatch.com/us/en/product/BN2038-01L
+  - https://www.citizenwatch.com/us/en/product/BN2039-59E
+references:
+  - ref: BN2029-01E
+    website: https://www.citizenwatch.com/us/en/product/BN2029-01E
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 53
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J250"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN2037-03E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN2037-03E
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J250"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN2038-01L
+    website: https://www.citizenwatch.com/us/en/product/BN2038-01L
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: mineral
+    movement: "J250"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN2039-59E
+    website: https://www.citizenwatch.com/us/en/product/BN2039-59E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: mineral
+    movement: "J250"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

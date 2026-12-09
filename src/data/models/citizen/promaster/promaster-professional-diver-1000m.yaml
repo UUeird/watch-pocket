@@ -1,0 +1,18 @@
+name: "Promaster Professional Diver 1000M"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN7020-17E
+references:
+  - ref: BN7020-17E
+    website: https://www.citizenwatch.com/us/en/product/BN7020-17E
+    price: { amount: 2795, currency: USD, year: 2026 }
+    caseSize: 53
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "J210"
+    movementType: quartz
+    complications: [date, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

@@ -1,0 +1,155 @@
+name: "Promaster Aqualand Depth Meter Chronograph"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ2000-09E
+  - https://www.citizenwatch.com/us/en/product/BJ2004-08E
+  - https://www.citizenwatch.com/us/en/product/BJ2115-07E
+  - https://www.citizenwatch.com/us/en/product/BJ2117-01E
+  - https://www.citizenwatch.com/us/en/product/BJ2118-09E
+  - https://www.citizenwatch.com/us/en/product/BJ2119-06E
+  - https://www.citizenwatch.com/us/en/product/BJ2128-05E
+  - https://www.citizenwatch.com/us/en/product/BJ2135-00E
+  - https://www.citizenwatch.com/us/en/product/BJ2145-06E
+  - https://www.citizenwatch.com/us/en/product/BJ2167-03E
+  - https://www.citizenwatch.com/us/en/product/BJ2168-01E
+  - https://www.citizenwatch.com/us/en/product/BJ2169-08E
+references:
+  - ref: BJ2000-09E
+    website: https://www.citizenwatch.com/us/en/product/BJ2000-09E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: mineral
+    movement: "B741"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2004-08E
+    website: https://www.citizenwatch.com/us/en/product/BJ2004-08E
+    price: { amount: 550, currency: USD, year: 2026 }
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B741"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2115-07E
+    website: https://www.citizenwatch.com/us/en/product/BJ2115-07E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 50
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B741"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2117-01E
+    website: https://www.citizenwatch.com/us/en/product/BJ2117-01E
+    price: { amount: 695, currency: USD, year: 2026 }
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B740"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2118-09E
+    website: https://www.citizenwatch.com/us/en/product/BJ2118-09E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 49
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B741"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2119-06E
+    website: https://www.citizenwatch.com/us/en/product/BJ2119-06E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 49
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B740"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2128-05E
+    website: https://www.citizenwatch.com/us/en/product/BJ2128-05E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B740"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2135-00E
+    website: https://www.citizenwatch.com/us/en/product/BJ2135-00E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 49
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B741"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2145-06E
+    website: https://www.citizenwatch.com/us/en/product/BJ2145-06E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 48
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B740"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2167-03E
+    website: https://www.citizenwatch.com/us/en/product/BJ2167-03E
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "B740"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2168-01E
+    website: https://www.citizenwatch.com/us/en/product/BJ2168-01E
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "B740"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ2169-08E
+    website: https://www.citizenwatch.com/us/en/product/BJ2169-08E
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "B740"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

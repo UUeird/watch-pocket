@@ -1,0 +1,106 @@
+name: "Promaster Dive 41mm"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0260-54L
+  - https://www.citizenwatch.com/us/en/product/BN0261-51E
+  - https://www.citizenwatch.com/us/en/product/BN0262-59W
+  - https://www.citizenwatch.com/us/en/product/BN0264-53E
+  - https://www.citizenwatch.com/us/en/product/BN0266-07E
+  - https://www.citizenwatch.com/us/en/product/BN0267-04L
+  - https://www.citizenwatch.com/us/en/product/BN0270-51E
+  - https://www.citizenwatch.com/us/en/product/BN0276-54L
+references:
+  - ref: BN0260-54L
+    website: https://www.citizenwatch.com/us/en/product/BN0260-54L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0261-51E
+    website: https://www.citizenwatch.com/us/en/product/BN0261-51E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0262-59W
+    website: https://www.citizenwatch.com/us/en/product/BN0262-59W
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0264-53E
+    name: "LIGHT in BLACK Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN0264-53E
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 40.6
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0266-07E
+    website: https://www.citizenwatch.com/us/en/product/BN0266-07E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "E118"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0267-04L
+    website: https://www.citizenwatch.com/us/en/product/BN0267-04L
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "E118"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0270-51E
+    name: "Peter Miller"
+    website: https://www.citizenwatch.com/us/en/product/BN0270-51E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "E118"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0276-54L
+    name: "Peter Miller"
+    website: https://www.citizenwatch.com/us/en/product/BN0276-54L
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 40.6
+    metals: [steel]
+    crystal: sapphire
+    movement: "E118"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

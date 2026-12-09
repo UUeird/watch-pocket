@@ -1,0 +1,45 @@
+name: "Promaster Dive 37mm"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/EO2023-00A
+  - https://www.citizenwatch.com/us/en/product/EO2023-00W
+  - https://www.citizenwatch.com/us/en/product/EO2029-54A
+references:
+  - ref: EO2023-00A
+    website: https://www.citizenwatch.com/us/en/product/EO2023-00A
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: EO2023-00W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EO2023-00W
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: EO2029-54A
+    website: https://www.citizenwatch.com/us/en/product/EO2029-54A
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 36.5
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
