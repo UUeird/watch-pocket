@@ -1,0 +1,23 @@
+name: "Satellite Wave F990"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC7015-55E
+references:
+  - ref: CC7015-55E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC7015-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j62qdphbvg
+      page: https://www.citizenwatch.com/us/en/product/CC7015-55E
+    price: { amount: 2500, currency: USD, year: 2026 }
+    caseSize: 47
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F990"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,21 @@
+name: "Silhouette Diamond Sport H504"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/FB1233-51A
+references:
+  - ref: FB1233-51A
+    website: https://www.citizenwatch.com/us/en/product/FB1233-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ftyy7scq7y
+      page: https://www.citizenwatch.com/us/en/product/FB1233-51A
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

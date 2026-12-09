@@ -1,0 +1,39 @@
+name: "Promaster Sailhawk"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/JR4061-00F
+  - https://www.citizenwatch.com/us/en/product/JR4068-01E
+references:
+  - ref: JR4061-00F
+    website: https://www.citizenwatch.com/us/en/product/JR4061-00F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xhtit0ktv2
+      page: https://www.citizenwatch.com/us/en/product/JR4061-00F
+    periods: [{ from: 2019 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "C660"
+    movementType: quartz
+    complications: [chronograph, gmt, world-time, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: JR4068-01E
+    website: https://www.citizenwatch.com/us/en/product/JR4068-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vim1zisayq
+      page: https://www.citizenwatch.com/us/en/product/JR4068-01E
+    periods: [{ from: 2019 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "C660"
+    movementType: quartz
+    complications: [chronograph, gmt, world-time, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

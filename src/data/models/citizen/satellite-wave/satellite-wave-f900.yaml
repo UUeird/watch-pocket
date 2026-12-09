@@ -3,6 +3,9 @@ line: citizen/satellite-wave
 style: travel
 sources:
   - https://www.citizenwatch.com/us/en/product/CC7000-01L
+  - https://www.citizenwatch.com/us/en/product/CC7005-16E
+  - https://www.citizenwatch.com/us/en/product/CC7005-16G
+  - https://www.citizenwatch.com/us/en/product/CC9005-58E
 references:
   - ref: CC7000-01L
     name: "Limited Edition"
@@ -21,3 +24,52 @@ references:
     complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
     dials: [{ color: blue }]
     bracelets: [{ type: leather-strap }]
+  - ref: CC7005-16E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC7005-16E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/py6ywubi1c
+      page: https://www.citizenwatch.com/us/en/product/CC7005-16E
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 49
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F990"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CC7005-16G
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC7005-16G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vepgvhncmy
+      page: https://www.citizenwatch.com/us/en/product/CC7005-16G
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 49
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F990"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CC9005-58E
+    website: https://www.citizenwatch.com/us/en/product/CC9005-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xba9uixyo8
+      page: https://www.citizenwatch.com/us/en/product/CC9005-58E
+    price: { amount: 2400, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F900"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

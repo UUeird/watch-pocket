@@ -1,0 +1,21 @@
+name: "Regent"
+line: citizen/regent
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/FB1223-55D
+references:
+  - ref: FB1223-55D
+    website: https://www.citizenwatch.com/us/en/product/FB1223-55D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wqd3c9i5hp
+      page: https://www.citizenwatch.com/us/en/product/FB1223-55D
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 35
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -15,6 +15,8 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EM0980-50A
   - https://www.citizenwatch.com/us/en/product/EM0982-54E
   - https://www.citizenwatch.com/us/en/product/EM0983-51A
+  - https://www.citizenwatch.com/us/en/product/EM0770-52Y
+  - https://www.citizenwatch.com/us/en/product/EM0110-51D
 references:
   - ref: EM0480-52N
     website: https://www.citizenwatch.com/us/en/product/EM0480-52N
@@ -187,6 +189,7 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: silver }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EM0982-54E
     website: https://www.citizenwatch.com/us/en/product/EM0982-54E
     officialPhoto:
@@ -202,6 +205,7 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EM0983-51A
     website: https://www.citizenwatch.com/us/en/product/EM0983-51A
     officialPhoto:
@@ -217,3 +221,32 @@ references:
     movementType: quartz
     complications: []
     dials: [{ color: silver }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
+  - ref: EM0770-52Y
+    website: https://www.citizenwatch.com/us/en/product/EM0770-52Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zfdozq2dtq
+      page: https://www.citizenwatch.com/us/en/product/EM0770-52Y
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0110-51D
+    website: https://www.citizenwatch.com/us/en/product/EM0110-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g9jbx7ydcz
+      page: https://www.citizenwatch.com/us/en/product/EM0110-51D
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 35
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

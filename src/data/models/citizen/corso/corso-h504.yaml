@@ -1,0 +1,22 @@
+name: "Corso H504"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2146-59E
+references:
+  - ref: AT2146-59E
+    website: https://www.citizenwatch.com/us/en/product/AT2146-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xkwjkut0wq
+      page: https://www.citizenwatch.com/us/en/product/AT2146-59E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H504"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

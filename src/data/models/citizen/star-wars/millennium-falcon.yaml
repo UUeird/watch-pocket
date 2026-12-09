@@ -3,6 +3,7 @@ line: citizen/star-wars
 style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/JG2146-53H
+  - https://www.citizenwatch.com/us/en/product/CA4281-00W
 references:
   - ref: JG2146-53H
     website: https://www.citizenwatch.com/us/en/product/JG2146-53H
@@ -21,3 +22,19 @@ references:
     complications: [date, chronograph, gmt, perpetual-calendar]
     dials: [{ color: silver }]
     bracelets: [{ type: bracelet }]
+  - ref: CA4281-00W
+    website: https://www.citizenwatch.com/us/en/product/CA4281-00W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x8wd4ujyr1
+      page: https://www.citizenwatch.com/us/en/product/CA4281-00W
+    periods: [{ from: 2020 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

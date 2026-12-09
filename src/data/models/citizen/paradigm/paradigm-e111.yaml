@@ -5,6 +5,17 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BM6550-58E
   - https://www.citizenwatch.com/us/en/product/BM6552-52E
   - https://www.citizenwatch.com/us/en/product/BM7431-51L
+  - https://www.citizenwatch.com/us/en/product/BM6555-54E
+  - https://www.citizenwatch.com/us/en/product/BM7431-51H
+  - https://www.citizenwatch.com/us/en/product/BM7431-51X
+  - https://www.citizenwatch.com/us/en/product/BM0194-53L
+  - https://www.citizenwatch.com/us/en/product/BM6010-55A
+  - https://www.citizenwatch.com/us/en/product/BM6015-51E
+  - https://www.citizenwatch.com/us/en/product/BM6560-54H
+  - https://www.citizenwatch.com/us/en/product/BM6574-09E
+  - https://www.citizenwatch.com/us/en/product/BM6670-56E
+  - https://www.citizenwatch.com/us/en/product/BM6672-51G
+  - https://www.citizenwatch.com/us/en/product/BM7170-53L
 references:
   - ref: BM6550-58E
     website: https://www.citizenwatch.com/us/en/product/BM6550-58E
@@ -46,6 +57,176 @@ references:
       page: https://www.citizenwatch.com/us/en/product/BM7431-51L
     periods: [{ from: 2018 }]
     price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6555-54E
+    website: https://www.citizenwatch.com/us/en/product/BM6555-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/699w6jpcfj
+      page: https://www.citizenwatch.com/us/en/product/BM6555-54E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7431-51H
+    website: https://www.citizenwatch.com/us/en/product/BM7431-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a3nggppvv9
+      page: https://www.citizenwatch.com/us/en/product/BM7431-51H
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7431-51X
+    website: https://www.citizenwatch.com/us/en/product/BM7431-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c7fqqkrvjq
+      page: https://www.citizenwatch.com/us/en/product/BM7431-51X
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM0194-53L
+    website: https://www.citizenwatch.com/us/en/product/BM0194-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/btcoskc4ka
+      page: https://www.citizenwatch.com/us/en/product/BM0194-53L
+    price: { amount: 265, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6010-55A
+    website: https://www.citizenwatch.com/us/en/product/BM6010-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yx1xv1tx6m
+      page: https://www.citizenwatch.com/us/en/product/BM6010-55A
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6015-51E
+    website: https://www.citizenwatch.com/us/en/product/BM6015-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7k4z4lbypm
+      page: https://www.citizenwatch.com/us/en/product/BM6015-51E
+    price: { amount: 235, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6560-54H
+    website: https://www.citizenwatch.com/us/en/product/BM6560-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a2y5l5qhw7
+      page: https://www.citizenwatch.com/us/en/product/BM6560-54H
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6574-09E
+    website: https://www.citizenwatch.com/us/en/product/BM6574-09E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uoezzpw5kf
+      page: https://www.citizenwatch.com/us/en/product/BM6574-09E
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 34
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BM6670-56E
+    website: https://www.citizenwatch.com/us/en/product/BM6670-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xonfmptcji
+      page: https://www.citizenwatch.com/us/en/product/BM6670-56E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM6672-51G
+    website: https://www.citizenwatch.com/us/en/product/BM6672-51G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tskgj3ndyb
+      page: https://www.citizenwatch.com/us/en/product/BM6672-51G
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7170-53L
+    website: https://www.citizenwatch.com/us/en/product/BM7170-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vpt8tt2z4b
+      page: https://www.citizenwatch.com/us/en/product/BM7170-53L
+    price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 43
     gender: men
     metals: [titanium]

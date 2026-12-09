@@ -1,0 +1,38 @@
+name: "Paradex 8725"
+line: citizen/paradex
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU4010-05L
+  - https://www.citizenwatch.com/us/en/product/BU4013-07H
+references:
+  - ref: BU4010-05L
+    website: https://www.citizenwatch.com/us/en/product/BU4010-05L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tft3nhsgic
+      page: https://www.citizenwatch.com/us/en/product/BU4010-05L
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8725"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU4013-07H
+    website: https://www.citizenwatch.com/us/en/product/BU4013-07H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hqj9lmtudn
+      page: https://www.citizenwatch.com/us/en/product/BU4013-07H
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "8725"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]

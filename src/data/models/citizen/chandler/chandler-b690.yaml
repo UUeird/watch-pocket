@@ -1,0 +1,73 @@
+name: "Chandler B690"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BV1085-06E
+  - https://www.citizenwatch.com/us/en/product/BV1085-14E
+  - https://www.citizenwatch.com/us/en/product/BV1085-22H
+  - https://www.citizenwatch.com/us/en/product/BV1085-31E
+references:
+  - ref: BV1085-06E
+    website: https://www.citizenwatch.com/us/en/product/BV1085-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o18yvdeu6y
+      page: https://www.citizenwatch.com/us/en/product/BV1085-06E
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BV1085-14E
+    website: https://www.citizenwatch.com/us/en/product/BV1085-14E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g6kw5tgnqn
+      page: https://www.citizenwatch.com/us/en/product/BV1085-14E
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BV1085-22H
+    website: https://www.citizenwatch.com/us/en/product/BV1085-22H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gavyfko7bj
+      page: https://www.citizenwatch.com/us/en/product/BV1085-22H
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BV1085-31E
+    website: https://www.citizenwatch.com/us/en/product/BV1085-31E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m1uhyptebs
+      page: https://www.citizenwatch.com/us/en/product/BV1085-31E
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

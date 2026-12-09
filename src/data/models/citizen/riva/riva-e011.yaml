@@ -1,0 +1,21 @@
+name: "Riva E011"
+line: citizen/riva
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW1534-57D
+references:
+  - ref: EW1534-57D
+    website: https://www.citizenwatch.com/us/en/product/EW1534-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dohklumadf
+      page: https://www.citizenwatch.com/us/en/product/EW1534-57D
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 26
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

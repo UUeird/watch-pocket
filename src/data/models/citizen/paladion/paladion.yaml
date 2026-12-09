@@ -1,0 +1,21 @@
+name: "Paladion"
+line: citizen/paladion
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW1594-55D
+references:
+  - ref: EW1594-55D
+    website: https://www.citizenwatch.com/us/en/product/EW1594-55D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fqxajnksn5
+      page: https://www.citizenwatch.com/us/en/product/EW1594-55D
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 26
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,36 @@
+name: "Prezia"
+line: citizen/prezia
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0350-58D
+  - https://www.citizenwatch.com/us/en/product/EM0353-50D
+references:
+  - ref: EM0350-58D
+    website: https://www.citizenwatch.com/us/en/product/EM0350-58D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hviuk2yf9o
+      page: https://www.citizenwatch.com/us/en/product/EM0350-58D
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0353-50D
+    website: https://www.citizenwatch.com/us/en/product/EM0353-50D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/inekkm76g2
+      page: https://www.citizenwatch.com/us/en/product/EM0353-50D
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

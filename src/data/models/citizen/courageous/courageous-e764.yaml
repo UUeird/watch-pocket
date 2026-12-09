@@ -1,0 +1,53 @@
+name: "Courageous E764"
+line: citizen/courageous
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL1250-04L
+  - https://www.citizenwatch.com/us/en/product/BL1250-55E
+  - https://www.citizenwatch.com/us/en/product/BL1258-53L
+references:
+  - ref: BL1250-04L
+    website: https://www.citizenwatch.com/us/en/product/BL1250-04L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xfja2ovrju
+      page: https://www.citizenwatch.com/us/en/product/BL1250-04L
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E764"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BL1250-55E
+    website: https://www.citizenwatch.com/us/en/product/BL1250-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qcskcbzwi0
+      page: https://www.citizenwatch.com/us/en/product/BL1250-55E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E764"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL1258-53L
+    website: https://www.citizenwatch.com/us/en/product/BL1258-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/moqgsw8ewy
+      page: https://www.citizenwatch.com/us/en/product/BL1258-53L
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E764"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

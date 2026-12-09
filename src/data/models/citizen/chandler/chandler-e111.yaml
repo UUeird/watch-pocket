@@ -1,0 +1,69 @@
+name: "Chandler E111"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM6400-00E
+  - https://www.citizenwatch.com/us/en/product/BM7080-54L
+  - https://www.citizenwatch.com/us/en/product/BM7120-01A
+  - https://www.citizenwatch.com/us/en/product/BM7120-01E
+references:
+  - ref: BM6400-00E
+    website: https://www.citizenwatch.com/us/en/product/BM6400-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0tqd3wutmo
+      page: https://www.citizenwatch.com/us/en/product/BM6400-00E
+    price: { amount: 200, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BM7080-54L
+    website: https://www.citizenwatch.com/us/en/product/BM7080-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vo0kwnwcwr
+      page: https://www.citizenwatch.com/us/en/product/BM7080-54L
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7120-01A
+    website: https://www.citizenwatch.com/us/en/product/BM7120-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ulzrd0zfqm
+      page: https://www.citizenwatch.com/us/en/product/BM7120-01A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BM7120-01E
+    website: https://www.citizenwatch.com/us/en/product/BM7120-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6mtigjjqar
+      page: https://www.citizenwatch.com/us/en/product/BM7120-01E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

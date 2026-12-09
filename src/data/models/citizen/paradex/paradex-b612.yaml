@@ -1,0 +1,38 @@
+name: "Paradex B612"
+line: citizen/paradex
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0331-05A
+  - https://www.citizenwatch.com/us/en/product/CA0338-57E
+references:
+  - ref: CA0331-05A
+    website: https://www.citizenwatch.com/us/en/product/CA0331-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mcsvncosfl
+      page: https://www.citizenwatch.com/us/en/product/CA0331-05A
+    price: { amount: 300, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA0338-57E
+    website: https://www.citizenwatch.com/us/en/product/CA0338-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bqdugxnxfk
+      page: https://www.citizenwatch.com/us/en/product/CA0338-57E
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

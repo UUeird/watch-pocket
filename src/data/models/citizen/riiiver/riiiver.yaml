@@ -1,0 +1,72 @@
+name: "Riiiver"
+line: citizen/riiiver
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BZ7000-60L
+  - https://www.citizenwatch.com/us/en/product/BZ7005-74E
+  - https://www.citizenwatch.com/us/en/product/BZ7005-74X
+  - https://www.citizenwatch.com/us/en/product/BZ7007-61E
+references:
+  - ref: BZ7000-60L
+    website: https://www.citizenwatch.com/us/en/product/BZ7000-60L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/n7qkxzshab
+      page: https://www.citizenwatch.com/us/en/product/BZ7000-60L
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: unisex
+    metals: [steel]
+    crystal: sapphire
+    movement: "W510"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BZ7005-74E
+    website: https://www.citizenwatch.com/us/en/product/BZ7005-74E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wnhkflyzdi
+      page: https://www.citizenwatch.com/us/en/product/BZ7005-74E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: unisex
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "W510"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BZ7005-74X
+    website: https://www.citizenwatch.com/us/en/product/BZ7005-74X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/552joinm8u
+      page: https://www.citizenwatch.com/us/en/product/BZ7005-74X
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: unisex
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "W510"
+    movementType: quartz
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: BZ7007-61E
+    website: https://www.citizenwatch.com/us/en/product/BZ7007-61E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s5zxbrgsv3
+      page: https://www.citizenwatch.com/us/en/product/BZ7007-61E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: unisex
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "W510"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

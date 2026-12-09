@@ -3,6 +3,7 @@ line: citizen/avion
 style: pilot
 sources:
   - https://www.citizenwatch.com/us/en/product/BX1010-02E
+  - https://www.citizenwatch.com/us/en/product/BX1010-11L
 references:
   - ref: BX1010-02E
     website: https://www.citizenwatch.com/us/en/product/BX1010-02E
@@ -19,3 +20,19 @@ references:
     movementType: quartz
     complications: [date, world-time, perpetual-calendar]
     dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BX1010-11L
+    website: https://www.citizenwatch.com/us/en/product/BX1010-11L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jqsme7yy6k
+      page: https://www.citizenwatch.com/us/en/product/BX1010-11L
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E784"
+    movementType: quartz
+    complications: [date, world-time, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

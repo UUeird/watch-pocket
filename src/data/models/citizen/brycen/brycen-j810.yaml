@@ -8,6 +8,10 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AW1840-50E
   - https://www.citizenwatch.com/us/en/product/AW1840-50X
   - https://www.citizenwatch.com/us/en/product/AW1855-52E
+  - https://www.citizenwatch.com/us/en/product/AW1591-01L
+  - https://www.citizenwatch.com/us/en/product/AW1090-58E
+  - https://www.citizenwatch.com/us/en/product/AW1095-54E
+  - https://www.citizenwatch.com/us/en/product/AW1450-89L
 references:
   - ref: AW1593-06X
     website: https://www.citizenwatch.com/us/en/product/AW1593-06X
@@ -106,4 +110,67 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1591-01L
+    website: https://www.citizenwatch.com/us/en/product/AW1591-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g3d0ve0znh
+      page: https://www.citizenwatch.com/us/en/product/AW1591-01L
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW1090-58E
+    website: https://www.citizenwatch.com/us/en/product/AW1090-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oodmbdnp8y
+      page: https://www.citizenwatch.com/us/en/product/AW1090-58E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1095-54E
+    website: https://www.citizenwatch.com/us/en/product/AW1095-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cnh4yarhj9
+      page: https://www.citizenwatch.com/us/en/product/AW1095-54E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1450-89L
+    website: https://www.citizenwatch.com/us/en/product/AW1450-89L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1qs1t9cmv9
+      page: https://www.citizenwatch.com/us/en/product/AW1450-89L
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]

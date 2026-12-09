@@ -4,6 +4,7 @@ style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/AW1668-50W
   - https://www.citizenwatch.com/us/en/product/CA0297-52W
+  - https://www.citizenwatch.com/us/en/product/AW1615-05W
 references:
   - ref: AW1668-50W
     website: https://www.citizenwatch.com/us/en/product/AW1668-50W
@@ -38,3 +39,19 @@ references:
     complications: [date, chronograph]
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
+  - ref: AW1615-05W
+    website: https://www.citizenwatch.com/us/en/product/AW1615-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nngwkbt59z
+      page: https://www.citizenwatch.com/us/en/product/AW1615-05W
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 47
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

@@ -1,0 +1,71 @@
+name: "Corso B642"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA7000-04H
+  - https://www.citizenwatch.com/us/en/product/CA7000-55E
+  - https://www.citizenwatch.com/us/en/product/CA7003-06E
+  - https://www.citizenwatch.com/us/en/product/CA7004-54A
+references:
+  - ref: CA7000-04H
+    website: https://www.citizenwatch.com/us/en/product/CA7000-04H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/r2c297g8ao
+      page: https://www.citizenwatch.com/us/en/product/CA7000-04H
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA7000-55E
+    website: https://www.citizenwatch.com/us/en/product/CA7000-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hrvmqg56xk
+      page: https://www.citizenwatch.com/us/en/product/CA7000-55E
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA7003-06E
+    website: https://www.citizenwatch.com/us/en/product/CA7003-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5wjofvjtnw
+      page: https://www.citizenwatch.com/us/en/product/CA7003-06E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA7004-54A
+    website: https://www.citizenwatch.com/us/en/product/CA7004-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/resqdozx5u
+      page: https://www.citizenwatch.com/us/en/product/CA7004-54A
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

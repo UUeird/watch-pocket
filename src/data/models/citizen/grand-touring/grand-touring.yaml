@@ -1,0 +1,93 @@
+name: "Grand Touring"
+line: citizen/grand-touring
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB0070-06E
+  - https://www.citizenwatch.com/us/en/product/NB0070-57E
+  - https://www.citizenwatch.com/us/en/product/NB0075-11F
+  - https://www.citizenwatch.com/us/en/product/NB1031-53L
+  - https://www.citizenwatch.com/us/en/product/NB1036-50E
+references:
+  - ref: NB0070-06E
+    website: https://www.citizenwatch.com/us/en/product/NB0070-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dhxu2hl22k
+      page: https://www.citizenwatch.com/us/en/product/NB0070-06E
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9012"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: NB0070-57E
+    website: https://www.citizenwatch.com/us/en/product/NB0070-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cmtmk5dmmu
+      page: https://www.citizenwatch.com/us/en/product/NB0070-57E
+    periods: [{ from: 2013 }]
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9012"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB0075-11F
+    website: https://www.citizenwatch.com/us/en/product/NB0075-11F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7zxx0fhob1
+      page: https://www.citizenwatch.com/us/en/product/NB0075-11F
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "9012"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: NB1031-53L
+    website: https://www.citizenwatch.com/us/en/product/NB1031-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zbxd6korio
+      page: https://www.citizenwatch.com/us/en/product/NB1031-53L
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9012"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB1036-50E
+    website: https://www.citizenwatch.com/us/en/product/NB1036-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mvw45y9p7b
+      page: https://www.citizenwatch.com/us/en/product/NB1036-50E
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9012"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

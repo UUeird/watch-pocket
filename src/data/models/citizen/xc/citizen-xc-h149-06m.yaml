@@ -1,0 +1,20 @@
+name: "Citizen xC H149-06M"
+line: citizen/xc
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB1020-54A
+references:
+  - ref: CB1020-54A
+    website: https://www.citizenwatch.com/us/en/product/CB1020-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4esduwxwxh
+      page: https://www.citizenwatch.com/us/en/product/CB1020-54A
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H149-06M"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

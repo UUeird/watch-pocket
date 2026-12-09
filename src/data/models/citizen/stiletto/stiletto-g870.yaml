@@ -5,6 +5,15 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AR3072-09A
   - https://www.citizenwatch.com/us/en/product/AR3075-51E
   - https://www.citizenwatch.com/us/en/product/AR3076-08A
+  - https://www.citizenwatch.com/us/en/product/AR3070-55E
+  - https://www.citizenwatch.com/us/en/product/AR3030-50E
+  - https://www.citizenwatch.com/us/en/product/AR3034-59A
+  - https://www.citizenwatch.com/us/en/product/AR3034-59E
+  - https://www.citizenwatch.com/us/en/product/AR3035-56E
+  - https://www.citizenwatch.com/us/en/product/AR3040-56A
+  - https://www.citizenwatch.com/us/en/product/AR3045-52E
+  - https://www.citizenwatch.com/us/en/product/AR3050-52B
+  - https://www.citizenwatch.com/us/en/product/AR3055-59E
 references:
   - ref: AR3072-09A
     website: https://www.citizenwatch.com/us/en/product/AR3072-09A
@@ -52,3 +61,134 @@ references:
     movementType: quartz
     dials: [{ color: white }]
     bracelets: [{ type: leather-strap }]
+  - ref: AR3070-55E
+    website: https://www.citizenwatch.com/us/en/product/AR3070-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1aoqm9wphx
+      page: https://www.citizenwatch.com/us/en/product/AR3070-55E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3030-50E
+    website: https://www.citizenwatch.com/us/en/product/AR3030-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b2atqxf8wf
+      page: https://www.citizenwatch.com/us/en/product/AR3030-50E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3034-59A
+    website: https://www.citizenwatch.com/us/en/product/AR3034-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ywsylb1h8m
+      page: https://www.citizenwatch.com/us/en/product/AR3034-59A
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3034-59E
+    website: https://www.citizenwatch.com/us/en/product/AR3034-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eb0ufsrtfy
+      page: https://www.citizenwatch.com/us/en/product/AR3034-59E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3035-56E
+    website: https://www.citizenwatch.com/us/en/product/AR3035-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ozglwf08if
+      page: https://www.citizenwatch.com/us/en/product/AR3035-56E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3040-56A
+    website: https://www.citizenwatch.com/us/en/product/AR3040-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i18yrcpycy
+      page: https://www.citizenwatch.com/us/en/product/AR3040-56A
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3045-52E
+    website: https://www.citizenwatch.com/us/en/product/AR3045-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mpz1qfm8gz
+      page: https://www.citizenwatch.com/us/en/product/AR3045-52E
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3050-52B
+    website: https://www.citizenwatch.com/us/en/product/AR3050-52B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pkkgqzsmts
+      page: https://www.citizenwatch.com/us/en/product/AR3050-52B
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR3055-59E
+    website: https://www.citizenwatch.com/us/en/product/AR3055-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/e0efcuvmkx
+      page: https://www.citizenwatch.com/us/en/product/AR3055-59E
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

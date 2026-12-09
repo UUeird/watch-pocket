@@ -3,6 +3,8 @@ line: citizen/brycen
 style: chronograph
 sources:
   - https://www.citizenwatch.com/us/en/product/BM6929-56L
+  - https://www.citizenwatch.com/us/en/product/BM7390-22X
+  - https://www.citizenwatch.com/us/en/product/BM7390-31X
 references:
   - ref: BM6929-56L
     website: https://www.citizenwatch.com/us/en/product/BM6929-56L
@@ -20,3 +22,33 @@ references:
     complications: [date]
     dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]
+  - ref: BM7390-22X
+    website: https://www.citizenwatch.com/us/en/product/BM7390-22X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wqfi1uq4da
+      page: https://www.citizenwatch.com/us/en/product/BM7390-22X
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BM7390-31X
+    website: https://www.citizenwatch.com/us/en/product/BM7390-31X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zkmifmzwcm
+      page: https://www.citizenwatch.com/us/en/product/BM7390-31X
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

@@ -6,6 +6,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/CA0765-05W
   - https://www.citizenwatch.com/us/en/product/CA0769-04W
   - https://www.citizenwatch.com/us/en/product/JG2115-57E
+  - https://www.citizenwatch.com/us/en/product/BM7257-57W
 references:
   - ref: AN3669-52E
     website: https://www.citizenwatch.com/us/en/product/AN3669-52E
@@ -73,5 +74,21 @@ references:
     movement: "8989"
     movementType: quartz
     complications: [date, chronograph, gmt, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BM7257-57W
+    website: https://www.citizenwatch.com/us/en/product/BM7257-57W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g1bjsp4ait
+      page: https://www.citizenwatch.com/us/en/product/BM7257-57W
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]

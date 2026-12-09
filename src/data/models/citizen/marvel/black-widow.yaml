@@ -1,0 +1,22 @@
+name: "Black Widow"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BV1138-01W
+references:
+  - ref: BV1138-01W
+    website: https://www.citizenwatch.com/us/en/product/BV1138-01W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wo973ziyf7
+      page: https://www.citizenwatch.com/us/en/product/BV1138-01W
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: unisex
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

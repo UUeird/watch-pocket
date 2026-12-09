@@ -1,0 +1,121 @@
+name: "World Time A-T H820"
+line: citizen/world-time-a-t
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT9010-28F
+  - https://www.citizenwatch.com/us/en/product/AT9010-52M
+  - https://www.citizenwatch.com/us/en/product/AT9013-03H
+  - https://www.citizenwatch.com/us/en/product/AT9015-08E
+  - https://www.citizenwatch.com/us/en/product/AT9016-56H
+  - https://www.citizenwatch.com/us/en/product/AT9070-51L
+  - https://www.citizenwatch.com/us/en/product/AT9071-58E
+references:
+  - ref: AT9010-28F
+    website: https://www.citizenwatch.com/us/en/product/AT9010-28F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ydo8zysmvv
+      page: https://www.citizenwatch.com/us/en/product/AT9010-28F
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H820"
+    movementType: quartz
+    complications: [day, date, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AT9010-52M
+    website: https://www.citizenwatch.com/us/en/product/AT9010-52M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qidxb7u1lb
+      page: https://www.citizenwatch.com/us/en/product/AT9010-52M
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H820"
+    movementType: quartz
+    complications: [day, date, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT9013-03H
+    website: https://www.citizenwatch.com/us/en/product/AT9013-03H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tsgkl7ezom
+      page: https://www.citizenwatch.com/us/en/product/AT9013-03H
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "H820"
+    movementType: quartz
+    complications: [day, date, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT9015-08E
+    website: https://www.citizenwatch.com/us/en/product/AT9015-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kufkfqznbw
+      page: https://www.citizenwatch.com/us/en/product/AT9015-08E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H820"
+    movementType: quartz
+    complications: [day, date, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT9016-56H
+    website: https://www.citizenwatch.com/us/en/product/AT9016-56H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ttd5yam3vx
+      page: https://www.citizenwatch.com/us/en/product/AT9016-56H
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H820"
+    movementType: quartz
+    complications: [day, date, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT9070-51L
+    website: https://www.citizenwatch.com/us/en/product/AT9070-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hx48jgw6ks
+      page: https://www.citizenwatch.com/us/en/product/AT9070-51L
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H820"
+    movementType: quartz
+    complications: [day, date, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT9071-58E
+    website: https://www.citizenwatch.com/us/en/product/AT9071-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j3vnj3dfeb
+      page: https://www.citizenwatch.com/us/en/product/AT9071-58E
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H820"
+    movementType: quartz
+    complications: [day, date, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

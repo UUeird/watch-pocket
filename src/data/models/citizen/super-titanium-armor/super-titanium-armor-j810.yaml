@@ -1,0 +1,22 @@
+name: "Super Titanium Armor J810"
+line: citizen/super-titanium-armor
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1660-51H
+references:
+  - ref: AW1660-51H
+    website: https://www.citizenwatch.com/us/en/product/AW1660-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/spb6tsymuw
+      page: https://www.citizenwatch.com/us/en/product/AW1660-51H
+    periods: [{ from: 2020 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

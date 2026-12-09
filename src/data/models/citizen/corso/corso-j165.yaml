@@ -5,6 +5,10 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AU1040-08E
   - https://www.citizenwatch.com/us/en/product/AU1043-00E
   - https://www.citizenwatch.com/us/en/product/AU1044-58E
+  - https://www.citizenwatch.com/us/en/product/AU1040-59E
+  - https://www.citizenwatch.com/us/en/product/AU1042-53P
+  - https://www.citizenwatch.com/us/en/product/AU1044-58A
+  - https://www.citizenwatch.com/us/en/product/AU1058-53G
 references:
   - ref: AU1040-08E
     website: https://www.citizenwatch.com/us/en/product/AU1040-08E
@@ -47,6 +51,69 @@ references:
     periods: [{ from: 2014 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1040-59E
+    website: https://www.citizenwatch.com/us/en/product/AU1040-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m6cyeyw3ro
+      page: https://www.citizenwatch.com/us/en/product/AU1040-59E
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1042-53P
+    website: https://www.citizenwatch.com/us/en/product/AU1042-53P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vxiukr7otz
+      page: https://www.citizenwatch.com/us/en/product/AU1042-53P
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1044-58A
+    website: https://www.citizenwatch.com/us/en/product/AU1044-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ah1ffklhcg
+      page: https://www.citizenwatch.com/us/en/product/AU1044-58A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1058-53G
+    website: https://www.citizenwatch.com/us/en/product/AU1058-53G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5bfsomkiwq
+      page: https://www.citizenwatch.com/us/en/product/AU1058-53G
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Two-tone" }]

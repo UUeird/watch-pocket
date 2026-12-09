@@ -1,0 +1,21 @@
+name: "Chandler 8725"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/FD4012-51P
+references:
+  - ref: FD4012-51P
+    website: https://www.citizenwatch.com/us/en/product/FD4012-51P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ryzujlvyjq
+      page: https://www.citizenwatch.com/us/en/product/FD4012-51P
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "8725"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

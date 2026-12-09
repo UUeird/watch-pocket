@@ -1,0 +1,36 @@
+name: "Arezzo E011"
+line: citizen/arezzo
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2270-86D
+  - https://www.citizenwatch.com/us/en/product/EW2276-80D
+references:
+  - ref: EW2270-86D
+    website: https://www.citizenwatch.com/us/en/product/EW2270-86D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jjhk4vlmwu
+      page: https://www.citizenwatch.com/us/en/product/EW2270-86D
+    price: { amount: 1695, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    crystal: sapphire
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2276-80D
+    website: https://www.citizenwatch.com/us/en/product/EW2276-80D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ayhprizmrx
+      page: https://www.citizenwatch.com/us/en/product/EW2276-80D
+    price: { amount: 1795, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

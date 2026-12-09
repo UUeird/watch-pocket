@@ -1,0 +1,52 @@
+name: "Citizen L Sunrise LS"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0510-53D
+  - https://www.citizenwatch.com/us/en/product/EM0512-58D
+  - https://www.citizenwatch.com/us/en/product/EM0514-52D
+references:
+  - ref: EM0510-53D
+    website: https://www.citizenwatch.com/us/en/product/EM0510-53D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/la6d0xwwcw
+      page: https://www.citizenwatch.com/us/en/product/EM0510-53D
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0512-58D
+    website: https://www.citizenwatch.com/us/en/product/EM0512-58D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m0mse9ugrz
+      page: https://www.citizenwatch.com/us/en/product/EM0512-58D
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0514-52D
+    website: https://www.citizenwatch.com/us/en/product/EM0514-52D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gqzjtydmii
+      page: https://www.citizenwatch.com/us/en/product/EM0514-52D
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

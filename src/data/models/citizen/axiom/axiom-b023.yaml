@@ -8,6 +8,10 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EX1536-55E
   - https://www.citizenwatch.com/us/en/product/EX1538-50E
   - https://www.citizenwatch.com/us/en/product/EX1539-57E
+  - https://www.citizenwatch.com/us/en/product/BL6000-55E
+  - https://www.citizenwatch.com/us/en/product/BL6005-01E
+  - https://www.citizenwatch.com/us/en/product/EX1320-54E
+  - https://www.citizenwatch.com/us/en/product/EX1410-53A
 references:
   - ref: BL6008-53E
     website: https://www.citizenwatch.com/us/en/product/BL6008-53E
@@ -38,6 +42,7 @@ references:
     movement: "B023"
     movementType: quartz
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EX1422-54E
     website: https://www.citizenwatch.com/us/en/product/EX1422-54E
     officialPhoto:
@@ -52,6 +57,7 @@ references:
     movement: "B023"
     movementType: quartz
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EX1536-55E
     website: https://www.citizenwatch.com/us/en/product/EX1536-55E
     officialPhoto:
@@ -65,6 +71,7 @@ references:
     movement: "B023"
     movementType: quartz
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EX1538-50E
     website: https://www.citizenwatch.com/us/en/product/EX1538-50E
     officialPhoto:
@@ -78,6 +85,7 @@ references:
     movement: "B023"
     movementType: quartz
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
   - ref: EX1539-57E
     website: https://www.citizenwatch.com/us/en/product/EX1539-57E
     officialPhoto:
@@ -92,3 +100,59 @@ references:
     movement: "B023"
     movementType: quartz
     dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
+  - ref: BL6000-55E
+    website: https://www.citizenwatch.com/us/en/product/BL6000-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9xbcl2isz7
+      page: https://www.citizenwatch.com/us/en/product/BL6000-55E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 26
+    gender: unisex
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL6005-01E
+    website: https://www.citizenwatch.com/us/en/product/BL6005-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xudwty9cfj
+      page: https://www.citizenwatch.com/us/en/product/BL6005-01E
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 26
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EX1320-54E
+    website: https://www.citizenwatch.com/us/en/product/EX1320-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d69fgne6zv
+      page: https://www.citizenwatch.com/us/en/product/EX1320-54E
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 23
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
+  - ref: EX1410-53A
+    website: https://www.citizenwatch.com/us/en/product/EX1410-53A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/waeyqlal8r
+      page: https://www.citizenwatch.com/us/en/product/EX1410-53A
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 24
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]

@@ -1,0 +1,37 @@
+name: "Octavia E764"
+line: citizen/octavia
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL1270-58A
+  - https://www.citizenwatch.com/us/en/product/BL1270-58E
+references:
+  - ref: BL1270-58A
+    website: https://www.citizenwatch.com/us/en/product/BL1270-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8zyr7urtwo
+      page: https://www.citizenwatch.com/us/en/product/BL1270-58A
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E764"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL1270-58E
+    website: https://www.citizenwatch.com/us/en/product/BL1270-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dk0ljtgygf
+      page: https://www.citizenwatch.com/us/en/product/BL1270-58E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "E764"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

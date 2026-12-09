@@ -7,6 +7,9 @@ sources:
   - https://www.citizenwatch.com/us/en/product/CA4213-18L
   - https://www.citizenwatch.com/us/en/product/CA4477-08X
   - https://www.citizenwatch.com/us/en/product/CA4478-56L
+  - https://www.citizenwatch.com/us/en/product/CA4210-41M
+  - https://www.citizenwatch.com/us/en/product/CA4215-21H
+  - https://www.citizenwatch.com/us/en/product/CA4215-39E
 references:
   - ref: CA4210-24E
     website: https://www.citizenwatch.com/us/en/product/CA4210-24E
@@ -89,3 +92,50 @@ references:
     complications: [date, chronograph]
     dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]
+  - ref: CA4210-41M
+    website: https://www.citizenwatch.com/us/en/product/CA4210-41M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jwifqkqzot
+      page: https://www.citizenwatch.com/us/en/product/CA4210-41M
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA4215-21H
+    website: https://www.citizenwatch.com/us/en/product/CA4215-21H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oylapqtukf
+      page: https://www.citizenwatch.com/us/en/product/CA4215-21H
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA4215-39E
+    website: https://www.citizenwatch.com/us/en/product/CA4215-39E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/r0mnd8zrgx
+      page: https://www.citizenwatch.com/us/en/product/CA4215-39E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

@@ -1,0 +1,36 @@
+name: "Stiletto G820"
+line: citizen/stiletto
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AR1120-50E
+  - https://www.citizenwatch.com/us/en/product/AR1124-59E
+references:
+  - ref: AR1120-50E
+    website: https://www.citizenwatch.com/us/en/product/AR1120-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/udbd05wtud
+      page: https://www.citizenwatch.com/us/en/product/AR1120-50E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "G820"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AR1124-59E
+    website: https://www.citizenwatch.com/us/en/product/AR1124-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rcqwlj4zs2
+      page: https://www.citizenwatch.com/us/en/product/AR1124-59E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 36
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "G820"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

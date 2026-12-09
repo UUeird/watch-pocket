@@ -1,0 +1,100 @@
+name: "Chandler B642"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA7020-58L
+  - https://www.citizenwatch.com/us/en/product/CA7027-08E
+  - https://www.citizenwatch.com/us/en/product/FB2000-03D
+  - https://www.citizenwatch.com/us/en/product/FB2000-11A
+  - https://www.citizenwatch.com/us/en/product/FB2003-05A
+  - https://www.citizenwatch.com/us/en/product/FB2008-01D
+references:
+  - ref: CA7020-58L
+    website: https://www.citizenwatch.com/us/en/product/CA7020-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nhiweuxsmw
+      page: https://www.citizenwatch.com/us/en/product/CA7020-58L
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA7027-08E
+    website: https://www.citizenwatch.com/us/en/product/CA7027-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dbbil5vzp4
+      page: https://www.citizenwatch.com/us/en/product/CA7027-08E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FB2000-03D
+    website: https://www.citizenwatch.com/us/en/product/FB2000-03D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zi6drhhkzl
+      page: https://www.citizenwatch.com/us/en/product/FB2000-03D
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FB2000-11A
+    website: https://www.citizenwatch.com/us/en/product/FB2000-11A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ys2gxgdg4l
+      page: https://www.citizenwatch.com/us/en/product/FB2000-11A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FB2003-05A
+    website: https://www.citizenwatch.com/us/en/product/FB2003-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fv7ogmd1nr
+      page: https://www.citizenwatch.com/us/en/product/FB2003-05A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FB2008-01D
+    website: https://www.citizenwatch.com/us/en/product/FB2008-01D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nczar2tod5
+      page: https://www.citizenwatch.com/us/en/product/FB2008-01D
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,20 @@
+name: "Citizen L Carina"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0460-50N
+references:
+  - ref: EM0460-50N
+    website: https://www.citizenwatch.com/us/en/product/EM0460-50N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y23hh658xu
+      page: https://www.citizenwatch.com/us/en/product/EM0460-50N
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]

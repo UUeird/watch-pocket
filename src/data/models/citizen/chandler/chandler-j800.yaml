@@ -1,0 +1,37 @@
+name: "Chandler J800"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0040-01E
+  - https://www.citizenwatch.com/us/en/product/AW0040-19X
+references:
+  - ref: AW0040-01E
+    website: https://www.citizenwatch.com/us/en/product/AW0040-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iph6looasn
+      page: https://www.citizenwatch.com/us/en/product/AW0040-01E
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW0040-19X
+    website: https://www.citizenwatch.com/us/en/product/AW0040-19X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ljy6fz5wqi
+      page: https://www.citizenwatch.com/us/en/product/AW0040-19X
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: leather-strap }]

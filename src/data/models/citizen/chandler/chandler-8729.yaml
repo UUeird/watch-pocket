@@ -1,0 +1,52 @@
+name: "Chandler 8729"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/FD2040-57A
+  - https://www.citizenwatch.com/us/en/product/FD2042-51P
+  - https://www.citizenwatch.com/us/en/product/FD2047-58E
+references:
+  - ref: FD2040-57A
+    website: https://www.citizenwatch.com/us/en/product/FD2040-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xwwmqaxchz
+      page: https://www.citizenwatch.com/us/en/product/FD2040-57A
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD2042-51P
+    website: https://www.citizenwatch.com/us/en/product/FD2042-51P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/otmuyo0zpg
+      page: https://www.citizenwatch.com/us/en/product/FD2042-51P
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD2047-58E
+    website: https://www.citizenwatch.com/us/en/product/FD2047-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ubjfcarlz0
+      page: https://www.citizenwatch.com/us/en/product/FD2047-58E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

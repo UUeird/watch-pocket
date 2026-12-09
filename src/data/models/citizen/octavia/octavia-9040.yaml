@@ -1,0 +1,41 @@
+name: "Octavia 9040"
+line: citizen/octavia
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB4014-56E
+  - https://www.citizenwatch.com/us/en/product/NB4018-04E
+references:
+  - ref: NB4014-56E
+    website: https://www.citizenwatch.com/us/en/product/NB4014-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zxs9lakwzs
+      page: https://www.citizenwatch.com/us/en/product/NB4014-56E
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9040"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB4018-04E
+    website: https://www.citizenwatch.com/us/en/product/NB4018-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/00oilhzx2d
+      page: https://www.citizenwatch.com/us/en/product/NB4018-04E
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "9040"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

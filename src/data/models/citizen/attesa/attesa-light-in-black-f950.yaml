@@ -1,0 +1,24 @@
+name: "ATTESA LIGHT in BLACK F950"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC4078-51E
+references:
+  - ref: CC4078-51E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CC4078-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zxni1lsqmi
+      page: https://www.citizenwatch.com/us/en/product/CC4078-51E
+    periods: [{ from: 2026 }]
+    price: { amount: 2195, currency: USD, year: 2026 }
+    caseSize: 44.6
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "F950"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

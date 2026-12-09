@@ -9,6 +9,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EC1164-53Y
   - https://www.citizenwatch.com/us/en/product/EC1165-51W
   - https://www.citizenwatch.com/us/en/product/EC1169-50W
+  - https://www.citizenwatch.com/us/en/product/EC1144-26E
 references:
   - ref: EC1010-90X
     website: https://www.citizenwatch.com/us/en/product/EC1010-90X
@@ -120,3 +121,19 @@ references:
     complications: [date, perpetual-calendar]
     dials: [{ color: silver }]
     bracelets: [{ type: bracelet }]
+  - ref: EC1144-26E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EC1144-26E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2bwrc4fjrn
+      page: https://www.citizenwatch.com/us/en/product/EC1144-26E
+    price: { amount: 900, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H246"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]

@@ -1,0 +1,52 @@
+name: "Riva E013"
+line: citizen/riva
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW2460-56A
+  - https://www.citizenwatch.com/us/en/product/EW2462-51A
+  - https://www.citizenwatch.com/us/en/product/EW2464-55A
+references:
+  - ref: EW2460-56A
+    website: https://www.citizenwatch.com/us/en/product/EW2460-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eqvzbx7rpi
+      page: https://www.citizenwatch.com/us/en/product/EW2460-56A
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2462-51A
+    website: https://www.citizenwatch.com/us/en/product/EW2462-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bvbqeslmap
+      page: https://www.citizenwatch.com/us/en/product/EW2462-51A
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2464-55A
+    website: https://www.citizenwatch.com/us/en/product/EW2464-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yf1ghlhqdf
+      page: https://www.citizenwatch.com/us/en/product/EW2464-55A
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

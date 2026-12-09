@@ -1,0 +1,21 @@
+name: "Pixar Lamp and Ball"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AU1061-08W
+references:
+  - ref: AU1061-08W
+    website: https://www.citizenwatch.com/us/en/product/AU1061-08W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t1qut6fcqb
+      page: https://www.citizenwatch.com/us/en/product/AU1061-08W
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J165"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

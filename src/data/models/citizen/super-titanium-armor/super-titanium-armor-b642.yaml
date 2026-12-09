@@ -1,0 +1,22 @@
+name: "Super Titanium Armor B642"
+line: citizen/super-titanium-armor
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA7058-55E
+references:
+  - ref: CA7058-55E
+    website: https://www.citizenwatch.com/us/en/product/CA7058-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vlrpjnaoqc
+      page: https://www.citizenwatch.com/us/en/product/CA7058-55E
+    periods: [{ from: 2020 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "B642"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

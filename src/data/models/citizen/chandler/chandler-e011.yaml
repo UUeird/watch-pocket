@@ -3,6 +3,10 @@ line: citizen/chandler
 style: field
 sources:
   - https://www.citizenwatch.com/us/en/product/EW2440-53A
+  - https://www.citizenwatch.com/us/en/product/EW2443-55X
+  - https://www.citizenwatch.com/us/en/product/EW1170-51X
+  - https://www.citizenwatch.com/us/en/product/EW1974-54A
+  - https://www.citizenwatch.com/us/en/product/EW2410-54L
 references:
   - ref: EW2440-53A
     website: https://www.citizenwatch.com/us/en/product/EW2440-53A
@@ -18,4 +22,62 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2443-55X
+    website: https://www.citizenwatch.com/us/en/product/EW2443-55X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hsxlfcd78o
+      page: https://www.citizenwatch.com/us/en/product/EW2443-55X
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW1170-51X
+    website: https://www.citizenwatch.com/us/en/product/EW1170-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0pbugusjhu
+      page: https://www.citizenwatch.com/us/en/product/EW1170-51X
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 25
+    metals: [steel]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW1974-54A
+    website: https://www.citizenwatch.com/us/en/product/EW1974-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ivxmz170xp
+      page: https://www.citizenwatch.com/us/en/product/EW1974-54A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2410-54L
+    website: https://www.citizenwatch.com/us/en/product/EW2410-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jxitlsdswk
+      page: https://www.citizenwatch.com/us/en/product/EW2410-54L
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E011"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]

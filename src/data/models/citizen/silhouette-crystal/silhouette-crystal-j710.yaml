@@ -7,6 +7,12 @@ sources:
   - https://www.citizenwatch.com/us/en/product/FE1196-57A
   - https://www.citizenwatch.com/us/en/product/FE1233-52A
   - https://www.citizenwatch.com/us/en/product/FE1234-50L
+  - https://www.citizenwatch.com/us/en/product/FE1144-69A
+  - https://www.citizenwatch.com/us/en/product/FE1148-84D
+  - https://www.citizenwatch.com/us/en/product/FE1190-53E
+  - https://www.citizenwatch.com/us/en/product/FE1192-58A
+  - https://www.citizenwatch.com/us/en/product/FE1128-06A
+  - https://www.citizenwatch.com/us/en/product/FE1154-57A
 references:
   - ref: FE1140-86L
     website: https://www.citizenwatch.com/us/en/product/FE1140-86L
@@ -85,4 +91,91 @@ references:
     movementType: quartz
     complications: [date]
     dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE1144-69A
+    website: https://www.citizenwatch.com/us/en/product/FE1144-69A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ovke7uesbs
+      page: https://www.citizenwatch.com/us/en/product/FE1144-69A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE1148-84D
+    website: https://www.citizenwatch.com/us/en/product/FE1148-84D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xiadrrywyp
+      page: https://www.citizenwatch.com/us/en/product/FE1148-84D
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE1190-53E
+    website: https://www.citizenwatch.com/us/en/product/FE1190-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oqfhwrpobj
+      page: https://www.citizenwatch.com/us/en/product/FE1190-53E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE1192-58A
+    website: https://www.citizenwatch.com/us/en/product/FE1192-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9z7r6ngttt
+      page: https://www.citizenwatch.com/us/en/product/FE1192-58A
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 31
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE1128-06A
+    website: https://www.citizenwatch.com/us/en/product/FE1128-06A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fhlhudiamz
+      page: https://www.citizenwatch.com/us/en/product/FE1128-06A
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: FE1154-57A
+    website: https://www.citizenwatch.com/us/en/product/FE1154-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/miyphalgjq
+      page: https://www.citizenwatch.com/us/en/product/FE1154-57A
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J710"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
     bracelets: [{ type: bracelet }]

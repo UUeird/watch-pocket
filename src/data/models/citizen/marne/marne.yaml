@@ -1,0 +1,37 @@
+name: "Marne"
+line: citizen/marne
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EO1100-57A
+  - https://www.citizenwatch.com/us/en/product/EO1116-57A
+references:
+  - ref: EO1100-57A
+    website: https://www.citizenwatch.com/us/en/product/EO1100-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kcjjmtzuit
+      page: https://www.citizenwatch.com/us/en/product/EO1100-57A
+    price: { amount: 1695, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EO1116-57A
+    website: https://www.citizenwatch.com/us/en/product/EO1116-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7z8imbij7o
+      page: https://www.citizenwatch.com/us/en/product/EO1116-57A
+    periods: [{ from: 2013 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

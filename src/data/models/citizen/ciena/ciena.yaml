@@ -1,0 +1,21 @@
+name: "Ciena"
+line: citizen/ciena
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0192-57A
+references:
+  - ref: EM0192-57A
+    website: https://www.citizenwatch.com/us/en/product/EM0192-57A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fzjs09xzyl
+      page: https://www.citizenwatch.com/us/en/product/EM0192-57A
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,54 @@
+name: "Global Collection H800"
+line: citizen/global-collection
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8124-83M
+  - https://www.citizenwatch.com/us/en/product/AT8127-85F
+  - https://www.citizenwatch.com/us/en/product/AT8154-58L
+references:
+  - ref: AT8124-83M
+    website: https://www.citizenwatch.com/us/en/product/AT8124-83M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/owqtbik6iq
+      page: https://www.citizenwatch.com/us/en/product/AT8124-83M
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8127-85F
+    website: https://www.citizenwatch.com/us/en/product/AT8127-85F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kzbppnyuo7
+      page: https://www.citizenwatch.com/us/en/product/AT8127-85F
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT8154-58L
+    website: https://www.citizenwatch.com/us/en/product/AT8154-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dum8x7xyq3
+      page: https://www.citizenwatch.com/us/en/product/AT8154-58L
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

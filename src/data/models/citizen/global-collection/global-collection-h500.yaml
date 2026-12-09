@@ -1,0 +1,38 @@
+name: "Global Collection H500"
+line: citizen/global-collection
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2390-74L
+  - https://www.citizenwatch.com/us/en/product/AT2393-25H
+references:
+  - ref: AT2390-74L
+    website: https://www.citizenwatch.com/us/en/product/AT2390-74L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dwlj7psuxy
+      page: https://www.citizenwatch.com/us/en/product/AT2390-74L
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2393-25H
+    website: https://www.citizenwatch.com/us/en/product/AT2393-25H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wummm0hmuu
+      page: https://www.citizenwatch.com/us/en/product/AT2393-25H
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

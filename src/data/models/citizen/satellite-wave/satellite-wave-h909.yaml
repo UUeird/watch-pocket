@@ -1,0 +1,39 @@
+name: "Satellite Wave H909"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC1055-53E
+  - https://www.citizenwatch.com/us/en/product/CC1076-02E
+references:
+  - ref: CC1055-53E
+    website: https://www.citizenwatch.com/us/en/product/CC1055-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vucvajrysd
+      page: https://www.citizenwatch.com/us/en/product/CC1055-53E
+    price: { amount: 2500, currency: USD, year: 2026 }
+    caseSize: 50
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H909"
+    movementType: quartz
+    complications: [day, date, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC1076-02E
+    website: https://www.citizenwatch.com/us/en/product/CC1076-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/be18axvyry
+      page: https://www.citizenwatch.com/us/en/product/CC1076-02E
+    price: { amount: 2650, currency: USD, year: 2026 }
+    caseSize: 50
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "H909"
+    movementType: quartz
+    complications: [day, date, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

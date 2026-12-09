@@ -5,6 +5,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/EW2340-58A
   - https://www.citizenwatch.com/us/en/product/EW2344-57A
   - https://www.citizenwatch.com/us/en/product/EW2348-56A
+  - https://www.citizenwatch.com/us/en/product/EW2320-55A
 references:
   - ref: EW2340-58A
     website: https://www.citizenwatch.com/us/en/product/EW2340-58A
@@ -44,6 +45,20 @@ references:
       page: https://www.citizenwatch.com/us/en/product/EW2348-56A
     periods: [{ from: 2016 }]
     price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW2320-55A
+    website: https://www.citizenwatch.com/us/en/product/EW2320-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lulevqdeoj
+      page: https://www.citizenwatch.com/us/en/product/EW2320-55A
+    price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]
     crystal: mineral

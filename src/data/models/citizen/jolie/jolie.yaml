@@ -1,0 +1,82 @@
+name: "Jolie"
+line: citizen/jolie
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0690-50D
+  - https://www.citizenwatch.com/us/en/product/EM0692-54D
+  - https://www.citizenwatch.com/us/en/product/EM0710-54Y
+  - https://www.citizenwatch.com/us/en/product/EM0712-59E
+  - https://www.citizenwatch.com/us/en/product/EM0716-58A
+references:
+  - ref: EM0690-50D
+    website: https://www.citizenwatch.com/us/en/product/EM0690-50D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ijwmxegm5o
+      page: https://www.citizenwatch.com/us/en/product/EM0690-50D
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0692-54D
+    website: https://www.citizenwatch.com/us/en/product/EM0692-54D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vtmeddm69f
+      page: https://www.citizenwatch.com/us/en/product/EM0692-54D
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0710-54Y
+    website: https://www.citizenwatch.com/us/en/product/EM0710-54Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q08qiksp97
+      page: https://www.citizenwatch.com/us/en/product/EM0710-54Y
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0712-59E
+    website: https://www.citizenwatch.com/us/en/product/EM0712-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xbewv1y7mc
+      page: https://www.citizenwatch.com/us/en/product/EM0712-59E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0716-58A
+    website: https://www.citizenwatch.com/us/en/product/EM0716-58A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4xaxodwfna
+      page: https://www.citizenwatch.com/us/en/product/EM0716-58A
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -6,6 +6,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/AW2050-49W
   - https://www.citizenwatch.com/us/en/product/BM7610-52W
   - https://www.citizenwatch.com/us/en/product/CA0429-53W
+  - https://www.citizenwatch.com/us/en/product/AW0061-01W
 references:
   - ref: AW1680-03W
     website: https://www.citizenwatch.com/us/en/product/AW1680-03W
@@ -72,3 +73,18 @@ references:
     complications: [date, chronograph]
     dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]
+  - ref: AW0061-01W
+    website: https://www.citizenwatch.com/us/en/product/AW0061-01W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lvb8nufnbu
+      page: https://www.citizenwatch.com/us/en/product/AW0061-01W
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]

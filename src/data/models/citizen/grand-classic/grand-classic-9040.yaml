@@ -1,0 +1,40 @@
+name: "Grand Classic 9040"
+line: citizen/grand-classic
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB4000-51A
+  - https://www.citizenwatch.com/us/en/product/NB4003-01H
+references:
+  - ref: NB4000-51A
+    website: https://www.citizenwatch.com/us/en/product/NB4000-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/e8xpw918fs
+      page: https://www.citizenwatch.com/us/en/product/NB4000-51A
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9040"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB4003-01H
+    website: https://www.citizenwatch.com/us/en/product/NB4003-01H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/58wjxlghrv
+      page: https://www.citizenwatch.com/us/en/product/NB4003-01H
+    price: { amount: 1250, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "9040"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]

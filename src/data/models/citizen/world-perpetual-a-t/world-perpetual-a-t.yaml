@@ -1,0 +1,120 @@
+name: "World Perpetual A-T"
+line: citizen/world-perpetual-a-t
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB0013-04A
+  - https://www.citizenwatch.com/us/en/product/CB0020-09E
+  - https://www.citizenwatch.com/us/en/product/CB0020-50E
+  - https://www.citizenwatch.com/us/en/product/CB0160-00E
+  - https://www.citizenwatch.com/us/en/product/CB0160-51L
+  - https://www.citizenwatch.com/us/en/product/CB0166-54H
+  - https://www.citizenwatch.com/us/en/product/CB0168-08E
+references:
+  - ref: CB0013-04A
+    website: https://www.citizenwatch.com/us/en/product/CB0013-04A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rmwnn8hbff
+      page: https://www.citizenwatch.com/us/en/product/CB0013-04A
+    price: { amount: 399, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CB0020-09E
+    website: https://www.citizenwatch.com/us/en/product/CB0020-09E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sfkosf7jc8
+      page: https://www.citizenwatch.com/us/en/product/CB0020-09E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CB0020-50E
+    website: https://www.citizenwatch.com/us/en/product/CB0020-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/smk83wxgne
+      page: https://www.citizenwatch.com/us/en/product/CB0020-50E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB0160-00E
+    website: https://www.citizenwatch.com/us/en/product/CB0160-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vfirlejhml
+      page: https://www.citizenwatch.com/us/en/product/CB0160-00E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CB0160-51L
+    website: https://www.citizenwatch.com/us/en/product/CB0160-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5lhvsxnkae
+      page: https://www.citizenwatch.com/us/en/product/CB0160-51L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB0166-54H
+    website: https://www.citizenwatch.com/us/en/product/CB0166-54H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7ubbb59e0c
+      page: https://www.citizenwatch.com/us/en/product/CB0166-54H
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB0168-08E
+    website: https://www.citizenwatch.com/us/en/product/CB0168-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9jzhozipzy
+      page: https://www.citizenwatch.com/us/en/product/CB0168-08E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "H145"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

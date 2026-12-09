@@ -1,0 +1,99 @@
+name: "Palidoro B023"
+line: citizen/palidoro
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BL6050-57E
+  - https://www.citizenwatch.com/us/en/product/BL6052-51E
+  - https://www.citizenwatch.com/us/en/product/BL6057-58E
+  - https://www.citizenwatch.com/us/en/product/BL6060-53E
+  - https://www.citizenwatch.com/us/en/product/BL6064-52E
+  - https://www.citizenwatch.com/us/en/product/BL6067-54E
+references:
+  - ref: BL6050-57E
+    website: https://www.citizenwatch.com/us/en/product/BL6050-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tudxgfywau
+      page: https://www.citizenwatch.com/us/en/product/BL6050-57E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL6052-51E
+    website: https://www.citizenwatch.com/us/en/product/BL6052-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1udny8xolj
+      page: https://www.citizenwatch.com/us/en/product/BL6052-51E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL6057-58E
+    website: https://www.citizenwatch.com/us/en/product/BL6057-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dawvuufhef
+      page: https://www.citizenwatch.com/us/en/product/BL6057-58E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL6060-53E
+    website: https://www.citizenwatch.com/us/en/product/BL6060-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ciki27xqwy
+      page: https://www.citizenwatch.com/us/en/product/BL6060-53E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL6064-52E
+    website: https://www.citizenwatch.com/us/en/product/BL6064-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3gnwvotidk
+      page: https://www.citizenwatch.com/us/en/product/BL6064-52E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BL6067-54E
+    website: https://www.citizenwatch.com/us/en/product/BL6067-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dxozqyp7dg
+      page: https://www.citizenwatch.com/us/en/product/BL6067-54E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

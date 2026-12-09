@@ -1,0 +1,22 @@
+name: "Ecosphere J810"
+line: citizen/ecosphere
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1477-15E
+references:
+  - ref: AW1477-15E
+    website: https://www.citizenwatch.com/us/en/product/AW1477-15E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0por3sgplu
+      page: https://www.citizenwatch.com/us/en/product/AW1477-15E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 47
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

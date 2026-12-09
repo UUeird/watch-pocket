@@ -1,0 +1,38 @@
+name: "Paradigm H500"
+line: citizen/paradigm
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2050-56E
+  - https://www.citizenwatch.com/us/en/product/AT2055-52G
+references:
+  - ref: AT2050-56E
+    website: https://www.citizenwatch.com/us/en/product/AT2050-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s1vrfeawzr
+      page: https://www.citizenwatch.com/us/en/product/AT2050-56E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2055-52G
+    website: https://www.citizenwatch.com/us/en/product/AT2055-52G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8dgunur1s3
+      page: https://www.citizenwatch.com/us/en/product/AT2055-52G
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

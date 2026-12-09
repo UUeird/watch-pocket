@@ -1,0 +1,173 @@
+name: "Scuba Fin"
+line: citizen/promaster
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0090-01E
+  - https://www.citizenwatch.com/us/en/product/BN0090-52E
+  - https://www.citizenwatch.com/us/en/product/BN0095-08A
+  - https://www.citizenwatch.com/us/en/product/BN0095-08E
+  - https://www.citizenwatch.com/us/en/product/BN0095-16E
+  - https://www.citizenwatch.com/us/en/product/BN0095-59L
+  - https://www.citizenwatch.com/us/en/product/BN0097-02H
+  - https://www.citizenwatch.com/us/en/product/BN0097-11E
+  - https://www.citizenwatch.com/us/en/product/CA0515-02L
+  - https://www.citizenwatch.com/us/en/product/CA0517-07E
+references:
+  - ref: BN0090-01E
+    website: https://www.citizenwatch.com/us/en/product/BN0090-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xsi6lkgxok
+      page: https://www.citizenwatch.com/us/en/product/BN0090-01E
+    price: { amount: 299, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0090-52E
+    website: https://www.citizenwatch.com/us/en/product/BN0090-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ihcyfr9cpb
+      page: https://www.citizenwatch.com/us/en/product/BN0090-52E
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0095-08A
+    website: https://www.citizenwatch.com/us/en/product/BN0095-08A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tulgdw8bnx
+      page: https://www.citizenwatch.com/us/en/product/BN0095-08A
+    price: { amount: 299, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0095-08E
+    website: https://www.citizenwatch.com/us/en/product/BN0095-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ss8j0u5py5
+      page: https://www.citizenwatch.com/us/en/product/BN0095-08E
+    price: { amount: 299, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0095-16E
+    website: https://www.citizenwatch.com/us/en/product/BN0095-16E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/csamgmnqf5
+      page: https://www.citizenwatch.com/us/en/product/BN0095-16E
+    price: { amount: 299, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0095-59L
+    website: https://www.citizenwatch.com/us/en/product/BN0095-59L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ks6isgdyiz
+      page: https://www.citizenwatch.com/us/en/product/BN0095-59L
+    price: { amount: 399, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0097-02H
+    website: https://www.citizenwatch.com/us/en/product/BN0097-02H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lyfugazsyr
+      page: https://www.citizenwatch.com/us/en/product/BN0097-02H
+    price: { amount: 299, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN0097-11E
+    website: https://www.citizenwatch.com/us/en/product/BN0097-11E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xn4eyry7mv
+      page: https://www.citizenwatch.com/us/en/product/BN0097-11E
+    price: { amount: 299, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0515-02L
+    website: https://www.citizenwatch.com/us/en/product/CA0515-02L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nynirdz3yb
+      page: https://www.citizenwatch.com/us/en/product/CA0515-02L
+    price: { amount: 399, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0517-07E
+    website: https://www.citizenwatch.com/us/en/product/CA0517-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y9tkyct7cm
+      page: https://www.citizenwatch.com/us/en/product/CA0517-07E
+    price: { amount: 399, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

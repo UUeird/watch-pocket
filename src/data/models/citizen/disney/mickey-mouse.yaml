@@ -14,6 +14,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/FE7065-52W
   - https://www.citizenwatch.com/us/en/product/GA1051-58W
   - https://www.citizenwatch.com/us/en/product/GA1056-54W
+  - https://www.citizenwatch.com/us/en/product/AU1068-50W
 references:
   - ref: AP1053-15W
     website: https://www.citizenwatch.com/us/en/product/AP1053-15W
@@ -209,6 +210,22 @@ references:
     caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
     crystal: mineral
     movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AU1068-50W
+    website: https://www.citizenwatch.com/us/en/product/AU1068-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nixuc1yxqd
+      page: https://www.citizenwatch.com/us/en/product/AU1068-50W
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J165"
     movementType: quartz
     complications: [date]
     dials: [{ color: black }]

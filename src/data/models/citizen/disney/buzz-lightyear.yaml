@@ -1,0 +1,21 @@
+name: "Buzz Lightyear"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1600-02W
+references:
+  - ref: AW1600-02W
+    website: https://www.citizenwatch.com/us/en/product/AW1600-02W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/r3imvsgu29
+      page: https://www.citizenwatch.com/us/en/product/AW1600-02W
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

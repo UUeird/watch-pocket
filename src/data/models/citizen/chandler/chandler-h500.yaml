@@ -1,0 +1,151 @@
+name: "Chandler H500"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT0200-13A
+  - https://www.citizenwatch.com/us/en/product/AT0200-21L
+  - https://www.citizenwatch.com/us/en/product/AT0200-56L
+  - https://www.citizenwatch.com/us/en/product/AT0550-11X
+  - https://www.citizenwatch.com/us/en/product/AT0553-05E
+  - https://www.citizenwatch.com/us/en/product/AT2130-59A
+  - https://www.citizenwatch.com/us/en/product/AT2340-56H
+  - https://www.citizenwatch.com/us/en/product/AT2340-56L
+  - https://www.citizenwatch.com/us/en/product/AT2358-51E
+references:
+  - ref: AT0200-13A
+    website: https://www.citizenwatch.com/us/en/product/AT0200-13A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/trjdrb5jol
+      page: https://www.citizenwatch.com/us/en/product/AT0200-13A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: AT0200-21L
+    website: https://www.citizenwatch.com/us/en/product/AT0200-21L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yx5awrgf00
+      page: https://www.citizenwatch.com/us/en/product/AT0200-21L
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: AT0200-56L
+    website: https://www.citizenwatch.com/us/en/product/AT0200-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cdvbg11g8u
+      page: https://www.citizenwatch.com/us/en/product/AT0200-56L
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT0550-11X
+    website: https://www.citizenwatch.com/us/en/product/AT0550-11X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7eqpnikjzq
+      page: https://www.citizenwatch.com/us/en/product/AT0550-11X
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT0553-05E
+    website: https://www.citizenwatch.com/us/en/product/AT0553-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ft68zieac8
+      page: https://www.citizenwatch.com/us/en/product/AT0553-05E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AT2130-59A
+    website: https://www.citizenwatch.com/us/en/product/AT2130-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4wmnrp32ro
+      page: https://www.citizenwatch.com/us/en/product/AT2130-59A
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2340-56H
+    website: https://www.citizenwatch.com/us/en/product/AT2340-56H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/myjm4g3at1
+      page: https://www.citizenwatch.com/us/en/product/AT2340-56H
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2340-56L
+    website: https://www.citizenwatch.com/us/en/product/AT2340-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/agxb2g3jzz
+      page: https://www.citizenwatch.com/us/en/product/AT2340-56L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2358-51E
+    website: https://www.citizenwatch.com/us/en/product/AT2358-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bpomopzlag
+      page: https://www.citizenwatch.com/us/en/product/AT2358-51E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

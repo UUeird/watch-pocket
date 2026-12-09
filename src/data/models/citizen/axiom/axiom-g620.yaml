@@ -4,6 +4,7 @@ style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/EG7051-51A
   - https://www.citizenwatch.com/us/en/product/EG7052-59P
+  - https://www.citizenwatch.com/us/en/product/EG7055-51E
 references:
   - ref: EG7051-51A
     website: https://www.citizenwatch.com/us/en/product/EG7051-51A
@@ -33,4 +34,18 @@ references:
     movement: "G620"
     movementType: quartz
     dials: [{ color: gold }]
+    bracelets: [{ type: bracelet }]
+  - ref: EG7055-51E
+    website: https://www.citizenwatch.com/us/en/product/EG7055-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lfehtnnlrm
+      page: https://www.citizenwatch.com/us/en/product/EG7055-51E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 15
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "G620"
+    movementType: quartz
+    dials: [{ color: black }]
     bracelets: [{ type: bracelet }]

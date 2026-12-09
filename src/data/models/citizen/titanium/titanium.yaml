@@ -1,0 +1,55 @@
+name: "Titanium"
+line: citizen/titanium
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ8070-51E
+  - https://www.citizenwatch.com/us/en/product/BJ8075-58E
+  - https://www.citizenwatch.com/us/en/product/BJ8075-58F
+references:
+  - ref: BJ8070-51E
+    website: https://www.citizenwatch.com/us/en/product/BJ8070-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bo8yhc3xxw
+      page: https://www.citizenwatch.com/us/en/product/BJ8070-51E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "B872"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ8075-58E
+    website: https://www.citizenwatch.com/us/en/product/BJ8075-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b5pzpsvpi2
+      page: https://www.citizenwatch.com/us/en/product/BJ8075-58E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B872"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ8075-58F
+    website: https://www.citizenwatch.com/us/en/product/BJ8075-58F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2vtlhy9zz1
+      page: https://www.citizenwatch.com/us/en/product/BJ8075-58F
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B872"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

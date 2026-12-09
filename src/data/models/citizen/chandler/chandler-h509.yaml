@@ -1,0 +1,38 @@
+name: "Chandler H509"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT2060-52E
+  - https://www.citizenwatch.com/us/en/product/AT2065-59E
+references:
+  - ref: AT2060-52E
+    website: https://www.citizenwatch.com/us/en/product/AT2060-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4uejqow7lr
+      page: https://www.citizenwatch.com/us/en/product/AT2060-52E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H509"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AT2065-59E
+    website: https://www.citizenwatch.com/us/en/product/AT2065-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x9l7loorrl
+      page: https://www.citizenwatch.com/us/en/product/AT2065-59E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "H509"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

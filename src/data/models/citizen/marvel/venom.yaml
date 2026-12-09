@@ -1,0 +1,22 @@
+name: "Venom"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM8477-04W
+references:
+  - ref: BM8477-04W
+    website: https://www.citizenwatch.com/us/en/product/BM8477-04W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w2sb1m3bfp
+      page: https://www.citizenwatch.com/us/en/product/BM8477-04W
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E101"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

@@ -1,0 +1,33 @@
+name: "Paradex B023"
+line: citizen/paradex
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW9920-50E
+  - https://www.citizenwatch.com/us/en/product/EW9990-54E
+references:
+  - ref: EW9920-50E
+    website: https://www.citizenwatch.com/us/en/product/EW9920-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hfzqgcoktw
+      page: https://www.citizenwatch.com/us/en/product/EW9920-50E
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 21
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]
+  - ref: EW9990-54E
+    website: https://www.citizenwatch.com/us/en/product/EW9990-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bnstfegstk
+      page: https://www.citizenwatch.com/us/en/product/EW9990-54E
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 21
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet, name: "Bangle" }]

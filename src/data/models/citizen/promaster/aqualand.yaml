@@ -1,0 +1,35 @@
+name: "Aqualand"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/JV0030-01E
+  - https://www.citizenwatch.com/us/en/product/JV0030-19F
+references:
+  - ref: JV0030-01E
+    website: https://www.citizenwatch.com/us/en/product/JV0030-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q1wdknjxab
+      page: https://www.citizenwatch.com/us/en/product/JV0030-01E
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "U107"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: JV0030-19F
+    website: https://www.citizenwatch.com/us/en/product/JV0030-19F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/quirriv8nz
+      page: https://www.citizenwatch.com/us/en/product/JV0030-19F
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "U107"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

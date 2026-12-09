@@ -1,0 +1,21 @@
+name: "Prequel"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1366-83W
+references:
+  - ref: AW1366-83W
+    website: https://www.citizenwatch.com/us/en/product/AW1366-83W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ou8pygiz9r
+      page: https://www.citizenwatch.com/us/en/product/AW1366-83W
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]

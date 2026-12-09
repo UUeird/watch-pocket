@@ -3,6 +3,13 @@ line: citizen/axiom
 style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/GA1058-16E
+  - https://www.citizenwatch.com/us/en/product/GA1050-51A
+  - https://www.citizenwatch.com/us/en/product/GA1050-51E
+  - https://www.citizenwatch.com/us/en/product/GA1052-04E
+  - https://www.citizenwatch.com/us/en/product/GA1052-55E
+  - https://www.citizenwatch.com/us/en/product/GA1053-01A
+  - https://www.citizenwatch.com/us/en/product/GA1055-06E
+  - https://www.citizenwatch.com/us/en/product/GA1058-59Q
 references:
   - ref: GA1058-16E
     website: https://www.citizenwatch.com/us/en/product/GA1058-16E
@@ -20,3 +27,107 @@ references:
     complications: [date]
     dials: [{ color: black }]
     bracelets: [{ type: leather-strap }]
+  - ref: GA1050-51A
+    website: https://www.citizenwatch.com/us/en/product/GA1050-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tj7zsgjqox
+      page: https://www.citizenwatch.com/us/en/product/GA1050-51A
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: GA1050-51E
+    website: https://www.citizenwatch.com/us/en/product/GA1050-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/shpbrfbbtm
+      page: https://www.citizenwatch.com/us/en/product/GA1050-51E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: GA1052-04E
+    website: https://www.citizenwatch.com/us/en/product/GA1052-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9ax5udnrro
+      page: https://www.citizenwatch.com/us/en/product/GA1052-04E
+    periods: [{ from: 2019 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: GA1052-55E
+    website: https://www.citizenwatch.com/us/en/product/GA1052-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ndoak6jw0l
+      page: https://www.citizenwatch.com/us/en/product/GA1052-55E
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: GA1053-01A
+    website: https://www.citizenwatch.com/us/en/product/GA1053-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yvosdzjkvq
+      page: https://www.citizenwatch.com/us/en/product/GA1053-01A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: GA1055-06E
+    website: https://www.citizenwatch.com/us/en/product/GA1055-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kptxtre5yl
+      page: https://www.citizenwatch.com/us/en/product/GA1055-06E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: GA1058-59Q
+    website: https://www.citizenwatch.com/us/en/product/GA1058-59Q
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fw9ubplegt
+      page: https://www.citizenwatch.com/us/en/product/GA1058-59Q
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

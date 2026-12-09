@@ -3,6 +3,9 @@ line: citizen/ecosphere
 style: dress
 sources:
   - https://www.citizenwatch.com/us/en/product/CA4184-81E
+  - https://www.citizenwatch.com/us/en/product/CA4155-12L
+  - https://www.citizenwatch.com/us/en/product/CA4157-17E
+  - https://www.citizenwatch.com/us/en/product/CA4159-03E
 references:
   - ref: CA4184-81E
     website: https://www.citizenwatch.com/us/en/product/CA4184-81E
@@ -21,3 +24,51 @@ references:
     complications: [date, chronograph]
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
+  - ref: CA4155-12L
+    website: https://www.citizenwatch.com/us/en/product/CA4155-12L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jgz6qqxkfy
+      page: https://www.citizenwatch.com/us/en/product/CA4155-12L
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA4157-17E
+    website: https://www.citizenwatch.com/us/en/product/CA4157-17E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/h3mbenjyhi
+      page: https://www.citizenwatch.com/us/en/product/CA4157-17E
+    price: { amount: 415, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA4159-03E
+    website: https://www.citizenwatch.com/us/en/product/CA4159-03E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rrgmc2yf2b
+      page: https://www.citizenwatch.com/us/en/product/CA4159-03E
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

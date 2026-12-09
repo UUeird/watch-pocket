@@ -5,6 +5,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/CB1020-54M
   - https://www.citizenwatch.com/us/en/product/CB1020-71X
   - https://www.citizenwatch.com/us/en/product/CB1107-58A
+  - https://www.citizenwatch.com/us/en/product/CB1020-54E
 references:
   - ref: CB1020-54M
     website: https://www.citizenwatch.com/us/en/product/CB1020-54M
@@ -53,4 +54,19 @@ references:
     movementType: quartz
     complications: [date, perpetual-calendar]
     dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB1020-54E
+    website: https://www.citizenwatch.com/us/en/product/CB1020-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wlcrv0xuew
+      page: https://www.citizenwatch.com/us/en/product/CB1020-54E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H149"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: black }]
     bracelets: [{ type: bracelet }]

@@ -1,0 +1,137 @@
+name: "Silhouette Crystal B023"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW8464-52D
+  - https://www.citizenwatch.com/us/en/product/EW9780-57E
+  - https://www.citizenwatch.com/us/en/product/EW9782-51E
+  - https://www.citizenwatch.com/us/en/product/EX1243-53D
+  - https://www.citizenwatch.com/us/en/product/EX1470-51A
+  - https://www.citizenwatch.com/us/en/product/EX1472-56D
+  - https://www.citizenwatch.com/us/en/product/EX1480-58L
+  - https://www.citizenwatch.com/us/en/product/EX1483-50D
+  - https://www.citizenwatch.com/us/en/product/EX1484-57D
+references:
+  - ref: EW8464-52D
+    website: https://www.citizenwatch.com/us/en/product/EW8464-52D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gsrnb4rrnn
+      page: https://www.citizenwatch.com/us/en/product/EW8464-52D
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 21
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW9780-57E
+    website: https://www.citizenwatch.com/us/en/product/EW9780-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b41pyyfiz6
+      page: https://www.citizenwatch.com/us/en/product/EW9780-57E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 20
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW9782-51E
+    website: https://www.citizenwatch.com/us/en/product/EW9782-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/okheu0u6tl
+      page: https://www.citizenwatch.com/us/en/product/EW9782-51E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 20
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1243-53D
+    website: https://www.citizenwatch.com/us/en/product/EX1243-53D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/twastrdtd6
+      page: https://www.citizenwatch.com/us/en/product/EX1243-53D
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 22
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1470-51A
+    website: https://www.citizenwatch.com/us/en/product/EX1470-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kyi7ohuvec
+      page: https://www.citizenwatch.com/us/en/product/EX1470-51A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 18
+    metals: [steel]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1472-56D
+    website: https://www.citizenwatch.com/us/en/product/EX1472-56D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gk6ucowyyf
+      page: https://www.citizenwatch.com/us/en/product/EX1472-56D
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 18
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1480-58L
+    website: https://www.citizenwatch.com/us/en/product/EX1480-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ojoozhqfe6
+      page: https://www.citizenwatch.com/us/en/product/EX1480-58L
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1483-50D
+    website: https://www.citizenwatch.com/us/en/product/EX1483-50D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pn6n5z2vl1
+      page: https://www.citizenwatch.com/us/en/product/EX1483-50D
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1484-57D
+    website: https://www.citizenwatch.com/us/en/product/EX1484-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m4hobiepio
+      page: https://www.citizenwatch.com/us/en/product/EX1484-57D
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,22 @@
+name: "Promaster Dive"
+line: citizen/promaster
+style: dive
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0175-19E
+references:
+  - ref: BN0175-19E
+    website: https://www.citizenwatch.com/us/en/product/BN0175-19E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ef08n3trd4
+      page: https://www.citizenwatch.com/us/en/product/BN0175-19E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

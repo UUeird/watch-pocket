@@ -1,0 +1,36 @@
+name: "World Time A-T H804"
+line: citizen/world-time-a-t
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/FC5000-51L
+  - https://www.citizenwatch.com/us/en/product/FC5006-55A
+references:
+  - ref: FC5000-51L
+    website: https://www.citizenwatch.com/us/en/product/FC5000-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vd38np2lrq
+      page: https://www.citizenwatch.com/us/en/product/FC5000-51L
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    crystal: sapphire
+    movement: "H804"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: FC5006-55A
+    website: https://www.citizenwatch.com/us/en/product/FC5006-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jmnpdayno2
+      page: https://www.citizenwatch.com/us/en/product/FC5006-55A
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H804"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

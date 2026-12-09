@@ -1,0 +1,22 @@
+name: "HTM - High Tech Machine"
+line: citizen/htm-high-tech-machine
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0015-08E
+references:
+  - ref: AW0015-08E
+    website: https://www.citizenwatch.com/us/en/product/AW0015-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/buymm71imx
+      page: https://www.citizenwatch.com/us/en/product/AW0015-08E
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,20 @@
+name: "Citizen xC H060-04M"
+line: citizen/xc
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/ES9354-51A
+references:
+  - ref: ES9354-51A
+    website: https://www.citizenwatch.com/us/en/product/ES9354-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sjvhxlckl5
+      page: https://www.citizenwatch.com/us/en/product/ES9354-51A
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 24
+    metals: [titanium]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "H060-04M"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

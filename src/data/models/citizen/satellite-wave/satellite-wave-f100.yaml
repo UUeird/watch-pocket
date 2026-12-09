@@ -1,0 +1,21 @@
+name: "Satellite Wave F100"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC2006-61E
+references:
+  - ref: CC2006-61E
+    website: https://www.citizenwatch.com/us/en/product/CC2006-61E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gh4j7sezwy
+      page: https://www.citizenwatch.com/us/en/product/CC2006-61E
+    price: { amount: 1800, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "F100"
+    movementType: quartz
+    complications: [day, date, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

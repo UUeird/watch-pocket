@@ -1,0 +1,21 @@
+name: "Moon Phase"
+line: citizen/moon-phase
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AP1050-56A
+references:
+  - ref: AP1050-56A
+    website: https://www.citizenwatch.com/us/en/product/AP1050-56A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2tgofdteyo
+      page: https://www.citizenwatch.com/us/en/product/AP1050-56A
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8651"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

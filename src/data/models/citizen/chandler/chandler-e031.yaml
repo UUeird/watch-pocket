@@ -1,0 +1,145 @@
+name: "Chandler E031"
+line: citizen/chandler
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ6500-04E
+  - https://www.citizenwatch.com/us/en/product/BJ6500-12L
+  - https://www.citizenwatch.com/us/en/product/EM0490-08A
+  - https://www.citizenwatch.com/us/en/product/EM0490-59A
+  - https://www.citizenwatch.com/us/en/product/EM0492-02A
+  - https://www.citizenwatch.com/us/en/product/EM0570-01A
+  - https://www.citizenwatch.com/us/en/product/EM0572-05A
+  - https://www.citizenwatch.com/us/en/product/EM0741-51E
+  - https://www.citizenwatch.com/us/en/product/EM0743-55D
+references:
+  - ref: BJ6500-04E
+    website: https://www.citizenwatch.com/us/en/product/BJ6500-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mokwu2blsv
+      page: https://www.citizenwatch.com/us/en/product/BJ6500-04E
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BJ6500-12L
+    website: https://www.citizenwatch.com/us/en/product/BJ6500-12L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/df5gjbo3wo
+      page: https://www.citizenwatch.com/us/en/product/BJ6500-12L
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0490-08A
+    website: https://www.citizenwatch.com/us/en/product/EM0490-08A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/p7qzwn1qah
+      page: https://www.citizenwatch.com/us/en/product/EM0490-08A
+    price: { amount: 175, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0490-59A
+    website: https://www.citizenwatch.com/us/en/product/EM0490-59A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qg2fxxnuki
+      page: https://www.citizenwatch.com/us/en/product/EM0490-59A
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0492-02A
+    website: https://www.citizenwatch.com/us/en/product/EM0492-02A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/woildnzrrf
+      page: https://www.citizenwatch.com/us/en/product/EM0492-02A
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 32
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0570-01A
+    website: https://www.citizenwatch.com/us/en/product/EM0570-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bmke1rv7a2
+      page: https://www.citizenwatch.com/us/en/product/EM0570-01A
+    price: { amount: 175, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0572-05A
+    website: https://www.citizenwatch.com/us/en/product/EM0572-05A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x0k50tnuzc
+      page: https://www.citizenwatch.com/us/en/product/EM0572-05A
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0741-51E
+    website: https://www.citizenwatch.com/us/en/product/EM0741-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/krlu6s71kx
+      page: https://www.citizenwatch.com/us/en/product/EM0741-51E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0743-55D
+    website: https://www.citizenwatch.com/us/en/product/EM0743-55D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vo8fsufz6g
+      page: https://www.citizenwatch.com/us/en/product/EM0743-55D
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

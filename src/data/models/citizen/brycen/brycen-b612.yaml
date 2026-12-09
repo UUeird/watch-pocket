@@ -3,6 +3,13 @@ line: citizen/brycen
 style: chronograph
 sources:
   - https://www.citizenwatch.com/us/en/product/CA0349-51L
+  - https://www.citizenwatch.com/us/en/product/CA0300-50E
+  - https://www.citizenwatch.com/us/en/product/CA0307-51H
+  - https://www.citizenwatch.com/us/en/product/CA0310-05E
+  - https://www.citizenwatch.com/us/en/product/CA0313-07E
+  - https://www.citizenwatch.com/us/en/product/CA0390-06E
+  - https://www.citizenwatch.com/us/en/product/CA0520-53H
+  - https://www.citizenwatch.com/us/en/product/CA0525-50L
 references:
   - ref: CA0349-51L
     website: https://www.citizenwatch.com/us/en/product/CA0349-51L
@@ -15,6 +22,115 @@ references:
     gender: men
     metals: [titanium]
     crystal: sapphire
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0300-50E
+    website: https://www.citizenwatch.com/us/en/product/CA0300-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bp0jyv2zye
+      page: https://www.citizenwatch.com/us/en/product/CA0300-50E
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0307-51H
+    website: https://www.citizenwatch.com/us/en/product/CA0307-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t4dkxsaztk
+      page: https://www.citizenwatch.com/us/en/product/CA0307-51H
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0310-05E
+    website: https://www.citizenwatch.com/us/en/product/CA0310-05E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xx6kakrst0
+      page: https://www.citizenwatch.com/us/en/product/CA0310-05E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA0313-07E
+    website: https://www.citizenwatch.com/us/en/product/CA0313-07E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xcod48uate
+      page: https://www.citizenwatch.com/us/en/product/CA0313-07E
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA0390-06E
+    website: https://www.citizenwatch.com/us/en/product/CA0390-06E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4bbiww7vha
+      page: https://www.citizenwatch.com/us/en/product/CA0390-06E
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CA0520-53H
+    website: https://www.citizenwatch.com/us/en/product/CA0520-53H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bigyimqcnt
+      page: https://www.citizenwatch.com/us/en/product/CA0520-53H
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0525-50L
+    website: https://www.citizenwatch.com/us/en/product/CA0525-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/56vvrxiruw
+      page: https://www.citizenwatch.com/us/en/product/CA0525-50L
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
     movement: "B612"
     movementType: quartz
     complications: [date, chronograph]

@@ -1,0 +1,21 @@
+name: "Proximity Pryzm W410"
+line: citizen/proximity
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/BZ4000-07L
+references:
+  - ref: BZ4000-07L
+    website: https://www.citizenwatch.com/us/en/product/BZ4000-07L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/83nco7dbgh
+      page: https://www.citizenwatch.com/us/en/product/BZ4000-07L
+    price: { amount: 700, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: unisex
+    metals: [titanium]
+    crystal: sapphire
+    movement: "W410"
+    movementType: quartz
+    complications: [date, world-time, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

@@ -1,0 +1,38 @@
+name: "Satellite Wave H950"
+line: citizen/satellite-wave
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC1084-63E
+  - https://www.citizenwatch.com/us/en/product/CC1090-61E
+references:
+  - ref: CC1084-63E
+    website: https://www.citizenwatch.com/us/en/product/CC1084-63E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cgdgrmvswe
+      page: https://www.citizenwatch.com/us/en/product/CC1084-63E
+    price: { amount: 1700, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "H950"
+    movementType: quartz
+    complications: [day, date, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC1090-61E
+    website: https://www.citizenwatch.com/us/en/product/CC1090-61E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vyauz4ksoi
+      page: https://www.citizenwatch.com/us/en/product/CC1090-61E
+    price: { amount: 1300, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "H950"
+    movementType: quartz
+    complications: [day, date, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

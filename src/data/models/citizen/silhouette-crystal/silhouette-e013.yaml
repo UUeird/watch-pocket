@@ -1,0 +1,20 @@
+name: "Silhouette E013"
+line: citizen/silhouette-crystal
+style: jewelry
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW1920-53L
+references:
+  - ref: EW1920-53L
+    website: https://www.citizenwatch.com/us/en/product/EW1920-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gvingr3g5x
+      page: https://www.citizenwatch.com/us/en/product/EW1920-53L
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 29
+    metals: [steel]
+    crystal: mineral
+    movement: "E013"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

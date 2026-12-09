@@ -1,0 +1,53 @@
+name: "Corso E031"
+line: citizen/corso
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ6483-01A
+  - https://www.citizenwatch.com/us/en/product/EM0450-53X
+  - https://www.citizenwatch.com/us/en/product/EM0834-51A
+references:
+  - ref: BJ6483-01A
+    website: https://www.citizenwatch.com/us/en/product/BJ6483-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qft0c8k0sr
+      page: https://www.citizenwatch.com/us/en/product/BJ6483-01A
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 37.2
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM0450-53X
+    website: https://www.citizenwatch.com/us/en/product/EM0450-53X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4quyvpui7x
+      page: https://www.citizenwatch.com/us/en/product/EM0450-53X
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM0834-51A
+    website: https://www.citizenwatch.com/us/en/product/EM0834-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9oknrq4z7g
+      page: https://www.citizenwatch.com/us/en/product/EM0834-51A
+    price: { amount: 600, currency: USD, year: 2026 }
+    caseSize: 28
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

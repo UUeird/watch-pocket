@@ -1,0 +1,34 @@
+name: "Fiore B023"
+line: citizen/fio
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/EX1166-52D
+  - https://www.citizenwatch.com/us/en/product/EX1190-58D
+references:
+  - ref: EX1166-52D
+    website: https://www.citizenwatch.com/us/en/product/EX1166-52D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/urrc36jtyx
+      page: https://www.citizenwatch.com/us/en/product/EX1166-52D
+    price: { amount: 1695, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EX1190-58D
+    website: https://www.citizenwatch.com/us/en/product/EX1190-58D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ou9oqaoofe
+      page: https://www.citizenwatch.com/us/en/product/EX1190-58D
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 26
+    metals: [steel]
+    crystal: sapphire
+    movement: "B023"
+    movementType: quartz
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

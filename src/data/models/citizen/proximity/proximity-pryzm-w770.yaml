@@ -1,0 +1,21 @@
+name: "Proximity Pryzm W770"
+line: citizen/proximity
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/BZ1021-54L
+references:
+  - ref: BZ1021-54L
+    website: https://www.citizenwatch.com/us/en/product/BZ1021-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/35yl9li5vb
+      page: https://www.citizenwatch.com/us/en/product/BZ1021-54L
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 48
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "W770"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

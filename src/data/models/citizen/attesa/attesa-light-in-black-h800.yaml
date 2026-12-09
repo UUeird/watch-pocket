@@ -1,0 +1,24 @@
+name: "ATTESA LIGHT in BLACK H800"
+line: citizen/attesa
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8384-58E
+references:
+  - ref: AT8384-58E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8384-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x5etykr7lv
+      page: https://www.citizenwatch.com/us/en/product/AT8384-58E
+    periods: [{ from: 2026 }]
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

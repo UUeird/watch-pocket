@@ -3,6 +3,11 @@ line: citizen/paradigm
 style: everyday
 sources:
   - https://www.citizenwatch.com/us/en/product/AW1552-54E
+  - https://www.citizenwatch.com/us/en/product/AW1550-50E
+  - https://www.citizenwatch.com/us/en/product/AW1550-50L
+  - https://www.citizenwatch.com/us/en/product/AW1552-54P
+  - https://www.citizenwatch.com/us/en/product/AW1554-59H
+  - https://www.citizenwatch.com/us/en/product/AW1558-58E
 references:
   - ref: AW1552-54E
     website: https://www.citizenwatch.com/us/en/product/AW1552-54E
@@ -15,6 +20,84 @@ references:
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1550-50E
+    website: https://www.citizenwatch.com/us/en/product/AW1550-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tk9q1ruwx5
+      page: https://www.citizenwatch.com/us/en/product/AW1550-50E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1550-50L
+    website: https://www.citizenwatch.com/us/en/product/AW1550-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/scf7llp6gf
+      page: https://www.citizenwatch.com/us/en/product/AW1550-50L
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1552-54P
+    website: https://www.citizenwatch.com/us/en/product/AW1552-54P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mcq8fzo693
+      page: https://www.citizenwatch.com/us/en/product/AW1552-54P
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1554-59H
+    website: https://www.citizenwatch.com/us/en/product/AW1554-59H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/waogxvkghp
+      page: https://www.citizenwatch.com/us/en/product/AW1554-59H
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AW1558-58E
+    website: https://www.citizenwatch.com/us/en/product/AW1558-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lqhjlmaxud
+      page: https://www.citizenwatch.com/us/en/product/AW1558-58E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: mineral
     movement: "J810"
     movementType: quartz

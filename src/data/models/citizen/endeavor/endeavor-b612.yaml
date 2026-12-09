@@ -1,0 +1,69 @@
+name: "Endeavor B612"
+line: citizen/endeavor
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0440-51A
+  - https://www.citizenwatch.com/us/en/product/CA0440-51E
+  - https://www.citizenwatch.com/us/en/product/CA0444-50L
+  - https://www.citizenwatch.com/us/en/product/CA0448-08E
+references:
+  - ref: CA0440-51A
+    website: https://www.citizenwatch.com/us/en/product/CA0440-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pr1odod25x
+      page: https://www.citizenwatch.com/us/en/product/CA0440-51A
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0440-51E
+    website: https://www.citizenwatch.com/us/en/product/CA0440-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/scdhiyapnl
+      page: https://www.citizenwatch.com/us/en/product/CA0440-51E
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0444-50L
+    website: https://www.citizenwatch.com/us/en/product/CA0444-50L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g1d1z5imgl
+      page: https://www.citizenwatch.com/us/en/product/CA0444-50L
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0448-08E
+    website: https://www.citizenwatch.com/us/en/product/CA0448-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/efhv1ql7ne
+      page: https://www.citizenwatch.com/us/en/product/CA0448-08E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
