@@ -8,6 +8,7 @@ sources:
   - https://www.citizenwatch.com/us/en/product/BN5055-05E
   - https://www.citizenwatch.com/us/en/product/BN5057-00E
   - https://www.citizenwatch.com/us/en/product/BN5058-07E
+  - https://www.citizenwatch.com/us/en/product/BN5048-01E
 references:
   - ref: BN5030-06E
     website: https://www.citizenwatch.com/us/en/product/BN5030-06E
@@ -92,6 +93,22 @@ references:
     metals: [steel]
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: mineral
+    movement: "J290"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BN5048-01E
+    name: "Cirrus Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BN5048-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hbsenkprnc
+      page: https://www.citizenwatch.com/us/en/product/BN5048-01E
+    price: { amount: 2650, currency: USD, year: 2026 }
+    caseSize: 50
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
     movement: "J290"
     movementType: quartz
     complications: [date]
