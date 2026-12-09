@@ -1,0 +1,90 @@
+name: "R2-D2"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AN3666-51A
+  - https://www.citizenwatch.com/us/en/product/CA4219-03W
+  - https://www.citizenwatch.com/us/en/product/FE7050-50W
+  - https://www.citizenwatch.com/us/en/product/JG2117-51A
+  - https://www.citizenwatch.com/us/en/product/JG2121-54A
+references:
+  - ref: AN3666-51A
+    website: https://www.citizenwatch.com/us/en/product/AN3666-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/przbtungqg
+      page: https://www.citizenwatch.com/us/en/product/AN3666-51A
+    periods: [{ from: 2022 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "0510"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4219-03W
+    website: https://www.citizenwatch.com/us/en/product/CA4219-03W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ae1o2zkfky
+      page: https://www.citizenwatch.com/us/en/product/CA4219-03W
+    periods: [{ from: 2023 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: FE7050-50W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/FE7050-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a8xlvnzyk9
+      page: https://www.citizenwatch.com/us/en/product/FE7050-50W
+    periods: [{ from: 2019 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 35
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: JG2117-51A
+    website: https://www.citizenwatch.com/us/en/product/JG2117-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vltnip2sxb
+      page: https://www.citizenwatch.com/us/en/product/JG2117-51A
+    periods: [{ from: 2021 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8989"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: JG2121-54A
+    website: https://www.citizenwatch.com/us/en/product/JG2121-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pf8ft8oz5n
+      page: https://www.citizenwatch.com/us/en/product/JG2121-54A
+    periods: [{ from: 2023 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 33.5
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8989"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

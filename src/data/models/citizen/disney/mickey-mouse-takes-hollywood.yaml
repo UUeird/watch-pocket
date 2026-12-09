@@ -1,0 +1,23 @@
+name: "Mickey Mouse Takes Hollywood"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7063-07W
+references:
+  - ref: FE7063-07W
+    website: https://www.citizenwatch.com/us/en/product/FE7063-07W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3gsxnneazl
+      page: https://www.citizenwatch.com/us/en/product/FE7063-07W
+    periods: [{ from: 2025 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

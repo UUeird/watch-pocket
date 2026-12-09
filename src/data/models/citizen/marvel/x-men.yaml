@@ -1,0 +1,22 @@
+name: "X-Men"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW5007-17W
+references:
+  - ref: AW5007-17W
+    website: https://www.citizenwatch.com/us/en/product/AW5007-17W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hh2xdijews
+      page: https://www.citizenwatch.com/us/en/product/AW5007-17W
+    periods: [{ from: 2026 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42.3
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

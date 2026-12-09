@@ -1,0 +1,59 @@
+name: "Captain America"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1367-05W
+  - https://www.citizenwatch.com/us/en/product/BN0208-54W
+  - https://www.citizenwatch.com/us/en/product/CA0767-00W
+references:
+  - ref: AW1367-05W
+    website: https://www.citizenwatch.com/us/en/product/AW1367-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6x7rkqw6rl
+      page: https://www.citizenwatch.com/us/en/product/AW1367-05W
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BN0208-54W
+    website: https://www.citizenwatch.com/us/en/product/BN0208-54W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bxplrqsbzo
+      page: https://www.citizenwatch.com/us/en/product/BN0208-54W
+    periods: [{ from: 2019 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [titanium]
+    crystal: mineral
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0767-00W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/CA0767-00W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/237njfqplx
+      page: https://www.citizenwatch.com/us/en/product/CA0767-00W
+    periods: [{ from: 2021 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,23 @@
+name: "ATTESA Mandalorian Beskar"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT8385-55E
+references:
+  - ref: AT8385-55E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AT8385-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wkgne9pzyg
+      page: https://www.citizenwatch.com/us/en/product/AT8385-55E
+    periods: [{ from: 2026 }]
+    price: { amount: 1500, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H800"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

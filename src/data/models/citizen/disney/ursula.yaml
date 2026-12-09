@@ -1,0 +1,38 @@
+name: "Ursula"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0748-51W
+  - https://www.citizenwatch.com/us/en/product/GA1075-68W
+references:
+  - ref: EM0748-51W
+    website: https://www.citizenwatch.com/us/en/product/EM0748-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/llsstxjw0k
+      page: https://www.citizenwatch.com/us/en/product/EM0748-51W
+    periods: [{ from: 2019 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: GA1075-68W
+    website: https://www.citizenwatch.com/us/en/product/GA1075-68W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qbkxrufjgh
+      page: https://www.citizenwatch.com/us/en/product/GA1075-68W
+    periods: [{ from: 2023 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,22 @@
+name: "The Fantastic 4: First Steps"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0131-66W
+references:
+  - ref: AW0131-66W
+    website: https://www.citizenwatch.com/us/en/product/AW0131-66W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9lgnmlaw6h
+      page: https://www.citizenwatch.com/us/en/product/AW0131-66W
+    periods: [{ from: 2025 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [titanium]
+    crystal: sapphire
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

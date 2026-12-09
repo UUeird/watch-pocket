@@ -1,0 +1,22 @@
+name: "Captain America Soars"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1796-09W
+references:
+  - ref: AW1796-09W
+    website: https://www.citizenwatch.com/us/en/product/AW1796-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2irph7fkky
+      page: https://www.citizenwatch.com/us/en/product/AW1796-09W
+    periods: [{ from: 2024 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,22 @@
+name: "Mickey Top Hat"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1236-03ADY22
+references:
+  - ref: AW1236-03ADY22
+    website: https://www.citizenwatch.com/us/en/product/AW1236-03ADY22
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dvy9yq4sri
+      page: https://www.citizenwatch.com/us/en/product/AW1236-03ADY22
+    periods: [{ from: 2022 }]
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

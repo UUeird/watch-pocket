@@ -1,0 +1,22 @@
+name: "Mickey Mouse & Minnie Mouse Timeless Treasure Set"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/HVC-LADIES
+references:
+  - ref: HVC-LADIES
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/HVC-LADIES
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g6qahnrksg
+      page: https://www.citizenwatch.com/us/en/product/HVC-LADIES
+    periods: [{ from: 2026 }]
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

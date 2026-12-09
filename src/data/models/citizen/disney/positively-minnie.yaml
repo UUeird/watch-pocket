@@ -1,0 +1,22 @@
+name: "Positively Minnie"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FD4018-55W
+references:
+  - ref: FD4018-55W
+    website: https://www.citizenwatch.com/us/en/product/FD4018-55W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gifbnvjxpr
+      page: https://www.citizenwatch.com/us/en/product/FD4018-55W
+    periods: [{ from: 2021 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "8725"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

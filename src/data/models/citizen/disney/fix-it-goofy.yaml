@@ -1,0 +1,22 @@
+name: "Fix-It Goofy"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1698-08W
+references:
+  - ref: AW1698-08W
+    website: https://www.citizenwatch.com/us/en/product/AW1698-08W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7smxmx9ydq
+      page: https://www.citizenwatch.com/us/en/product/AW1698-08W
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 40.2
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

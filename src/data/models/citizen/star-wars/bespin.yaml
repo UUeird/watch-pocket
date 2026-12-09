@@ -1,0 +1,24 @@
+name: "Bespin"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW2047-51W
+references:
+  - ref: AW2047-51W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AW2047-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qf1jevz9lq
+      page: https://www.citizenwatch.com/us/en/product/AW2047-51W
+    periods: [{ from: 2020 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

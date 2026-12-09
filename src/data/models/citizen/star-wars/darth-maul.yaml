@@ -1,0 +1,41 @@
+name: "Darth Maul"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AN3668-55W
+  - https://www.citizenwatch.com/us/en/product/CA0766-02W
+references:
+  - ref: AN3668-55W
+    website: https://www.citizenwatch.com/us/en/product/AN3668-55W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bkwmyptqqh
+      page: https://www.citizenwatch.com/us/en/product/AN3668-55W
+    periods: [{ from: 2022 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 38
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "0510"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0766-02W
+    website: https://www.citizenwatch.com/us/en/product/CA0766-02W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y692qowhow
+      page: https://www.citizenwatch.com/us/en/product/CA0766-02W
+    periods: [{ from: 2024 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

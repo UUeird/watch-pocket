@@ -1,0 +1,23 @@
+name: "Feisty Donald Duck 90th Anniversary"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1691-66W
+references:
+  - ref: AW1691-66W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AW1691-66W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/o0sl6wxw5i
+      page: https://www.citizenwatch.com/us/en/product/AW1691-66W
+    periods: [{ from: 2024 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 40.2
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

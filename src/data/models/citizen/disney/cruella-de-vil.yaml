@@ -1,0 +1,22 @@
+name: "Cruella De Vil"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7045-09W
+references:
+  - ref: FE7045-09W
+    website: https://www.citizenwatch.com/us/en/product/FE7045-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rvniyz7lyx
+      page: https://www.citizenwatch.com/us/en/product/FE7045-09W
+    periods: [{ from: 2021 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

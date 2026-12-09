@@ -1,0 +1,22 @@
+name: "Avatar Wave"
+line: citizen/avatar
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1708-57W
+references:
+  - ref: AW1708-57W
+    website: https://www.citizenwatch.com/us/en/product/AW1708-57W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b8mdohmd8c
+      page: https://www.citizenwatch.com/us/en/product/AW1708-57W
+    periods: [{ from: 2022 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

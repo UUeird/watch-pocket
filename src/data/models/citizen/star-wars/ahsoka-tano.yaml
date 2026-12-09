@@ -1,0 +1,22 @@
+name: "Ahsoka Tano"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ6508-02W
+references:
+  - ref: BJ6508-02W
+    website: https://www.citizenwatch.com/us/en/product/BJ6508-02W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c3fygy4fir
+      page: https://www.citizenwatch.com/us/en/product/BJ6508-02W
+    periods: [{ from: 2025 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

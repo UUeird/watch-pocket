@@ -1,0 +1,22 @@
+name: "Evil Queen Shadow"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/GA1082-46W
+references:
+  - ref: GA1082-46W
+    website: https://www.citizenwatch.com/us/en/product/GA1082-46W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tyt4sro0ro
+      page: https://www.citizenwatch.com/us/en/product/GA1082-46W
+    periods: [{ from: 2024 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 29.5
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

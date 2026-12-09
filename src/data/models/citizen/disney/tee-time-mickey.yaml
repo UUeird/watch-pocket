@@ -1,0 +1,22 @@
+name: "Tee Time Mickey"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1595-78W
+references:
+  - ref: AW1595-78W
+    website: https://www.citizenwatch.com/us/en/product/AW1595-78W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/shiwnd2alr
+      page: https://www.citizenwatch.com/us/en/product/AW1595-78W
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

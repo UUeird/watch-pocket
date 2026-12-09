@@ -1,0 +1,22 @@
+name: "Death Star 2"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ6539-50W
+references:
+  - ref: BJ6539-50W
+    website: https://www.citizenwatch.com/us/en/product/BJ6539-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/e2zynjejlt
+      page: https://www.citizenwatch.com/us/en/product/BJ6539-50W
+    periods: [{ from: 2022 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    bracelets: [{ type: bracelet }]

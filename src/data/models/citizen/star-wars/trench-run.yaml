@@ -1,0 +1,23 @@
+name: "Trench Run"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/JG2109-50W
+references:
+  - ref: JG2109-50W
+    website: https://www.citizenwatch.com/us/en/product/JG2109-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mygooeg2gb
+      page: https://www.citizenwatch.com/us/en/product/JG2109-50W
+    periods: [{ from: 2021 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "8989"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

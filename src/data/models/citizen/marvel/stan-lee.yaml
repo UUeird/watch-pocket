@@ -1,0 +1,23 @@
+name: "Stan Lee"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AR3077-56W
+references:
+  - ref: AR3077-56W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AR3077-56W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bshw2s7a6r
+      page: https://www.citizenwatch.com/us/en/product/AR3077-56W
+    periods: [{ from: 2019 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "G870"
+    movementType: quartz
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

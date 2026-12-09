@@ -1,0 +1,21 @@
+name: "Avatar Tree of Souls"
+line: citizen/avatar
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7105-09W
+references:
+  - ref: FE7105-09W
+    website: https://www.citizenwatch.com/us/en/product/FE7105-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1ractqfpwq
+      page: https://www.citizenwatch.com/us/en/product/FE7105-09W
+    periods: [{ from: 2022 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 36.6
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,23 @@
+name: "Thor"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM6987-50W
+references:
+  - ref: BM6987-50W
+    website: https://www.citizenwatch.com/us/en/product/BM6987-50W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mdm9zgzctw
+      page: https://www.citizenwatch.com/us/en/product/BM6987-50W
+    periods: [{ from: 2022 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

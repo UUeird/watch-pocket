@@ -1,0 +1,23 @@
+name: "Here Comes Deadpool"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0145-02W
+references:
+  - ref: AW0145-02W
+    website: https://www.citizenwatch.com/us/en/product/AW0145-02W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yzf9tmjzk4
+      page: https://www.citizenwatch.com/us/en/product/AW0145-02W
+    periods: [{ from: 2024 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 42.6
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

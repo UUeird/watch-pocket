@@ -1,0 +1,23 @@
+name: "Donald Duck and Crew"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0093-04W
+references:
+  - ref: AW0093-04W
+    website: https://www.citizenwatch.com/us/en/product/AW0093-04W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/syz1cjhjhy
+      page: https://www.citizenwatch.com/us/en/product/AW0093-04W
+    periods: [{ from: 2024 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: champagne, name: "Beige" }]
+    bracelets: [{ type: leather-strap }]

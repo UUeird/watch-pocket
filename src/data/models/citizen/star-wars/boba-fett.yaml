@@ -1,0 +1,57 @@
+name: "Boba Fett"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1418-06W
+  - https://www.citizenwatch.com/us/en/product/BU2058-00W
+  - https://www.citizenwatch.com/us/en/product/JG2110-51W
+references:
+  - ref: AW1418-06W
+    website: https://www.citizenwatch.com/us/en/product/AW1418-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lxaxzeup1i
+      page: https://www.citizenwatch.com/us/en/product/AW1418-06W
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BU2058-00W
+    website: https://www.citizenwatch.com/us/en/product/BU2058-00W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mczkkwfg0e
+      page: https://www.citizenwatch.com/us/en/product/BU2058-00W
+    periods: [{ from: 2020 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: JG2110-51W
+    website: https://www.citizenwatch.com/us/en/product/JG2110-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dnzoeaaos4
+      page: https://www.citizenwatch.com/us/en/product/JG2110-51W
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 33
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8989"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

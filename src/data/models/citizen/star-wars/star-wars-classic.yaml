@@ -1,0 +1,23 @@
+name: "Star Wars Classic"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1578-51W
+references:
+  - ref: AW1578-51W
+    website: https://www.citizenwatch.com/us/en/product/AW1578-51W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/to8ab4xdh3
+      page: https://www.citizenwatch.com/us/en/product/AW1578-51W
+    periods: [{ from: 2019 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

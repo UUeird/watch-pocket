@@ -1,0 +1,22 @@
+name: "Duel 2.0"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW0160-09W
+references:
+  - ref: AW0160-09W
+    website: https://www.citizenwatch.com/us/en/product/AW0160-09W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ortwdswxgt
+      page: https://www.citizenwatch.com/us/en/product/AW0160-09W
+    periods: [{ from: 2026 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J800"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

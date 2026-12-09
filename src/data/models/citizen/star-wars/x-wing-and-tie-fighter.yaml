@@ -1,0 +1,23 @@
+name: "X-Wing and TIE Fighter"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1738-05W
+references:
+  - ref: AW1738-05W
+    website: https://www.citizenwatch.com/us/en/product/AW1738-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2blxhgajvk
+      page: https://www.citizenwatch.com/us/en/product/AW1738-05W
+    periods: [{ from: 2025 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

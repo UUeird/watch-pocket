@@ -1,0 +1,38 @@
+name: "Snow White"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW5564-54D
+  - https://www.citizenwatch.com/us/en/product/GA1070-53W
+references:
+  - ref: EW5564-54D
+    website: https://www.citizenwatch.com/us/en/product/EW5564-54D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zelkjxszfe
+      page: https://www.citizenwatch.com/us/en/product/EW5564-54D
+    periods: [{ from: 2019 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 33
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: GA1070-53W
+    website: https://www.citizenwatch.com/us/en/product/GA1070-53W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fj7hcp1dht
+      page: https://www.citizenwatch.com/us/en/product/GA1070-53W
+    periods: [{ from: 2021 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 30
+    metals: [steel]
+    crystal: mineral
+    movement: "J015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

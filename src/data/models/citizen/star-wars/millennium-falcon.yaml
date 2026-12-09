@@ -1,0 +1,23 @@
+name: "Millennium Falcon"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/JG2146-53H
+references:
+  - ref: JG2146-53H
+    website: https://www.citizenwatch.com/us/en/product/JG2146-53H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/x9fyb7jd6r
+      page: https://www.citizenwatch.com/us/en/product/JG2146-53H
+    periods: [{ from: 2023 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 33.5
+    gender: unisex
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8989"
+    movementType: quartz
+    complications: [date, chronograph, gmt, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

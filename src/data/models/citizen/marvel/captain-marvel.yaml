@@ -1,0 +1,37 @@
+name: "Captain Marvel"
+line: citizen/marvel
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0596-58W
+  - https://www.citizenwatch.com/us/en/product/FE6101-05W
+references:
+  - ref: EM0596-58W
+    website: https://www.citizenwatch.com/us/en/product/EM0596-58W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fkemepk46k
+      page: https://www.citizenwatch.com/us/en/product/EM0596-58W
+    periods: [{ from: 2019 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: mineral
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: FE6101-05W
+    website: https://www.citizenwatch.com/us/en/product/FE6101-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qie3ez8v5p
+      page: https://www.citizenwatch.com/us/en/product/FE6101-05W
+    periods: [{ from: 2019 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: rubber-strap }]

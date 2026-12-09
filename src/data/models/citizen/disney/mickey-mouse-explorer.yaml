@@ -1,0 +1,22 @@
+name: "Mickey Mouse Explorer"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1149-06W
+references:
+  - ref: AW1149-06W
+    website: https://www.citizenwatch.com/us/en/product/AW1149-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cuzbq3dklp
+      page: https://www.citizenwatch.com/us/en/product/AW1149-06W
+    periods: [{ from: 2024 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41.2
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

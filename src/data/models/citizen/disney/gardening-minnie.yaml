@@ -1,0 +1,22 @@
+name: "Gardening Minnie"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE6087-04W
+references:
+  - ref: FE6087-04W
+    website: https://www.citizenwatch.com/us/en/product/FE6087-04W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gapiese2pf
+      page: https://www.citizenwatch.com/us/en/product/FE6087-04W
+    periods: [{ from: 2022 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]

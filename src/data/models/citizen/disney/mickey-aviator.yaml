@@ -1,0 +1,22 @@
+name: "Mickey Aviator"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BV1088-08W
+references:
+  - ref: BV1088-08W
+    website: https://www.citizenwatch.com/us/en/product/BV1088-08W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/88fmdoyacm
+      page: https://www.citizenwatch.com/us/en/product/BV1088-08W
+    periods: [{ from: 2020 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B690"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: leather-strap }]

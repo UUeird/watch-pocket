@@ -1,0 +1,21 @@
+name: "Frozen"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/FE7091-61W
+references:
+  - ref: FE7091-61W
+    website: https://www.citizenwatch.com/us/en/product/FE7091-61W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4r1ikafqul
+      page: https://www.citizenwatch.com/us/en/product/FE7091-61W
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

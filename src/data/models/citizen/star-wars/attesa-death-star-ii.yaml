@@ -1,0 +1,24 @@
+name: "ATTESA Death Star II"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BY1004-50E
+references:
+  - ref: BY1004-50E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BY1004-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v9164uxdse
+      page: https://www.citizenwatch.com/us/en/product/BY1004-50E
+    periods: [{ from: 2026 }]
+    price: { amount: 1500, currency: USD, year: 2026 }
+    caseSize: 41.5
+    gender: men
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

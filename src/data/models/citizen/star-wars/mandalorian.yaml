@@ -1,0 +1,40 @@
+name: "Mandalorian"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1411-05W
+  - https://www.citizenwatch.com/us/en/product/AW2045-57W
+references:
+  - ref: AW1411-05W
+    website: https://www.citizenwatch.com/us/en/product/AW1411-05W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ibzhbv9swp
+      page: https://www.citizenwatch.com/us/en/product/AW1411-05W
+    periods: [{ from: 2021 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AW2045-57W
+    website: https://www.citizenwatch.com/us/en/product/AW2045-57W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jad38exchl
+      page: https://www.citizenwatch.com/us/en/product/AW2045-57W
+    periods: [{ from: 2022 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "J830"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

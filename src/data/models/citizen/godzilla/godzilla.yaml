@@ -1,0 +1,43 @@
+name: "Godzilla"
+line: citizen/godzilla
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ8056-01E
+  - https://www.citizenwatch.com/us/en/product/BJ8059-03Z
+references:
+  - ref: BJ8056-01E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BJ8056-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qmkkvpiweo
+      page: https://www.citizenwatch.com/us/en/product/BJ8056-01E
+    periods: [{ from: 2024 }]
+    price: { amount: 900, currency: USD, year: 2026 }
+    caseSize: 48.2
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "B873"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: BJ8059-03Z
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BJ8059-03Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uwezkdfbzj
+      page: https://www.citizenwatch.com/us/en/product/BJ8059-03Z
+    periods: [{ from: 2024 }]
+    price: { amount: 900, currency: USD, year: 2026 }
+    caseSize: 48.2
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "B873"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: rubber-strap }]

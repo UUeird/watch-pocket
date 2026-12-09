@@ -1,0 +1,23 @@
+name: "Jedi Master"
+line: citizen/star-wars
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BM7498-00W
+references:
+  - ref: BM7498-00W
+    website: https://www.citizenwatch.com/us/en/product/BM7498-00W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vfget7ubzv
+      page: https://www.citizenwatch.com/us/en/product/BM7498-00W
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "E111"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

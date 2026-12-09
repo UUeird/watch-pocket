@@ -1,0 +1,22 @@
+name: "Steamboat Willie 1928"
+line: citizen/disney
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/AW1788-07W
+references:
+  - ref: AW1788-07W
+    website: https://www.citizenwatch.com/us/en/product/AW1788-07W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xguj4fbwaq
+      page: https://www.citizenwatch.com/us/en/product/AW1788-07W
+    periods: [{ from: 2024 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "J810"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
