@@ -14,6 +14,7 @@ references:
     metals: [steel]
     crystal: acrylic
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -28,6 +29,7 @@ references:
     metals: [steel]
     crystal: acrylic
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]

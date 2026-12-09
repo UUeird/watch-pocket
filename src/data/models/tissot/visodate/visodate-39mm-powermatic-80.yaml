@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -33,6 +34,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -49,6 +51,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]

@@ -1,0 +1,10 @@
+name: "6R51"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: []
+jewels: 24
+powerReserve: 72
+sources:
+  - https://www.seikowatches.com/us-en/products/presage/hcc001j1

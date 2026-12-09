@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
   - ref: "B01 Le Lumineux"
@@ -29,6 +30,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
     dials: [{ color: black }]
@@ -41,6 +43,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
   - ref: "B01 Le Survolté"
@@ -52,5 +55,6 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic

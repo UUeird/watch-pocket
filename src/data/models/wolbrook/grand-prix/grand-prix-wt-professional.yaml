@@ -15,6 +15,7 @@ references:
     metals: [steel]
     crystal: acrylic
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -29,6 +30,7 @@ references:
     caseColors: [{ color: black, name: "Black PVD" }]
     crystal: acrylic
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]

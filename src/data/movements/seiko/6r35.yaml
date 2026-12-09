@@ -1,0 +1,10 @@
+name: "6R35"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+jewels: 24
+powerReserve: 70
+sources:
+  - https://www.seikowatches.com/us-en/products/prospex/spb155j1

@@ -24,6 +24,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     bracelets: [{ type: bracelet }]
@@ -38,6 +39,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     bracelets: [{ type: rubber-strap }]
@@ -51,6 +53,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: []
@@ -66,6 +69,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: []
@@ -81,6 +85,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -96,6 +101,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: []
@@ -112,6 +118,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: []
@@ -128,6 +135,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: []
@@ -143,6 +151,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -157,6 +166,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW300-1"
+    calibre: sellita/sw300-1
     movementType: mechanical
     winding: automatic
     complications: []

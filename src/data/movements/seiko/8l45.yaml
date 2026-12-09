@@ -1,0 +1,11 @@
+name: "8L45"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+jewels: 35
+frequency: 28800
+powerReserve: 72
+sources:
+  - https://www.seikowatches.com/us-en/products/kingseiko/hkf005j1

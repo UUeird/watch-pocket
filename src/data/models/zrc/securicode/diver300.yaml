@@ -20,6 +20,7 @@ references:
     bezel: { style: dive, material: steel }
     crystal: sapphire
     movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
     movementType: mechanical
     winding: automatic
     complications: []
@@ -36,6 +37,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -52,6 +54,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -68,6 +71,7 @@ references:
     bezel: { style: dive, material: ceramic }
     crystal: sapphire
     movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -83,6 +87,7 @@ references:
     metals: [bronze]
     bezel: { style: dive, material: steel }
     movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
     movementType: mechanical
     winding: automatic
     complications: [date]

@@ -1,0 +1,14 @@
+name: "9015"
+brand: miyota
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: center
+complications: [date]
+diameter: 25.94
+height: 3.9
+jewels: 24
+frequency: 28800
+powerReserve: 42
+sources:
+  - https://miyotamovement.com/product/9015/

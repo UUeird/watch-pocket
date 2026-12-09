@@ -22,6 +22,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "Soprod M100"
+    calibre: soprod/m100
     movementType: mechanical
     winding: automatic
     complications: []
@@ -38,6 +39,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "Soprod M100"
+    calibre: soprod/m100
     movementType: mechanical
     winding: automatic
     complications: []
@@ -54,6 +56,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "Soprod M100"
+    calibre: soprod/m100
     movementType: mechanical
     winding: automatic
     complications: []
@@ -70,6 +73,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "Soprod M100"
+    calibre: soprod/m100
     movementType: mechanical
     winding: automatic
     complications: []
@@ -87,6 +91,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "Soprod M100"
+    calibre: soprod/m100
     movementType: mechanical
     winding: automatic
     complications: []
@@ -103,6 +108,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "Soprod M100"
+    calibre: soprod/m100
     movementType: mechanical
     winding: automatic
     complications: []
@@ -120,6 +126,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "Soprod M100"
+    calibre: soprod/m100
     movementType: mechanical
     winding: automatic
     complications: []

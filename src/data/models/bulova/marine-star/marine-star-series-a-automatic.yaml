@@ -39,6 +39,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "82S5"
+    calibre: miyota/82s5
     movementType: mechanical
     winding: automatic
     complications: []
@@ -56,6 +57,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "82S5"
+    calibre: miyota/82s5
     movementType: mechanical
     winding: automatic
     complications: []
@@ -74,6 +76,7 @@ references:
     caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
     crystal: mineral
     movement: "82S5"
+    calibre: miyota/82s5
     movementType: mechanical
     winding: automatic
     complications: []
@@ -92,6 +95,7 @@ references:
     caseColors: [{ color: gold, name: "Gold-Tone" }]
     crystal: mineral
     movement: "82S5"
+    calibre: miyota/82s5
     movementType: mechanical
     winding: automatic
     complications: []
@@ -110,6 +114,7 @@ references:
     caseColors: [{ color: gold, name: "Gold-Tone" }]
     crystal: mineral
     movement: "82S5"
+    calibre: miyota/82s5
     movementType: mechanical
     winding: automatic
     complications: []
@@ -127,6 +132,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "82S5"
+    calibre: miyota/82s5
     movementType: mechanical
     winding: automatic
     complications: []

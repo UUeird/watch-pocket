@@ -19,6 +19,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8217"
+    calibre: miyota/8217
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -33,6 +34,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "Miyota 8217"
+    calibre: miyota/8217
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -47,6 +49,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8217"
+    calibre: miyota/8217
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -61,6 +64,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8217"
+    calibre: miyota/8217
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -75,6 +79,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8217"
+    calibre: miyota/8217
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -90,6 +95,7 @@ references:
     caseColors: [{ color: black, name: "DLC" }]
     crystal: sapphire
     movement: "Miyota 8217"
+    calibre: miyota/8217
     movementType: mechanical
     winding: automatic
     complications: [date]

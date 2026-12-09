@@ -19,6 +19,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8L45"
+    calibre: seiko/8l45
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -33,6 +34,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8L45"
+    calibre: seiko/8l45
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -46,6 +48,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8L45"
+    calibre: seiko/8l45
     movementType: mechanical
     winding: automatic
     complications: [date]

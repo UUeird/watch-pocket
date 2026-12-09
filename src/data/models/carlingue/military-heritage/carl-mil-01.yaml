@@ -18,6 +18,7 @@ references:
     caseColors: [{ color: gray, name: "Gunmetal PVD" }]
     crystal: sapphire
     movement: "Miyota 9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []
@@ -33,6 +34,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []
@@ -48,6 +50,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []
@@ -63,6 +66,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []

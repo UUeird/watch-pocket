@@ -17,6 +17,7 @@ references:
     caseColors: [{ color: gray, name: "Gray" }]
     crystal: sapphire
     movement: "82S0"
+    calibre: miyota/82s0
     movementType: mechanical
     winding: automatic
     complications: []

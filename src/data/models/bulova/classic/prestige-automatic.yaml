@@ -18,6 +18,7 @@ references:
     caseColors: [{ color: gold, name: "Gold-Tone" }]
     crystal: sapphire
     movement: "8N24"
+    calibre: miyota/8n24
     movementType: mechanical
     winding: automatic
     complications: []
@@ -35,6 +36,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8N24"
+    calibre: miyota/8n24
     movementType: mechanical
     winding: automatic
     complications: []

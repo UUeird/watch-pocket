@@ -15,6 +15,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R35"
+    calibre: seiko/6r35
     movementType: mechanical
     winding: automatic
     complications: [date]

@@ -20,6 +20,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8215"
+    calibre: miyota/8215
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -37,6 +38,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8215"
+    calibre: miyota/8215
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -54,6 +56,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8215"
+    calibre: miyota/8215
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -71,6 +74,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8215"
+    calibre: miyota/8215
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -88,6 +92,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8215"
+    calibre: miyota/8215
     movementType: mechanical
     winding: automatic
     complications: [date]

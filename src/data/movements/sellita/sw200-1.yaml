@@ -1,0 +1,7 @@
+name: "SW200-1"
+brand: sellita
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+sources:
+  - https://zrc1904.com/product/gf3811121113-s2-metal/

@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R55"
+    calibre: seiko/6r55
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -31,6 +32,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R55"
+    calibre: seiko/6r55
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -45,6 +47,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R55"
+    calibre: seiko/6r55
     movementType: mechanical
     winding: automatic
     complications: [date]
