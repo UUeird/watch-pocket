@@ -1,0 +1,224 @@
+name: "Drive B612"
+line: citizen/drive
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA0421-04E
+  - https://www.citizenwatch.com/us/en/product/CA0427-08E
+  - https://www.citizenwatch.com/us/en/product/CA0428-56E
+  - https://www.citizenwatch.com/us/en/product/CA0430-54M
+  - https://www.citizenwatch.com/us/en/product/CA0431-51E
+  - https://www.citizenwatch.com/us/en/product/CA0435-51E
+  - https://www.citizenwatch.com/us/en/product/CA0438-52E
+  - https://www.citizenwatch.com/us/en/product/CA0590-82A
+  - https://www.citizenwatch.com/us/en/product/CA0595-11E
+  - https://www.citizenwatch.com/us/en/product/CA0595-11F
+  - https://www.citizenwatch.com/us/en/product/CA0660-54E
+  - https://www.citizenwatch.com/us/en/product/CA0665-00E
+  - https://www.citizenwatch.com/us/en/product/CA0668-52A
+references:
+  - ref: CA0421-04E
+    website: https://www.citizenwatch.com/us/en/product/CA0421-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wzge6m7aju
+      page: https://www.citizenwatch.com/us/en/product/CA0421-04E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0427-08E
+    website: https://www.citizenwatch.com/us/en/product/CA0427-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z8lmd5iwyz
+      page: https://www.citizenwatch.com/us/en/product/CA0427-08E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0428-56E
+    website: https://www.citizenwatch.com/us/en/product/CA0428-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wnogrelz3u
+      page: https://www.citizenwatch.com/us/en/product/CA0428-56E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0430-54M
+    website: https://www.citizenwatch.com/us/en/product/CA0430-54M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rsvqgxsgye
+      page: https://www.citizenwatch.com/us/en/product/CA0430-54M
+    periods: [{ from: 2021 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0431-51E
+    website: https://www.citizenwatch.com/us/en/product/CA0431-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zgbl73hkny
+      page: https://www.citizenwatch.com/us/en/product/CA0431-51E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0435-51E
+    website: https://www.citizenwatch.com/us/en/product/CA0435-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tz78lu8qyu
+      page: https://www.citizenwatch.com/us/en/product/CA0435-51E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0438-52E
+    website: https://www.citizenwatch.com/us/en/product/CA0438-52E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tzd9zkpuid
+      page: https://www.citizenwatch.com/us/en/product/CA0438-52E
+    periods: [{ from: 2021 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0590-82A
+    website: https://www.citizenwatch.com/us/en/product/CA0590-82A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ypeimbyuyc
+      page: https://www.citizenwatch.com/us/en/product/CA0590-82A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0595-11E
+    website: https://www.citizenwatch.com/us/en/product/CA0595-11E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yftyoaehuu
+      page: https://www.citizenwatch.com/us/en/product/CA0595-11E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0595-11F
+    website: https://www.citizenwatch.com/us/en/product/CA0595-11F
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q08jkydcvp
+      page: https://www.citizenwatch.com/us/en/product/CA0595-11F
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0660-54E
+    website: https://www.citizenwatch.com/us/en/product/CA0660-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iegq9jvkdn
+      page: https://www.citizenwatch.com/us/en/product/CA0660-54E
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA0665-00E
+    website: https://www.citizenwatch.com/us/en/product/CA0665-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z6qhci2reh
+      page: https://www.citizenwatch.com/us/en/product/CA0665-00E
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: CA0668-52A
+    website: https://www.citizenwatch.com/us/en/product/CA0668-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hbgshoxpyy
+      page: https://www.citizenwatch.com/us/en/product/CA0668-52A
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 43
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B612"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]

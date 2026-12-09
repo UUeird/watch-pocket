@@ -1,8 +1,9 @@
-name: "Sport Casual H500"
-line: citizen/sport-casual
-style: everyday
+name: "Drive H500"
+line: citizen/drive
+style: chronograph
 sources:
   - https://www.citizenwatch.com/us/en/product/AT2440-51L
+  - https://www.citizenwatch.com/us/en/product/AT2441-08X
   - https://www.citizenwatch.com/us/en/product/AT2447-01E
 references:
   - ref: AT2440-51L
@@ -21,6 +22,21 @@ references:
     complications: [date, chronograph]
     dials: [{ color: blue }]
     bracelets: [{ type: bracelet }]
+  - ref: AT2441-08X
+    website: https://www.citizenwatch.com/us/en/product/AT2441-08X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b2vkzmrort
+      page: https://www.citizenwatch.com/us/en/product/AT2441-08X
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "H500"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
   - ref: AT2447-01E
     website: https://www.citizenwatch.com/us/en/product/AT2447-01E
     officialPhoto:
