@@ -1,0 +1,72 @@
+name: "Calendrier 8651"
+line: citizen/calendrier
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/FD0000-52N
+  - https://www.citizenwatch.com/us/en/product/FD0002-57D
+  - https://www.citizenwatch.com/us/en/product/FD0004-51D
+  - https://www.citizenwatch.com/us/en/product/FD0006-56D
+references:
+  - ref: FD0000-52N
+    website: https://www.citizenwatch.com/us/en/product/FD0000-52N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jd248ueaax
+      page: https://www.citizenwatch.com/us/en/product/FD0000-52N
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "8651"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD0002-57D
+    website: https://www.citizenwatch.com/us/en/product/FD0002-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ctbvopjmt1
+      page: https://www.citizenwatch.com/us/en/product/FD0002-57D
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "8651"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD0004-51D
+    website: https://www.citizenwatch.com/us/en/product/FD0004-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zqsrvyxoqq
+      page: https://www.citizenwatch.com/us/en/product/FD0004-51D
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8651"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: FD0006-56D
+    website: https://www.citizenwatch.com/us/en/product/FD0006-56D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8zdjocamfd
+      page: https://www.citizenwatch.com/us/en/product/FD0006-56D
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8651"
+    movementType: quartz
+    complications: [day, date, moonphase]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

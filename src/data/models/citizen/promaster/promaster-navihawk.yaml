@@ -1,0 +1,110 @@
+name: "Promaster Navihawk"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/CA4660-61A
+  - https://www.citizenwatch.com/us/en/product/CA4664-60E
+  - https://www.citizenwatch.com/us/en/product/CA4664-60W
+  - https://www.citizenwatch.com/us/en/product/CA4664-60X
+  - https://www.citizenwatch.com/us/en/product/CA4666-56E
+  - https://www.citizenwatch.com/us/en/product/CA4667-53L
+  - https://www.citizenwatch.com/us/en/product/CA4668-51X
+references:
+  - ref: CA4660-61A
+    website: https://www.citizenwatch.com/us/en/product/CA4660-61A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8acvicejvi
+      page: https://www.citizenwatch.com/us/en/product/CA4660-61A
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4664-60E
+    website: https://www.citizenwatch.com/us/en/product/CA4664-60E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pzxetlyey6
+      page: https://www.citizenwatch.com/us/en/product/CA4664-60E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4664-60W
+    website: https://www.citizenwatch.com/us/en/product/CA4664-60W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/do4uwmrtd7
+      page: https://www.citizenwatch.com/us/en/product/CA4664-60W
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4664-60X
+    website: https://www.citizenwatch.com/us/en/product/CA4664-60X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eagxysidam
+      page: https://www.citizenwatch.com/us/en/product/CA4664-60X
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: pink, name: "Salmon" }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4666-56E
+    website: https://www.citizenwatch.com/us/en/product/CA4666-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oa9lujfwtw
+      page: https://www.citizenwatch.com/us/en/product/CA4666-56E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4667-53L
+    website: https://www.citizenwatch.com/us/en/product/CA4667-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hj2k54xl7z
+      page: https://www.citizenwatch.com/us/en/product/CA4667-53L
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: CA4668-51X
+    website: https://www.citizenwatch.com/us/en/product/CA4668-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fjvueutjes
+      page: https://www.citizenwatch.com/us/en/product/CA4668-51X
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "B620"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]

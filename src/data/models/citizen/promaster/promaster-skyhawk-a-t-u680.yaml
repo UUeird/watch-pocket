@@ -1,0 +1,212 @@
+name: "Promaster Skyhawk A-T U680"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/JY8050-51E
+  - https://www.citizenwatch.com/us/en/product/JY8051-08E
+  - https://www.citizenwatch.com/us/en/product/JY8051-59E
+  - https://www.citizenwatch.com/us/en/product/JY8056-04E
+  - https://www.citizenwatch.com/us/en/product/JY8057-01E
+  - https://www.citizenwatch.com/us/en/product/JY8075-51E
+  - https://www.citizenwatch.com/us/en/product/JY8078-01L
+  - https://www.citizenwatch.com/us/en/product/JY8078-52L
+  - https://www.citizenwatch.com/us/en/product/JY8084-09H
+  - https://www.citizenwatch.com/us/en/product/JY8108-53E
+  - https://www.citizenwatch.com/us/en/product/JY8125-54L
+  - https://www.citizenwatch.com/us/en/product/JY8144-50E
+  - https://www.citizenwatch.com/us/en/product/JY8146-54E
+references:
+  - ref: JY8050-51E
+    website: https://www.citizenwatch.com/us/en/product/JY8050-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lk7fvlxdnj
+      page: https://www.citizenwatch.com/us/en/product/JY8050-51E
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8051-08E
+    website: https://www.citizenwatch.com/us/en/product/JY8051-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yrbbfgawnq
+      page: https://www.citizenwatch.com/us/en/product/JY8051-08E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: JY8051-59E
+    website: https://www.citizenwatch.com/us/en/product/JY8051-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j2t4pvr9cz
+      page: https://www.citizenwatch.com/us/en/product/JY8051-59E
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8056-04E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8056-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kv8qmzhbxs
+      page: https://www.citizenwatch.com/us/en/product/JY8056-04E
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: JY8057-01E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8057-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wwmjwakgo1
+      page: https://www.citizenwatch.com/us/en/product/JY8057-01E
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: mineral
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: JY8075-51E
+    website: https://www.citizenwatch.com/us/en/product/JY8075-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ushz46lo8d
+      page: https://www.citizenwatch.com/us/en/product/JY8075-51E
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8078-01L
+    website: https://www.citizenwatch.com/us/en/product/JY8078-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9m8mgrwkqb
+      page: https://www.citizenwatch.com/us/en/product/JY8078-01L
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: JY8078-52L
+    website: https://www.citizenwatch.com/us/en/product/JY8078-52L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mzecb3exsu
+      page: https://www.citizenwatch.com/us/en/product/JY8078-52L
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8084-09H
+    website: https://www.citizenwatch.com/us/en/product/JY8084-09H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dsxazebu5h
+      page: https://www.citizenwatch.com/us/en/product/JY8084-09H
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]
+  - ref: JY8108-53E
+    website: https://www.citizenwatch.com/us/en/product/JY8108-53E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fgw2fd5o1s
+      page: https://www.citizenwatch.com/us/en/product/JY8108-53E
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8125-54L
+    website: https://www.citizenwatch.com/us/en/product/JY8125-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ag7ov33ss2
+      page: https://www.citizenwatch.com/us/en/product/JY8125-54L
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8144-50E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8144-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/v8fsgmpswc
+      page: https://www.citizenwatch.com/us/en/product/JY8144-50E
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JY8146-54E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/JY8146-54E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pqntqe9xom
+      page: https://www.citizenwatch.com/us/en/product/JY8146-54E
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 45.7
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "U680"
+    movementType: quartz
+    complications: [date, chronograph, gmt, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

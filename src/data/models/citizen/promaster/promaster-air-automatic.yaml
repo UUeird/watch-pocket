@@ -1,0 +1,37 @@
+name: "Promaster Air Automatic"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK0040-58L
+  - https://www.citizenwatch.com/us/en/product/NK0040-58P
+references:
+  - ref: NK0040-58L
+    website: https://www.citizenwatch.com/us/en/product/NK0040-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lmfoejh3dj
+      page: https://www.citizenwatch.com/us/en/product/NK0040-58L
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [titanium]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: NK0040-58P
+    website: https://www.citizenwatch.com/us/en/product/NK0040-58P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1whhj7guoe
+      page: https://www.citizenwatch.com/us/en/product/NK0040-58P
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [titanium]
+    crystal: sapphire
+    movement: "8310"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: bracelet }]

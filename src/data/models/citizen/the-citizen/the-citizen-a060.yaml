@@ -1,0 +1,329 @@
+name: "The CITIZEN A060"
+line: citizen/the-citizen
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/AQ4090-08A
+  - https://www.citizenwatch.com/us/en/product/AQ4091-56W
+  - https://www.citizenwatch.com/us/en/product/AQ4094-58L
+  - https://www.citizenwatch.com/us/en/product/AQ4100-22A
+  - https://www.citizenwatch.com/us/en/product/AQ4100-22L
+  - https://www.citizenwatch.com/us/en/product/AQ4100-57B
+  - https://www.citizenwatch.com/us/en/product/AQ4100-57C
+  - https://www.citizenwatch.com/us/en/product/AQ4100-57E
+  - https://www.citizenwatch.com/us/en/product/AQ4100-57M
+  - https://www.citizenwatch.com/us/en/product/AQ4100-65H
+  - https://www.citizenwatch.com/us/en/product/AQ4100-65L
+  - https://www.citizenwatch.com/us/en/product/AQ4100-65M
+  - https://www.citizenwatch.com/us/en/product/AQ4100-65W
+  - https://www.citizenwatch.com/us/en/product/AQ4100-65X
+  - https://www.citizenwatch.com/us/en/product/AQ4103-16E
+  - https://www.citizenwatch.com/us/en/product/AQ4103-16W
+  - https://www.citizenwatch.com/us/en/product/AQ4106-00A
+  - https://www.citizenwatch.com/us/en/product/AQ4106-00B
+  - https://www.citizenwatch.com/us/en/product/AQ4106-18X
+  - https://www.citizenwatch.com/us/en/product/AQ4106-26L
+references:
+  - ref: AQ4090-08A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4090-08A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vfqhvfowjg
+      page: https://www.citizenwatch.com/us/en/product/AQ4090-08A
+    price: { amount: 2995, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ4091-56W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4091-56W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/n5elibqmu3
+      page: https://www.citizenwatch.com/us/en/product/AQ4091-56W
+    price: { amount: 3095, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4094-58L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4094-58L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ztni8pm4ky
+      page: https://www.citizenwatch.com/us/en/product/AQ4094-58L
+    price: { amount: 3095, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-22A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-22A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yz0tmia12t
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-22A
+    price: { amount: 3225, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ4100-22L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-22L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3cmgq4i3by
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-22L
+    price: { amount: 2925, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ4100-57B
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-57B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tzxp3oamd9
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-57B
+    price: { amount: 4025, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-57C
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-57C
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/clczk0078e
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-57C
+    price: { amount: 3125, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-57E
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-57E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pqdccqiqpn
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-57E
+    price: { amount: 4025, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-57M
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-57M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yxe2ewdbkc
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-57M
+    price: { amount: 4025, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-65H
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-65H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/la985dpz33
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-65H
+    price: { amount: 4225, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-65L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-65L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dybdvkejm6
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-65L
+    price: { amount: 4425, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-65M
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-65M
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xejtkehwix
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-65M
+    price: { amount: 3225, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-65W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-65W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2fbrincy7e
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-65W
+    price: { amount: 4300, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4100-65X
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4100-65X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y0al1efchv
+      page: https://www.citizenwatch.com/us/en/product/AQ4100-65X
+    price: { amount: 2995, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: AQ4103-16E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4103-16E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/623kgprob8
+      page: https://www.citizenwatch.com/us/en/product/AQ4103-16E
+    price: { amount: 3800, currency: USD, year: 2026 }
+    caseSize: 38
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ4103-16W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4103-16W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pyeb6swhs4
+      page: https://www.citizenwatch.com/us/en/product/AQ4103-16W
+    price: { amount: 3325, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ4106-00A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4106-00A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pmq32dzkpo
+      page: https://www.citizenwatch.com/us/en/product/AQ4106-00A
+    price: { amount: 3025, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ4106-00B
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4106-00B
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hajxenbqal
+      page: https://www.citizenwatch.com/us/en/product/AQ4106-00B
+    price: { amount: 3095, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]
+  - ref: AQ4106-18X
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4106-18X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/padznab6cx
+      page: https://www.citizenwatch.com/us/en/product/AQ4106-18X
+    price: { amount: 4125, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, perpetual-calendar]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AQ4106-26L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AQ4106-26L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/35welqsyb5
+      page: https://www.citizenwatch.com/us/en/product/AQ4106-26L
+    price: { amount: 3295, currency: USD, year: 2026 }
+    caseSize: 38.3
+    metals: [titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "A060"
+    movementType: quartz
+    complications: [date, power-reserve, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap, name: "Crocodile" }]

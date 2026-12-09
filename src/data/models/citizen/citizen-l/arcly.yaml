@@ -1,0 +1,55 @@
+name: "Citizen L Arcly"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM0659-09E
+  - https://www.citizenwatch.com/us/en/product/EM1091-67X
+  - https://www.citizenwatch.com/us/en/product/EM1110-56N
+references:
+  - ref: EM0659-09E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EM0659-09E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d7x4qduwys
+      page: https://www.citizenwatch.com/us/en/product/EM0659-09E
+    price: { amount: 800, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: EM1091-67X
+    website: https://www.citizenwatch.com/us/en/product/EM1091-67X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4hlrsp7tzh
+      page: https://www.citizenwatch.com/us/en/product/EM1091-67X
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 31.2
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1110-56N
+    website: https://www.citizenwatch.com/us/en/product/EM1110-56N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fa2ckekyis
+      page: https://www.citizenwatch.com/us/en/product/EM1110-56N
+    price: { amount: 975, currency: USD, year: 2026 }
+    caseSize: 29.8
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

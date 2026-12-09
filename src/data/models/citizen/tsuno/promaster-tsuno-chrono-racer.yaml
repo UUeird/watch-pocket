@@ -1,0 +1,166 @@
+name: "Promaster Tsuno Chrono Racer"
+line: citizen/tsuno
+style: chronograph
+sources:
+  - https://www.citizenwatch.com/us/en/product/AV0070-57L
+  - https://www.citizenwatch.com/us/en/product/AV0071-03A
+  - https://www.citizenwatch.com/us/en/product/AV0073-08E
+  - https://www.citizenwatch.com/us/en/product/AV0077-82E
+  - https://www.citizenwatch.com/us/en/product/AV0078-04X
+  - https://www.citizenwatch.com/us/en/product/AV0079-01A
+  - https://www.citizenwatch.com/us/en/product/AV0081-51X
+  - https://www.citizenwatch.com/us/en/product/AV0088-01L
+  - https://www.citizenwatch.com/us/en/product/AV0104-06W
+  - https://www.citizenwatch.com/us/en/product/AV0106-01L
+references:
+  - ref: AV0070-57L
+    website: https://www.citizenwatch.com/us/en/product/AV0070-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lnqdqcuimz
+      page: https://www.citizenwatch.com/us/en/product/AV0070-57L
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: AV0071-03A
+    website: https://www.citizenwatch.com/us/en/product/AV0071-03A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ywp8vljuxb
+      page: https://www.citizenwatch.com/us/en/product/AV0071-03A
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: silver }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AV0073-08E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0073-08E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7kzqt3r4pl
+      page: https://www.citizenwatch.com/us/en/product/AV0073-08E
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AV0077-82E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0077-82E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a7mnuqqnz2
+      page: https://www.citizenwatch.com/us/en/product/AV0077-82E
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: AV0078-04X
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0078-04X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1grbwprwgu
+      page: https://www.citizenwatch.com/us/en/product/AV0078-04X
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: orange }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AV0079-01A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0079-01A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qkj0daee32
+      page: https://www.citizenwatch.com/us/en/product/AV0079-01A
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: white, name: "Ivory" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AV0081-51X
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0081-51X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qsixi1olnt
+      page: https://www.citizenwatch.com/us/en/product/AV0081-51X
+    price: { amount: 1250, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: AV0088-01L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0088-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cft8kkmthr
+      page: https://www.citizenwatch.com/us/en/product/AV0088-01L
+    price: { amount: 1225, currency: USD, year: 2026 }
+    caseSize: 43.3
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AV0104-06W
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0104-06W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9pbqvevko1
+      page: https://www.citizenwatch.com/us/en/product/AV0104-06W
+    price: { amount: 1350, currency: USD, year: 2026 }
+    caseSize: 44.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
+  - ref: AV0106-01L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/AV0106-01L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vxycyr8vhi
+      page: https://www.citizenwatch.com/us/en/product/AV0106-01L
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 44.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "E210"
+    movementType: quartz
+    complications: [date, chronograph, power-reserve, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

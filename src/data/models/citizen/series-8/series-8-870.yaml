@@ -1,0 +1,53 @@
+name: "Series8 870"
+line: citizen/series-8
+style: sport
+sources:
+  - https://www.citizenwatch.com/us/en/product/NA1034-51H
+  - https://www.citizenwatch.com/us/en/product/NA1036-56E
+  - https://www.citizenwatch.com/us/en/product/NA1037-53L
+references:
+  - ref: NA1034-51H
+    website: https://www.citizenwatch.com/us/en/product/NA1034-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/duwivst7gj
+      page: https://www.citizenwatch.com/us/en/product/NA1034-51H
+    price: { amount: 1595, currency: USD, year: 2026 }
+    caseSize: 40.8
+    metals: [steel]
+    crystal: sapphire
+    movement: "0950"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: NA1036-56E
+    website: https://www.citizenwatch.com/us/en/product/NA1036-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k6xsym6uod
+      page: https://www.citizenwatch.com/us/en/product/NA1036-56E
+    price: { amount: 1595, currency: USD, year: 2026 }
+    caseSize: 40.8
+    metals: [steel]
+    crystal: sapphire
+    movement: "0950"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: NA1037-53L
+    website: https://www.citizenwatch.com/us/en/product/NA1037-53L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/u1dcsdywty
+      page: https://www.citizenwatch.com/us/en/product/NA1037-53L
+    price: { amount: 1595, currency: USD, year: 2026 }
+    caseSize: 40.8
+    metals: [steel]
+    crystal: sapphire
+    movement: "0950"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

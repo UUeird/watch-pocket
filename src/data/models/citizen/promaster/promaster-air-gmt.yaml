@@ -1,0 +1,55 @@
+name: "Promaster Air GMT"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6044-54L
+  - https://www.citizenwatch.com/us/en/product/NB6045-51H
+  - https://www.citizenwatch.com/us/en/product/NB6046-59E
+references:
+  - ref: NB6044-54L
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NB6044-54L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ya9o4igovr
+      page: https://www.citizenwatch.com/us/en/product/NB6044-54L
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 44.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: blue, name: "Navy" }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6045-51H
+    website: https://www.citizenwatch.com/us/en/product/NB6045-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cc4jmyeons
+      page: https://www.citizenwatch.com/us/en/product/NB6045-51H
+    price: { amount: 1195, currency: USD, year: 2026 }
+    caseSize: 44.5
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: NB6046-59E
+    website: https://www.citizenwatch.com/us/en/product/NB6046-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1rgonnrinj
+      page: https://www.citizenwatch.com/us/en/product/NB6046-59E
+    price: { amount: 1150, currency: USD, year: 2026 }
+    caseSize: 44.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "9054"
+    movementType: mechanical
+    winding: automatic
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

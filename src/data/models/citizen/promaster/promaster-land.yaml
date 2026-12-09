@@ -1,0 +1,35 @@
+name: "Promaster Land"
+line: citizen/promaster
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/CB5921-59E
+  - https://www.citizenwatch.com/us/en/product/CB5921-59X
+references:
+  - ref: CB5921-59E
+    website: https://www.citizenwatch.com/us/en/product/CB5921-59E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uorxpeicnw
+      page: https://www.citizenwatch.com/us/en/product/CB5921-59E
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 45
+    metals: [steel]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CB5921-59X
+    website: https://www.citizenwatch.com/us/en/product/CB5921-59X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2o2bzhakdc
+      page: https://www.citizenwatch.com/us/en/product/CB5921-59X
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    crystal: sapphire
+    movement: "E660"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

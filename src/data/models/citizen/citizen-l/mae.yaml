@@ -1,0 +1,22 @@
+name: "Citizen L Mae"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM1123-62X
+references:
+  - ref: EM1123-62X
+    website: https://www.citizenwatch.com/us/en/product/EM1123-62X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/98tekkfhsl
+      page: https://www.citizenwatch.com/us/en/product/EM1123-62X
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 26
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

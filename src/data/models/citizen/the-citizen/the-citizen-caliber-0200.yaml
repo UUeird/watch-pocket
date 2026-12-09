@@ -1,0 +1,37 @@
+name: "The CITIZEN Caliber 0200"
+line: citizen/the-citizen
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/NC0201-54A
+  - https://www.citizenwatch.com/us/en/product/NC0210-11A
+references:
+  - ref: NC0201-54A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NC0201-54A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j1ucwganty
+      page: https://www.citizenwatch.com/us/en/product/NC0201-54A
+    price: { amount: 6995, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "0200"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: NC0210-11A
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/NC0210-11A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xbez8kgxpm
+      page: https://www.citizenwatch.com/us/en/product/NC0210-11A
+    price: { amount: 10000, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "0200"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

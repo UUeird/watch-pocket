@@ -1,0 +1,21 @@
+name: "Promaster Altichron J280"
+line: citizen/promaster
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN4065-07L
+references:
+  - ref: BN4065-07L
+    website: https://www.citizenwatch.com/us/en/product/BN4065-07L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vmzrm3xrzx
+      page: https://www.citizenwatch.com/us/en/product/BN4065-07L
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "J280"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: fabric-strap }]

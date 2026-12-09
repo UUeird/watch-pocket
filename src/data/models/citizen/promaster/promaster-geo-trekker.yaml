@@ -1,0 +1,52 @@
+name: "Promaster Geo Trekker"
+line: citizen/promaster
+style: travel
+sources:
+  - https://www.citizenwatch.com/us/en/product/BY3005-56E
+  - https://www.citizenwatch.com/us/en/product/BY3005-56G
+  - https://www.citizenwatch.com/us/en/product/BY3006-53H
+references:
+  - ref: BY3005-56E
+    name: "Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/BY3005-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9nkdpxwna7
+      page: https://www.citizenwatch.com/us/en/product/BY3005-56E
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H864"
+    movementType: quartz
+    complications: [date, world-time, power-reserve, perpetual-calendar]
+    bracelets: [{ type: bracelet }]
+  - ref: BY3005-56G
+    website: https://www.citizenwatch.com/us/en/product/BY3005-56G
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/skzsmjtw4k
+      page: https://www.citizenwatch.com/us/en/product/BY3005-56G
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "H864"
+    movementType: quartz
+    complications: [date, world-time, power-reserve, perpetual-calendar]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY3006-53H
+    website: https://www.citizenwatch.com/us/en/product/BY3006-53H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tyoeayzea7
+      page: https://www.citizenwatch.com/us/en/product/BY3006-53H
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 46
+    metals: [steel]
+    crystal: sapphire
+    movement: "H864"
+    movementType: quartz
+    complications: [date, world-time, power-reserve, perpetual-calendar]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

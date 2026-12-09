@@ -1,0 +1,38 @@
+name: "Citizen L Ceci"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EM1161-55L
+  - https://www.citizenwatch.com/us/en/product/EM1162-52A
+references:
+  - ref: EM1161-55L
+    website: https://www.citizenwatch.com/us/en/product/EM1161-55L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ihasmrgod8
+      page: https://www.citizenwatch.com/us/en/product/EM1161-55L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 31.5
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "E035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EM1162-52A
+    website: https://www.citizenwatch.com/us/en/product/EM1162-52A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sndxr1foh0
+      page: https://www.citizenwatch.com/us/en/product/EM1162-52A
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 31.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "E031"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

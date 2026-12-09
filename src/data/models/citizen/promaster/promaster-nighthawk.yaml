@@ -1,0 +1,84 @@
+name: "Promaster Nighthawk"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/BJ7006-56L
+  - https://www.citizenwatch.com/us/en/product/BJ7007-02L
+  - https://www.citizenwatch.com/us/en/product/BJ7008-51E
+  - https://www.citizenwatch.com/us/en/product/BJ7135-02E
+  - https://www.citizenwatch.com/us/en/product/BJ7138-04E
+references:
+  - ref: BJ7006-56L
+    website: https://www.citizenwatch.com/us/en/product/BJ7006-56L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j9g6hinrhq
+      page: https://www.citizenwatch.com/us/en/product/BJ7006-56L
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ7007-02L
+    website: https://www.citizenwatch.com/us/en/product/BJ7007-02L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ssphjkzsob
+      page: https://www.citizenwatch.com/us/en/product/BJ7007-02L
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BJ7008-51E
+    website: https://www.citizenwatch.com/us/en/product/BJ7008-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/asuqubmbmu
+      page: https://www.citizenwatch.com/us/en/product/BJ7008-51E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: mineral
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BJ7135-02E
+    website: https://www.citizenwatch.com/us/en/product/BJ7135-02E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bpv1klo9ix
+      page: https://www.citizenwatch.com/us/en/product/BJ7135-02E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BJ7138-04E
+    website: https://www.citizenwatch.com/us/en/product/BJ7138-04E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/e4qqpzgtrq
+      page: https://www.citizenwatch.com/us/en/product/BJ7138-04E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "B877"
+    movementType: quartz
+    complications: [date, gmt]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

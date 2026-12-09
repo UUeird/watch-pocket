@@ -1,0 +1,20 @@
+name: "Nighthawk A-T"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/AT4110-55E
+references:
+  - ref: AT4110-55E
+    website: https://www.citizenwatch.com/us/en/product/AT4110-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0drlywsvs0
+      page: https://www.citizenwatch.com/us/en/product/AT4110-55E
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: sapphire
+    movement: "E650"
+    movementType: quartz
+    complications: [day, date, chronograph, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

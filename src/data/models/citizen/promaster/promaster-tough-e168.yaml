@@ -1,0 +1,65 @@
+name: "Promaster Tough E168"
+line: citizen/promaster
+style: field
+sources:
+  - https://www.citizenwatch.com/us/en/product/BN0211-09X
+  - https://www.citizenwatch.com/us/en/product/BN0211-50E
+  - https://www.citizenwatch.com/us/en/product/BN0241-59H
+  - https://www.citizenwatch.com/us/en/product/BN0241-59W
+references:
+  - ref: BN0211-09X
+    website: https://www.citizenwatch.com/us/en/product/BN0211-09X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vfrt9pjp11
+      page: https://www.citizenwatch.com/us/en/product/BN0211-09X
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: BN0211-50E
+    website: https://www.citizenwatch.com/us/en/product/BN0211-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fevl3spc6x
+      page: https://www.citizenwatch.com/us/en/product/BN0211-50E
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0241-59H
+    website: https://www.citizenwatch.com/us/en/product/BN0241-59H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ud5uql3vkm
+      page: https://www.citizenwatch.com/us/en/product/BN0241-59H
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BN0241-59W
+    website: https://www.citizenwatch.com/us/en/product/BN0241-59W
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cqwu6q9zvt
+      page: https://www.citizenwatch.com/us/en/product/BN0241-59W
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 41
+    metals: [titanium]
+    crystal: sapphire
+    movement: "E168"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

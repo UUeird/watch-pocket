@@ -1,0 +1,167 @@
+name: "Calendrier 8729"
+line: citizen/calendrier
+style: dress
+sources:
+  - https://www.citizenwatch.com/us/en/product/BU2020-29X
+  - https://www.citizenwatch.com/us/en/product/BU2020-70E
+  - https://www.citizenwatch.com/us/en/product/BU2021-51H
+  - https://www.citizenwatch.com/us/en/product/BU2021-51L
+  - https://www.citizenwatch.com/us/en/product/BU2025-76E
+  - https://www.citizenwatch.com/us/en/product/BU2026-57H
+  - https://www.citizenwatch.com/us/en/product/BU2080-51H
+  - https://www.citizenwatch.com/us/en/product/BU2082-56E
+  - https://www.citizenwatch.com/us/en/product/BU2084-51A
+  - https://www.citizenwatch.com/us/en/product/BU2088-50E
+references:
+  - ref: BU2020-29X
+    website: https://www.citizenwatch.com/us/en/product/BU2020-29X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ulmbwz1y6a
+      page: https://www.citizenwatch.com/us/en/product/BU2020-29X
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: BU2020-70E
+    website: https://www.citizenwatch.com/us/en/product/BU2020-70E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tfy2govf5x
+      page: https://www.citizenwatch.com/us/en/product/BU2020-70E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2021-51H
+    website: https://www.citizenwatch.com/us/en/product/BU2021-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dizra3mtct
+      page: https://www.citizenwatch.com/us/en/product/BU2021-51H
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2021-51L
+    website: https://www.citizenwatch.com/us/en/product/BU2021-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yceoioovzf
+      page: https://www.citizenwatch.com/us/en/product/BU2021-51L
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2025-76E
+    website: https://www.citizenwatch.com/us/en/product/BU2025-76E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b137b8gutd
+      page: https://www.citizenwatch.com/us/en/product/BU2025-76E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2026-57H
+    website: https://www.citizenwatch.com/us/en/product/BU2026-57H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/siwi6isu0f
+      page: https://www.citizenwatch.com/us/en/product/BU2026-57H
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 44
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2080-51H
+    website: https://www.citizenwatch.com/us/en/product/BU2080-51H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tg800thzrg
+      page: https://www.citizenwatch.com/us/en/product/BU2080-51H
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2082-56E
+    website: https://www.citizenwatch.com/us/en/product/BU2082-56E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uo0ad0qhvf
+      page: https://www.citizenwatch.com/us/en/product/BU2082-56E
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2084-51A
+    website: https://www.citizenwatch.com/us/en/product/BU2084-51A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pa52febgg7
+      page: https://www.citizenwatch.com/us/en/product/BU2084-51A
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: silver }]
+    bracelets: [{ type: bracelet }]
+  - ref: BU2088-50E
+    website: https://www.citizenwatch.com/us/en/product/BU2088-50E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dyiw9scjjv
+      page: https://www.citizenwatch.com/us/en/product/BU2088-50E
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: mineral
+    movement: "8729"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

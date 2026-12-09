@@ -1,0 +1,51 @@
+name: "Promaster Navihawk GPS"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/CC9025-85E
+  - https://www.citizenwatch.com/us/en/product/CC9030-00E
+  - https://www.citizenwatch.com/us/en/product/CC9030-51E
+references:
+  - ref: CC9025-85E
+    website: https://www.citizenwatch.com/us/en/product/CC9025-85E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/p5insmpyde
+      page: https://www.citizenwatch.com/us/en/product/CC9025-85E
+    price: { amount: 2095, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [titanium]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "F900"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: CC9030-00E
+    website: https://www.citizenwatch.com/us/en/product/CC9030-00E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/djc6bpanir
+      page: https://www.citizenwatch.com/us/en/product/CC9030-00E
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: sapphire
+    movement: "F900"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: CC9030-51E
+    website: https://www.citizenwatch.com/us/en/product/CC9030-51E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m9nog4gr8q
+      page: https://www.citizenwatch.com/us/en/product/CC9030-51E
+    price: { amount: 1395, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: sapphire
+    movement: "F900"
+    movementType: quartz
+    complications: [day, date, chronograph, gmt, world-time, power-reserve, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

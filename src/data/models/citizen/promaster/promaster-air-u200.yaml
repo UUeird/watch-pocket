@@ -1,0 +1,36 @@
+name: "Promaster Air U200"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/JZ1060-76E
+  - https://www.citizenwatch.com/us/en/product/JZ1065-13E
+references:
+  - ref: JZ1060-76E
+    website: https://www.citizenwatch.com/us/en/product/JZ1060-76E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sdfjmzbrrc
+      page: https://www.citizenwatch.com/us/en/product/JZ1060-76E
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    crystal: mineral
+    movement: "U200"
+    movementType: quartz
+    complications: [day, date, chronograph, world-time, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JZ1065-13E
+    website: https://www.citizenwatch.com/us/en/product/JZ1065-13E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/m6cfluycnf
+      page: https://www.citizenwatch.com/us/en/product/JZ1065-13E
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 47
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "U200"
+    movementType: quartz
+    complications: [day, date, chronograph, world-time, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

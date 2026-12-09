@@ -1,0 +1,239 @@
+name: "Citizen L Bianca"
+line: citizen/citizen-l
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/EW5551-56N
+  - https://www.citizenwatch.com/us/en/product/EW5553-51D
+  - https://www.citizenwatch.com/us/en/product/EW5554-58D
+  - https://www.citizenwatch.com/us/en/product/EW5556-52D
+  - https://www.citizenwatch.com/us/en/product/EW5591-51L
+  - https://www.citizenwatch.com/us/en/product/EW5593-05D
+  - https://www.citizenwatch.com/us/en/product/EW5593-13X
+  - https://www.citizenwatch.com/us/en/product/EW5600-01E
+  - https://www.citizenwatch.com/us/en/product/EW5600-52D
+  - https://www.citizenwatch.com/us/en/product/EW5602-57D
+  - https://www.citizenwatch.com/us/en/product/EW5620-55A
+  - https://www.citizenwatch.com/us/en/product/EW5622-09P
+  - https://www.citizenwatch.com/us/en/product/EW5624-54Y
+  - https://www.citizenwatch.com/us/en/product/EW5636-55E
+references:
+  - ref: EW5551-56N
+    website: https://www.citizenwatch.com/us/en/product/EW5551-56N
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tzlmuglx7p
+      page: https://www.citizenwatch.com/us/en/product/EW5551-56N
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 22
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5553-51D
+    website: https://www.citizenwatch.com/us/en/product/EW5553-51D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9juoqx6ssd
+      page: https://www.citizenwatch.com/us/en/product/EW5553-51D
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 22
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Pink gold-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5554-58D
+    website: https://www.citizenwatch.com/us/en/product/EW5554-58D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/udkfsob8xy
+      page: https://www.citizenwatch.com/us/en/product/EW5554-58D
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 22
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5556-52D
+    website: https://www.citizenwatch.com/us/en/product/EW5556-52D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fkkltqngfn
+      page: https://www.citizenwatch.com/us/en/product/EW5556-52D
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 22
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5591-51L
+    website: https://www.citizenwatch.com/us/en/product/EW5591-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ez5ktxq8mb
+      page: https://www.citizenwatch.com/us/en/product/EW5591-51L
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 21.5
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5593-05D
+    website: https://www.citizenwatch.com/us/en/product/EW5593-05D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3akdlohrfz
+      page: https://www.citizenwatch.com/us/en/product/EW5593-05D
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 22
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap, name: "Apple leather" }]
+  - ref: EW5593-13X
+    website: https://www.citizenwatch.com/us/en/product/EW5593-13X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3rl930oe2t
+      page: https://www.citizenwatch.com/us/en/product/EW5593-13X
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 22
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap, name: "Apple leather" }]
+  - ref: EW5600-01E
+    website: https://www.citizenwatch.com/us/en/product/EW5600-01E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/brmz1j6opy
+      page: https://www.citizenwatch.com/us/en/product/EW5600-01E
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 21.5
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap, name: "Apple leather" }]
+  - ref: EW5600-52D
+    website: https://www.citizenwatch.com/us/en/product/EW5600-52D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a2rjxp0adj
+      page: https://www.citizenwatch.com/us/en/product/EW5600-52D
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 21.5
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5602-57D
+    website: https://www.citizenwatch.com/us/en/product/EW5602-57D
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9fbzbvngtv
+      page: https://www.citizenwatch.com/us/en/product/EW5602-57D
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 21.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5620-55A
+    website: https://www.citizenwatch.com/us/en/product/EW5620-55A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qvqxm1qy4s
+      page: https://www.citizenwatch.com/us/en/product/EW5620-55A
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 32.5
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5622-09P
+    website: https://www.citizenwatch.com/us/en/product/EW5622-09P
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qa5avljtx9
+      page: https://www.citizenwatch.com/us/en/product/EW5622-09P
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 32.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: gold }]
+    bracelets: [{ type: leather-strap, name: "Apple leather" }]
+  - ref: EW5624-54Y
+    website: https://www.citizenwatch.com/us/en/product/EW5624-54Y
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/prf9iz8mnz
+      page: https://www.citizenwatch.com/us/en/product/EW5624-54Y
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 19.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Two-tone" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: EW5636-55E
+    name: "LIGHT in BLACK Limited Edition"
+    website: https://www.citizenwatch.com/us/en/product/EW5636-55E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pgr5nzbz3i
+      page: https://www.citizenwatch.com/us/en/product/EW5636-55E
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 22
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "B035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,80 @@
+name: "Tsuki-Yomi A-T"
+line: citizen/tsuki-yomi
+style: everyday
+sources:
+  - https://www.citizenwatch.com/us/en/product/BY1010-57H
+  - https://www.citizenwatch.com/us/en/product/BY1010-57L
+  - https://www.citizenwatch.com/us/en/product/BY1010-57X
+  - https://www.citizenwatch.com/us/en/product/BY1010-81Z
+  - https://www.citizenwatch.com/us/en/product/BY1018-55X
+references:
+  - ref: BY1010-57H
+    website: https://www.citizenwatch.com/us/en/product/BY1010-57H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fhfb84fcha
+      page: https://www.citizenwatch.com/us/en/product/BY1010-57H
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY1010-57L
+    website: https://www.citizenwatch.com/us/en/product/BY1010-57L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ixoa3nehvq
+      page: https://www.citizenwatch.com/us/en/product/BY1010-57L
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY1010-57X
+    website: https://www.citizenwatch.com/us/en/product/BY1010-57X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t00moxzqpv
+      page: https://www.citizenwatch.com/us/en/product/BY1010-57X
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY1010-81Z
+    website: https://www.citizenwatch.com/us/en/product/BY1010-81Z
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wa7nmp68y4
+      page: https://www.citizenwatch.com/us/en/product/BY1010-81Z
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: BY1018-55X
+    website: https://www.citizenwatch.com/us/en/product/BY1018-55X
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ntogpbmyzq
+      page: https://www.citizenwatch.com/us/en/product/BY1018-55X
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [titanium]
+    crystal: sapphire
+    movement: "H874"
+    movementType: quartz
+    complications: [day, date, world-time, moonphase, perpetual-calendar]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]

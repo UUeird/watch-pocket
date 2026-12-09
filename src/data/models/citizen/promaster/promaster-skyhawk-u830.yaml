@@ -1,0 +1,51 @@
+name: "Promaster Skyhawk U830"
+line: citizen/promaster
+style: pilot
+sources:
+  - https://www.citizenwatch.com/us/en/product/JV2000-51L
+  - https://www.citizenwatch.com/us/en/product/JV2005-58E
+  - https://www.citizenwatch.com/us/en/product/JV2006-55H
+references:
+  - ref: JV2000-51L
+    website: https://www.citizenwatch.com/us/en/product/JV2000-51L
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c35yjsz84e
+      page: https://www.citizenwatch.com/us/en/product/JV2000-51L
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    crystal: sapphire
+    movement: "U830"
+    movementType: quartz
+    complications: [date, chronograph, perpetual-calendar, alarm]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: JV2005-58E
+    website: https://www.citizenwatch.com/us/en/product/JV2005-58E
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/y5c35oqhi3
+      page: https://www.citizenwatch.com/us/en/product/JV2005-58E
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "U830"
+    movementType: quartz
+    complications: [date, chronograph, perpetual-calendar, alarm]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: JV2006-55H
+    website: https://www.citizenwatch.com/us/en/product/JV2006-55H
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zdcsnb3cki
+      page: https://www.citizenwatch.com/us/en/product/JV2006-55H
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 43
+    metals: [steel]
+    crystal: sapphire
+    movement: "U830"
+    movementType: quartz
+    complications: [date, chronograph, perpetual-calendar, alarm]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
