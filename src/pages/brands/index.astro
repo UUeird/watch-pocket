@@ -46,8 +46,10 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
 ---
 
 <Base title="Brands">
-  <h1>Watch brands</h1>
-  <p class="lede">The names and corporations behind the world's timepieces.</p>
+  <div class="page-head">
+    <h1>Watch brands</h1>
+    <p class="lede">The names and corporations behind the world's timepieces.</p>
+  </div>
 
   <Filters
     target="brands"
@@ -213,8 +215,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   const fit = () => {
     const rest = document.documentElement.getBoundingClientRect().height - list.offsetHeight;
     list.style.height = `${Math.max(240, innerHeight - rest)}px`;
-    // The column labels pin just under the A–Z bar, which wraps onto more lines in a narrow window.
-    list.style.setProperty('--az-height', `${azRow.offsetHeight}px`);
   };
   fit();
   addEventListener('resize', fit);
@@ -269,13 +269,34 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     overscroll-behavior: contain;
   }
 
-  /* Pinned to the top of the list's own box rather than under the site header. */
-  .brand-list thead th {
+  /* The whole header, A–Z bar and labels, pins to the top of the list's own box as one block, so no gap opens
+     between its rows for the list to show through. */
+  .brand-list thead {
+    position: sticky;
     top: 0;
+    z-index: 1;
   }
 
-  .brand-list thead tr:not(.az-row) th {
-    top: var(--az-height, 36px);
+  .brand-list thead th {
+    position: static;
+  }
+
+  /* The title and its subtitle share a line, and the page keeps little space below the list. */
+  .page-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 16px;
+    margin-bottom: 16px;
+  }
+
+  .page-head h1,
+  .page-head .lede {
+    margin: 0;
+  }
+
+  :global(main) {
+    padding-bottom: 16px;
   }
 
   /* Where the table scrolls sideways, the letters stay within the window rather than spanning the whole table. */

@@ -22,14 +22,21 @@ const { target, noun, placeholder, filters } = Astro.props;
 ---
 
 <form class="filters" data-filters data-target={target} data-noun={noun}>
-  <label class="search">
-    <span class="visually-hidden">{placeholder}</span>
-    <svg viewBox="0 0 20 20" aria-hidden="true">
-      <circle cx="8.5" cy="8.5" r="5.5"></circle>
-      <path d="m13 13 4.5 4.5"></path>
-    </svg>
-    <input type="search" name="q" placeholder={placeholder} autocomplete="off" />
-  </label>
+  <div class="top">
+    <label class="search">
+      <span class="visually-hidden">{placeholder}</span>
+      <svg viewBox="0 0 20 20" aria-hidden="true">
+        <circle cx="8.5" cy="8.5" r="5.5"></circle>
+        <path d="m13 13 4.5 4.5"></path>
+      </svg>
+      <input type="search" name="q" placeholder={placeholder} autocomplete="off" />
+    </label>
+
+    <div class="summary">
+      <span data-count aria-live="polite"></span>
+      <button type="reset" data-clear hidden>Clear filters</button>
+    </div>
+  </div>
 
   <div class="fields">
     {
@@ -45,11 +52,6 @@ const { target, noun, placeholder, filters } = Astro.props;
         </label>
       ))
     }
-  </div>
-
-  <div class="summary">
-    <span data-count aria-live="polite"></span>
-    <button type="reset" data-clear hidden>Clear filters</button>
   </div>
 </form>
 
@@ -74,9 +76,17 @@ const { target, noun, placeholder, filters } = Astro.props;
     clip-path: inset(50%);
   }
 
+  /* The count sits beside the search box rather than on a row of its own. */
+  .top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
   .search {
     position: relative;
     display: block;
+    flex: 1;
   }
 
   .search svg {
@@ -152,9 +162,10 @@ const { target, noun, placeholder, filters } = Astro.props;
 
   .summary {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 24px;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    white-space: nowrap;
     color: var(--muted);
     font-size: 0.875rem;
   }
