@@ -1,0 +1,62 @@
+name: "Marc Anthony Surveyor"
+line: bulova/classic
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/96A346
+  - https://www.bulova.com/us/en/product/97A204
+  - https://www.bulova.com/us/en/product/97A205
+references:
+  - ref: 96A346
+    website: https://www.bulova.com/us/en/product/96A346
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/unzqmn6pms
+      page: https://www.bulova.com/us/en/product/96A346
+    periods: [{ from: 2026 }]
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "82S5"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97A204
+    website: https://www.bulova.com/us/en/product/97A204
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z5qtdzjuoy
+      page: https://www.bulova.com/us/en/product/97A204
+    periods: [{ from: 2026 }]
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "82S5"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97A205
+    website: https://www.bulova.com/us/en/product/97A205
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8ygbpzyi5d
+      page: https://www.bulova.com/us/en/product/97A205
+    periods: [{ from: 2026 }]
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "82S5"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

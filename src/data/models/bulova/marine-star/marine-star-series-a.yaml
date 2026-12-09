@@ -1,0 +1,76 @@
+name: "Marine Star Series A"
+line: bulova/marine-star
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/98B104
+  - https://www.bulova.com/us/en/product/98B277
+  - https://www.bulova.com/us/en/product/98B278
+  - https://www.bulova.com/us/en/product/98D176
+references:
+  - ref: 98B104
+    website: https://www.bulova.com/us/en/product/98B104
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4uquu07msc
+      page: https://www.bulova.com/us/en/product/98B104
+    periods: [{ from: 2008 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: mineral
+    movement: "0S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B277
+    website: https://www.bulova.com/us/en/product/98B277
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fsjs8r027k
+      page: https://www.bulova.com/us/en/product/98B277
+    periods: [{ from: 2016 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "0S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B278
+    website: https://www.bulova.com/us/en/product/98B278
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fzygxiyhnl
+      page: https://www.bulova.com/us/en/product/98B278
+    periods: [{ from: 2016 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "0S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98D176
+    website: https://www.bulova.com/us/en/product/98D176
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mi6mdxfin3
+      page: https://www.bulova.com/us/en/product/98D176
+    periods: [{ from: 2022 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 44
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

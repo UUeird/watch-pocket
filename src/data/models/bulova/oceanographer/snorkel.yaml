@@ -1,0 +1,113 @@
+name: "Snorkel"
+line: bulova/oceanographer
+style: dive
+sources:
+  - https://www.bulova.com/us/en/product/98B445
+  - https://www.bulova.com/us/en/product/98B446
+  - https://www.bulova.com/us/en/product/98B447
+  - https://www.bulova.com/us/en/product/98B448
+  - https://www.bulova.com/us/en/product/98B449
+  - https://www.bulova.com/us/en/product/98B474
+references:
+  - ref: 98B445
+    name: "Blue Tang Fish"
+    website: https://www.bulova.com/us/en/product/98B445
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yl8xpbjukx
+      page: https://www.bulova.com/us/en/product/98B445
+    periods: [{ from: 2025 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    caseColors: [{ color: blue, name: "Blue" }]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B446
+    name: "Sea Turtle"
+    website: https://www.bulova.com/us/en/product/98B446
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/by58zlzjul
+      page: https://www.bulova.com/us/en/product/98B446
+    periods: [{ from: 2025 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    caseColors: [{ color: green, name: "Green" }]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B447
+    name: "Coral Reef"
+    website: https://www.bulova.com/us/en/product/98B447
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/udsx8qkl3t
+      page: https://www.bulova.com/us/en/product/98B447
+    periods: [{ from: 2025 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    caseColors: [{ color: white, name: "White" }]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green, name: "Teal" }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: 98B448
+    name: "Clownfish"
+    website: https://www.bulova.com/us/en/product/98B448
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/idrljw04lz
+      page: https://www.bulova.com/us/en/product/98B448
+    periods: [{ from: 2025 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    caseColors: [{ color: white, name: "White" }]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B449
+    name: "Great White Shark"
+    website: https://www.bulova.com/us/en/product/98B449
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6jt4htgvix
+      page: https://www.bulova.com/us/en/product/98B449
+    periods: [{ from: 2025 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B474
+    name: "Sail 4th"
+    website: https://www.bulova.com/us/en/product/98B474
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6egmsvfs8g
+      page: https://www.bulova.com/us/en/product/98B474
+    periods: [{ from: 2026 }]
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    caseColors: [{ color: white, name: "White" }]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: rubber-strap }]

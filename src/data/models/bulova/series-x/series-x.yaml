@@ -1,0 +1,93 @@
+name: "Series X"
+line: bulova/series-x
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/96B349
+  - https://www.bulova.com/us/en/product/98B356
+  - https://www.bulova.com/us/en/product/98B358
+  - https://www.bulova.com/us/en/product/98B429
+  - https://www.bulova.com/us/en/product/98B456
+references:
+  - ref: 96B349
+    website: https://www.bulova.com/us/en/product/96B349
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yyku2ksfw8
+      page: https://www.bulova.com/us/en/product/96B349
+    periods: [{ from: 2021 }]
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NN50"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B356
+    website: https://www.bulova.com/us/en/product/98B356
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sqgp1gy1xy
+      page: https://www.bulova.com/us/en/product/98B356
+    periods: [{ from: 2020 }]
+    price: { amount: 1425, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: sapphire
+    movement: "NN50"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 98B358
+    website: https://www.bulova.com/us/en/product/98B358
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ijfchluvwp
+      page: https://www.bulova.com/us/en/product/98B358
+    periods: [{ from: 2021 }]
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "NN50"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B429
+    website: https://www.bulova.com/us/en/product/98B429
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lrge431lsm
+      page: https://www.bulova.com/us/en/product/98B429
+    periods: [{ from: 2024 }]
+    price: { amount: 1525, currency: USD, year: 2026 }
+    caseSize: 44.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NN10"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B456
+    website: https://www.bulova.com/us/en/product/98B456
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fnvcdgvtrl
+      page: https://www.bulova.com/us/en/product/98B456
+    periods: [{ from: 2025 }]
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

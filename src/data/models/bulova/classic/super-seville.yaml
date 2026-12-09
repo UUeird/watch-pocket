@@ -1,0 +1,238 @@
+name: "Super Seville"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96A344
+  - https://www.bulova.com/us/en/product/96B439
+  - https://www.bulova.com/us/en/product/96B440
+  - https://www.bulova.com/us/en/product/97A208
+  - https://www.bulova.com/us/en/product/97B223
+  - https://www.bulova.com/us/en/product/97B230
+  - https://www.bulova.com/us/en/product/97B237
+  - https://www.bulova.com/us/en/product/97B242
+  - https://www.bulova.com/us/en/product/97B246
+  - https://www.bulova.com/us/en/product/98A336
+  - https://www.bulova.com/us/en/product/98A337
+  - https://www.bulova.com/us/en/product/98B458
+  - https://www.bulova.com/us/en/product/98B462
+references:
+  - ref: 96A344
+    name: "Magnesite"
+    website: https://www.bulova.com/us/en/product/96A344
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uqenlhjxme
+      page: https://www.bulova.com/us/en/product/96A344
+    periods: [{ from: 2026 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B439
+    website: https://www.bulova.com/us/en/product/96B439
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0nvzvdt1uz
+      page: https://www.bulova.com/us/en/product/96B439
+    periods: [{ from: 2024 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B440
+    website: https://www.bulova.com/us/en/product/96B440
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1lj7hloijz
+      page: https://www.bulova.com/us/en/product/96B440
+    periods: [{ from: 2024 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97A208
+    name: "Hawk's Eye"
+    website: https://www.bulova.com/us/en/product/97A208
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bhdk2ihnbe
+      page: https://www.bulova.com/us/en/product/97A208
+    periods: [{ from: 2026 }]
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B223
+    website: https://www.bulova.com/us/en/product/97B223
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ccdupwouby
+      page: https://www.bulova.com/us/en/product/97B223
+    periods: [{ from: 2024 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B230
+    name: "Complecto"
+    website: https://www.bulova.com/us/en/product/97B230
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hd144icrps
+      page: https://www.bulova.com/us/en/product/97B230
+    periods: [{ from: 2024 }]
+    price: { amount: 1350, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B237
+    website: https://www.bulova.com/us/en/product/97B237
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tav864b2l3
+      page: https://www.bulova.com/us/en/product/97B237
+    periods: [{ from: 2025 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B242
+    name: "Year of the Horse"
+    website: https://www.bulova.com/us/en/product/97B242
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xz975nncer
+      page: https://www.bulova.com/us/en/product/97B242
+    periods: [{ from: 2025 }]
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B246
+    website: https://www.bulova.com/us/en/product/97B246
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jp7ljdasvh
+      page: https://www.bulova.com/us/en/product/97B246
+    periods: [{ from: 2026 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A336
+    name: "Jade"
+    website: https://www.bulova.com/us/en/product/98A336
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/saj2bvkmks
+      page: https://www.bulova.com/us/en/product/98A336
+    periods: [{ from: 2026 }]
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A337
+    name: "Sodalite"
+    website: https://www.bulova.com/us/en/product/98A337
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nfvhzlidgg
+      page: https://www.bulova.com/us/en/product/98A337
+    periods: [{ from: 2026 }]
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B458
+    website: https://www.bulova.com/us/en/product/98B458
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uvjeppxb8n
+      page: https://www.bulova.com/us/en/product/98B458
+    periods: [{ from: 2025 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B462
+    website: https://www.bulova.com/us/en/product/98B462
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xo7ybj6qs7
+      page: https://www.bulova.com/us/en/product/98B462
+    periods: [{ from: 2025 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 37.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

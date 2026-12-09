@@ -1,0 +1,24 @@
+name: "Frank Lloyd Wright Kalil House"
+line: bulova/frank-lloyd-wright
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/98A330
+references:
+  - ref: 98A330
+    website: https://www.bulova.com/us/en/product/98A330
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2ezejm6owo
+      page: https://www.bulova.com/us/en/product/98A330
+    periods: [{ from: 2025 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

@@ -1,0 +1,42 @@
+name: "Frank Sinatra Nothing But The Best"
+line: bulova/frank-sinatra
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/96B483
+  - https://www.bulova.com/us/en/product/97B243
+references:
+  - ref: 96B483
+    website: https://www.bulova.com/us/en/product/96B483
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/9d9cei10g8
+      page: https://www.bulova.com/us/en/product/96B483
+    periods: [{ from: 2026 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    bracelets: [{ type: leather-strap }]
+  - ref: 97B243
+    website: https://www.bulova.com/us/en/product/97B243
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/phcwn4x8xl
+      page: https://www.bulova.com/us/en/product/97B243
+    periods: [{ from: 2026 }]
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: leather-strap }]

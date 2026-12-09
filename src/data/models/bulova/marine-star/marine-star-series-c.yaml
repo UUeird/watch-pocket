@@ -1,0 +1,73 @@
+name: "Marine Star Series C"
+line: bulova/marine-star
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/96B272
+  - https://www.bulova.com/us/en/product/96B380
+  - https://www.bulova.com/us/en/product/98B301
+  - https://www.bulova.com/us/en/product/98B469
+references:
+  - ref: 96B272
+    website: https://www.bulova.com/us/en/product/96B272
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yfwxgwvhvg
+      page: https://www.bulova.com/us/en/product/96B272
+    periods: [{ from: 2017 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B380
+    website: https://www.bulova.com/us/en/product/96B380
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xacdtwukhb
+      page: https://www.bulova.com/us/en/product/96B380
+    periods: [{ from: 2026 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B301
+    website: https://www.bulova.com/us/en/product/98B301
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/glnujxuehl
+      page: https://www.bulova.com/us/en/product/98B301
+    periods: [{ from: 2017 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B469
+    website: https://www.bulova.com/us/en/product/98B469
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5eg7zzr1jj
+      page: https://www.bulova.com/us/en/product/98B469
+    periods: [{ from: 2026 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 45
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]

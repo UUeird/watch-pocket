@@ -1,0 +1,39 @@
+name: "Jet Star"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96B401
+  - https://www.bulova.com/us/en/product/96B472
+references:
+  - ref: 96B401
+    website: https://www.bulova.com/us/en/product/96B401
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xayvfkuree
+      page: https://www.bulova.com/us/en/product/96B401
+    periods: [{ from: 2023 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B472
+    website: https://www.bulova.com/us/en/product/96B472
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q099swl5dw
+      page: https://www.bulova.com/us/en/product/96B472
+    periods: [{ from: 2025 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

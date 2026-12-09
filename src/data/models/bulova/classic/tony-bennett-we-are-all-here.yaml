@@ -1,0 +1,59 @@
+name: "Tony Bennett We Are All Here"
+line: bulova/classic
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/96B471
+  - https://www.bulova.com/us/en/product/97B235
+  - https://www.bulova.com/us/en/product/97B236
+references:
+  - ref: 96B471
+    website: https://www.bulova.com/us/en/product/96B471
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tit3d1bsw0
+      page: https://www.bulova.com/us/en/product/96B471
+    periods: [{ from: 2025 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9U13"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B235
+    website: https://www.bulova.com/us/en/product/97B235
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/p9hs1i3bnn
+      page: https://www.bulova.com/us/en/product/97B235
+    periods: [{ from: 2025 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "9U13"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 97B236
+    website: https://www.bulova.com/us/en/product/97B236
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6vwr1gmeks
+      page: https://www.bulova.com/us/en/product/97B236
+    periods: [{ from: 2025 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "9U13"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]

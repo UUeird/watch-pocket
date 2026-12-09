@@ -1,0 +1,42 @@
+name: "Latin GRAMMY Gemini"
+line: bulova/modern
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97A163
+  - https://www.bulova.com/us/en/product/97L163
+references:
+  - ref: 97A163
+    website: https://www.bulova.com/us/en/product/97A163
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dwkj5qmuxf
+      page: https://www.bulova.com/us/en/product/97A163
+    periods: [{ from: 2020 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 40.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: mineral
+    movement: "GL34"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 97L163
+    website: https://www.bulova.com/us/en/product/97L163
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/moczcjkqnc
+      page: https://www.bulova.com/us/en/product/97L163
+    periods: [{ from: 2020 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 30
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: mineral
+    movement: "GL34"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

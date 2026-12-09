@@ -1,0 +1,23 @@
+name: "Frank Sinatra I've Got You Under My Skin"
+line: bulova/frank-sinatra
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/96A337
+references:
+  - ref: 96A337
+    website: https://www.bulova.com/us/en/product/96A337
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xkhansmlae
+      page: https://www.bulova.com/us/en/product/96A337
+    periods: [{ from: 2026 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 35
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "1L45"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: leather-strap }]

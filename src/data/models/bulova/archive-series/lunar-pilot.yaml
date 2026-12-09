@@ -1,0 +1,42 @@
+name: "Lunar Pilot"
+line: bulova/archive-series
+style: chronograph
+theme: space
+sources:
+  - https://www.bulova.com/us/en/product/98A335
+  - https://www.bulova.com/us/en/product/98K112
+references:
+  - ref: 98A335
+    name: "Black Hole"
+    website: https://www.bulova.com/us/en/product/98A335
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iwled3n4qf
+      page: https://www.bulova.com/us/en/product/98A335
+    periods: [{ from: 2026 }]
+    price: { amount: 1650, currency: USD, year: 2026 }
+    caseSize: 41.2
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "NP20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98K112
+    website: https://www.bulova.com/us/en/product/98K112
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/34pqglvkcf
+      page: https://www.bulova.com/us/en/product/98K112
+    periods: [{ from: 2023 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 43.5
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NP20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]

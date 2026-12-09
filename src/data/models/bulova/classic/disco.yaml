@@ -1,0 +1,40 @@
+name: "Disco"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96L363
+  - https://www.bulova.com/us/en/product/97L205
+references:
+  - ref: 96L363
+    website: https://www.bulova.com/us/en/product/96L363
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b7falasoy2
+      page: https://www.bulova.com/us/en/product/96L363
+    periods: [{ from: 2026 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 26.5
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "5Y20"
+    movementType: quartz
+    complications: []
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97L205
+    website: https://www.bulova.com/us/en/product/97L205
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8vawrji3cp
+      page: https://www.bulova.com/us/en/product/97L205
+    periods: [{ from: 2026 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 26.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "5Y20"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

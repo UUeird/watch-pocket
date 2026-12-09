@@ -1,0 +1,41 @@
+name: "Wilton"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/97B169
+  - https://www.bulova.com/us/en/product/97B170
+references:
+  - ref: 97B169
+    website: https://www.bulova.com/us/en/product/97B169
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fcxvahoo4y
+      page: https://www.bulova.com/us/en/product/97B169
+    periods: [{ from: 2018 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 46.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 97B170
+    website: https://www.bulova.com/us/en/product/97B170
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/oaveejeais
+      page: https://www.bulova.com/us/en/product/97B170
+    periods: [{ from: 2018 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 46.5
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

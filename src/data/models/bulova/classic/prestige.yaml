@@ -1,0 +1,107 @@
+name: "Prestige"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96B459
+  - https://www.bulova.com/us/en/product/96M168
+  - https://www.bulova.com/us/en/product/98B450
+  - https://www.bulova.com/us/en/product/98P234
+  - https://www.bulova.com/us/en/product/98P235
+  - https://www.bulova.com/us/en/product/98R299
+references:
+  - ref: 96B459
+    website: https://www.bulova.com/us/en/product/96B459
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/izmuszg9oc
+      page: https://www.bulova.com/us/en/product/96B459
+    periods: [{ from: 2025 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "0S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96M168
+    website: https://www.bulova.com/us/en/product/96M168
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/do2te0kyfg
+      page: https://www.bulova.com/us/en/product/96M168
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B450
+    website: https://www.bulova.com/us/en/product/98B450
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vggweluh3r
+      page: https://www.bulova.com/us/en/product/98B450
+    periods: [{ from: 2025 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "0S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98P234
+    website: https://www.bulova.com/us/en/product/98P234
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kau1xgxdit
+      page: https://www.bulova.com/us/en/product/98P234
+    periods: [{ from: 2025 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98P235
+    website: https://www.bulova.com/us/en/product/98P235
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lfebrh7pvm
+      page: https://www.bulova.com/us/en/product/98P235
+    periods: [{ from: 2025 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98R299
+    website: https://www.bulova.com/us/en/product/98R299
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jrt9ailevx
+      page: https://www.bulova.com/us/en/product/98R299
+    periods: [{ from: 2025 }]
+    price: { amount: 925, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

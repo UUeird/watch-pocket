@@ -1,0 +1,23 @@
+name: "A-11"
+line: bulova/military
+style: field
+sources:
+  - https://www.bulova.com/us/en/product/96A354
+references:
+  - ref: 96A354
+    website: https://www.bulova.com/us/en/product/96A354
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hd5uhnoiax
+      page: https://www.bulova.com/us/en/product/96A354
+    periods: [{ from: 2026 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 37
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "9039"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

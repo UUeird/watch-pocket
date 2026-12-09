@@ -1,0 +1,23 @@
+name: "Stetson Bison"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96A333
+references:
+  - ref: 96A333
+    website: https://www.bulova.com/us/en/product/96A333
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ydo5bn2hxs
+      page: https://www.bulova.com/us/en/product/96A333
+    periods: [{ from: 2025 }]
+    price: { amount: 850, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

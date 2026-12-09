@@ -1,0 +1,24 @@
+name: "Marc Anthony Marine Star"
+line: bulova/marine-star
+style: sport
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97L192
+references:
+  - ref: 97L192
+    website: https://www.bulova.com/us/en/product/97L192
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/thvvu3wtlo
+      page: https://www.bulova.com/us/en/product/97L192
+    periods: [{ from: 2026 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 25.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

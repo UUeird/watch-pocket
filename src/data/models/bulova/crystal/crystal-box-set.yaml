@@ -1,0 +1,60 @@
+name: "Crystal Box Set"
+line: bulova/crystal
+style: jewelry
+sources:
+  - https://www.bulova.com/us/en/product/96K114
+  - https://www.bulova.com/us/en/product/96X168
+  - https://www.bulova.com/us/en/product/98X143
+references:
+  - ref: 96K114
+    name: "Box Set"
+    website: https://www.bulova.com/us/en/product/96K114
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/g1dxeo37oc
+      page: https://www.bulova.com/us/en/product/96K114
+    periods: [{ from: 2024 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96X168
+    name: "Box Set"
+    website: https://www.bulova.com/us/en/product/96X168
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lemr0paefw
+      page: https://www.bulova.com/us/en/product/96X168
+    periods: [{ from: 2026 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 15
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "5R21"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98X143
+    name: "Box Set"
+    website: https://www.bulova.com/us/en/product/98X143
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1o40e35bgq
+      page: https://www.bulova.com/us/en/product/98X143
+    periods: [{ from: 2026 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 15
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "5R21"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

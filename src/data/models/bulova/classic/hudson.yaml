@@ -1,0 +1,24 @@
+name: "Hudson"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/97A202
+references:
+  - ref: 97A202
+    name: "Year of the Goat"
+    website: https://www.bulova.com/us/en/product/97A202
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zxxumilte5
+      page: https://www.bulova.com/us/en/product/97A202
+    periods: [{ from: 2026 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]

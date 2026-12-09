@@ -1,0 +1,247 @@
+name: "Maquina"
+line: bulova/maquina
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/97A207
+  - https://www.bulova.com/us/en/product/98A177
+  - https://www.bulova.com/us/en/product/98A178
+  - https://www.bulova.com/us/en/product/98A179
+  - https://www.bulova.com/us/en/product/98A224
+  - https://www.bulova.com/us/en/product/98A318
+  - https://www.bulova.com/us/en/product/98A319
+  - https://www.bulova.com/us/en/product/98A320
+  - https://www.bulova.com/us/en/product/98A321
+  - https://www.bulova.com/us/en/product/98A340
+  - https://www.bulova.com/us/en/product/98A341
+  - https://www.bulova.com/us/en/product/98A345
+  - https://www.bulova.com/us/en/product/98A346
+references:
+  - ref: 97A207
+    website: https://www.bulova.com/us/en/product/97A207
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jlcukz75ut
+      page: https://www.bulova.com/us/en/product/97A207
+    periods: [{ from: 2026 }]
+    price: { amount: 975, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A177
+    website: https://www.bulova.com/us/en/product/98A177
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/877ew4gf3a
+      page: https://www.bulova.com/us/en/product/98A177
+    periods: [{ from: 2017 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A178
+    website: https://www.bulova.com/us/en/product/98A178
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7mv245kgif
+      page: https://www.bulova.com/us/en/product/98A178
+    periods: [{ from: 2017 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A179
+    website: https://www.bulova.com/us/en/product/98A179
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/egfjtng4yu
+      page: https://www.bulova.com/us/en/product/98A179
+    periods: [{ from: 2017 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A224
+    website: https://www.bulova.com/us/en/product/98A224
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nvx5goglyk
+      page: https://www.bulova.com/us/en/product/98A224
+    periods: [{ from: 2019 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 46
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A318
+    website: https://www.bulova.com/us/en/product/98A318
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ft3vlbmj6e
+      page: https://www.bulova.com/us/en/product/98A318
+    periods: [{ from: 2025 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A319
+    website: https://www.bulova.com/us/en/product/98A319
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ytecq98qai
+      page: https://www.bulova.com/us/en/product/98A319
+    periods: [{ from: 2025 }]
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A320
+    website: https://www.bulova.com/us/en/product/98A320
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jymzi26mie
+      page: https://www.bulova.com/us/en/product/98A320
+    periods: [{ from: 2025 }]
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    bracelets: [{ type: bracelet }]
+  - ref: 98A321
+    website: https://www.bulova.com/us/en/product/98A321
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nesxn3yy6c
+      page: https://www.bulova.com/us/en/product/98A321
+    periods: [{ from: 2025 }]
+    price: { amount: 950, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A340
+    website: https://www.bulova.com/us/en/product/98A340
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ix5nyjfuos
+      page: https://www.bulova.com/us/en/product/98A340
+    periods: [{ from: 2026 }]
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A341
+    website: https://www.bulova.com/us/en/product/98A341
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/txotseonek
+      page: https://www.bulova.com/us/en/product/98A341
+    periods: [{ from: 2026 }]
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A345
+    website: https://www.bulova.com/us/en/product/98A345
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nek8sllu2e
+      page: https://www.bulova.com/us/en/product/98A345
+    periods: [{ from: 2026 }]
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A346
+    website: https://www.bulova.com/us/en/product/98A346
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yenbtzct4g
+      page: https://www.bulova.com/us/en/product/98A346
+    periods: [{ from: 2026 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8N26"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]

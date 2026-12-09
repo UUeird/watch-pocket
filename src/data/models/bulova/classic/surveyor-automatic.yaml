@@ -1,0 +1,278 @@
+name: "Surveyor Automatic"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96A270
+  - https://www.bulova.com/us/en/product/96A275
+  - https://www.bulova.com/us/en/product/96A345
+  - https://www.bulova.com/us/en/product/96B427
+  - https://www.bulova.com/us/en/product/96B427A
+  - https://www.bulova.com/us/en/product/96B429
+  - https://www.bulova.com/us/en/product/96B436
+  - https://www.bulova.com/us/en/product/96B469
+  - https://www.bulova.com/us/en/product/96B470
+  - https://www.bulova.com/us/en/product/97A182
+  - https://www.bulova.com/us/en/product/97A203
+  - https://www.bulova.com/us/en/product/97B234
+  - https://www.bulova.com/us/en/product/98A284
+  - https://www.bulova.com/us/en/product/98A338
+  - https://www.bulova.com/us/en/product/98B422
+references:
+  - ref: 96A270
+    website: https://www.bulova.com/us/en/product/96A270
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/igy14rbbng
+      page: https://www.bulova.com/us/en/product/96A270
+    periods: [{ from: 2021 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96A275
+    website: https://www.bulova.com/us/en/product/96A275
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ehirsd75hk
+      page: https://www.bulova.com/us/en/product/96A275
+    periods: [{ from: 2023 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96A345
+    website: https://www.bulova.com/us/en/product/96A345
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5rkfknwpnn
+      page: https://www.bulova.com/us/en/product/96A345
+    periods: [{ from: 2026 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B427
+    website: https://www.bulova.com/us/en/product/96B427
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3yh20meawi
+      page: https://www.bulova.com/us/en/product/96B427
+    periods: [{ from: 2024 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 96B427A
+    website: https://www.bulova.com/us/en/product/96B427A
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pkp0klw7nv
+      page: https://www.bulova.com/us/en/product/96B427A
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B429
+    website: https://www.bulova.com/us/en/product/96B429
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lbpesomydn
+      page: https://www.bulova.com/us/en/product/96B429
+    periods: [{ from: 2024 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B436
+    website: https://www.bulova.com/us/en/product/96B436
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kkcunpp9ri
+      page: https://www.bulova.com/us/en/product/96B436
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B469
+    website: https://www.bulova.com/us/en/product/96B469
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qp09g6uqhw
+      page: https://www.bulova.com/us/en/product/96B469
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Light Blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B470
+    website: https://www.bulova.com/us/en/product/96B470
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7hryclhxp1
+      page: https://www.bulova.com/us/en/product/96B470
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97A182
+    website: https://www.bulova.com/us/en/product/97A182
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tgsz7ztcpq
+      page: https://www.bulova.com/us/en/product/97A182
+    periods: [{ from: 2024 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97A203
+    website: https://www.bulova.com/us/en/product/97A203
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pkaljubjzh
+      page: https://www.bulova.com/us/en/product/97A203
+    periods: [{ from: 2026 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B234
+    website: https://www.bulova.com/us/en/product/97B234
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/swxbxgrlcq
+      page: https://www.bulova.com/us/en/product/97B234
+    periods: [{ from: 2025 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A284
+    website: https://www.bulova.com/us/en/product/98A284
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/obvd3redxq
+      page: https://www.bulova.com/us/en/product/98A284
+    periods: [{ from: 2021 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A338
+    website: https://www.bulova.com/us/en/product/98A338
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2wsicfqmoq
+      page: https://www.bulova.com/us/en/product/98A338
+    periods: [{ from: 2026 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "82S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B422
+    website: https://www.bulova.com/us/en/product/98B422
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/j731cl1xtz
+      page: https://www.bulova.com/us/en/product/98B422
+    periods: [{ from: 2024 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]

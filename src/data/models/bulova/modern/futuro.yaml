@@ -1,0 +1,41 @@
+name: "Futuro"
+line: bulova/modern
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/97D116
+  - https://www.bulova.com/us/en/product/98D144
+references:
+  - ref: 97D116
+    website: https://www.bulova.com/us/en/product/97D116
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zmk5ti4x8j
+      page: https://www.bulova.com/us/en/product/97D116
+    periods: [{ from: 2017 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "GM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98D144
+    website: https://www.bulova.com/us/en/product/98D144
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gxcojz7e4k
+      page: https://www.bulova.com/us/en/product/98D144
+    periods: [{ from: 2017 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 42
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "GM10"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

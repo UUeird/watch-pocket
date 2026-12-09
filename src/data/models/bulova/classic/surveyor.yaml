@@ -1,0 +1,179 @@
+name: "Surveyor"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96C125
+  - https://www.bulova.com/us/en/product/96L345
+  - https://www.bulova.com/us/en/product/96P229
+  - https://www.bulova.com/us/en/product/96R257
+  - https://www.bulova.com/us/en/product/97L187
+  - https://www.bulova.com/us/en/product/97L190
+  - https://www.bulova.com/us/en/product/97P172
+  - https://www.bulova.com/us/en/product/98L329
+  - https://www.bulova.com/us/en/product/98L331
+  - https://www.bulova.com/us/en/product/98R302
+references:
+  - ref: 96C125
+    website: https://www.bulova.com/us/en/product/96C125
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/pi19s4jyvj
+      page: https://www.bulova.com/us/en/product/96C125
+    periods: [{ from: 2017 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 39
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2350"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96L345
+    website: https://www.bulova.com/us/en/product/96L345
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/moluwnqdkn
+      page: https://www.bulova.com/us/en/product/96L345
+    periods: [{ from: 2025 }]
+    price: { amount: 350, currency: USD, year: 2026 }
+    caseSize: 22.7
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "GL32"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue, name: "Light Blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96P229
+    website: https://www.bulova.com/us/en/product/96P229
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/etmg105fqx
+      page: https://www.bulova.com/us/en/product/96P229
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 31
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96R257
+    website: https://www.bulova.com/us/en/product/96R257
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lezz5cv748
+      page: https://www.bulova.com/us/en/product/96R257
+    periods: [{ from: 2026 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 31
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97L187
+    website: https://www.bulova.com/us/en/product/97L187
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0k8tbok45k
+      page: https://www.bulova.com/us/en/product/97L187
+    periods: [{ from: 2025 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 22.7
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "GL32"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97L190
+    website: https://www.bulova.com/us/en/product/97L190
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ojrpjhqtx3
+      page: https://www.bulova.com/us/en/product/97L190
+    periods: [{ from: 2026 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 22.7
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "GL32"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97P172
+    website: https://www.bulova.com/us/en/product/97P172
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/eahizovjdn
+      page: https://www.bulova.com/us/en/product/97P172
+    periods: [{ from: 2024 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 31
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "2036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98L329
+    website: https://www.bulova.com/us/en/product/98L329
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b1aeomly4f
+      page: https://www.bulova.com/us/en/product/98L329
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 22.7
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "GL32"
+    movementType: quartz
+    complications: []
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98L331
+    website: https://www.bulova.com/us/en/product/98L331
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bhxzurfyww
+      page: https://www.bulova.com/us/en/product/98L331
+    periods: [{ from: 2026 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 22.7
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "GL32"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98R302
+    website: https://www.bulova.com/us/en/product/98R302
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nfqpc2yp87
+      page: https://www.bulova.com/us/en/product/98R302
+    periods: [{ from: 2026 }]
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 31
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "2015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

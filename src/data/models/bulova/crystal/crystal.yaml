@@ -1,0 +1,23 @@
+name: "Crystal"
+line: bulova/crystal
+style: jewelry
+sources:
+  - https://www.bulova.com/us/en/product/98L321
+references:
+  - ref: 98L321
+    website: https://www.bulova.com/us/en/product/98L321
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wy0fpvt6og
+      page: https://www.bulova.com/us/en/product/98L321
+    periods: [{ from: 2024 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 32
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

@@ -1,0 +1,23 @@
+name: "MIL-SHIPS"
+line: bulova/archive-series
+style: dive
+sources:
+  - https://www.bulova.com/us/en/product/98A325
+references:
+  - ref: 98A325
+    website: https://www.bulova.com/us/en/product/98A325
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hfmcyjz9qi
+      page: https://www.bulova.com/us/en/product/98A325
+    periods: [{ from: 2025 }]
+    price: { amount: 1275, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [bronze]
+    crystal: sapphire
+    movement: "83S0"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: fabric-strap }]

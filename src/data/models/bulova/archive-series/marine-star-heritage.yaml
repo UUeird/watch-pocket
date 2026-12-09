@@ -1,0 +1,22 @@
+name: "Marine Star Heritage"
+line: bulova/archive-series
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/98B451
+references:
+  - ref: 98B451
+    website: https://www.bulova.com/us/en/product/98B451
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ht1x89eduy
+      page: https://www.bulova.com/us/en/product/98B451
+    periods: [{ from: 2025 }]
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 42.85
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NP20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

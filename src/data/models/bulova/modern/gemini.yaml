@@ -1,0 +1,39 @@
+name: "Gemini"
+line: bulova/modern
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/98P216
+  - https://www.bulova.com/us/en/product/98P218
+references:
+  - ref: 98P216
+    website: https://www.bulova.com/us/en/product/98P216
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ybi9vhjsar
+      page: https://www.bulova.com/us/en/product/98P216
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 22.5
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98P218
+    website: https://www.bulova.com/us/en/product/98P218
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/s2vjvpudi5
+      page: https://www.bulova.com/us/en/product/98P218
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 22.5
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

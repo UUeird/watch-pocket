@@ -1,0 +1,23 @@
+name: "Devil Diver"
+line: bulova/oceanographer
+style: dive
+sources:
+  - https://www.bulova.com/us/en/product/96B350
+references:
+  - ref: 96B350
+    website: https://www.bulova.com/us/en/product/96B350
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i0ectpbgf4
+      page: https://www.bulova.com/us/en/product/96B350
+    periods: [{ from: 2021 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 41
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "821D"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: orange }]
+    bracelets: [{ type: rubber-strap }]
