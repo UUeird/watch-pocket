@@ -7,15 +7,18 @@ import PhotoCredits from './PhotoCredits.astro';
 
 interface Props {
   label: string;
-  // The brand whose watches these are, which the maker's own images are credited to.
+  // The brand whose watches these are, which the maker's own images are credited to. A tile of another brand's watch
+  // (on a movement's page, say) names its own.
   brandName: string;
-  tiles: { href: string; title: string; detail?: string; photos: TilePhoto[] }[];
+  tiles: { href: string; title: string; detail?: string; photos: TilePhoto[]; brandName?: string }[];
+  // `small` packs more tiles to a row, for a long list of watches that are only being pointed to.
+  size?: 'small';
 }
 
-const { label, brandName, tiles } = Astro.props;
+const { label, brandName, tiles, size } = Astro.props;
 ---
 
-<ul class="tiles" aria-label={label}>
+<ul class:list={["tiles", size]} aria-label={label}>
   {
     tiles.map(({ href, title, detail, photos }) => (
       <li>
@@ -51,7 +54,7 @@ const { label, brandName, tiles } = Astro.props;
     ))
   }
 </ul>
-<PhotoCredits items={tiles.map(({ title, photos }) => ({ title, brandName, photos }))} />
+<PhotoCredits items={tiles.map(({ title, photos, brandName: own }) => ({ title, brandName: own ?? brandName, photos }))} />
 
 <style>
   .tiles {
@@ -61,6 +64,27 @@ const { label, brandName, tiles } = Astro.props;
     margin: 0 0 32px;
     padding: 0;
     list-style: none;
+  }
+
+  .tiles.small {
+    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+    gap: 10px;
+  }
+
+  .small .frame :global(img) {
+    padding: 4px;
+  }
+
+  .small .label {
+    padding: 6px 8px 8px;
+  }
+
+  .small strong {
+    font-size: 0.8125rem;
+  }
+
+  .small .detail {
+    font-size: 0.75rem;
   }
 
   .tiles a {

@@ -1,6 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Sources from '../../../components/Sources.astro';
+import Tiles from '../../../components/Tiles.astro';
+import { referencePhotos } from '../../../lib/tile-photos';
 import {
   describeComplications,
   formatPeriods,
@@ -64,7 +66,7 @@ const facts: [string, string | undefined][] = [
         .map(([term, value]) => (
           <>
             <dt>{term}</dt>
-            <dd class="cap">{value}</dd>
+            <dd>{value!.charAt(0).toUpperCase() + value!.slice(1)}</dd>
           </>
         ))
     }
@@ -110,16 +112,18 @@ const facts: [string, string | undefined][] = [
     users.length === 0 ? (
       <p>No references on record use it yet.</p>
     ) : (
-      <ul>
-        {users.map(({ reference, model, brand }) => (
-          <li>
-            <a href={refHref(model, reference)}>
-              {brand.data.name} {model.data.name} {reference.ref}
-            </a>
-            {referenceName(reference, model.data.references) && ` (${referenceName(reference, model.data.references)})`}
-          </li>
-        ))}
-      </ul>
+      <Tiles
+        label={`Watches using the ${name}`}
+        brandName={maker.data.name}
+        size="small"
+        tiles={users.map(({ reference, model, brand }) => ({
+          href: refHref(model, reference),
+          title: `${brand.data.name} ${model.data.name}`,
+          detail: [reference.ref, referenceName(reference, model.data.references)].filter(Boolean).join(' · '),
+          photos: referencePhotos(model, reference, brand.data.name),
+          brandName: brand.data.name,
+        }))}
+      />
     )
   }
 
