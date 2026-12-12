@@ -518,22 +518,22 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     text-align: center;
   }
 
+  /* Like the figure's Sort button: a light outline, the accent's when on, with room around the emoji. */
   .origin-sort {
-    padding: 2px 4px;
+    padding: 4px 6px;
     font-size: 1rem;
     line-height: 1;
     background: none;
-    border: 1px solid transparent;
-    border-radius: 4px;
+    border: 1.5px solid var(--line);
+    border-radius: 6px;
     cursor: pointer;
   }
 
   .origin-sort:hover {
-    border-color: var(--line);
+    border-color: var(--muted);
   }
 
   .origin-sort[aria-pressed='true'] {
     border-color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 12%, transparent);
   }
 </style>
