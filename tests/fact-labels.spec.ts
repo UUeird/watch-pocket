@@ -26,4 +26,11 @@ test.describe('Dial and Bracelet labels', () => {
     await expect(heads.filter({ hasText: /^Dial$/ })).toHaveCount(1);
     await expect(heads.filter({ hasText: /^Bracelets$/ })).toHaveCount(1);
   });
+
+  test('a watch with no complications has no Complications line', async ({ page }) => {
+    await page.goto('brands/rolex/air-king/air-king/126900/');
+    await expect(page.getByText('Movement', { exact: true })).toBeVisible();
+    await expect(page.getByText(/^Complications?$/)).toHaveCount(0);
+    await expect(page.getByText('Time only')).toHaveCount(0);
+  });
 });

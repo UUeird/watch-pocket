@@ -15,11 +15,12 @@ test('a column no reference has a value for is left out', async ({ page }) => {
 });
 
 test('a column some reference has a value for is kept, with a cell in every row', async ({ page }) => {
-  // The Air-King records a movement and complications ("Time only") but no case colors.
+  // The Air-King records a movement but no case colors, and has no complications, which leaves no column for them.
   await page.goto('brands/rolex/air-king/air-king/');
   const shown = await headers(page);
-  expect(shown).toEqual(expect.arrayContaining(['Reference', 'Movement', 'Complications']));
+  expect(shown).toEqual(expect.arrayContaining(['Reference', 'Movement']));
   expect(shown).not.toContain('Case colors');
+  expect(shown).not.toContain('Complications');
   const columns = await page.locator('.table-wrap thead th').count();
   for (const row of await page.locator('.table-wrap tbody tr').all()) await expect(row.locator('td')).toHaveCount(columns);
 });
