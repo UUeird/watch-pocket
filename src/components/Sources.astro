@@ -1,4 +1,7 @@
 ---
+// The pages a record's facts came from, folded away at the foot of its page (see Footnote.astro).
+import Footnote from './Footnote.astro';
+
 interface Props {
   sources: string[];
 }
@@ -8,8 +11,7 @@ const { sources } = Astro.props;
 
 {
   sources.length > 0 && (
-    <>
-      <h2>Sources</h2>
+    <Footnote label="Sources" count={sources.length} class="sources">
       <ul>
         {sources.map((source) => (
           <li>
@@ -17,6 +19,6 @@ const { sources } = Astro.props;
           </li>
         ))}
       </ul>
-    </>
+    </Footnote>
   )
 }
