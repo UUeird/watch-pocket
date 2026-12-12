@@ -1,10 +1,10 @@
 ---
 import BrandLogo from '../../components/BrandLogo.astro';
-import CountryLink from '../../components/CountryLink.astro';
+import Flag from '../../components/Flag.astro';
 import Filters from '../../components/Filters.astro';
 import Owners from '../../components/Owners.astro';
 import Base from '../../layouts/Base.astro';
-import { activeGroups, brandYears, controlNames, currentOwners, href, label, loadCatalog } from '../../lib/catalog';
+import { activeGroups, brandYears, controlNames, countryHref, currentOwners, href, label, loadCatalog } from '../../lib/catalog';
 import { measuresOf, metrics } from '../../lib/metrics';
 
 const catalog = await loadCatalog(Astro.request);
@@ -76,7 +76,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     <table>
       <thead>
         <tr class="az-row">
-          <th colspan="6">
+          <th colspan="5">
             <nav class="az" aria-label="Jump to letter">
               {
                 letters.map((letter) =>
@@ -95,7 +95,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
         <tr>
           <th>Brand</th>
           <th>Owner</th>
-          <th>Nation of origin</th>
           <th>Years active</th>
           <th>Segment</th>
           <th class="measure-head">
@@ -131,13 +130,19 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                 <td>
                   <div class="brand">
                     {logo ? <BrandLogo record={brand} width={82} height={22} class="brand-logo" /> : <span class="brand-logo" />}
-                    <a href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
+                    <span class="name">
+                      <a href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
+                      {brand.data.origin && (
+                        <a class="origin" href={countryHref(brand.data.origin)} title={brand.data.origin} aria-label={brand.data.origin}>
+                          <Flag country={brand.data.origin} />
+                        </a>
+                      )}
+                    </span>
                   </div>
                 </td>
                 <td>
                   <Owners brand={brand} />
                 </td>
-                <td>{brand.data.origin && <CountryLink country={brand.data.origin} />}</td>
                 <td>
                   {brandYears(brand)
                     .split(', ')
@@ -418,6 +423,14 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     display: flex;
     align-items: center;
     gap: 12px;
+  }
+
+  /* The brand's nation of origin, as its flag after the name, linking to the nation's page. It stays with the
+     name's last word when the name wraps. */
+  .origin {
+    margin-left: 0.35em;
+    white-space: nowrap;
+    text-decoration: none;
   }
 
   /* A fixed slot, so the names line up: each logo on its fill (see src/lib/logo.ts), empty for a brand with none. */
