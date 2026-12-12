@@ -1,4 +1,5 @@
 ---
+import Info from '../components/Info.astro';
 import { href } from '../lib/catalog';
 
 interface Props {
@@ -47,8 +48,12 @@ const current = (path: string) => {
       <span class="brandline">
         <a class="wordmark" href={href('/')}>WatchPocket</a>
         <span class="note">Sample data only. Not yet verified.</span>
+        <Info text="Sample data only. Not yet verified." label="About this data" mobileOnly />
       </span>
-      <nav>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
+      </button>
+      <nav id="site-nav">
         {sections.map(({ path, name }) => <a href={href(path)} aria-current={current(path)}>{name}</a>)}
       </nav>
     </header>
@@ -59,6 +64,20 @@ const current = (path: string) => {
 </html>
 
 <script>
+  // On narrow screens the nav folds into a tray under the header, opened by the menu button.
+  const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle')!;
+  const setOpen = (open: boolean) => {
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+  };
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+
   // Column labels stick just under the site header, so they need its height, which changes as the nav wraps.
   const header = document.querySelector('header')!;
   new ResizeObserver(() => {
@@ -182,6 +201,90 @@ const current = (path: string) => {
   main {
     padding-top: 24px;
     padding-bottom: 48px;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  @media (max-width: 640px) {
+    header,
+    main {
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+
+    header {
+      align-items: center;
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    main {
+      padding-top: 16px;
+    }
+
+    .brandline .note {
+      display: none;
+    }
+
+    .brandline {
+      align-items: center;
+      gap: 4px;
+    }
+
+    .menu-toggle {
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      margin-right: -8px;
+      padding: 0;
+      color: var(--text);
+      background: none;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .menu-toggle svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+    }
+
+    .menu-toggle:focus-visible {
+      outline: 2px solid var(--muted);
+    }
+
+    nav {
+      display: none;
+      flex-basis: 100%;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 4px;
+      border-top: 1px solid var(--line);
+    }
+
+    .menu-toggle[aria-expanded='true'] + nav {
+      display: flex;
+    }
+
+    nav a {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav a:last-child {
+      border-bottom: 0;
+    }
+
+    h1 {
+      font-size: 1.625rem;
+    }
   }
 
   /* The data notice sits beside the wordmark, so pages need no footer row for it. */

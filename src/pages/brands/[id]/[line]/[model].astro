@@ -119,11 +119,8 @@ const showThumbs = references.some((reference) => thumbOf(reference));
         tiles={references.map((reference) => ({
           href: refHref(model, reference),
           title: reference.ref,
-          detail: (() => {
-            const named = referenceName(reference, references);
-            const size = reference.caseSize && `${reference.caseSize} mm`;
-            return [named, formatPeriods(reference.periods), size && !named?.includes(size) && size].filter(Boolean).join(' · ');
-          })(),
+          detail: [referenceName(reference, references, { withSize: false }), formatPeriods(reference.periods)].filter(Boolean).join(' · '),
+          badge: reference.caseSize ? `${reference.caseSize}mm` : undefined,
           photos: referencePhotos(model, reference, brand.data.name),
         }))}
       />

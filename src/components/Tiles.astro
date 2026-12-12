@@ -10,7 +10,8 @@ interface Props {
   // The brand whose watches these are, which the maker's own images are credited to. A tile of another brand's watch
   // (on a movement's page, say) names its own.
   brandName: string;
-  tiles: { href: string; title: string; detail?: string; photos: TilePhoto[]; brandName?: string }[];
+  // `badge` is a short fact pinned to the photo's top right corner, such as a reference's case size.
+  tiles: { href: string; title: string; detail?: string; badge?: string; photos: TilePhoto[]; brandName?: string }[];
   // `small` packs more tiles to a row, for a long list of watches that are only being pointed to.
   size?: 'small';
   // What a tile with no photo shows: a plain watch, or for a movement a drawing of one.
@@ -22,11 +23,12 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
 
 <ul class:list={["tiles", size]} aria-label={label}>
   {
-    tiles.map(({ href, title, detail, photos }) => (
+    tiles.map(({ href, title, detail, badge, photos }) => (
       <li>
         <a href={href} data-cycle={photos.length > 1 ? '' : undefined}>
           <span class="frame">
             {photos[0]?.general && <span class="general">Model photo</span>}
+            {badge && <span class="badge">{badge}</span>}
             {photos.map((photo, index) =>
               'file' in photo ? (
                 <Image class="fill" src={photo.file} alt={index === 0 ? photo.alt : ''} widths={[240, 480]} sizes="240px" loading="lazy" hidden={index > 0} />
@@ -182,7 +184,8 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
     transition: none;
   }
 
-  .general {
+  .general,
+  .badge {
     position: absolute;
     z-index: 2;
     top: 6px;
@@ -193,6 +196,13 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
     background: rgb(255 255 255 / 0.85);
     border: 1px solid #ddd9cf;
     border-radius: 999px;
+  }
+
+  .badge {
+    left: auto;
+    right: 6px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
   }
 
   /* Shown only where no photo is left in the frame. */

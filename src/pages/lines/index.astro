@@ -1,4 +1,5 @@
 ---
+import PageTitle from '../../components/PageTitle.astro';
 import Filters from '../../components/Filters.astro';
 import Base from '../../layouts/Base.astro';
 import { formatPeriods, href, lineHref, loadCatalog } from '../../lib/catalog';
@@ -21,8 +22,7 @@ const brandNames = [...new Set(rows.map(({ brand }) => brand.data.name))];
 ---
 
 <Base title="Lines">
-  <h1>Lines</h1>
-  <p class="lede">Every product line on record, the collections a brand sells under one name.</p>
+  <PageTitle title="Lines" lede="Every product line on record, the collections a brand sells under one name." count="lines" />
 
   <Filters
     target="lines"

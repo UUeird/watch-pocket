@@ -1,4 +1,5 @@
 ---
+import PageTitle from '../../components/PageTitle.astro';
 import BrandLogo from '../../components/BrandLogo.astro';
 import Flag from '../../components/Flag.astro';
 import Filters from '../../components/Filters.astro';
@@ -37,8 +38,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
 
 <Base title="Brands">
   <div class="page-head">
-    <h1>Watch brands</h1>
-    <p class="lede">The names and corporations behind the world's timepieces.</p>
+    <PageTitle title="Watch brands" lede="The names and corporations behind the world's timepieces." count="brands" />
   </div>
 
   <Filters
@@ -293,8 +293,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     margin-bottom: 16px;
   }
 
-  .page-head h1,
-  .page-head .lede {
+  .page-head :global(h1),
+  .page-head :global(.lede) {
     margin: 0;
   }
 

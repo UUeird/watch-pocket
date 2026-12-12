@@ -1,0 +1,128 @@
+---
+// An "i" button that opens a short note on tap or click, for text that would otherwise take a row of its own.
+// `mobileOnly` shows it only on narrow screens, where the page shows the same text as a row instead on wider ones.
+interface Props {
+  text: string;
+  // What the button is for, read out by screen readers: "About this page".
+  label: string;
+  mobileOnly?: boolean;
+}
+
+const { text, label, mobileOnly } = Astro.props;
+const id = `info-${Math.random().toString(36).slice(2, 9)}`;
+---
+
+<span class:list={['info', { 'mobile-only': mobileOnly }]} data-info>
+  <button type="button" aria-label={label} aria-expanded="false" aria-controls={id}>
+    <svg viewBox="0 0 20 20" aria-hidden="true">
+      <circle cx="10" cy="10" r="8.25"></circle>
+      <path d="M10 9v5"></path>
+      <circle class="dot" cx="10" cy="6.25" r="0.6"></circle>
+    </svg>
+  </button>
+  <span class="tip" id={id} role="note" hidden>{text}</span>
+</span>
+
+<style>
+  .info {
+    position: relative;
+    display: inline-flex;
+    align-self: center;
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  @media (min-width: 641px) {
+    .info.mobile-only {
+      display: none;
+    }
+  }
+
+  button {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  button[aria-expanded='true'],
+  button:hover {
+    color: var(--accent);
+  }
+
+  button:focus-visible {
+    outline: 2px solid var(--muted);
+    outline-offset: 1px;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+  }
+
+  .dot {
+    fill: currentColor;
+  }
+
+  .tip {
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + 4px);
+    left: 0;
+    width: max-content;
+    max-width: min(280px, calc(100vw - 32px));
+    padding: 8px 10px;
+    color: var(--text);
+    font-size: 0.875rem;
+    font-weight: normal;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+  }
+
+  .tip[hidden] {
+    display: none;
+  }
+</style>
+
+<script>
+  // One note open at a time; it closes on a second tap, a tap elsewhere, or Escape.
+  const infos = [...document.querySelectorAll<HTMLElement>('[data-info]')];
+  const close = (info: HTMLElement) => {
+    info.querySelector('button')!.setAttribute('aria-expanded', 'false');
+    info.querySelector<HTMLElement>('.tip')!.hidden = true;
+  };
+  for (const info of infos) {
+    const button = info.querySelector('button')!;
+    const tip = info.querySelector<HTMLElement>('.tip')!;
+    button.addEventListener('click', () => {
+      const open = button.getAttribute('aria-expanded') !== 'true';
+      for (const other of infos) close(other);
+      if (!open) return;
+      button.setAttribute('aria-expanded', 'true');
+      tip.hidden = false;
+      // Kept within the window where the button sits near its right edge.
+      tip.style.left = '0';
+      const over = tip.getBoundingClientRect().right - (innerWidth - 16);
+      if (over > 0) tip.style.left = `${-over}px`;
+    });
+  }
+  document.addEventListener('click', (event) => {
+    for (const info of infos) if (!info.contains(event.target as Node)) close(info);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') for (const info of infos) close(info);
+  });
+</script>

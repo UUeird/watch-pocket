@@ -1,4 +1,5 @@
 ---
+import PageTitle from '../../components/PageTitle.astro';
 import BrandLogo from '../../components/BrandLogo.astro';
 import Filters from '../../components/Filters.astro';
 import FlagBadge from '../../components/FlagBadge.astro';
@@ -59,8 +60,7 @@ const stakeNote = (stake: Tile['stake']) =>
 ---
 
 <Base title="Ownership Groups">
-  <h1>Ownership groups</h1>
-  <p class="lede">Groups and corporations, with the brands each currently holds.</p>
+  <PageTitle title="Ownership groups" lede="Groups and corporations, with the brands each currently holds." count="group-cards" />
 
   <Filters
     target="group-cards"
