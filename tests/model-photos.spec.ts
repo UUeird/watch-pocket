@@ -45,4 +45,43 @@ test.describe('Model photos', () => {
     await page.getByText('Photo credits').click();
     await expect(page.locator('details.credits')).toContainText('116710BLNR');
   });
+
+  test('the enlarged photo grows out of the page photo and shrinks back into it, by any way of closing', async ({ page }) => {
+    await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');
+    const lightbox = page.locator('[data-lightbox]');
+    const enlarge = page.locator('.model-photo figure:visible .zoom');
+    const growing = () => lightbox.evaluate((dialog) => dialog.getAnimations().length > 0);
+
+    await enlarge.click();
+    await expect(lightbox).toBeVisible();
+    expect(await growing()).toBe(true);
+    await page.keyboard.press('Escape');
+    // Still showing while it shrinks, then gone.
+    await expect(lightbox).toHaveJSProperty('open', true);
+    await expect(lightbox).toHaveJSProperty('open', false);
+
+    await enlarge.click();
+    await page.getByRole('button', { name: 'Close' }).click();
+    await expect(lightbox).toHaveJSProperty('open', false);
+
+    await enlarge.click();
+    await page.mouse.click(5, 5);
+    await expect(lightbox).toHaveJSProperty('open', false);
+    // Closed for good: nothing left mid-animation, and it opens again at full size.
+    await enlarge.click();
+    await expect(lightbox).toBeVisible();
+    await expect.poll(growing).toBe(false);
+    expect((await lightbox.locator('img').boundingBox())!.width).toBeGreaterThan(400);
+  });
+
+  test('with reduced motion the photo opens and closes at once', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');
+    const lightbox = page.locator('[data-lightbox]');
+    await page.locator('.model-photo figure:visible .zoom').click();
+    await expect(lightbox).toBeVisible();
+    expect(await lightbox.evaluate((dialog) => dialog.getAnimations().length)).toBe(0);
+    await page.keyboard.press('Escape');
+    expect(await lightbox.evaluate((dialog: HTMLDialogElement) => dialog.open)).toBe(false);
+  });
 });
