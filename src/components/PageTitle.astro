@@ -1,7 +1,8 @@
 ---
-// A list page's title and the line describing it. On narrow screens the line moves behind an "i" button beside the
-// title, and where the page has filters (`count` naming their target) the count of items sits beside the title too,
-// so neither takes a row of its own.
+// A list page's title, placed in the site header (Base.astro's `title` slot). On wide screens the title itself is
+// left to screen readers, since the nav already marks the page, and the line describing the page sits behind an "i"
+// button. On narrow screens the title shows beside the ⌚ in the header, with the count of items where the page has
+// filters (`count` naming their target), and the same "i" button.
 import Info from './Info.astro';
 
 interface Props {
@@ -15,41 +16,64 @@ const { title, lede, count } = Astro.props;
 
 <div class="page-title">
   <h1>{title}{count && <span class="count" data-count-for={count}></span>}</h1>
-  {lede && <Info text={lede} label="About this page" mobileOnly />}
+  {lede && <Info text={`${lede} Sample data only; not yet verified.`} label="About this page" />}
 </div>
-{lede && <p class="lede">{lede}</p>}
 
 <style>
   .page-title {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     gap: 4px;
+    min-width: 0;
+  }
+
+  .page-title h1 {
+    margin: 0;
   }
 
   .count {
     display: none;
-    margin-left: 10px;
+    margin-left: 8px;
     color: var(--muted);
     font-family: system-ui, sans-serif;
-    font-size: 0.9375rem;
+    font-size: 0.875rem;
+    font-weight: normal;
     font-variant-numeric: tabular-nums;
   }
 
-  @media (max-width: 640px) {
+  /* Wide: only the "i" shows, just after the nav links. */
+  @media (min-width: 641px) {
     .page-title {
-      margin-bottom: 12px;
+      order: 3;
+      align-self: center;
+      margin: -4px auto -4px -16px;
     }
 
     .page-title h1 {
-      margin: 0;
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
+  /* Narrow: the title takes the room between the ⌚ and the menu button. */
+  @media (max-width: 640px) {
+    .page-title {
+      flex: 1 1 0;
+    }
+
+    .page-title h1 {
+      overflow: hidden;
+      font-size: 1.25rem;
+      white-space: nowrap;
+      text-overflow: ellipsis;
     }
 
     .count {
       display: inline;
-    }
-
-    .page-title + .lede {
-      display: none;
     }
   }
 </style>

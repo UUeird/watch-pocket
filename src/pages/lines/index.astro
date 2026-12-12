@@ -22,7 +22,7 @@ const brandNames = [...new Set(rows.map(({ brand }) => brand.data.name))];
 ---
 
 <Base title="Lines">
-  <PageTitle title="Lines" lede="Every product line on record, the collections a brand sells under one name." count="lines" />
+  <PageTitle slot="title" title="Lines" lede="Every product line on record, the collections a brand sells under one name." count="lines" />
 
   <Filters
     target="lines"

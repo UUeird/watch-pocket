@@ -37,9 +37,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
 ---
 
 <Base title="Brands">
-  <div class="page-head">
-    <PageTitle title="Watch brands" lede="The names and corporations behind the world's timepieces." count="brands" />
-  </div>
+  <PageTitle slot="title" title="Watch brands" lede="The names and corporations behind the world's timepieces." count="brands" />
 
   <Filters
     target="brands"
@@ -291,20 +289,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     position: static;
   }
 
-  /* The title and its subtitle share a line, and the page keeps little space below the list. */
-  .page-head {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0 16px;
-    margin-bottom: 16px;
-  }
-
-  .page-head :global(h1),
-  .page-head :global(.lede) {
-    margin: 0;
-  }
-
+  /* The page keeps little space below the list. */
   :global(main) {
     padding-bottom: 16px;
   }
