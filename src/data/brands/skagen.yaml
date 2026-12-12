@@ -6,8 +6,6 @@ logoCredit:
 periods: [{ from: 1989 }]
 segment: budget
 makes: [quartz-watches, smartwatches]
-tags:
-  - fashion
 ownership:
   - owner: fossil-group
     from: 2012

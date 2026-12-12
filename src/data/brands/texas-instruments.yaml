@@ -7,8 +7,6 @@ logoCredit:
 origin: United States
 periods: [{ from: 1930 }]
 segment: budget
-tags:
-  - early-digital
 sources:
   - https://www.wikidata.org/wiki/Q193412
 control: public

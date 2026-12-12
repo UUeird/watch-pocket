@@ -7,8 +7,6 @@ origin: United States
 periods: [{ from: 1968 }]
 segment: budget
 makes: [quartz-watches]
-tags:
-  - fashion
 licensees:
   - licensee: movado-group
 sources:

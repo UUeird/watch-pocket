@@ -52,7 +52,6 @@ const filterData = (group: Group, brand: Brand) => ({
   'data-segment': brand.data.segment,
   'data-origin': brand.data.origin,
   'data-makes': brand.data.makes.join('|'),
-  'data-tags': brand.data.tags.join('|'),
 });
 
 const stakeNote = (stake: Tile['stake']) =>
@@ -73,7 +72,6 @@ const stakeNote = (stake: Tile['stake']) =>
       { name: 'origin', label: 'Brand origin', options: options(distinct(tileBrands.map((brand) => brand.data.origin))) },
       { name: 'segment', label: 'Segment', options: options(distinct(tileBrands.map((brand) => brand.data.segment))) },
       { name: 'makes', label: 'Makes', options: options(distinct(tileBrands.flatMap((brand) => brand.data.makes))) },
-      { name: 'tags', label: 'Type', options: options(distinct(tileBrands.flatMap((brand) => brand.data.tags))) },
     ]}
   />
 

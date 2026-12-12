@@ -7,8 +7,6 @@ origin: United States
 periods: [{ from: 1956 }]
 segment: budget
 makes: [mechanical-watches, quartz-watches]
-tags:
-  - fashion
 sources:
   - https://en.wikipedia.org/wiki/Armitron
   - https://www.wikidata.org/wiki/Q19600234

@@ -2,13 +2,12 @@
 import BrandLogo from '../../components/BrandLogo.astro';
 import Flag from '../../components/Flag.astro';
 import Filters from '../../components/Filters.astro';
-import Owners from '../../components/Owners.astro';
 import Base from '../../layouts/Base.astro';
-import { activeGroups, brandYears, controlNames, countryHref, currentOwners, href, label, loadCatalog } from '../../lib/catalog';
+import { brandYears, controlNames, countryHref, href, label, loadCatalog } from '../../lib/catalog';
 import { measuresOf, metrics } from '../../lib/metrics';
 
 const catalog = await loadCatalog(Astro.request);
-const { brands, groups, linesOf, brandControl } = catalog;
+const { brands, linesOf, brandControl } = catalog;
 // The table's measure column can show any per-brand figure; a count of one brand each says nothing.
 const measures = measuresOf(catalog);
 const columnMetrics = metrics.filter((metric) => metric.id !== 'brands');
@@ -21,15 +20,6 @@ const distinct = (values: (string | undefined)[]) =>
 const segments = distinct(brands.map((brand) => brand.data.segment));
 const origins = distinct(brands.map((brand) => brand.data.origin));
 const makes = distinct(brands.flatMap((brand) => brand.data.makes));
-const tags = distinct(brands.flatMap((brand) => brand.data.tags));
-// The Owner filter lists groups, so a brand held by another brand matches none of its options.
-// An independent brand matches the Independent option instead.
-const groupOwnerIds = (brand: (typeof brands)[number]) =>
-  brand.data.independent
-    ? ['independent']
-    : currentOwners(brand)
-        .filter((owner) => owner.collection === 'groups')
-        .map((owner) => owner.id);
 // The letter a brand is filed under in the A–Z bar: its first letter without accents, or # for a digit or symbol.
 const letterOf = (name: string) => {
   const first = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').charAt(0).toUpperCase();
@@ -56,19 +46,10 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     noun="brands"
     placeholder="Search brands and product lines"
     filters={[
-      {
-        name: 'owner',
-        label: 'Owner',
-        options: [
-          { value: 'independent', label: 'Independent' },
-          ...activeGroups(groups).map((group) => ({ value: group.id, label: group.data.name })),
-        ],
-      },
       { name: 'control', label: 'Control', options: Object.entries(controlNames).map(([value, name]) => ({ value, label: name })) },
       { name: 'origin', label: 'Nation of origin', options: options(origins) },
       { name: 'segment', label: 'Segment', options: options(segments) },
       { name: 'makes', label: 'Makes', options: options(makes) },
-      { name: 'tags', label: 'Type', options: options(tags) },
     ]}
   />
 
@@ -76,7 +57,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     <table>
       <thead>
         <tr class="az-row">
-          <th colspan="5">
+          <th colspan="4">
             <nav class="az" aria-label="Jump to letter">
               {
                 letters.map((letter) =>
@@ -97,7 +78,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
           <th class="origin-head">
             <button type="button" class="origin-sort" aria-pressed="false" aria-label="Sort by nation of origin" title="Sort by nation of origin, A to Z">🌐</button>
           </th>
-          <th>Owner</th>
           <th class="measure-head">
             <span class="measure-title">Years active</span>
             <span class="measure-controls">
@@ -115,7 +95,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
       <tbody id="brands">
         {
           brands.map((brand) => {
-            const { makes, tags, logo } = brand.data;
+            const { makes, logo } = brand.data;
             const lineNames = linesOf(brand.id).map((line) => line.data.name);
             return (
               <tr
@@ -123,12 +103,10 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                 data-id={brand.id}
                 data-letter={letterOf(brand.data.name)}
                 data-q={[brand.data.name, ...lineNames].join(' ').toLowerCase()}
-                data-owner={groupOwnerIds(brand).join('|')}
                 data-control={brandControl(brand)?.control}
                 data-segment={brand.data.segment}
                 data-origin={brand.data.origin}
                 data-makes={makes.join('|')}
-                data-tags={tags.join('|')}
               >
                 <td>
                   <div class="brand">
@@ -144,9 +122,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                       <Flag country={brand.data.origin} />
                     </a>
                   )}
-                </td>
-                <td>
-                  <Owners brand={brand} />
                 </td>
                 <td class="years">
                   <div>
