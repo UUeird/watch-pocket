@@ -1,0 +1,10 @@
+name: "727"
+brand: valjoux
+description: The Valjoux 72 as refined for the Rolex Daytona, which Rolex called its Calibre 727.
+movementType: mechanical
+winding: manual
+designedFor: wrist
+complications: [chronograph]
+basedOn: valjoux/72
+sources:
+  - https://en.wikipedia.org/wiki/Rolex_Cosmograph_Daytona

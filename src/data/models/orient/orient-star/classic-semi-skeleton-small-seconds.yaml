@@ -15,6 +15,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "F6F42"
+    calibre: orient/f6f42
     movementType: mechanical
     winding: automatic
     complications: [power-reserve]
@@ -30,6 +31,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "F6F42"
+    calibre: orient/f6f42
     movementType: mechanical
     winding: automatic
     complications: [power-reserve]

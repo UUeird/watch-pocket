@@ -330,6 +330,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     complications: [date]
     dials: [{ color: white }]
@@ -343,6 +344,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     complications: [date]
     dials: [{ color: white }]
@@ -356,6 +358,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     complications: [date]
     dials: [{ color: champagne }]
@@ -369,6 +372,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     complications: [date]
     dials: [{ color: white }]
@@ -383,6 +387,7 @@ references:
     caseColors: [{ color: gold }]
     crystal: mineral
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     complications: [date]
     dials: [{ color: gold }]
@@ -397,6 +402,7 @@ references:
     caseColors: [{ color: gold }]
     crystal: mineral
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     complications: [date]
     dials: [{ color: brown }]
@@ -440,6 +446,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R57"
+    calibre: seiko/4r57
     movementType: mechanical
     complications: [date, power-reserve]
     dials: [{ color: green }]

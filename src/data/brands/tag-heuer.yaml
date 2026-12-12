@@ -7,7 +7,7 @@ logoCredit:
 origin: Switzerland
 periods: [{ from: 1860 }]
 segment: luxury
-makes: [mechanical-watches, quartz-watches, smartwatches]
+makes: [mechanical-watches, quartz-watches, smartwatches, movements]
 ownership:
   - owner: lvmh
     from: 1999

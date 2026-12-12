@@ -1,0 +1,9 @@
+name: "H-14"
+brand: eta
+description: Made by ETA for Hamilton, which sells it under this name.
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+sources:
+  - https://www.hamiltonwatch.com/en-us/h82535140-khaki-navy-gmt-auto.html
+  - https://watchbase.com/hamilton/caliber/h-14

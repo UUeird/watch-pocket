@@ -18,6 +18,7 @@ references:
     bezel: { material: ceramic, style: gmt }
     crystal: sapphire
     movement: "Soprod C125"
+    calibre: soprod/c125
     movementType: mechanical
     winding: automatic
     complications: [gmt]
@@ -35,6 +36,7 @@ references:
     bezel: { material: ceramic, style: gmt }
     crystal: sapphire
     movement: "Soprod C125"
+    calibre: soprod/c125
     movementType: mechanical
     winding: automatic
     complications: [gmt]

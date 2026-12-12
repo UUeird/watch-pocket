@@ -16,6 +16,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "H-30"
+    calibre: eta/hamilton-h-30
     movementType: mechanical
     winding: automatic
     complications: [date, day]

@@ -13,6 +13,7 @@ references:
     caseSize: 40.2
     metals: [steel]
     movement: "6654.4"
+    calibre: blancpain/6654-4
     movementType: mechanical
     winding: automatic
     complications: [date, day, moonphase]

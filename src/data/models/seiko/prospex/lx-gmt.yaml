@@ -16,6 +16,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "5R66"
+    calibre: seiko/5r66
     movementType: mechanical
     complications: [date, gmt, power-reserve]
     dials: [{ color: blue }]
@@ -29,6 +30,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "5R66"
+    calibre: seiko/5r66
     movementType: mechanical
     complications: [date, gmt, power-reserve]
     dials: [{ color: silver }]

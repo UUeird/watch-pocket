@@ -19,6 +19,7 @@ references:
     metals: [carbon]
     crystal: sapphire
     movement: RMAC4
+    calibre: richard-mille/rmac4
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph, split-seconds]
@@ -30,6 +31,7 @@ references:
     bezel: { material: rose-gold }
     crystal: sapphire
     movement: RMAC4
+    calibre: richard-mille/rmac4
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph, split-seconds]

@@ -1,0 +1,10 @@
+name: "8R46"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: small
+jewels: 34
+powerReserve: 45
+sources:
+  - https://www.seikowatches.com/us-en/products/prospex/srq045j1

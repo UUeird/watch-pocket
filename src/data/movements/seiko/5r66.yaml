@@ -1,0 +1,9 @@
+name: "5R66"
+brand: seiko
+movementType: mechanical
+designedFor: wrist
+complications: [gmt, power-reserve, date]
+jewels: 30
+powerReserve: 72
+sources:
+  - https://www.seikowatches.com/us-en/products/prospex/snr033j1

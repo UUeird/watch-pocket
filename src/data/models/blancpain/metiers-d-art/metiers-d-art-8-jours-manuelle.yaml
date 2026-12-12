@@ -13,6 +13,7 @@ references:
     caseSize: 42
     metals: [platinum]
     movement: "13R3A"
+    calibre: blancpain/13r3a
     movementType: mechanical
     winding: manual
     complications: [power-reserve]

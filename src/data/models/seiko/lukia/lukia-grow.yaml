@@ -46,6 +46,7 @@ references:
     caseSize: 28.6
     crystal: sapphire
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -60,6 +61,7 @@ references:
     caseSize: 28.6
     crystal: sapphire
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -182,6 +184,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -196,6 +199,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -212,6 +216,7 @@ references:
     caseColors: [{ color: rose-gold }]
     crystal: sapphire
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -228,6 +233,7 @@ references:
     caseColors: [{ color: black }]
     crystal: sapphire
     movement: "2R05"
+    calibre: seiko/2r05
     movementType: mechanical
     winding: automatic
     complications: [date]

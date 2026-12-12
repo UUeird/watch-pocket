@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []

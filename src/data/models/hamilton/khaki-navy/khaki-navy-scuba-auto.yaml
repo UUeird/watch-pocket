@@ -76,6 +76,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "H-10"
+    calibre: eta/hamilton-h-10
     movementType: mechanical
     winding: automatic
     complications: [date]

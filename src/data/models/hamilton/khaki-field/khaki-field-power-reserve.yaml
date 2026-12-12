@@ -57,6 +57,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "H-23"
+    calibre: eta/hamilton-h-23
     movementType: mechanical
     winding: manual
     complications: [power-reserve]

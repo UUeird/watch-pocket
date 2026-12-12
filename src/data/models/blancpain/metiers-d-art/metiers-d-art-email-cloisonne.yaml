@@ -13,6 +13,7 @@ references:
     caseSize: 42
     metals: [platinum]
     movement: "242"
+    calibre: blancpain/242
     movementType: mechanical
     winding: automatic
     complications: [tourbillon, power-reserve]

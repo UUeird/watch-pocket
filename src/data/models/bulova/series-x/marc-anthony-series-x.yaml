@@ -19,6 +19,7 @@ references:
     caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
     crystal: sapphire
     movement: "8N26"
+    calibre: miyota/8n26
     movementType: mechanical
     winding: automatic
     complications: []

@@ -96,6 +96,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R39"
+    calibre: seiko/4r39
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -109,6 +110,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R72"
+    calibre: seiko/4r72
     movementType: mechanical
     complications: []
     dials: [{ color: black }]

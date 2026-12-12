@@ -14,6 +14,7 @@ references:
     metals: [ceramic]
     bezel: { material: ceramic, colors: [blue], style: dive }
     movement: "1315"
+    calibre: blancpain/1315
     movementType: mechanical
     winding: automatic
     complications: [date]

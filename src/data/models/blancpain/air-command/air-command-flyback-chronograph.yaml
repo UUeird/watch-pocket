@@ -19,6 +19,7 @@ references:
     caseSize: 42.5
     metals: [titanium]
     movement: "F388B"
+    calibre: blancpain/f388b
     movementType: mechanical
     winding: automatic
     complications: [chronograph, flyback]
@@ -32,6 +33,7 @@ references:
     caseSize: 42.5
     metals: [rose-gold]
     movement: "F388B"
+    calibre: blancpain/f388b
     movementType: mechanical
     winding: automatic
     complications: [chronograph, flyback]
@@ -45,6 +47,7 @@ references:
     caseSize: 42.5
     metals: [titanium]
     movement: "F388B"
+    calibre: blancpain/f388b
     movementType: mechanical
     winding: automatic
     complications: [chronograph, flyback]
@@ -58,6 +61,7 @@ references:
     caseSize: 36.2
     metals: [titanium]
     movement: "F188B"
+    calibre: blancpain/f188b
     movementType: mechanical
     winding: automatic
     complications: [chronograph, flyback]
@@ -71,6 +75,7 @@ references:
     caseSize: 42.5
     metals: [titanium]
     movement: "F388B"
+    calibre: blancpain/f388b
     movementType: mechanical
     winding: automatic
     complications: [chronograph, flyback]
@@ -84,6 +89,7 @@ references:
     caseSize: 42.5
     metals: [steel]
     movement: "F388B"
+    calibre: blancpain/f388b
     movementType: mechanical
     winding: automatic
     complications: [chronograph, flyback]

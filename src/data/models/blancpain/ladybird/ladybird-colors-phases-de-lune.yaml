@@ -22,6 +22,7 @@ references:
     caseSize: 34.9
     metals: [rose-gold]
     movement: "1163L"
+    calibre: blancpain/1163l
     movementType: mechanical
     winding: automatic
     complications: [moonphase]
@@ -35,6 +36,7 @@ references:
     caseSize: 34.9
     metals: [rose-gold]
     movement: "1163L"
+    calibre: blancpain/1163l
     movementType: mechanical
     winding: automatic
     complications: [moonphase]
@@ -48,6 +50,7 @@ references:
     caseSize: 34.9
     metals: [rose-gold]
     movement: "1163L"
+    calibre: blancpain/1163l
     movementType: mechanical
     winding: automatic
     complications: [moonphase]

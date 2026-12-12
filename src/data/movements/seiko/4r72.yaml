@@ -1,0 +1,10 @@
+name: "4R72"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: []
+jewels: 24
+powerReserve: 41
+sources:
+  - https://www.seikowatches.com/us-en/products/presage/ssa461j1

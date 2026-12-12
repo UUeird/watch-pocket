@@ -23,6 +23,7 @@ references:
     metals: [bronze, titanium]
     crystal: sapphire
     movement: "H-50"
+    calibre: eta/hamilton-h-50
     movementType: mechanical
     winding: manual
     complications: []

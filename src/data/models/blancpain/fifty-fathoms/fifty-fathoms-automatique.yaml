@@ -25,6 +25,7 @@ references:
     metals: [rose-gold]
     bezel: { style: dive }
     movement: "1150"
+    calibre: blancpain/1150
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -39,6 +40,7 @@ references:
     metals: [titanium]
     bezel: { style: dive }
     movement: "1315"
+    calibre: blancpain/1315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -53,6 +55,7 @@ references:
     metals: [steel]
     bezel: { style: dive }
     movement: "1315"
+    calibre: blancpain/1315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -67,6 +70,7 @@ references:
     metals: [titanium]
     bezel: { style: dive }
     movement: "1153"
+    calibre: blancpain/1153
     movementType: mechanical
     winding: automatic
     dials: [{ color: pink, name: "Pink mother-of-pearl" }]
@@ -80,6 +84,7 @@ references:
     metals: [steel]
     bezel: { style: dive }
     movement: "1150"
+    calibre: blancpain/1150
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -94,6 +99,7 @@ references:
     metals: [steel]
     bezel: { style: dive }
     movement: "1315"
+    calibre: blancpain/1315
     movementType: mechanical
     winding: automatic
     complications: [date]

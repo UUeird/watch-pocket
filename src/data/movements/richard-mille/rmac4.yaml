@@ -1,0 +1,12 @@
+name: "RMAC4"
+brand: richard-mille
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [chronograph, split-seconds, date]
+height: 8.69
+jewels: 51
+frequency: 36000
+powerReserve: 60
+sources:
+  - https://www.richardmille.com/collections/rm-65-01-automatic-split-seconds-chronograph

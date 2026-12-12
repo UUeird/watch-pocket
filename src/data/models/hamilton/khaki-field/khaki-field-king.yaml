@@ -37,6 +37,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "H-40"
+    calibre: eta/hamilton-h-40
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -90,6 +91,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "H-40"
+    calibre: eta/hamilton-h-40
     movementType: mechanical
     winding: automatic
     complications: [date, day]

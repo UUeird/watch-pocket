@@ -27,6 +27,7 @@ references:
     bezel: { material: ceramic }
     crystal: sapphire
     movement: "H-14"
+    calibre: eta/hamilton-h-14
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]

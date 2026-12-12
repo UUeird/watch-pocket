@@ -19,6 +19,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8205"
+    calibre: miyota/8205
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -38,6 +39,7 @@ references:
     caseColors: [{ color: gold, name: "Gold-Tone" }]
     crystal: sapphire
     movement: "8205"
+    calibre: miyota/8205
     movementType: mechanical
     winding: automatic
     complications: [day, date]

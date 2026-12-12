@@ -1,0 +1,8 @@
+name: "72"
+brand: valjoux
+movementType: mechanical
+winding: manual
+designedFor: wrist
+complications: [chronograph]
+sources:
+  - https://en.wikipedia.org/wiki/Rolex_Cosmograph_Daytona

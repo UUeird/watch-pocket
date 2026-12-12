@@ -43,6 +43,7 @@ references:
           author: DavidBSV12
     metals: [steel]
     movement: "Calibre 17"
+    calibre: tag-heuer/calibre-17
     movementType: mechanical
     winding: automatic
     complications: [chronograph]

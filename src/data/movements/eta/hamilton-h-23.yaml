@@ -1,0 +1,9 @@
+name: "H-23"
+brand: eta
+description: Made by ETA for Hamilton, which sells it under this name.
+movementType: mechanical
+winding: manual
+designedFor: wrist
+sources:
+  - https://www.hamiltonwatch.com/en-us/h69509110-khaki-field-power-reserve-mechanical.html
+  - https://watchbase.com/hamilton/caliber/h-23

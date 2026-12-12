@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "821D"
+    calibre: miyota/821d
     movementType: mechanical
     winding: automatic
     complications: [date]

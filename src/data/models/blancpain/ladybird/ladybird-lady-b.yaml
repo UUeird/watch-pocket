@@ -14,6 +14,7 @@ references:
     caseSize: 19
     metals: [rose-gold]
     movement: "615"
+    calibre: blancpain/615
     movementType: mechanical
     winding: automatic
     complications: []
@@ -27,6 +28,7 @@ references:
     caseSize: 19
     metals: [steel]
     movement: "615"
+    calibre: blancpain/615
     movementType: mechanical
     winding: automatic
     complications: []

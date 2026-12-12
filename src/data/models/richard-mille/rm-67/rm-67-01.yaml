@@ -17,6 +17,7 @@ references:
     bezel: { material: titanium }
     crystal: sapphire
     movement: CRMA6
+    calibre: richard-mille/crma6
     movementType: mechanical
     winding: automatic
     complications: [date]

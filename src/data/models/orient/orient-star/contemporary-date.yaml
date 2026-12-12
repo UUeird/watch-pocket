@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "F6N43"
+    calibre: orient/f6n43
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -32,6 +33,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "F6N43"
+    calibre: orient/f6n43
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -47,6 +49,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "F6N43"
+    calibre: orient/f6n43
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -62,6 +65,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "F6N43"
+    calibre: orient/f6n43
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]

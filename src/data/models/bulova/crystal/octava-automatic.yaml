@@ -19,6 +19,7 @@ references:
     caseColors: [{ color: gold, name: "Gold-Tone" }]
     crystal: mineral
     movement: "8N26"
+    calibre: miyota/8n26
     movementType: mechanical
     winding: automatic
     complications: []
@@ -38,6 +39,7 @@ references:
     caseColors: [{ color: gray, name: "Gray" }]
     crystal: mineral
     movement: "8N26"
+    calibre: miyota/8n26
     movementType: mechanical
     winding: automatic
     complications: []

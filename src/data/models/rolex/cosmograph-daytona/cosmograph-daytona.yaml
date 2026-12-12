@@ -20,6 +20,7 @@ references:
     bezel: { material: steel, style: tachymeter }
     crystal: acrylic
     movement: Valjoux 72
+    calibre: valjoux/72
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -30,6 +31,7 @@ references:
     bezel: { colors: [black], style: tachymeter }
     crystal: acrylic
     movement: Valjoux 727
+    calibre: valjoux/727
     movementType: mechanical
     winding: manual
     complications: [chronograph]

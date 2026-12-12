@@ -15,6 +15,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "5R65"
+    calibre: seiko/5r65
     movementType: mechanical
     complications: [date, power-reserve]
     dials: [{ color: black }]

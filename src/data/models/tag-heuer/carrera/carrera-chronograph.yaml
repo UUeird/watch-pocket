@@ -24,6 +24,7 @@ references:
     caseSize: 39
     metals: [steel]
     movement: "Heuer 02"
+    calibre: tag-heuer/heuer-02
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -32,5 +33,6 @@ references:
     website: https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/39-mm-th20-00/CBS2212.FC6535.html
     caseSize: 39
     movement: "TH20-00"
+    calibre: tag-heuer/th20-00
     movementType: mechanical
     complications: [chronograph]

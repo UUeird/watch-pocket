@@ -1,0 +1,9 @@
+name: "F6F44"
+brand: orient
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: small
+powerReserve: 50
+sources:
+  - https://www.orientwatchusa.com/products/re-av0003l00b

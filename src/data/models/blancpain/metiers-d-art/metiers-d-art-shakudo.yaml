@@ -14,6 +14,7 @@ references:
     caseSize: 45
     metals: [rose-gold]
     movement: "15B"
+    calibre: blancpain/15b
     movementType: mechanical
     winding: manual
     complications: []
@@ -26,6 +27,7 @@ references:
     caseSize: 45
     metals: [rose-gold]
     movement: "15B"
+    calibre: blancpain/15b
     movementType: mechanical
     winding: manual
     complications: []

@@ -1,0 +1,10 @@
+name: "6L35"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+jewels: 26
+powerReserve: 45
+sources:
+  - https://www.seikowatches.com/us-en/products/kingseiko/sje109j1

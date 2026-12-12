@@ -123,6 +123,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: 2R06
+    calibre: seiko/2r06
     movementType: mechanical
     complications: [date, day]
     dials: [{ color: blue, name: Navy }]
@@ -137,6 +138,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: 2R06
+    calibre: seiko/2r06
     movementType: mechanical
     complications: [date, day]
     dials: [{ color: champagne }]
@@ -153,6 +155,7 @@ references:
     bezel: { colors: [gold] }
     crystal: mineral
     movement: 2R06
+    calibre: seiko/2r06
     movementType: mechanical
     complications: [date, day]
     dials: [{ color: silver }]

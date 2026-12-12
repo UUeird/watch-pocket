@@ -1,0 +1,9 @@
+name: "6R5H"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+jewels: 24
+powerReserve: 72
+sources:
+  - https://www.seikowatches.com/us-en/products/presage/hcc005j1

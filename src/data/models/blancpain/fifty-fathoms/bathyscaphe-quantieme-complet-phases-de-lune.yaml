@@ -14,6 +14,7 @@ references:
     metals: [ceramic]
     bezel: { material: ceramic, colors: [green], style: dive }
     movement: "6654.P.4"
+    calibre: blancpain/6654-p-4
     movementType: mechanical
     winding: automatic
     complications: [date, day, moonphase]

@@ -23,6 +23,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9029"
+    calibre: miyota/9029
     movementType: mechanical
     winding: automatic
     complications: []

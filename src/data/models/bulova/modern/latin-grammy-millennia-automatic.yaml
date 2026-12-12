@@ -19,6 +19,7 @@ references:
     caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
     crystal: sapphire
     movement: "82S7"
+    calibre: miyota/82s7
     movementType: mechanical
     winding: automatic
     complications: []

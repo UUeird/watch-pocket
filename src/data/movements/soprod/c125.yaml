@@ -1,0 +1,7 @@
+name: "C125"
+brand: soprod
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+sources:
+  - https://serica-watches.com/en/products/8315-1-chronometre-voyage

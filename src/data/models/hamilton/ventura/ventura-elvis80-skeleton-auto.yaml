@@ -19,6 +19,7 @@ references:
     caseColors: [{ color: rose-gold, name: Rose gold PVD }]
     crystal: sapphire
     movement: "H-10-S"
+    calibre: eta/hamilton-h-10-s
     movementType: mechanical
     winding: automatic
     complications: []

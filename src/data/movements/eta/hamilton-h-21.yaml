@@ -1,0 +1,9 @@
+name: "H-21"
+brand: eta
+description: Made by ETA for Hamilton, which sells it under this name.
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+sources:
+  - https://www.hamiltonwatch.com/en-us/h77616533-khaki-aviation-x-wind-auto-chrono.html
+  - https://watchbase.com/hamilton/caliber/h-21

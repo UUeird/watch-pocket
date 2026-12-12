@@ -350,6 +350,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "2R06"
+    calibre: seiko/2r06
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -365,6 +366,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "2R06"
+    calibre: seiko/2r06
     movementType: mechanical
     winding: automatic
     complications: [date, day]
