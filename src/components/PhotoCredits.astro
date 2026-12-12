@@ -17,7 +17,7 @@ const credits = items.flatMap(({ title, brandName, photos }) =>
     const credit = creditOf(photo, brandName);
     if (seen.has(credit.source)) return [];
     seen.add(credit.source);
-    return [{ title: photo.general ? 'Model photo' : title, ...credit }];
+    return [{ title: title, ...credit }];
   }),
 );
 ---

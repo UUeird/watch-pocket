@@ -32,10 +32,9 @@ test.describe('Model photos', () => {
     await expect(shown.locator('figcaption')).toContainText('Peter WILSON');
   });
 
-  test("shows the model's own photos on a reference with none of its own, saying so", async ({ page }) => {
+  test("a reference with no photo of its own doesn't borrow the model's", async ({ page }) => {
     await page.goto('brands/rolex/submariner/submariner-date/126610ln/');
-    await expect(page.locator('.model-photo figure:visible figcaption')).toContainText('CC BY-SA');
-    await expect(page.locator('.model-photo')).toContainText('Shows the Submariner Date in general, not this reference in particular.');
+    await expect(page.locator('.model-photo figure')).toHaveCount(0);
   });
 
   test('a model with references shows them, not a gallery, each with its photo and credit', async ({ page }) => {

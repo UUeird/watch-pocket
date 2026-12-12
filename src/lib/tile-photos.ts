@@ -5,9 +5,8 @@ import { sourceHost, type Model, type Movement, type Reference } from './catalog
 type Credit = Model['data']['photos'][number]['credit'];
 
 // A photo a tile can show: one of our own copies, credited as its license asks, or the maker's image loaded from
-// their site and credited to them. `general` marks a photo of the model standing in for a reference with none of
-// its own.
-export type TilePhoto = ({ file: ImageMetadata; credit: Credit } | { src: string; page: string }) & { alt: string; general?: boolean };
+// their site and credited to them.
+export type TilePhoto = ({ file: ImageMetadata; credit: Credit } | { src: string; page: string }) & { alt: string };
 
 const official = officialPhotos as Record<string, { src: string; page: string }>;
 
@@ -32,18 +31,13 @@ export function modelPhotos(model: Model, brandName: string): TilePhoto[] {
   return shared ? [{ ...shared, alt: name }] : [];
 }
 
-// A reference's photos: the maker's product shot of it first, so it matches the references around it, then its own;
-// failing those, its model's.
+// A reference's photos: the maker's product shot of it first, so it matches the references around it, then its own.
+// A reference with neither shows none: a photo of the model may show another reference, which can look quite different.
 export function referencePhotos(model: Model, reference: Reference, brandName: string): TilePhoto[] {
   const name = `${brandName} ${model.data.name} ${reference.ref}`;
   const makers = reference.officialPhoto ? [{ ...reference.officialPhoto, alt: name }] : [];
   const own = reference.photos.map(({ file, credit }) => ({ file, credit, alt: name }));
-  if (makers.length + own.length > 0) return [...makers, ...own];
-  // Only photos of the model as a whole stand in, never another reference's, which may look quite different.
-  const general = model.data.photos.map(({ file, credit }) => ({ file, credit, alt: name, general: true }));
-  if (general.length > 0) return general;
-  const shared = official[model.id];
-  return shared ? [{ ...shared, alt: name, general: true }] : [];
+  return [...makers, ...own];
 }
 
 // A line's photos, so cycling through them shows its range: one per reference, newest first, taking each model's in

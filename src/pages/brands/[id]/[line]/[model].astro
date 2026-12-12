@@ -73,8 +73,8 @@ const columns = (
     { name: plainOrMany('Bracelet', 'Bracelets', (reference) => reference.bracelets.length), kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
   ] as const
 ).filter(({ value }) => references.some((reference) => value(reference)));
-// Each reference's first photo of its own, small; a stand-in photo of the model is left out here.
-const thumbOf = (reference: Reference) => referencePhotos(model, reference, brand.data.name).find((candidate) => !candidate.general);
+// Each reference's first photo of its own, small.
+const thumbOf = (reference: Reference) => referencePhotos(model, reference, brand.data.name)[0];
 const showThumbs = references.some((reference) => thumbOf(reference));
 ---
 
@@ -186,6 +186,11 @@ const showThumbs = references.some((reference) => thumbOf(reference));
     justify-content: space-between;
     gap: 16px 32px;
     margin-bottom: 24px;
+  }
+
+  /* The head's own margin spaces it from what follows, so the lede adds none, link or no link. */
+  .head .lede {
+    margin-bottom: 0;
   }
 
   .maker {
