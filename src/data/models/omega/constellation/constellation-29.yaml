@@ -69,7 +69,7 @@ references:
     movementType: mechanical
     winding: automatic
     complications: [date]
-    dials: [{ color: yellow }]
+    dials: [{ color: gold, name: "Moonshine Gold" }]
     bracelets: [{ type: bracelet, name: "Steel and moonshine gold" }]
   - ref: 131.28.29.20.58.001
     officialPhoto:
@@ -86,7 +86,7 @@ references:
     movementType: mechanical
     winding: automatic
     complications: [date]
-    dials: [{ color: yellow }]
+    dials: [{ color: gold, name: "Moonshine Gold" }]
     bracelets: [{ type: leather-strap }]
   - ref: 131.25.29.20.52.003
     officialPhoto:
@@ -239,7 +239,7 @@ references:
     movementType: mechanical
     winding: automatic
     complications: [date]
-    dials: [{ color: yellow }]
+    dials: [{ color: gold, name: "Moonshine Gold" }]
     bracelets: [{ type: bracelet, name: "Steel and yellow gold" }]
   - ref: 131.55.29.20.99.006
     officialPhoto:

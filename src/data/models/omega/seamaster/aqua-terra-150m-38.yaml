@@ -322,7 +322,7 @@ references:
     calibre: omega/8801
     movementType: mechanical
     complications: [date]
-    dials: [{ color: yellow }]
+    dials: [{ color: gold, name: "Moonshine Gold" }]
     bracelets: [{ type: bracelet, name: "Moonshine gold" }]
   - ref: 220.50.38.20.03.001
     officialPhoto:
