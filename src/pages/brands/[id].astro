@@ -56,6 +56,16 @@ const descriptors = [segment, brandStatus(brand)];
   <p class="lede">
     <span class="cap">{descriptors.filter((value) => typeof value === 'string').map(label).join(' · ')}</span>
     {website && <WebsiteBadge url={website} />}
+    {
+      makes.length > 0 && (
+        <span class="makes">
+          Makes:
+          {makes.map((made) => (
+            <span class="badge">{label(made).replace(/^./, (first) => first.toUpperCase())}</span>
+          ))}
+        </span>
+      )
+    }
   </p>
 
   <dl class="facts">
@@ -95,14 +105,6 @@ const descriptors = [segment, brandStatus(brand)];
             {controlNames[control.control]}
             {control.via && `, through ${control.via}`}
           </dd>
-        </>
-      )
-    }
-    {
-      makes.length > 0 && (
-        <>
-          <dt>Makes</dt>
-          <dd>{makes.map(label).join(', ').replace(/^./, (first) => first.toUpperCase())}</dd>
         </>
       )
     }
@@ -338,6 +340,13 @@ const descriptors = [segment, brandStatus(brand)];
     flex-wrap: wrap;
     align-items: center;
     gap: 6px 12px;
+  }
+
+  .makes {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
   }
 
   .timeline-note {

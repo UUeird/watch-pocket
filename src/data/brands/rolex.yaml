@@ -11,6 +11,7 @@ origin: Switzerland
 periods: [{ from: 1905 }]
 segment: luxury
 makes: [mechanical-watches, quartz-watches, movements]
+website: https://www.rolex.com
 ownership:
   - owner: rolex-sa
     from: 1905
