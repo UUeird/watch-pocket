@@ -22,6 +22,10 @@ isn't repeated: long-tail misses drop out of the queue for a year. `--summary`
 shows progress per fact and tier. After filling
 facts in, run `node scripts/known-gaps.mjs` to drop them from the list.
 
+Send the page reading and searching to the `researcher` agent, which runs on a
+cheaper model and reports each value with its URL; weigh its report against the
+rules below here, and decide what to record.
+
 Research each fact, then add every URL you relied on to the brand's `sources`
 (ownership and heritage cite their own `sources` inside the record).
 

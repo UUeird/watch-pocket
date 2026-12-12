@@ -1,0 +1,6 @@
+name: Accutron
+brand: bulova
+description: Bulova's electronic watches, first sold in 1960, kept time with a 360 Hz tuning fork instead of a balance wheel. Bulova stopped selling watches under the name in 2014; Citizen relaunched Accutron as its own brand in 2020.
+periods: [{ from: 1960, to: 2014 }]
+sources:
+  - https://en.wikipedia.org/wiki/Bulova

@@ -1,0 +1,70 @@
+name: "Computron"
+line: bulova/archive-series
+style: everyday
+sources:
+  - https://www.bulova.com/ca/en/collection/computron
+  - https://en.wikipedia.org/wiki/Bulova
+references:
+  - ref: 96C139
+    website: https://www.bulova.com/ca/en/product/96C139
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yoqav3aunc
+      page: https://www.bulova.com/ca/en/product/96C139
+    periods: [{ from: 2019 }]
+    caseSize: 31
+    lugWidth: 19
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movementType: quartz
+    complications: [day, date, gmt]
+    dials: [{ color: blue, name: "Blue LED" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98C135
+    website: https://www.bulova.com/ca/en/product/98C135
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k4epamsg2b
+      page: https://www.bulova.com/ca/en/product/98C135
+    periods: [{ from: 2019 }]
+    caseSize: 31
+    lugWidth: 19
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black }]
+    crystal: mineral
+    movementType: quartz
+    complications: [day, date, gmt]
+    dials: [{ color: red, name: "Red LED" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98C140
+    website: https://www.bulova.com/ca/en/product/98C140
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/as7bodiipk
+      page: https://www.bulova.com/ca/en/product/98C140
+    periods: [{ from: 2022 }]
+    caseSize: 32
+    lugWidth: 19
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black }]
+    crystal: mineral
+    movementType: quartz
+    complications: [day, date, gmt]
+    dials: [{ color: green, name: "Green LED" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98C141
+    website: https://www.bulova.com/ca/en/product/98C141
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f9tq7ivetm
+      page: https://www.bulova.com/ca/en/product/98C141
+    periods: [{ from: 2022 }]
+    caseSize: 31
+    lugWidth: 19
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black }]
+    crystal: mineral
+    movementType: quartz
+    complications: [day, date, gmt]
+    dials: [{ color: green, name: "Green LED" }]
+    bracelets: [{ type: rubber-strap }]
