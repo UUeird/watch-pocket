@@ -3,5 +3,9 @@ brand: blancpain
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+height: 4.5
+jewels: 20
+frequency: 21600
+powerReserve: 40
 sources:
   - https://www.blancpain.com/en/villeret/villeret-phases-lune-6106n-2987-55a

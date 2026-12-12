@@ -3,5 +3,9 @@ brand: blancpain
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+height: 5.48
+jewels: 28
+frequency: 28800
+powerReserve: 72
 sources:
   - https://www.blancpain.com/en/fifty-fathoms/bathyscaphe-quantieme-complet-phases-lune-5054-0153-01s

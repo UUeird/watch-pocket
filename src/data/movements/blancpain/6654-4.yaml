@@ -3,5 +3,9 @@ brand: blancpain
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+height: 5.32
+jewels: 28
+frequency: 28800
+powerReserve: 72
 sources:
   - https://www.blancpain.com/en/villeret/villeret-quantieme-complet-6654n-1142-55b

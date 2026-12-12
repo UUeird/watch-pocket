@@ -3,5 +3,10 @@ brand: blancpain
 movementType: mechanical
 winding: manual
 designedFor: wrist
+complications: []
+height: 2.2
+jewels: 20
+frequency: 21600
+powerReserve: 40
 sources:
   - https://www.blancpain.com/en/metiers-dart/metiers-dart-shakudo-6615-3616-55b

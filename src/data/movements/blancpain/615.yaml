@@ -3,5 +3,10 @@ brand: blancpain
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+complications: []
+height: 3.9
+jewels: 29
+frequency: 21600
+powerReserve: 38
 sources:
   - https://www.blancpain.com/en/ladybird/ladybird-lady-b-0064-3642-e17

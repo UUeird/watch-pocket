@@ -3,5 +3,10 @@ brand: blancpain
 movementType: mechanical
 winding: manual
 designedFor: wrist
+complications: [power-reserve]
+height: 4.3
+jewels: 28
+frequency: 28800
+powerReserve: 192
 sources:
   - https://www.blancpain.com/en/metiers-dart/metiers-dart-8-jours-manuelle-6612-3433-63ab

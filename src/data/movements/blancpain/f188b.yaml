@@ -3,5 +3,10 @@ brand: blancpain
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+complications: [chronograph, flyback]
+height: 5.48
+jewels: 35
+frequency: 21600
+powerReserve: 40
 sources:
   - https://www.blancpain.com/en/air-command/air-command-ac03-12b40-98s
