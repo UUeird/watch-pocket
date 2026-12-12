@@ -66,7 +66,10 @@ Research each fact, then add every URL you relied on to the brand's `sources`
    not a namesake, parked domain or spam page.
 8. **Logo**: from Wikimedia Commons (public domain, CC BY or CC BY-SA with
    `author` and `licenseUrl`). Check that the Commons file is this company, not
-   a namesake. Cropping, trimming and resizing are fine; never alter the mark.
+   a namesake. Failing Commons, take the logo file from the brand's own
+   website (its header SVG, or the og:image), with `license: © <Brand>` and
+   `source` the page it shows on; a site that refuses scripts is left for now.
+   Cropping, trimming and resizing are fine; never alter the mark.
    Logos are displayed through `src/lib/logo.ts`.
 
 Then run `npm run check` and `npm run build`, and open the brand's page in the
