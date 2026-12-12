@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gr6cvck2jy
       page: https://www.citizenwatch.com/us/en/product/AW0148-47W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 42.3

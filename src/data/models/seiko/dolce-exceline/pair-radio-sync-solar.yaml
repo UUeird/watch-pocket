@@ -25,6 +25,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/36/SADZ201/SADZ201.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz201
+      view: front
     price: { amount: 165000, currency: JPY, year: 2026 }
     caseSize: 39.1
     metals: [titanium]
@@ -38,6 +39,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/36/SADZ202/SADZ202.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz202
+      view: front
     price: { amount: 179300, currency: JPY, year: 2026 }
     caseSize: 39.1
     metals: [titanium]
@@ -51,6 +53,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/22/SWCW161/SWCW161.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw161
+      view: front
     price: { amount: 165000, currency: JPY, year: 2026 }
     caseSize: 28
     metals: [titanium]
@@ -64,6 +67,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/23/SWCW162/SWCW162.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw162
+      view: front
     price: { amount: 179300, currency: JPY, year: 2026 }
     caseSize: 28
     metals: [titanium]
@@ -77,6 +81,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/36/SADZ197/SADZ197.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz197
+      view: front
     price: { amount: 137500, currency: JPY, year: 2026 }
     caseSize: 39.2
     metals: [titanium]
@@ -90,6 +95,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/36/SADZ200/SADZ200.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz200
+      view: front
     price: { amount: 133100, currency: JPY, year: 2026 }
     caseSize: 39.2
     metals: [titanium]
@@ -103,6 +109,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/21/SWCW145/SWCW145.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw145
+      view: front
     price: { amount: 137500, currency: JPY, year: 2026 }
     caseSize: 28.3
     metals: [titanium]
@@ -116,6 +123,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/21/SWCW147/SWCW147.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw147
+      view: front
     price: { amount: 137500, currency: JPY, year: 2026 }
     caseSize: 28.3
     metals: [titanium]
@@ -129,6 +137,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/22/SWCW150/SWCW150.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw150
+      view: front
     price: { amount: 133100, currency: JPY, year: 2026 }
     caseSize: 28.3
     metals: [titanium]
@@ -142,6 +151,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/35/SADZ185/SADZ185.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz185
+      view: front
     price: { amount: 137500, currency: JPY, year: 2026 }
     caseSize: 39.2
     metals: [titanium]
@@ -155,6 +165,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/35/SADZ187/SADZ187.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz187
+      view: front
     price: { amount: 133100, currency: JPY, year: 2026 }
     caseSize: 39.2
     metals: [titanium]
@@ -168,6 +179,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/35/SADZ188/SADZ188.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz188
+      view: front
     price: { amount: 133100, currency: JPY, year: 2026 }
     caseSize: 39.2
     metals: [titanium]
@@ -181,6 +193,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/28/SADA039/SADA039.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sada039
+      view: front
     price: { amount: 165000, currency: JPY, year: 2026 }
     caseSize: 41.7
     metals: [steel]
@@ -194,6 +207,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/14/SWCW109/SWCW109.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw109
+      view: front
     price: { amount: 165000, currency: JPY, year: 2026 }
     caseSize: 28.6
     metals: [steel]
@@ -207,6 +221,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/09/31/SADZ123/SADZ123.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/sadz123
+      view: front
     price: { amount: 106700, currency: JPY, year: 2026 }
     caseSize: 38.8
     metals: [steel]
@@ -220,6 +235,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/07/SWCW023/SWCW023.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw023
+      view: front
     price: { amount: 106700, currency: JPY, year: 2026 }
     caseSize: 25.3
     metals: [steel]

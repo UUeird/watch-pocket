@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mvjlfacwzn
       page: https://www.citizenwatch.com/us/en/product/EX1492-59W
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 30

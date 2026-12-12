@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/c3fygy4fir
       page: https://www.citizenwatch.com/us/en/product/BJ6508-02W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 40.5

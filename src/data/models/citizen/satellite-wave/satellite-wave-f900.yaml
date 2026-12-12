@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/git7znswqj
       page: https://www.citizenwatch.com/us/en/product/CC7000-01L
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 3500, currency: USD, year: 2026 }
     caseSize: 48
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/py6ywubi1c
       page: https://www.citizenwatch.com/us/en/product/CC7005-16E
+      view: front
     price: { amount: 3500, currency: USD, year: 2026 }
     caseSize: 49
     gender: men
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vepgvhncmy
       page: https://www.citizenwatch.com/us/en/product/CC7005-16G
+      view: front
     price: { amount: 3500, currency: USD, year: 2026 }
     caseSize: 49
     gender: men
@@ -63,6 +66,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xba9uixyo8
       page: https://www.citizenwatch.com/us/en/product/CC9005-58E
+      view: front
     price: { amount: 2400, currency: USD, year: 2026 }
     caseSize: 45
     gender: men

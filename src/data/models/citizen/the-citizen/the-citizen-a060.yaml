@@ -29,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vfqhvfowjg
       page: https://www.citizenwatch.com/us/en/product/AQ4090-08A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 2995, currency: USD, year: 2026 }
     caseSize: 40
@@ -45,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/n5elibqmu3
       page: https://www.citizenwatch.com/us/en/product/AQ4091-56W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 3095, currency: USD, year: 2026 }
     caseSize: 40
@@ -61,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ztni8pm4ky
       page: https://www.citizenwatch.com/us/en/product/AQ4094-58L
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 3095, currency: USD, year: 2026 }
     caseSize: 40
@@ -77,6 +80,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yz0tmia12t
       page: https://www.citizenwatch.com/us/en/product/AQ4100-22A
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 3225, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -93,6 +97,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/3cmgq4i3by
       page: https://www.citizenwatch.com/us/en/product/AQ4100-22L
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 2925, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -108,6 +113,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tzxp3oamd9
       page: https://www.citizenwatch.com/us/en/product/AQ4100-57B
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 4025, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -124,6 +130,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/clczk0078e
       page: https://www.citizenwatch.com/us/en/product/AQ4100-57C
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 3125, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -139,6 +146,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pqdccqiqpn
       page: https://www.citizenwatch.com/us/en/product/AQ4100-57E
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 4025, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -155,6 +163,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yxe2ewdbkc
       page: https://www.citizenwatch.com/us/en/product/AQ4100-57M
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 4025, currency: USD, year: 2026 }
     caseSize: 38
@@ -171,6 +180,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/la985dpz33
       page: https://www.citizenwatch.com/us/en/product/AQ4100-65H
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 4225, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -187,6 +197,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dybdvkejm6
       page: https://www.citizenwatch.com/us/en/product/AQ4100-65L
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 4425, currency: USD, year: 2026 }
     caseSize: 38
@@ -203,6 +214,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xejtkehwix
       page: https://www.citizenwatch.com/us/en/product/AQ4100-65M
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 3225, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -219,6 +231,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2fbrincy7e
       page: https://www.citizenwatch.com/us/en/product/AQ4100-65W
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 4300, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -235,6 +248,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/y0al1efchv
       page: https://www.citizenwatch.com/us/en/product/AQ4100-65X
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 2995, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -251,6 +265,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/623kgprob8
       page: https://www.citizenwatch.com/us/en/product/AQ4103-16E
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 3800, currency: USD, year: 2026 }
     caseSize: 38
@@ -268,6 +283,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pyeb6swhs4
       page: https://www.citizenwatch.com/us/en/product/AQ4103-16W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 3325, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -285,6 +301,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pmq32dzkpo
       page: https://www.citizenwatch.com/us/en/product/AQ4106-00A
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 3025, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -302,6 +319,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hajxenbqal
       page: https://www.citizenwatch.com/us/en/product/AQ4106-00B
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 3095, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -319,6 +337,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/padznab6cx
       page: https://www.citizenwatch.com/us/en/product/AQ4106-18X
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 4125, currency: USD, year: 2026 }
     caseSize: 38.3
@@ -336,6 +355,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/35welqsyb5
       page: https://www.citizenwatch.com/us/en/product/AQ4106-26L
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 3295, currency: USD, year: 2026 }
     caseSize: 38.3

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/p1hnyfuin8
       page: https://www.citizenwatch.com/us/en/product/FD2013-50A
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ysmpcemubc
       page: https://www.citizenwatch.com/us/en/product/FD2016-51A
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]

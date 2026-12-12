@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/15/21/12/SSJ037J1/SSJ037J1.png
       page: https://www.seikowatches.com/us-en/products/astron/ssj037j1
+      view: front
     price: { amount: 2400, currency: USD, year: 2026 }
     caseSize: 42
     gender: men
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/08/19/21/15/SSJ023J1/SSJ023J1.png
       page: https://www.seikowatches.com/us-en/products/astron/ssj023j1
+      view: front
     price: { amount: 2400, currency: USD, year: 2026 }
     caseSize: 42
     gender: men
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/08/19/21/15/SSJ025J1/SSJ025J1.png
       page: https://www.seikowatches.com/us-en/products/astron/ssj025j1
+      view: front
     price: { amount: 2400, currency: USD, year: 2026 }
     caseSize: 42
     gender: men
@@ -58,6 +61,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/01/31/11/37/SSJ013J1/SSJ013J1.png
       page: https://www.seikowatches.com/us-en/products/astron/ssj013j1
+      view: front
     price: { amount: 2200, currency: USD, year: 2026 }
     caseSize: 41.2
     gender: men
@@ -72,6 +76,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/05/02/11/46/SSJ014J1/SSJ014J1.png
       page: https://www.seikowatches.com/us-en/products/astron/ssj014j1
+      view: front
     price: { amount: 2300, currency: USD, year: 2026 }
     caseSize: 41.2
     gender: men
@@ -87,6 +92,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/10/23/21/07/SSJ039J1/SSJ039J1.png
       page: https://www.seikowatches.com/us-en/products/astron/ssj039j1
+      view: front
     price: { amount: 2400, currency: USD, year: 2026 }
     caseSize: 41.2
     gender: men

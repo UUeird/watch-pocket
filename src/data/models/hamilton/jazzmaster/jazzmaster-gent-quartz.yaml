@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h32451141.png
       page: https://www.hamiltonwatch.com/en-us/h32451141-jazzmaster-gent-quartz.html
+      view: front
     price: { amount: 745, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

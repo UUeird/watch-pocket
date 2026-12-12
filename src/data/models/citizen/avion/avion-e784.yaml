@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/flhggql26f
       page: https://www.citizenwatch.com/us/en/product/BX1010-02E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 44
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jqsme7yy6k
       page: https://www.citizenwatch.com/us/en/product/BX1010-11L
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

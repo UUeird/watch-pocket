@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_ATLANTIQUE_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-atlantique
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_ARCTIQUE_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-arctique
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_ANTARCTIQUE_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-antarctique
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -57,6 +60,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_PACIFIQUE_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-pacifique
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -71,6 +75,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_SUNRISE_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-neree-sunrise
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -85,6 +90,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_SUNSET_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-neree-sunset
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -99,6 +105,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_PASSION_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-neree-passion
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -113,6 +120,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C02_NEREE_PASTEQUE_SOLDAT_RUBBER1.jpg
       page: https://akrone.fr/products/c-02-neree-pasteque
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

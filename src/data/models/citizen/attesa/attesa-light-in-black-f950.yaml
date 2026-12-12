@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zxni1lsqmi
       page: https://www.citizenwatch.com/us/en/product/CC4078-51E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 2195, currency: USD, year: 2026 }
     caseSize: 44.6

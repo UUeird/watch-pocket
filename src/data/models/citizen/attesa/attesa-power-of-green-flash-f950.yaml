@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/etrzfwn5iv
       page: https://www.citizenwatch.com/us/en/product/CC4084-83Z
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 2295, currency: USD, year: 2026 }
     caseSize: 44.6

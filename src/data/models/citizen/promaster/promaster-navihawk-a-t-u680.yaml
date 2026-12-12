@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/u7tesigibe
       page: https://www.citizenwatch.com/us/en/product/JY8031-56L
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rhajqkie1x
       page: https://www.citizenwatch.com/us/en/product/JY8033-51E
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4tfhbjjfow
       page: https://www.citizenwatch.com/us/en/product/JY8034-58E
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]
@@ -57,6 +60,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rcb5vhnmix
       page: https://www.citizenwatch.com/us/en/product/JY8035-55E
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]
@@ -73,6 +77,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/cx48vseprs
       page: https://www.citizenwatch.com/us/en/product/JY8039-54E
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]

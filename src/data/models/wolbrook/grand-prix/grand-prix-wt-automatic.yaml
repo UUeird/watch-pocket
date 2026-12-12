@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/grand-prix-wt-automatic-racing-watch-blue-dial-c3-lum-camel-rally-leather-strap-22-SWGA-001-LR6-CAM-CDH.jpg
       page: https://wolbrook.com/products/wolbrook-grand-prix-wt-automatic-racing-watch-charles-deutsch-cd-dyna-1962-limited-edition
+      view: front
     price: { amount: 465, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/22-SWGA-041-LR6-CAM-CDH.jpg
       page: https://wolbrook.com/products/wolbrook-grand-prix-wt-automatic-racing-watch-blue-bezel-charles-deutsch-cd-dyna-1962-limited-edition
+      view: front
     price: { amount: 465, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -39,6 +41,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/22-SWGA-061-LR6-CAM-CDH.jpg
       page: https://wolbrook.com/products/wolbrook-grand-prix-wt-automatic-racing-watch-red-bezel-charles-deutsch-cd-dyna-1962-limited-edition
+      view: front
     price: { amount: 465, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

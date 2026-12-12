@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vtdxq2f5ws
       page: https://www.citizenwatch.com/us/en/product/EV1036-51Y
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]

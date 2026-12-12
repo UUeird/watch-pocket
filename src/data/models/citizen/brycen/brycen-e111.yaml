@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/esrdb5n3tu
       page: https://www.citizenwatch.com/us/en/product/BM6929-56L
+      view: front
     periods: [{ from: 2017 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 42
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wqfi1uq4da
       page: https://www.citizenwatch.com/us/en/product/BM7390-22X
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 42
     gender: men
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zkmifmzwcm
       page: https://www.citizenwatch.com/us/en/product/BM7390-31X
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

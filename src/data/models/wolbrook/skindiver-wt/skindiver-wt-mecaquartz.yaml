@@ -17,6 +17,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/Skindiver_Mecaquartz_Watch_White_Dial_Black_Nylon_Strap_21-SWM-002-NYL-BLK.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-white-steel
+      view: front
     price: { amount: 216, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-mecaquartz-watch-black-dial-green-lum-black-nylon-strap-22-swm-001-nyl-blk.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch
+      view: front
     price: { amount: 248, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/Skindiver_WT_Mecaquartz_Watch_-_Vintage_Steel_22-SWM-003-NYL-GRN.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-vintage-steel
+      view: front
     price: { amount: 248, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-mecaquartz-watch-blue-bezel-black-dial-blue-nylon-strap-22-swm-004-nyl-blu.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-blue-black-steel
+      view: front
     price: { amount: 238, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -70,6 +74,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-mecaquartz-watch-blue-bezel-black-dial-blue-nylon-strap-22-swm-004-nyl-blu.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-airexpo-2025-special-edition
+      view: front
     price: { amount: 238, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -83,6 +88,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-mecaquartz-watch-red-bezel-black-dial-green-nylon-strap-22-swm-005-nyl-grn.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-bracelet-watch-red-black-steel
+      view: front
     price: { amount: 238, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -97,6 +103,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-mecaquartz-black-pvd-watch-black-dial-black-nylon-strap-22-swm-021-nyl-blk.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-green-lum-black-pvd
+      view: front
     price: { amount: 259, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -111,6 +118,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-worldtimer-mecaquartz-black-dial-vintage-lum-black-bezel-green-nylon-strap-front-22-SWM-203-NYL-GRN.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-vintage-black-pvd-bezel
+      view: front
     price: { amount: 238, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -124,6 +132,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-wt-mecaquartz-black-dial-c7-lum-black-bezel-black-nylon-strap-22-SWM-301-BOR-STL.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-green-lum-steel-bezel-with-black-aluminum-insert
+      view: front
     price: { amount: 238, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -137,6 +146,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-worldtimer-mecaquartz-black-dial-vintage-lum-black-bezel-aluminium-insert-green-nylon-strap-22-SWM-303-NYL-GRN.jpg
       page: https://wolbrook.com/products/skindiver-wt-mecaquartz-watch-vintage-lum-steel-bezel-with-black-aluminum-insert
+      view: front
     price: { amount: 238, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

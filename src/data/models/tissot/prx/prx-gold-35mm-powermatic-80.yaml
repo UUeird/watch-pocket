@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwc50348ce/product-pictures/a81ec0d2-6680-4047-9aa9-f9245a354367_T931-207-41-031-01_shadow.png
       page: https://www.tissotwatches.com/en-us/T9312074103101.html
+      view: front
     price: { amount: 2175, currency: USD, year: 2026 }
     caseSize: 35
     gender: unisex
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw8ed3e1f9/product-pictures/2e92e133-c262-4134-87c3-db67eab1da9a_T931-207-41-111-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T9312074111100.html
+      view: front
     price: { amount: 2225, currency: USD, year: 2026 }
     caseSize: 35
     gender: unisex
@@ -48,6 +50,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwc05ddaf7/product-pictures/b651542b-a6c7-4420-b162-60462b2f5de7_T931-207-41-336-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T9312074133600.html
+      view: front
     price: { amount: 2325, currency: USD, year: 2026 }
     caseSize: 35
     gender: unisex
@@ -66,6 +69,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw7ddcb10c/product-pictures/51daa9c1-873e-4f4b-9765-0b7e68b2ed14_T931-207-41-351-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T9312074135100.html
+      view: front
     price: { amount: 2150, currency: USD, year: 2026 }
     caseSize: 35
     gender: unisex

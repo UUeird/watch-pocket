@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2021/12/Montre-copie.jpg
       page: https://www.horloscaphe-watches-paris.com/product/watch-nc002-automatic-steel-diver-field-toolwatch/
+      view: front
     price: { amount: 6, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

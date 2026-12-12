@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h71626735.png
       page: https://www.hamiltonwatch.com/en-us/h71626735-khaki-field-auto-chrono.html
+      view: front
     price: { amount: 2175, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h71636330.png
       page: https://www.hamiltonwatch.com/en-us/h71636330-khaki-field-day-date-auto-chrono-resident-evil-requiem-limited-edition.html
+      view: front
     price: { amount: 2175, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

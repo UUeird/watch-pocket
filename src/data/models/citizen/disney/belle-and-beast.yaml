@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/beuwrkbvuz
       page: https://www.citizenwatch.com/us/en/product/FE7048-51D
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 36

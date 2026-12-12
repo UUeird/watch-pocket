@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/10/SWCW083/SWCW083.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw083
+      view: front
     price: { amount: 266200, currency: JPY, year: 2026 }
     caseSize: 25.8
     gender: women
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/11/SWCW085/SWCW085.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw085
+      view: front
     price: { amount: 275000, currency: JPY, year: 2026 }
     caseSize: 25.8
     gender: women
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/06/SWCW007/SWCW007.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw007
+      view: front
     price: { amount: 199650, currency: JPY, year: 2026 }
     caseSize: 25.8
     gender: women
@@ -55,6 +58,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/19/06/SWCW008/SWCW008.png
       page: https://www.seikowatches.com/jp-ja/products/dolceandexceline/swcw008
+      view: front
     price: { amount: 199650, currency: JPY, year: 2026 }
     caseSize: 25.8
     gender: women

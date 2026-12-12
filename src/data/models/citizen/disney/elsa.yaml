@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/nojgvkpjvc
       page: https://www.citizenwatch.com/us/en/product/EM0580-58N
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 31

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C03_CARBONFURY_ROUGE_SOLDAT_RUBBER.jpg
       page: https://akrone.fr/products/c-03-carbon-fury-2
+      view: front
     price: { amount: 599, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [titanium]
@@ -23,6 +24,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C03_CARBONFURY_JAUNE_SOLDAT_RUBBER.jpg
       page: https://akrone.fr/products/c-03-carbon-fury-3
+      view: front
     price: { amount: 599, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [titanium]
@@ -36,6 +38,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/C03_CARBONFURY_LUM_SOLDAT_RUBBER.jpg
       page: https://akrone.fr/products/c-03-carbon-fury-4
+      view: front
     price: { amount: 599, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [titanium]

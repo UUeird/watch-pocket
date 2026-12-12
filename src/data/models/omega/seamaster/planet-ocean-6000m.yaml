@@ -18,6 +18,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462103002-bbbb21.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462103002
+      view: front
     name: "Summer Blue"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462103002
     price: { amount: 14600, currency: USD, year: 2026 }
@@ -34,6 +35,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462103001-734aa9.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462103001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462103001
     price: { amount: 14300, currency: USD, year: 2026 }
     caseSize: 45.5
@@ -50,6 +52,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462103001-808367.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462103001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462103001
     price: { amount: 13900, currency: USD, year: 2026 }
     caseSize: 45.5
@@ -66,6 +69,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21592462101001-55bfc7.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21592462101001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21592462101001
     price: { amount: 15300, currency: USD, year: 2026 }
     caseSize: 45.5
@@ -82,6 +86,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462106001-714e63.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462106001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462106001
     price: { amount: 14300, currency: USD, year: 2026 }
     caseSize: 45.5
@@ -98,6 +103,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462106001-febee4.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462106001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462106001
     price: { amount: 13900, currency: USD, year: 2026 }
     caseSize: 45.5
@@ -114,6 +120,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462104001-6fb924.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462104001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21530462104001
     price: { amount: 14300, currency: USD, year: 2026 }
     caseSize: 45.5
@@ -130,6 +137,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462104001-cd4242.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462104001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-planet-ocean-6000m-co-axial-master-chronometer-45-5-mm-21532462104001
     price: { amount: 13900, currency: USD, year: 2026 }
     caseSize: 45.5

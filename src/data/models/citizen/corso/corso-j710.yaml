@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/59vqcoudyf
       page: https://www.citizenwatch.com/us/en/product/FE1082-05A
+      view: front
     periods: [{ from: 2015 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 29.5

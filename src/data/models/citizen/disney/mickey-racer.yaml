@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9srh27dkzg
       page: https://www.citizenwatch.com/us/en/product/CA4439-07W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 44

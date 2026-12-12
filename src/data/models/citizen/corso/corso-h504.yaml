@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xkwjkut0wq
       page: https://www.citizenwatch.com/us/en/product/AT2146-59E
+      view: front
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/emw5sm64ox
       page: https://www.citizenwatch.com/us/en/product/GA1058-16E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 29.5
@@ -32,6 +33,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tj7zsgjqox
       page: https://www.citizenwatch.com/us/en/product/GA1050-51A
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -46,6 +48,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/shpbrfbbtm
       page: https://www.citizenwatch.com/us/en/product/GA1050-51E
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9ax5udnrro
       page: https://www.citizenwatch.com/us/en/product/GA1052-04E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 30
@@ -76,6 +80,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ndoak6jw0l
       page: https://www.citizenwatch.com/us/en/product/GA1052-55E
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -91,6 +96,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yvosdzjkvq
       page: https://www.citizenwatch.com/us/en/product/GA1053-01A
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -106,6 +112,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kptxtre5yl
       page: https://www.citizenwatch.com/us/en/product/GA1055-06E
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -121,6 +128,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fw9ubplegt
       page: https://www.citizenwatch.com/us/en/product/GA1058-59Q
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]

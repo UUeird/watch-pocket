@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kb3fmodzw2
       page: https://www.citizenwatch.com/us/en/product/PAIRS-DIS-TSUYOSA
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1050, currency: USD, year: 2026 }
     caseSize: 40

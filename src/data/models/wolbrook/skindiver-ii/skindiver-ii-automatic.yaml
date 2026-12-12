@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-ii-automatic-dive-watch-black-dial-green-lum-black-rubber-strap-23-sa-001-rb1-blk-le1.jpg
       page: https://wolbrook.com/products/skindiver-ii-automatic-dive-watch-green-lum-black-dial
+      view: front
     price: { amount: 619, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-II-automatic-black-dial-white-lum-front-view-23-S2A-002-RB1-GRN-LE1.jpg
       page: https://wolbrook.com/products/skindiver-ii-automatic-dive-watch-white-lum-black-dial
+      view: front
     price: { amount: 619, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-ii-automatic-dive-watch-blue-dial-white-lum-blue-rubber-strap-23-s2a-004-rb1-blu-le1.jpg
       page: https://wolbrook.com/products/skindiver-ii-automatic-dive-watch-blue
+      view: front
     price: { amount: 619, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

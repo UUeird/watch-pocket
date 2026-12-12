@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h76409140.png
       page: https://www.hamiltonwatch.com/en-us/h76409140-khaki-aviation-pioneer-mechanical-chrono.html
+      view: front
     price: { amount: 2445, currency: USD, year: 2026 }
     movementType: mechanical
     winding: manual
@@ -19,6 +20,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h76409530_lowresweb.png
       page: https://www.hamiltonwatch.com/en-us/h76409530-khaki-aviation-pioneer-mechanical-chrono.html
+      view: front
     price: { amount: 2395, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -34,6 +36,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h76409540.png
       page: https://www.hamiltonwatch.com/en-us/h76409540-khaki-aviation-pioneer-mechanical-chrono.html
+      view: front
     price: { amount: 2395, currency: USD, year: 2026 }
     movementType: mechanical
     winding: manual

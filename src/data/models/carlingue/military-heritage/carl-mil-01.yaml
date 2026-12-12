@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://carlingue-watches.com/content/uploads/2024/07/CT-003-A_soldat_canvas-min.png
       page: https://carlingue-watches.com/produit/ct-003-a/
+      view: front
     price: { amount: 699, currency: EUR, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://carlingue-watches.com/content/uploads/2024/07/CT-003-B_soldat_canvas-min.png
       page: https://carlingue-watches.com/produit/ct-003-b/
+      view: front
     price: { amount: 670, currency: EUR, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://carlingue-watches.com/content/uploads/2024/07/CT-003-C_soldat_canvas-min.png
       page: https://carlingue-watches.com/produit/ct-003-c/
+      view: front
     price: { amount: 670, currency: EUR, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://carlingue-watches.com/content/uploads/2024/06/CT-003-D_soldat_canvas-min.png
       page: https://carlingue-watches.com/produit/ct-003-d/
+      view: front
     price: { amount: 670, currency: EUR, year: 2026 }
     caseSize: 36
     metals: [steel]

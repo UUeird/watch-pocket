@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wkgne9pzyg
       page: https://www.citizenwatch.com/us/en/product/AT8385-55E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1500, currency: USD, year: 2026 }
     caseSize: 42

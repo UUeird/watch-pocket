@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ahyrrfddie
       page: https://www.citizenwatch.com/us/en/product/FE2103-52D
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 29.2

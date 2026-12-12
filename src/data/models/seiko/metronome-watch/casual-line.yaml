@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW001B.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     crystal: mineral
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW002B.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     caseColors: [{ color: gold }]
@@ -38,6 +40,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW003B.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     caseColors: [{ color: gold }]
@@ -52,6 +55,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW004B.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     crystal: mineral

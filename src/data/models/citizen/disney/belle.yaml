@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/apygrcr5ax
       page: https://www.citizenwatch.com/us/en/product/EM0823-58D
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 825, currency: USD, year: 2026 }
     caseSize: 30

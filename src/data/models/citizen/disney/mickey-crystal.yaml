@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/6gxzxyylgi
       page: https://www.citizenwatch.com/us/en/product/FE7044-52W
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 36

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/06/01/12/43/SPB317J1/SPB317J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/spb317j1
+      view: front
     price: { amount: 900, currency: USD, year: 2026 }
     caseSize: 41
     metals: [steel]

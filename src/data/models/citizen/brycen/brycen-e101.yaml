@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4qf05ixsdf
       page: https://www.citizenwatch.com/us/en/product/BM8290-05E
+      view: front
     price: { amount: 245, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/nwixuclgt6
       page: https://www.citizenwatch.com/us/en/product/BM8490-06H
+      view: front
     price: { amount: 199, currency: USD, year: 2026 }
     caseSize: 43
     gender: men
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uh3tsrdrsn
       page: https://www.citizenwatch.com/us/en/product/BM8493-08E
+      view: front
     price: { amount: 215, currency: USD, year: 2026 }
     caseSize: 43
     gender: men

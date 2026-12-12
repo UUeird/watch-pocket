@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4esduwxwxh
       page: https://www.citizenwatch.com/us/en/product/CB1020-54A
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 40
     gender: men

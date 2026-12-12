@@ -14,6 +14,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/j9g6hinrhq
       page: https://www.citizenwatch.com/us/en/product/BJ7006-56L
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ssphjkzsob
       page: https://www.citizenwatch.com/us/en/product/BJ7007-02L
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 42
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/asuqubmbmu
       page: https://www.citizenwatch.com/us/en/product/BJ7008-51E
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -59,6 +62,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bpv1klo9ix
       page: https://www.citizenwatch.com/us/en/product/BJ7135-02E
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 42
@@ -75,6 +79,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/e4qqpzgtrq
       page: https://www.citizenwatch.com/us/en/product/BJ7138-04E
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 42
@@ -92,6 +97,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pzkqvwdqie
       page: https://www.citizenwatch.com/us/en/product/BJ7004-43H
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 42.4

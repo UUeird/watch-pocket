@@ -17,6 +17,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43455342061001-49762b.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43455342061001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43455342061001
     price: { amount: 44400, currency: USD, year: 2026 }
     caseSize: 34
@@ -34,6 +35,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43453342055001-c79572.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43453342055001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43453342055001
     price: { amount: 16100, currency: USD, year: 2026 }
     caseSize: 34
@@ -50,6 +52,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43458342055002-002342.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43458342055002
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43458342055002
     price: { amount: 26300, currency: USD, year: 2026 }
     caseSize: 34
@@ -67,6 +70,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43453342055002-4bf1ff.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43453342055002
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43453342055002
     price: { amount: 16100, currency: USD, year: 2026 }
     caseSize: 34
@@ -83,6 +87,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43420342005001-06fc90.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43420342005001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43420342005001
     price: { amount: 10200, currency: USD, year: 2026 }
     caseSize: 34
@@ -99,6 +104,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43423342055001-cfb203.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43423342055001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43423342055001
     price: { amount: 9000, currency: USD, year: 2026 }
     caseSize: 34
@@ -115,6 +121,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43420342002001-3a6c61.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43420342002001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43420342002001
     price: { amount: 9800, currency: USD, year: 2026 }
     caseSize: 34
@@ -131,6 +138,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43423342052001-4797a5.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43423342052001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-de-ville-prestige-co-axial-master-chronometer-34-mm-43423342052001
     price: { amount: 8600, currency: USD, year: 2026 }
     caseSize: 34

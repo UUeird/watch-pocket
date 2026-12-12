@@ -25,6 +25,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/0220-gma-p2100/img07.jpg
       page: https://www.casio.com/intl/news/2024/0220-gma-p2100/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: pink, name: "Beige pink" }]
@@ -34,6 +35,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/0220-gma-p2100/img08.jpg
       page: https://www.casio.com/intl/news/2024/0220-gma-p2100/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: white }]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/0220-gma-p2100/img09.jpg
       page: https://www.casio.com/intl/news/2024/0220-gma-p2100/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: black, name: "Translucent black" }]

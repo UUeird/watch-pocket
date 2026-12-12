@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/7505-1_noir_3h-packshot_02.jpg
       page: https://serica-watches.com/en/products/7505-1-chronometre-etanche
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1090, currency: EUR, year: 2026 }
     caseSize: 35
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/7505-2_olive_3h-packshot_02.jpg
       page: https://serica-watches.com/en/products/7505-2-chronometre-etanche
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1090, currency: EUR, year: 2026 }
     caseSize: 35
@@ -48,6 +50,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/7505-txd_3h-packshot_02.jpg
       page: https://serica-watches.com/en/products/7505-txd-chronometre-etanche
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1190, currency: EUR, year: 2026 }
     caseSize: 35

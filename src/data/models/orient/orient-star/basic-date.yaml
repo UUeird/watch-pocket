@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/basic-date-3620320.png
       page: https://www.orientwatchusa.com/products/re-au0401s00b
+      view: front
     price: { amount: 605, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/basic-date-3065238.png
       page: https://www.orientwatchusa.com/products/re-au0402b00b
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/basic-date-2230497.png
       page: https://www.orientwatchusa.com/products/re-au0403l00b
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/basic-date-3216940.png
       page: https://www.orientwatchusa.com/products/re-au0404n00b
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -77,6 +81,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/files/basic-date-5271324.png
       page: https://www.orientwatchusa.com/products/re-au0405e00b
+      view: front
     price: { amount: 660, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]

@@ -10,6 +10,7 @@ references:
   - ref: "MRG-7100BJ-1AJF"
     photos:
       - file: ../../../photos/casio/g-shock/mr-g.jpg
+        view: three-quarter-left
         credit:
           source: https://commons.wikimedia.org/wiki/File:Casio_G-SHOCK_MR-G_The_G_MRG-7100BJ-1AJF02s5.jpg
           license: CC BY 2.5

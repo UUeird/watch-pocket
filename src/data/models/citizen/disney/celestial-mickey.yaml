@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vmen1vqjik
       page: https://www.citizenwatch.com/us/en/product/FE6098-08W
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 35

@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/nc6tgnyhj9
       page: https://www.bulova.com/us/en/product/96A334
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 850, currency: USD, year: 2026 }
     caseSize: 39

@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/h4mdpmjp5j
       page: https://www.citizenwatch.com/us/en/product/EW2066-58D
+      view: front
     price: { amount: 1295, currency: USD, year: 2026 }
     caseSize: 29
     metals: [steel]

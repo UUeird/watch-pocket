@@ -19,6 +19,7 @@ references:
           licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
           author: OpaleHorse
       - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-3.jpg
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg
           license: CC BY-SA 4.0

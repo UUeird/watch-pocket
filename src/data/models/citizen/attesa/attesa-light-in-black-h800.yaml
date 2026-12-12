@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/x5etykr7lv
       page: https://www.citizenwatch.com/us/en/product/AT8384-58E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 42

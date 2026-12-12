@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ji17cewfyk
       page: https://www.citizenwatch.com/us/en/product/AW2110-06E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 41
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ttjf4lhhei
       page: https://www.citizenwatch.com/us/en/product/AW2110-14Z
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 41
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zgqa9e1kn7
       page: https://www.citizenwatch.com/us/en/product/AW2113-16X
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 41
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0bcw2hapda
       page: https://www.citizenwatch.com/us/en/product/FE7130-01L
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 37
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/txh8oqjyco
       page: https://www.citizenwatch.com/us/en/product/FE7130-10D
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 37

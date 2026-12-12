@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/nin25tbqzd
       page: https://www.citizenwatch.com/us/en/product/AU1070-58E
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mmbuhvtzfw
       page: https://www.citizenwatch.com/us/en/product/AU1072-52E
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/k9pmmbnckj
       page: https://www.citizenwatch.com/us/en/product/AU1077-59H
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

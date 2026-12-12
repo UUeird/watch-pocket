@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-wt-professional-tool-watch-black-dial-steel-case-black-nylon-strap-23-swp-001-nyb-blk.jpg
       page: https://wolbrook.com/products/skindiver-wt-professional-tool-watch
+      view: front
     price: { amount: 454, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/limited-edition-skindiver-wt-professional-tool-watch-black-dial-steel-case-black-nylon-strap-23-swp-001-nyb-blk-X15.jpg
       page: https://wolbrook.com/products/skindiver-wt-professional-tool-watch-x-15-edition
+      view: front
     price: { amount: 487, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/Skindiver-wt-professional-tool-watch-black-dial-steel-case-green-nylon-strap-23-swp-002-nyb-grn.jpg
       page: https://wolbrook.com/products/skindiver-wt-professional-tool-watch-black-steel
+      view: front
     price: { amount: 454, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -55,6 +58,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-wt-professional-tool-watch-black-dial-black-pvd-case-black-nylon-strap-23-swp-003-nyb-blk.jpg
       page: https://wolbrook.com/products/skindiver-wt-professional-tool-watch-black-pvd
+      view: front
     price: { amount: 465, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qf1jevz9lq
       page: https://www.citizenwatch.com/us/en/product/AW2047-51W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 42

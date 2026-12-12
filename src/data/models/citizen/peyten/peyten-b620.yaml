@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/cvquygsu1x
       page: https://www.citizenwatch.com/us/en/product/CA4510-55L
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 41
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kw0ytep1to
       page: https://www.citizenwatch.com/us/en/product/CA4512-50E
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 41
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hszfaz5nwz
       page: https://www.citizenwatch.com/us/en/product/CA4516-59A
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 41

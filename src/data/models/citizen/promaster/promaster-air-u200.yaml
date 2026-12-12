@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sdfjmzbrrc
       page: https://www.citizenwatch.com/us/en/product/JZ1060-76E
+      view: front
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/m6cfluycnf
       page: https://www.citizenwatch.com/us/en/product/JZ1065-13E
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]

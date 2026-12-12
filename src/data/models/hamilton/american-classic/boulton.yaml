@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/1/h13321611.png
       page: https://www.hamiltonwatch.com/en-us/h13321611-boulton.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 24
     metals: [steel]
@@ -26,24 +27,28 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/1/h13321811.png
       page: https://www.hamiltonwatch.com/en-us/h13321811-boulton.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     movementType: quartz
   - ref: H13421611
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/1/h13421611.png
       page: https://www.hamiltonwatch.com/en-us/h13421611-boulton.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     movementType: quartz
   - ref: H13431553
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/1/h13431553_1.png
       page: https://www.hamiltonwatch.com/en-us/h13431553-boulton-quartz.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     movementType: quartz
   - ref: H13519711
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/1/h13519711.png
       page: https://www.hamiltonwatch.com/en-us/h13519711-boulton-mechanical.html
+      view: front
     price: { amount: 1075, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]

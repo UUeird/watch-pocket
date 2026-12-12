@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/erx4pshgoh
       page: https://www.citizenwatch.com/us/en/product/AW1860-01W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 40

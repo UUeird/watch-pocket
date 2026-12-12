@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38416111.png
       page: https://www.hamiltonwatch.com/en-us/h38416111-american-classic-intra-matic-auto-chrono.html
+      view: front
     price: { amount: 2645, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -22,6 +23,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38416541.png
       page: https://www.hamiltonwatch.com/en-us/h38416541-intra-matic.html
+      view: front
     price: { amount: 2595, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -29,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38416560.png
       page: https://www.hamiltonwatch.com/en-us/h38416560-american-classic-intra-matic-auto-chrono-40mm.html
+      view: front
     price: { amount: 2595, currency: USD, year: 2026 }
     caseSize: 40
     movementType: mechanical
@@ -37,6 +40,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38416711.png
       page: https://www.hamiltonwatch.com/en-us/h38416711-intramatic-auto-chrono.html
+      view: front
     price: { amount: 2595, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -44,6 +48,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38446730.png
       page: https://www.hamiltonwatch.com/en-us/h38446730-american-classic-auto-chrono.html
+      view: front
     price: { amount: 2625, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -60,6 +65,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38446731.png
       page: https://www.hamiltonwatch.com/en-us/h38446731-american-classic-auto-chrono.html
+      view: front
     price: { amount: 2625, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -67,6 +73,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38446732.png
       page: https://www.hamiltonwatch.com/en-us/h38446732-american-classic-auto-chrono.html
+      view: front
     price: { amount: 2625, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

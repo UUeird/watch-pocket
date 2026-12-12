@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4r1ikafqul
       page: https://www.citizenwatch.com/us/en/product/FE7091-61W
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 36

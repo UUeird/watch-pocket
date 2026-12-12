@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/begiqfj5ml
       page: https://www.citizenwatch.com/us/en/product/AR3120-08L
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 38.4
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8q9vf2kcu8
       page: https://www.citizenwatch.com/us/en/product/AR3123-00X
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 38.4
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qeb3rkfq04
       page: https://www.citizenwatch.com/us/en/product/AR3124-07H
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 38.4

@@ -26,6 +26,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/10/21/16/HBJ001P1/HBJ001P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbj001
+      view: front
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 41.4
     metals: [steel]
@@ -39,6 +40,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/10/21/16/HBJ002P1/HBJ002P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbj002
+      view: front
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 41.4
     metals: [steel]
@@ -52,6 +54,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/10/21/16/HBJ003P1/HBJ003P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbj003
+      view: front
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 41.4
     metals: [steel]
@@ -65,6 +68,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/10/21/16/HBJ004P1/HBJ004P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbj004
+      view: front
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 41.4
     metals: [steel]
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/10/21/16/HBJ005P1/HBJ005P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbj005
+      view: front
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 41.4
     metals: [steel]
@@ -91,6 +96,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/07/17/21/16/SSC957P1/SSC957P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/ssc957
+      view: front
     price: { amount: 1000, currency: USD, year: 2026 }
     caseSize: 41.4
     metals: [steel]
@@ -104,6 +110,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/12/18/21/16/SSC961P1/SSC961P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/ssc961
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -117,6 +124,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/12/19/21/06/SSC963P1/SSC963P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/ssc963
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -130,6 +138,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/12/19/21/06/SSC965P1/SSC965P1.png
       page: https://www.seikowatches.com/us-en/products/prospex/ssc965
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 39
     metals: [steel]

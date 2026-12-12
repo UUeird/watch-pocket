@@ -26,6 +26,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455133.png
       page: https://www.hamiltonwatch.com/en-us/h70455133-khaki-field-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -33,6 +34,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455140.png
       page: https://www.hamiltonwatch.com/en-us/h70455140-khaki-field-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455160_1.png
       page: https://www.hamiltonwatch.com/en-us/h70455160-khaki-field-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -49,6 +52,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455533.png
       page: https://www.hamiltonwatch.com/en-us/h70455533-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -64,6 +68,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455540.png
       page: https://www.hamiltonwatch.com/en-us/h70455540-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -72,6 +77,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455553.png
       page: https://www.hamiltonwatch.com/en-us/h70455553-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -79,6 +85,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455733_new.png
       page: https://www.hamiltonwatch.com/en-us/h70455733-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -86,6 +93,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455940.png
       page: https://www.hamiltonwatch.com/en-us/h70455940-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -94,6 +102,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70455960_1.png
       page: https://www.hamiltonwatch.com/en-us/h70455960-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -102,6 +111,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70475930.png
       page: https://www.hamiltonwatch.com/en-us/h70475930-khaki-field-auto-38mm-call-of-duty.html
+      view: front
     price: { amount: 975, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -110,6 +120,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70515137_1.png
       page: https://www.hamiltonwatch.com/en-us/h70515137-khaki-field-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -117,6 +128,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70555533_1.png
       page: https://www.hamiltonwatch.com/en-us/h70555533-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -124,6 +136,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70605140.png
       page: https://www.hamiltonwatch.com/en-us/h70605140-khaki-field-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     caseSize: 42
     movementType: mechanical
@@ -132,6 +145,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70605160.png
       page: https://www.hamiltonwatch.com/en-us/h70605160-khaki-field-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     caseSize: 42
     movementType: mechanical
@@ -140,6 +154,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70605540.png
       page: https://www.hamiltonwatch.com/en-us/h70605540-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 42
     movementType: mechanical
@@ -148,6 +163,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70605560.png
       page: https://www.hamiltonwatch.com/en-us/h70605560-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 42
     movementType: mechanical
@@ -156,6 +172,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70605733.png
       page: https://www.hamiltonwatch.com/en-us/h70605733-khaki-field-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 42
     movementType: mechanical
@@ -164,6 +181,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70675530_soldier_1.png
       page: https://www.hamiltonwatch.com/en-us/h70675530-khaki-field-auto-odyssey-limited-edition.html
+      view: front
     price: { amount: 1495, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

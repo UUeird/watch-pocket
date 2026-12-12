@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lnh5vzw4q0
       page: https://www.citizenwatch.com/us/en/product/GA1072-07D
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 30

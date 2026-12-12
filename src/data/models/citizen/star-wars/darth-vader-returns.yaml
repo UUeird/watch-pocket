@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4sryavpdxq
       page: https://www.citizenwatch.com/us/en/product/BM7255-61W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 41

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/shzud0jd48
       page: https://www.citizenwatch.com/us/en/product/EW2670-53L
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 32
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a3oykdd8qd
       page: https://www.citizenwatch.com/us/en/product/EW2672-58E
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 32

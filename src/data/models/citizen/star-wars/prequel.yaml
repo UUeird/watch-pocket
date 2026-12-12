@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ou8pygiz9r
       page: https://www.citizenwatch.com/us/en/product/AW1366-83W
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 45
     gender: men

@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ijhd4ruruu
       page: https://www.citizenwatch.com/us/en/product/CB5840-59E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 46
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gwsktrhx8p
       page: https://www.citizenwatch.com/us/en/product/CB5841-05E
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/t9k1m75tsn
       page: https://www.citizenwatch.com/us/en/product/CB5848-57L
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]

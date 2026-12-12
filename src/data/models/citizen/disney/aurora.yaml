@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/anstrrxnht
       page: https://www.citizenwatch.com/us/en/product/EM0594-53W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 36

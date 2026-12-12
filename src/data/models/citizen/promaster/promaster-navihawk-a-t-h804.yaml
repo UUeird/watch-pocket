@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zdiyoas54e
       page: https://www.citizenwatch.com/us/en/product/AT8220-55L
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 48
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/7skujzyeb3
       page: https://www.citizenwatch.com/us/en/product/AT8220-55W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 850, currency: USD, year: 2026 }
     caseSize: 48
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/scg6nqu5aq
       page: https://www.citizenwatch.com/us/en/product/AT8225-51L
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 850, currency: USD, year: 2026 }
     caseSize: 48
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0ixmlnrjn7
       page: https://www.citizenwatch.com/us/en/product/AT8227-56X
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 825, currency: USD, year: 2026 }
     caseSize: 48

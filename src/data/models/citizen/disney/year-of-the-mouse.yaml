@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/97irs0lllo
       page: https://www.citizenwatch.com/us/en/product/FE7082-53W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40

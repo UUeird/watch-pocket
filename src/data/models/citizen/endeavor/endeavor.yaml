@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qyzit7jhmk
       page: https://www.citizenwatch.com/us/en/product/BJ7140-53E
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 44
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/p4yx56j6wz
       page: https://www.citizenwatch.com/us/en/product/BJ7144-52L
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 44

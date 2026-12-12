@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dkinrozmzx
       page: https://www.citizenwatch.com/us/en/product/BU2055-08X
+      view: front
     periods: [{ from: 2017 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 43

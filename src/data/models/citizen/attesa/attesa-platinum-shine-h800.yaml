@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/nhb2vpk47a
       page: https://www.citizenwatch.com/us/en/product/AT8284-61A
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1225, currency: USD, year: 2026 }
     caseSize: 42

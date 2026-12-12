@@ -7,6 +7,7 @@ references:
   - ref: 2210.51.00
     photos:
       - file: ../../../photos/omega/seamaster/planet-ocean-chronograph.jpg
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:Omega_Seamaster_Planet_Ocean_Chronograph_2210.51.00.jpg
           license: CC BY-SA 3.0

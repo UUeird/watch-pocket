@@ -17,6 +17,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/o1bpviy7ft
       page: https://www.citizenwatch.com/us/en/product/BJ6510-51L
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 41
@@ -33,6 +34,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1vjxt1pi3o
       page: https://www.citizenwatch.com/us/en/product/BJ6517-52E
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 41
@@ -50,6 +52,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ombgxojem4
       page: https://www.citizenwatch.com/us/en/product/EM0630-51D
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 28
@@ -65,6 +68,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lesuflch3x
       page: https://www.citizenwatch.com/us/en/product/EM0633-53A
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 28
@@ -81,6 +85,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/82xtbhezkp
       page: https://www.citizenwatch.com/us/en/product/EM0638-50P
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 28
@@ -97,6 +102,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dl0epoxmsr
       page: https://www.citizenwatch.com/us/en/product/EM0733-08A
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 28
@@ -113,6 +119,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jrdtyl0sov
       page: https://www.citizenwatch.com/us/en/product/BJ6512-56P
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -129,6 +136,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fk5tjcanse
       page: https://www.citizenwatch.com/us/en/product/EM0732-51P
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]
@@ -144,6 +152,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/g4xspgnani
       page: https://www.citizenwatch.com/us/en/product/EM0734-56D
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]

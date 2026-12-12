@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/erklvkylzy
       page: https://www.citizenwatch.com/us/en/product/AW5027-44W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 42.5

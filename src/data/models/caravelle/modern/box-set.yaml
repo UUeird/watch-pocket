@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/iadi9pgviw
       page: https://www.bulova.com/us/en/product/43K101
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 40

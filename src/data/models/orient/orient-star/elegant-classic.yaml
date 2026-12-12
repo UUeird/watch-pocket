@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/elegant-classic-2200400.png
       page: https://www.orientwatchusa.com/products/re-au0001s00b
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 38.7
     metals: [steel]

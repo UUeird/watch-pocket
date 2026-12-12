@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lwu6m0yqbi
       page: https://www.citizenwatch.com/us/en/product/CA4108-04E
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -32,6 +33,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gamtu3nkrc
       page: https://www.citizenwatch.com/us/en/product/CA4109-01E
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -48,6 +50,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/avsvc6cair
       page: https://www.citizenwatch.com/us/en/product/CA4121-57A
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -63,6 +66,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1sd26dgij8
       page: https://www.citizenwatch.com/us/en/product/CA4121-57E
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 46
     gender: men
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xvkdzeectk
       page: https://www.citizenwatch.com/us/en/product/CA4144-01E
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 48
     gender: men
@@ -94,6 +99,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/adiea7hkbc
       page: https://www.citizenwatch.com/us/en/product/CA4148-00L
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 48
     gender: men
@@ -110,6 +116,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4a9eecquqx
       page: https://www.citizenwatch.com/us/en/product/CA4190-54E
+      view: front
     periods: [{ from: 2015 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 45
@@ -126,6 +133,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zzklqxehxr
       page: https://www.citizenwatch.com/us/en/product/CA4190-54H
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 45
     gender: men

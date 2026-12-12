@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hbi7qhccxp
       page: https://www.citizenwatch.com/us/en/product/GA1071-51W
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 30
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jbynoejzeh
       page: https://www.citizenwatch.com/us/en/product/EW2448-01W
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 31
     metals: [steel]
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zlkt8ryh6u
       page: https://www.citizenwatch.com/us/en/product/EW2448-51W
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 31
     metals: [steel]
@@ -57,6 +60,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0z1ptjsbwv
       page: https://www.citizenwatch.com/us/en/product/FE7079-58W
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]

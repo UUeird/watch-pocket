@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/degwo66pyb
       page: https://www.citizenwatch.com/us/en/product/FE6106-52W
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 37

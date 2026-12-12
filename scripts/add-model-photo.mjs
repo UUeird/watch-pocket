@@ -4,14 +4,17 @@
 // names exactly one of the model's references goes to that one without being told.
 //
 // From Wikimedia Commons, with the credit taken from the file's page:
-//   npm run photos:add -- richard-mille/rm-67/rm-67-02 "File:Richard Mille RM 67-02.jpg"
-//   npm run photos:add -- rolex/gmt-master-ii/gmt-master-ii "File:Rolex GMT Master II Pepsi.jpg" --ref 126710BLRO
+//   npm run photos:add -- richard-mille/rm-67/rm-67-02 "File:Richard Mille RM 67-02.jpg" --view front
+//   npm run photos:add -- rolex/gmt-master-ii/gmt-master-ii "File:Rolex GMT Master II Pepsi.jpg" --ref 126710BLRO --view front
 //
 // From a brand's press kit, with the page it came from and the terms it was given on:
-//   npm run photos:add -- richard-mille/rm-67/rm-67-02 ~/Downloads/rm67-02.jpg --source https://… --license "Press image, editorial use"
+//   npm run photos:add -- richard-mille/rm-67/rm-67-02 ~/Downloads/rm67-02.jpg --view front --source https://… --license "Press image, editorial use"
 //
 // A movement's id works the same way, for a photo of the calibre itself:
-//   npm run photos:add -- valjoux/72 "File:Calibro Valjoux 72.jpg"
+//   npm run photos:add -- valjoux/72 "File:Calibro Valjoux 72.jpg" --view movement
+//
+// Every photo says which way it shows the watch, with --view (see `view` in src/content.config.ts):
+//   front | three-quarter-left | three-quarter-right | side | dial | caseback | crown | clasp | movement | detail
 //
 // It refuses a Commons file whose license the site can't use, or one the model already has.
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -21,8 +24,11 @@ import { freeLicense, headersFor, refsNamed } from './lib/data.mjs';
 
 const [modelId, from, ...rest] = process.argv.slice(2);
 const option = (name) => (rest.includes(`--${name}`) ? rest[rest.indexOf(`--${name}`) + 1] : undefined);
-if (!modelId || !from) {
-  console.error('Usage: npm run photos:add -- <model id> "File:<Commons title>" | <file> --source <url> --license <terms>');
+const views = ['front', 'three-quarter-left', 'three-quarter-right', 'side', 'dial', 'caseback', 'crown', 'clasp', 'movement', 'detail'];
+const view = option('view');
+if (!modelId || !from || !views.includes(view)) {
+  console.error('Usage: npm run photos:add -- <model id> "File:<Commons title>" | <file> --source <url> --license <terms> --view <view>');
+  console.error(`<view> is one of: ${views.join(', ')}`);
   process.exit(1);
 }
 
@@ -113,7 +119,7 @@ if (existing.some((photo) => photo.credit?.source === credit.source)) {
   rmSync(saveTo);
   process.exit(1);
 }
-const entry = { file: relative(dirname(modelFile), saveTo), credit: Object.fromEntries(Object.entries(credit).filter(([, value]) => value)) };
+const entry = { file: relative(dirname(modelFile), saveTo), view, credit: Object.fromEntries(Object.entries(credit).filter(([, value]) => value)) };
 const photos = primary ? [entry, ...existing] : [...existing, entry];
 const owner = ref === undefined ? modelId : `${modelId} ${ref}`;
 if (ref !== undefined) {

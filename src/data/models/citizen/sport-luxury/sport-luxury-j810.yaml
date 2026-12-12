@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gjm9kopfhv
       page: https://www.citizenwatch.com/us/en/product/AW1429-00E
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 46

@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/02/26/21/15/SPB469J1/SPB469J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb469j1
+      view: front
     price: { amount: 1200, currency: USD, year: 2026 }
     caseSize: 40.2
     metals: [steel]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/02/26/21/15/SPB471J1/SPB471J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb471j1
+      view: front
     price: { amount: 1200, currency: USD, year: 2026 }
     caseSize: 40.2
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/11/22/21/39/SPB480J1/SPB480J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb480j1
+      view: front
     price: { amount: 1175, currency: USD, year: 2026 }
     caseSize: 40.2
     metals: [steel]
@@ -58,6 +61,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/29/21/11/SPB527J1/SPB527J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb527j1
+      view: front
     price: { amount: 1200, currency: USD, year: 2026 }
     caseSize: 40.2
     metals: [steel]

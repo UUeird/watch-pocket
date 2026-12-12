@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/j62qdphbvg
       page: https://www.citizenwatch.com/us/en/product/CC7015-55E
+      view: front
     price: { amount: 2500, currency: USD, year: 2026 }
     caseSize: 47
     gender: men

@@ -31,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/04/21/21/12/HDB010K1/HDB010K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/hdb010
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 36.4
     gender: men
@@ -48,6 +49,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/05/21/14/HDB001K1/HDB001K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/hdb001
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -64,6 +66,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/31/21/09/HDB002K1/HDB002K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/hdb002
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -80,6 +83,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/04/01/21/07/HDB006K1/HDB006K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/hdb006
+      view: front
     price: { amount: 400, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -96,6 +100,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/04/01/21/07/HDB007K1/HDB007K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/hdb007
+      view: front
     price: { amount: 400, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -112,6 +117,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/04/01/21/08/HDB008K1/HDB008K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/hdb008
+      view: front
     price: { amount: 385, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -128,6 +134,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/04/01/21/08/HDB009K1/HDB009K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/hdb009
+      view: front
     price: { amount: 385, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -144,6 +151,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/01/26/21/07/SSK059K1/SSK059K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/ssk059
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -160,6 +168,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/11/15/21/12/SSK023K1/SSK023K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/ssk023
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -176,6 +185,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/11/15/21/12/SSK025K1/SSK025K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/ssk025
+      view: front
     price: { amount: 435, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -193,6 +203,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/37/SRPG27K1/SRPG27K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpg27
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -209,6 +220,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/37/SRPG29K1/SRPG29K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpg29
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -225,6 +237,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/37/SRPG31K1/SRPG31K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpg31
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -241,6 +254,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/38/SRPG35K1/SRPG35K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpg35
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -257,6 +271,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/38/SRPG37K1/SRPG37K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpg37
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -273,6 +288,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/38/SRPG39K1/SRPG39K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpg39
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -289,6 +305,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/38/SRPG41K1/SRPG41K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpg41
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -306,6 +323,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/41/SRPH33K1/SRPH33K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srph33
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men
@@ -323,6 +341,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/01/16/11/44/SRPJ81K1/SRPJ81K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpj81
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 36.4
     gender: men
@@ -339,6 +358,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/01/16/11/44/SRPJ85K1/SRPJ85K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpj85
+      view: front
     price: { amount: 315, currency: USD, year: 2026 }
     caseSize: 36.4
     gender: men
@@ -356,6 +376,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/11/26/21/12/SRPM09K1/SRPM09K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpm09
+      view: front
     price: { amount: 400, currency: USD, year: 2026 }
     caseSize: 39.4
     gender: men

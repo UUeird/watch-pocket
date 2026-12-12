@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/2/h24525331.png
       page: https://www.hamiltonwatch.com/en-us/h24525331-ventura-elvis80-skeleton-auto.html
+      view: front
     price: { amount: 2275, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/2/h24525332.png
       page: https://www.hamiltonwatch.com/en-us/h24525332-ventura-elvis80-skeleton-auto.html
+      view: front
     price: { amount: 2275, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -36,6 +38,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/2/h24535331.png
       page: https://www.hamiltonwatch.com/en-us/h24535331-ventura-elvis80-skeleton-auto.html
+      view: front
     price: { amount: 2275, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -43,6 +46,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/2/h24535332_1.png
       page: https://www.hamiltonwatch.com/en-us/h24535332-ventura-elvis80-skeleton-auto.html
+      view: front
     price: { amount: 2275, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

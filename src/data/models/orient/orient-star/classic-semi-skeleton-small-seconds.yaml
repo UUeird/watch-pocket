@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/classic-semi-skeleton-9271118.png
       page: https://www.orientwatchusa.com/products/re-av0001s00b
+      view: front
     price: { amount: 670, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/classic-semi-skeleton-8149470.png
       page: https://www.orientwatchusa.com/products/re-av0002s00b
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

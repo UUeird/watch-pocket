@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kly3uzmfhk
       page: https://www.citizenwatch.com/us/en/product/Spiderman-Trio-23
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 44

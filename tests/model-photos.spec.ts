@@ -35,7 +35,7 @@ test.describe('Model photos', () => {
   test('photos say which way they show the watch, close-ups after the whole watch', async ({ page }) => {
     await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
     const views = await page.locator('.model-photo figure .view').allTextContents();
-    expect(views.map((text) => text.replace(' · ', '').trim())).toEqual(['Front', 'Front', 'Detail', 'Caseback', 'Detail', 'Detail']);
+    expect(views.map((text) => text.replace(' · ', '').trim())).toEqual(['Front', 'Front', 'Front', 'Dial', 'Caseback', 'Dial', 'Detail']);
   });
 
   test("a reference with no photo of its own doesn't borrow the model's", async ({ page }) => {

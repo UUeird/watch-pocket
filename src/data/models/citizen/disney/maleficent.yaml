@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hg8cj6jsyh
       page: https://www.citizenwatch.com/us/en/product/EM0595-51W
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 34

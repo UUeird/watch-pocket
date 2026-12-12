@@ -10,7 +10,7 @@ photos:
       licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
       author: Dr.K. (talk) 17:56, 28 January 2007 (UTC)
   - file: ../../../photos/rolex/submariner/submariner-date-3.jpg
-    view: detail
+    view: dial
     credit:
       source: https://commons.wikimedia.org/wiki/File:Rolex_Submariner_300m_Chonometer.jpg
       license: CC BY-SA 3.0
@@ -51,7 +51,7 @@ references:
   - ref: "16613"
     photos:
       - file: ../../../photos/rolex/submariner/submariner-date-2.jpg
-        view: detail
+        view: dial
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Oyster_Perpetual_Date_Submariner_Watch.JPG
           license: Public domain

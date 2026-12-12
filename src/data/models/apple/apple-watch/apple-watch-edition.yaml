@@ -68,6 +68,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-natural-brushed-titanium-case-viper-natural-band-091019_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 40
     metals: [titanium]
@@ -87,6 +88,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-natural-brushed-titanium-case-viper-natural-band-091019_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 44
     metals: [titanium]

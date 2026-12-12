@@ -19,6 +19,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bjytcwfs9x
       page: https://www.citizenwatch.com/us/en/product/BM7100-59H
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 41
@@ -35,6 +36,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/glswaewy6c
       page: https://www.citizenwatch.com/us/en/product/BM7103-51L
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 41
@@ -52,6 +54,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ye7zqz0mdi
       page: https://www.citizenwatch.com/us/en/product/BM7107-50E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 41
@@ -69,6 +72,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/oy7v2mop2c
       page: https://www.citizenwatch.com/us/en/product/BM7530-50X
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 41
@@ -85,6 +89,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/x2dflpqc1b
       page: https://www.citizenwatch.com/us/en/product/BM7532-54L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 41
@@ -102,6 +107,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/er4rhdlnh1
       page: https://www.citizenwatch.com/us/en/product/BM7532-54P
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 41
@@ -119,6 +125,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rfpjhf7hnu
       page: https://www.citizenwatch.com/us/en/product/BM7534-59A
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 41
@@ -136,6 +143,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uxktl5fqyk
       page: https://www.citizenwatch.com/us/en/product/BM7536-53X
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 41
@@ -153,6 +161,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0iuwj0habq
       page: https://www.citizenwatch.com/us/en/product/EO1222-50P
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 33
@@ -169,6 +178,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xtsjzdtx4q
       page: https://www.citizenwatch.com/us/en/product/EO1224-54D
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 33
@@ -185,6 +195,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jkgycid7sf
       page: https://www.citizenwatch.com/us/en/product/EO1226-59X
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 33

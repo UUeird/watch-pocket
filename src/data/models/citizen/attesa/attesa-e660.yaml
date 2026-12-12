@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hs5ydpznxn
       page: https://www.citizenwatch.com/us/en/product/CB5966-69E
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 42
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zvkddm4jee
       page: https://www.citizenwatch.com/us/en/product/CB5967-66L
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1095, currency: USD, year: 2026 }
     caseSize: 42

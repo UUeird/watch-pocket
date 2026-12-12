@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wqd3c9i5hp
       page: https://www.citizenwatch.com/us/en/product/FB1223-55D
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 35
     metals: [steel]

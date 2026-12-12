@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yzf9tmjzk4
       page: https://www.citizenwatch.com/us/en/product/AW0145-02W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 42.6

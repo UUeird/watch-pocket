@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lmfoejh3dj
       page: https://www.citizenwatch.com/us/en/product/NK0040-58L
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 40
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1whhj7guoe
       page: https://www.citizenwatch.com/us/en/product/NK0040-58P
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 40

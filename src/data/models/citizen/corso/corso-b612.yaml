@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/s7vemmezgl
       page: https://www.citizenwatch.com/us/en/product/CA0020-05E
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 43
     gender: men
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tf7ztlqa3t
       page: https://www.citizenwatch.com/us/en/product/CA0020-56E
+      view: front
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ao6awdqob9
       page: https://www.citizenwatch.com/us/en/product/CA4610-85A
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 42.5
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zgxebslyrc
       page: https://www.citizenwatch.com/us/en/product/CA4610-85M
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 42.5
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dtrn2zveav
       page: https://www.citizenwatch.com/us/en/product/CA4610-85Z
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 42.5

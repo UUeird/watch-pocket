@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0drlywsvs0
       page: https://www.citizenwatch.com/us/en/product/AT4110-55E
+      view: front
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]

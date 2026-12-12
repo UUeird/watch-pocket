@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/1174-parade-gold_packshot_web_03.jpg
       page: https://serica-watches.com/en/products/1174-1-parade
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 35
@@ -31,6 +32,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/1174-parade-black_packshot_web_03.jpg
       page: https://serica-watches.com/en/products/1174-2-parade
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 35
@@ -49,6 +51,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/1174-parade-linen-brown_packshot_web_02.jpg
       page: https://serica-watches.com/en/products/1174-3-parade
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 35
@@ -67,6 +70,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/1174-parade-linen_packshot_blue_web_02.jpg
       page: https://serica-watches.com/en/products/1174-4-parade
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 35

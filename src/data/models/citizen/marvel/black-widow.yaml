@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wo973ziyf7
       page: https://www.citizenwatch.com/us/en/product/BV1138-01W
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 40
     gender: unisex

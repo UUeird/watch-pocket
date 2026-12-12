@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/88fmdoyacm
       page: https://www.citizenwatch.com/us/en/product/BV1088-08W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 40

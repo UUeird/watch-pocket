@@ -33,6 +33,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382001004-ffa88f.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382001004
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382001004
     price: { amount: 7400, currency: USD, year: 2026 }
     caseSize: 38
@@ -49,6 +50,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382001005-326137.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382001005
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382001005
     price: { amount: 7400, currency: USD, year: 2026 }
     caseSize: 38
@@ -65,6 +67,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003004-8b0582.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003004
+      view: front
     name: "Summer Blue"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003004
     price: { amount: 7800, currency: USD, year: 2026 }
@@ -82,6 +85,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382003003-7246b9.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382003003
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382003003
     price: { amount: 7400, currency: USD, year: 2026 }
@@ -99,6 +103,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22032382003001-f8e304.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22032382003001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22032382003001
     price: { amount: 7800, currency: USD, year: 2026 }
     caseSize: 38
@@ -116,6 +121,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003005-de931b.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003005
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003005
     price: { amount: 7400, currency: USD, year: 2026 }
     caseSize: 38
@@ -132,6 +138,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22020382002002-a1bec9.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22020382002002
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22020382002002
     price: { amount: 15000, currency: USD, year: 2026 }
@@ -149,6 +156,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22020382010002-08233f.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22020382010002
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22020382010002
     price: { amount: 15000, currency: USD, year: 2026 }
     caseSize: 38
@@ -164,6 +172,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22020382009001-fea177.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22020382009001
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22020382009001
     price: { amount: 15000, currency: USD, year: 2026 }
@@ -181,6 +190,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382009001-6d4cca.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382009001
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382009001
     price: { amount: 7400, currency: USD, year: 2026 }
@@ -198,6 +208,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010005-427cb6.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010005
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010005
     price: { amount: 7400, currency: USD, year: 2026 }
@@ -214,6 +225,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010004-b66580.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010004
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010004
     price: { amount: 7400, currency: USD, year: 2026 }
@@ -230,6 +242,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010002-22a97f.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010002
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382010002
     price: { amount: 7400, currency: USD, year: 2026 }
@@ -247,6 +260,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22053382010001-7db82d.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22053382010001
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22053382010001
     price: { amount: 22500, currency: USD, year: 2026 }
@@ -263,6 +277,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382013003-21e50e.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382013003
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22010382013003
     price: { amount: 7400, currency: USD, year: 2026 }
@@ -280,6 +295,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22055382009001-07eb57.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22055382009001
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22055382009001
     price: { amount: 48900, currency: USD, year: 2026 }
@@ -297,6 +313,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22050382010001-a30aa7.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22050382010001
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22050382010001
     price: { amount: 42200, currency: USD, year: 2026 }
@@ -312,6 +329,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22050382008001-506765.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22050382008001
+      view: front
     name: "Shades"
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-shades-co-axial-master-chronometer-38-mm-22050382008001
     price: { amount: 42200, currency: USD, year: 2026 }
@@ -328,6 +346,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22050382003001-4f0d48.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22050382003001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22050382003001
     price: { amount: 42200, currency: USD, year: 2026 }
     caseSize: 38
@@ -343,6 +362,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382010001-34d605.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382010001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382010001
     price: { amount: 6800, currency: USD, year: 2026 }
     caseSize: 38
@@ -359,6 +379,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382010006-728123.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382010006
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382010006
     price: { amount: 7400, currency: USD, year: 2026 }
     caseSize: 38
@@ -375,6 +396,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382003001-4a7ca6.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382003001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382003001
     price: { amount: 6800, currency: USD, year: 2026 }
     caseSize: 38
@@ -391,6 +413,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003006-68ee4a.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003006
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22010382003006
     price: { amount: 7400, currency: USD, year: 2026 }
     caseSize: 38
@@ -407,6 +430,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382002001-9385df.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382002001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-38-mm-22012382002001
     price: { amount: 6800, currency: USD, year: 2026 }
     caseSize: 38

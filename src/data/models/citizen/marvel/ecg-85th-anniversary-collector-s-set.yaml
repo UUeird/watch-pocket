@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hrmbrbkuhx
       page: https://www.citizenwatch.com/us/en/product/HVC-MARVEL-ECG
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1095, currency: USD, year: 2026 }
     caseSize: 42.5

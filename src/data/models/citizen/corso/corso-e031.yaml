@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qft0c8k0sr
       page: https://www.citizenwatch.com/us/en/product/BJ6483-01A
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 37.2
     gender: men
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4quyvpui7x
       page: https://www.citizenwatch.com/us/en/product/EM0450-53X
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9oknrq4z7g
       page: https://www.citizenwatch.com/us/en/product/EM0834-51A
+      view: front
     price: { amount: 600, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]

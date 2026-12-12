@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/e0pjcmsape
       page: https://www.citizenwatch.com/us/en/product/EC1010-90X
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 30
@@ -31,6 +32,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kkno4gwqvm
       page: https://www.citizenwatch.com/us/en/product/EC1037-51A
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 29
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yffzzjyypy
       page: https://www.citizenwatch.com/us/en/product/EC1162-59A
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 1150, currency: USD, year: 2026 }
     caseSize: 28
@@ -63,6 +66,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lhf8kmk0su
       page: https://www.citizenwatch.com/us/en/product/EC1164-53W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 1150, currency: USD, year: 2026 }
     caseSize: 28
@@ -79,6 +83,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yffzzjyypy
       page: https://www.citizenwatch.com/us/en/product/EC1164-53Y
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 1250, currency: USD, year: 2026 }
     caseSize: 28
@@ -95,6 +100,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vmqykmqkym
       page: https://www.citizenwatch.com/us/en/product/EC1165-51W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 1150, currency: USD, year: 2026 }
     caseSize: 28
@@ -110,6 +116,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/siiagki4yr
       page: https://www.citizenwatch.com/us/en/product/EC1169-50W
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 1250, currency: USD, year: 2026 }
     caseSize: 28
@@ -127,6 +134,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2bwrc4fjrn
       page: https://www.citizenwatch.com/us/en/product/EC1144-26E
+      view: front
     price: { amount: 900, currency: USD, year: 2026 }
     caseSize: 28
     metals: [titanium]

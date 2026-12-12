@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/files/modern-skeleton-1307424.png
       page: https://www.orientwatchusa.com/products/re-av0003l00b
+      view: front
     price: { amount: 740, currency: USD, year: 2026 }
     caseSize: 41
     metals: [steel]
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/files/modern-skeleton-2020192.png
       page: https://www.orientwatchusa.com/products/re-av0004n00b
+      view: front
     price: { amount: 740, currency: USD, year: 2026 }
     caseSize: 41
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/products/modern-skeleton-8697926.png
       page: https://www.orientwatchusa.com/products/re-av0005l00b
+      view: front
     price: { amount: 720, currency: USD, year: 2026 }
     caseSize: 41
     metals: [steel]

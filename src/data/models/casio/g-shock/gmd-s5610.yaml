@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/1003-gmds5610it/img03.jpg
       page: https://www.casio.com/intl/news/2024/1003-gmds5610it/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: black }]
@@ -17,6 +18,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/1003-gmds5610it/img04.jpg
       page: https://www.casio.com/intl/news/2024/1003-gmds5610it/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: green, name: "Lime green" }]
@@ -25,6 +27,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/1003-gmds5610it/img05.jpg
       page: https://www.casio.com/intl/news/2024/1003-gmds5610it/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: pink, name: "Fuchsia pink" }]
@@ -33,6 +36,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/1003-gmds5610it/img06.jpg
       page: https://www.casio.com/intl/news/2024/1003-gmds5610it/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: pink, name: "Light pink" }]
@@ -41,6 +45,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/1003-gmds5610it/img07.jpg
       page: https://www.casio.com/intl/news/2024/1003-gmds5610it/
+      view: front
     name: "ITZY collaboration"
     periods: [{ from: 2024 }]
     caseColors: [{ color: purple, name: "Violet" }]

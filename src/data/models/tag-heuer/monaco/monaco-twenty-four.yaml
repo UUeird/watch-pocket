@@ -2,6 +2,7 @@ name: "Monaco Twenty Four"
 line: tag-heuer/monaco
 photos:
   - file: ../../../photos/tag-heuer/monaco/monaco-twenty-four.jpg
+    view: three-quarter-right
     credit:
       source: https://commons.wikimedia.org/wiki/File:TAG_Heuer_Monaco_24_(cropped,_turned,_colours).jpg
       license: CC BY-SA 3.0

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/juz3hp6f0w
       page: https://www.citizenwatch.com/us/en/product/EW2251-81W
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 32

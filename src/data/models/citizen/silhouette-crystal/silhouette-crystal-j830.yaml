@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wjviipjspt
       page: https://www.citizenwatch.com/us/en/product/FE7040-53E
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 36
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yvqbkqpitb
       page: https://www.citizenwatch.com/us/en/product/FE7043-55A
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 36

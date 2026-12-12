@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sjvhxlckl5
       page: https://www.citizenwatch.com/us/en/product/ES9354-51A
+      view: front
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 24
     metals: [titanium]

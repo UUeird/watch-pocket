@@ -1,5 +1,6 @@
 photos:
   - file: ../../photos/movements/miyota/8215.jpg
+    view: caseback
     credit:
       source: https://commons.wikimedia.org/wiki/File:Miyota8215.jpg
       license: CC BY 3.0

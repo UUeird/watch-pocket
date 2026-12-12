@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pfulf7kapf
       page: https://www.citizenwatch.com/us/en/product/EM1175-51W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 36.9

@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zxhe5z6bfp
       page: https://www.citizenwatch.com/us/en/product/AW1019-52W
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 43
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rxpmrywwyg
       page: https://www.citizenwatch.com/us/en/product/BM6992-09W
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 43
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/smtkfqrsax
       page: https://www.citizenwatch.com/us/en/product/AW1013-59W
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 43
     gender: men

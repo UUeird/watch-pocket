@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/Outrider-Professional-Mecaquartz-38mm-Field-Watch-Black-Dial-Green-Nylon-Strap-22-OPM-001-NYL-GRN-LAF.jpg
       page: https://wolbrook.com/products/outrider-professional-mecaquartz-38mm-field-watch
+      view: front
     price: { amount: 216, currency: EUR, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/Outrider-Professional-Mecaquartz-38mm-Field-Watch-White-Dial-Green-Nylon-Strap-22-OPM-002-NYL-GRN-LAF.jpg
       page: https://wolbrook.com/products/outrider-professional-mecaquartz-38mm-field-watch-white
+      view: front
     price: { amount: 216, currency: EUR, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -36,6 +38,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/Outrider-Professional-Mecaquartz-38mm-Field-Watch-French-Army-Green-Dial-Green-Nylon-Strap-22-OPM-003-NYL-GRN-LAF.jpg
       page: https://wolbrook.com/products/outrider-professional-mecaquartz-38mm-field-watch-french-army-green
+      view: front
     price: { amount: 216, currency: EUR, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -48,6 +51,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/24-outrider-professional-mecaquartz-blue-nylon-strap.jpg
       page: https://wolbrook.com/products/outrider-professional-mecaquartz-38-field-watch-blue
+      view: front
     price: { amount: 216, currency: EUR, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -60,6 +64,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/outrider-professional-mecaquartz-38mm-field-watch-desert-sand-dial-green-nylon-strap-24-opm-007-nyl-grn.jpg
       page: https://wolbrook.com/products/outrider-professional-mecaquartz-38-field-watch-desert-sand
+      view: front
     price: { amount: 216, currency: EUR, year: 2026 }
     caseSize: 38
     metals: [steel]

@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lxkuh6445z
       page: https://www.citizenwatch.com/us/en/product/NK0051-51J
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 38
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/41zi9ve96r
       page: https://www.citizenwatch.com/us/en/product/NK0051-51M
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 38
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qpjptznjxu
       page: https://www.citizenwatch.com/us/en/product/NK0055-51Q
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 38

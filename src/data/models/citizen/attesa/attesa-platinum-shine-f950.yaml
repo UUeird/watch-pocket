@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jotr1uhuhm
       page: https://www.citizenwatch.com/us/en/product/CC4076-65A
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 2225, currency: USD, year: 2026 }
     caseSize: 44.6

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/07/06/11/45/SRWZ24P9/SRWZ24P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/srwz24p9
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 45.6
     gender: men

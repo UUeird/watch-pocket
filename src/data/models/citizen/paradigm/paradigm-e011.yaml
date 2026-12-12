@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a6szsglvv9
       page: https://www.citizenwatch.com/us/en/product/EW1410-50E
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 25
     metals: [steel]

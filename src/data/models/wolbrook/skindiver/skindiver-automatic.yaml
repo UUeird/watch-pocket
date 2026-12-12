@@ -19,6 +19,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/22-SA-005-LR3-BLU-_HOP.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-hop-air-france
+      view: front
     price: { amount: 527, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -34,6 +35,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-automatic-french-military-green-dial-green-rubber-strap-22-sa-006-rb1-grn-le1.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-french-army-green
+      view: front
     price: { amount: 443, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -50,6 +52,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-automatic-celadon-green-dial-white-rubber-strap-22-SA-007-RB1-WIT-LE1.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-celadon-green
+      view: front
     price: { amount: 433, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -66,6 +69,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-automatic-150m-yellow-rubber-strap-front.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-yellow
+      view: front
     price: { amount: 443, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -82,6 +86,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-automatic-watch-sky-blue-dial-white-lum-sky-blue-rubber-strap-22-sa-014-rb1-ble.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-sky-blue
+      view: front
     price: { amount: 443, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -98,6 +103,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/22-SA-021-RB1-BLK.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-green-lum-black-pvd
+      view: front
     price: { amount: 443, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -114,6 +120,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-automatic-two-tone-watch-grey-sunray-dial-grey-rubber-strap-22-sa-031-rb1-gry.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-two-tone-grey-sunray
+      view: front
     price: { amount: 454, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -130,6 +137,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-automatic-two-tone-blue-sunray-dial-blue-rubber-strap-22-sa-034-rb1-blu.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-two-tone-blue-sunray
+      view: front
     price: { amount: 443, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -146,6 +154,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-automatic-two-tone-green-sunray-dial-black-rubber-strap-22-sa-035-rb1-blk.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-two-tone-green-sunray
+      view: front
     price: { amount: 443, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -162,6 +171,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-automatic-watch-black-dial-green-lum-black-rubber-strap-22-sa-001-rb1-blk-le1.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-green-lum-black-dial
+      view: front
     price: { amount: 433, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -178,6 +188,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-automatic-watch-black-dial-white-lum-black-rubber-strap-22-sa-002-rb1-blk.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch-black-dial
+      view: front
     price: { amount: 433, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -194,6 +205,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/products/skindiver-automatic-watch-black-dial-vintage-lum-military-green-rubber-strap-22-sa-003-rb1-grn-le1.jpg
       page: https://wolbrook.com/products/skindiver-automatic-watch
+      view: front
     price: { amount: 433, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

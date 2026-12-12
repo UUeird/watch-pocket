@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/t1qut6fcqb
       page: https://www.citizenwatch.com/us/en/product/AU1061-08W
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 40
     gender: men

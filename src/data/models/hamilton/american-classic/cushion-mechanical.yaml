@@ -14,6 +14,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h36109720_soldier.png
       page: https://www.hamiltonwatch.com/en-us/h36109710-american-classic-cushion-small-second-mechanical.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     movementType: mechanical
     winding: manual
@@ -21,6 +22,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h36109710_soldier.png
       page: https://www.hamiltonwatch.com/en-us/h36109720-american-classic-cushion-small-second-mechanical.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -36,6 +38,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h36119520_soldier.png
       page: https://www.hamiltonwatch.com/en-us/h36119520-american-classic-cushion-small-second-mechanical.html
+      view: front
     price: { amount: 1095, currency: USD, year: 2026 }
     caseSize: 30
     movementType: mechanical
@@ -44,6 +47,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h36129730_soldier_1.png
       page: https://www.hamiltonwatch.com/en-us/h36129730-american-classic-cushion-small-second-mechanical.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 34
     movementType: mechanical
@@ -52,6 +56,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h36139520_soldier.png
       page: https://www.hamiltonwatch.com/en-us/h36139520-american-classic-cushion-small-second-mechanical.html
+      view: front
     price: { amount: 1095, currency: USD, year: 2026 }
     caseSize: 34
     movementType: mechanical
@@ -60,6 +65,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h36149710_soldier.png
       page: https://www.hamiltonwatch.com/en-us/h36149710-american-classic-cushion-small-second-mechanical.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     movementType: mechanical
     winding: manual

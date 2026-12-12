@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/soldat_graphite_1_9bd55cf0-755d-4c75-979e-8789cf9c9d77.webp
       page: https://beaubleu-paris.com/products/la-piece-n-1-graphite
+      view: front
     price: { amount: 1890, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/soldat_champagne_3_eb35c95d-62db-4378-862f-8b7be9447ae8.webp
       page: https://beaubleu-paris.com/products/la-piece-n-1-champagne
+      view: front
     price: { amount: 1890, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/soldat_moka_4_65ea854d-0e3c-42c2-a7ce-d833b719dce6.webp
       page: https://beaubleu-paris.com/products/la-piece-n-1-moka
+      view: front
     price: { amount: 1790, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -58,6 +61,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/LP_SOLDAT_B_4.webp
       page: https://beaubleu-paris.com/products/la-piece-n-1-bleu-empire
+      view: front
     price: { amount: 1790, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -73,6 +77,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/LP_SOLDAT_-20.webp
       page: https://beaubleu-paris.com/products/la-piece-n-1-vert-olive
+      view: front
     price: { amount: 1890, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -88,6 +93,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/LP_SOLDAT_-23copie.webp
       page: https://beaubleu-paris.com/products/la-piece-n-1-lie-de-vin
+      view: front
     price: { amount: 1790, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

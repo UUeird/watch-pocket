@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/6niu212me2
       page: https://www.citizenwatch.com/us/en/product/CC3035-50E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 950, currency: USD, year: 2026 }
     caseSize: 44
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wahx662vot
       page: https://www.citizenwatch.com/us/en/product/CC3038-51E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 950, currency: USD, year: 2026 }
     caseSize: 44
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8f6qwyygqe
       page: https://www.citizenwatch.com/us/en/product/CC3039-08E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 44

@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/k7gjnpv45h
       page: https://www.citizenwatch.com/us/en/product/GA2000-53F
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 30
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mynoaojkdj
       page: https://www.citizenwatch.com/us/en/product/GA2002-07E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 30
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/njhfgb180z
       page: https://www.citizenwatch.com/us/en/product/GA2002-58E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 30

@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/beaubleu_B01_dynamique.webp
       page: https://beaubleu-paris.com/products/b01-le-dynamique
+      view: front
     price: { amount: 595, currency: EUR, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/beaubleu_B01_lumineux.webp
       page: https://beaubleu-paris.com/products/b01-le-lumineux
+      view: front
     price: { amount: 595, currency: EUR, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -38,6 +40,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/beaubleu_B01_mysterieux.webp
       page: https://beaubleu-paris.com/products/b01-le-mysterieux
+      view: front
     price: { amount: 595, currency: EUR, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -50,6 +53,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/beaubleu_B01_survolte.webp
       page: https://beaubleu-paris.com/products/b01-le-survolte
+      view: front
     price: { amount: 595, currency: EUR, year: 2026 }
     caseSize: 42
     metals: [steel]

@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kgf9zlbefs
       page: https://www.citizenwatch.com/us/en/product/AW1529-81W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 46

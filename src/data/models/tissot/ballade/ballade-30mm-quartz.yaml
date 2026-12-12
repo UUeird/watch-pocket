@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwc156fc32/product-pictures/28708fff-5110-44c3-bc37-6cf605673004_T156-010-11-331-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1560101133100.html
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 30
     gender: women
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwa1c2db31/product-pictures/66dac156-a4ed-4301-a55a-a4b81e3bf80a_T156-010-11-351-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1560101135100.html
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 30
     gender: women
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwa59adf0a/product-pictures/7ca9f853-bc0e-4530-86fb-93babef16754_T156-010-22-031-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1560102203100.html
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 30
     gender: women
@@ -68,6 +71,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw0dc9a63a/product-pictures/d0db28d7-5e5f-445e-98c0-a1e79dede3e2_T156-010-33-371-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1560103337100.html
+      view: front
     price: { amount: 515, currency: USD, year: 2026 }
     caseSize: 30
     gender: women

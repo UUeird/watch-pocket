@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/prospex/SPB155J1/SPB155J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/spb155j1
+      view: front
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/01/05/SPB249J1/SPB249J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/spb249j1
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/01/12/SPB289J1/SPB289J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/spb289j1
+      view: front
     price: { amount: 875, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]

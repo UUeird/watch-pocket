@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zxs9lakwzs
       page: https://www.citizenwatch.com/us/en/product/NB4014-56E
+      view: front
     price: { amount: 1295, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/00oilhzx2d
       page: https://www.citizenwatch.com/us/en/product/NB4018-04E
+      view: front
     price: { amount: 1095, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uheliadd9l
       page: https://www.citizenwatch.com/us/en/product/BM7581-59W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 40

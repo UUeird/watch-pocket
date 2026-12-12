@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/prospex/SPB177J1/SPB177J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/spb177j1
+      view: front
     price: { amount: 900, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]

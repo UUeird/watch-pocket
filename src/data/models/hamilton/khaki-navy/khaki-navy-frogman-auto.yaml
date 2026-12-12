@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h77825330_lowresweb.png
       page: https://www.hamiltonwatch.com/en-us/h77825330-khaki-navy-frogman-auto.html
+      view: front
     price: { amount: 1395, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h77825331_lowres.png
       page: https://www.hamiltonwatch.com/en-us/h77825331-khaki-navy-frogman-auto.html
+      view: front
     price: { amount: 1395, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -34,6 +36,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h77845330_lowresweb.png
       page: https://www.hamiltonwatch.com/en-us/h77845330-khaki-navy-frogman-auto.html
+      view: front
     price: { amount: 1545, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -41,6 +44,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h77855330.png
       page: https://www.hamiltonwatch.com/en-us/h77855330-khaki-navy-frogman-auto.html
+      view: front
     price: { amount: 1545, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wy0fpvt6og
       page: https://www.bulova.com/us/en/product/98L321
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 32

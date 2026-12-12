@@ -39,6 +39,7 @@ references:
   - ref: "16520"
     photos:
       - file: ../../../photos/rolex/cosmograph-daytona/cosmograph-daytona.jpg
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:RolexDaytona.jpg
           license: CC BY-SA 3.0

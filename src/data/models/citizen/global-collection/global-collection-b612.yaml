@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/emjxwigdab
       page: https://www.citizenwatch.com/us/en/product/CA0693-04A
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

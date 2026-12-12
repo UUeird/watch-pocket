@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/1104-gmw-bz5000/img02.jpg
       page: https://www.casio.com/intl/news/2025/1104-gmw-bz5000/
+      view: front
     periods: [{ from: 2025 }]
     caseColors: [{ color: silver }]
     movementType: quartz
@@ -17,6 +18,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/1104-gmw-bz5000/img03.jpg
       page: https://www.casio.com/intl/news/2025/1104-gmw-bz5000/
+      view: front
     periods: [{ from: 2025 }]
     caseColors: [{ color: black }]
     movementType: quartz
@@ -25,6 +27,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/1104-gmw-bz5000/img04.jpg
       page: https://www.casio.com/intl/news/2025/1104-gmw-bz5000/
+      view: front
     periods: [{ from: 2025 }]
     caseColors: [{ color: gold }]
     movementType: quartz

@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/powcsbhcsg
       page: https://www.citizenwatch.com/us/en/product/CA0720-54H
+      view: front
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ziatgiiz0k
       page: https://www.citizenwatch.com/us/en/product/CA0727-04E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 44
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/3l27nqo0to
       page: https://www.citizenwatch.com/us/en/product/CA0727-12E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 44

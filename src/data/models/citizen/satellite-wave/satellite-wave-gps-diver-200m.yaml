@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/z6gpjn60wq
       page: https://www.citizenwatch.com/us/en/product/CC5001-00W
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 1350, currency: USD, year: 2026 }
     caseSize: 47
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kpb1oslxcl
       page: https://www.citizenwatch.com/us/en/product/CC5006-06L
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 1395, currency: USD, year: 2026 }
     caseSize: 47

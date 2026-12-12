@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h32515145.png
       page: https://www.hamiltonwatch.com/en-us/h32515145-jazzmaster-viewmatic-auto.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h32515155.png
       page: https://www.hamiltonwatch.com/en-us/h32515155-jazzmaster-day-date-auto.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -33,6 +35,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h32515555.png
       page: https://www.hamiltonwatch.com/en-us/h32515555-jazzmaster-day-date-auto.html
+      view: front
     price: { amount: 945, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

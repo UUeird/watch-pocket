@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/s1vrfeawzr
       page: https://www.citizenwatch.com/us/en/product/AT2050-56E
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8dgunur1s3
       page: https://www.citizenwatch.com/us/en/product/AT2055-52G
+      view: front
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 40
     gender: men

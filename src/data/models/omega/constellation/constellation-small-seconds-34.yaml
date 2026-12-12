@@ -14,6 +14,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13110342002001-aa662e.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13110342002001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13110342002001
     price: { amount: 8000, currency: USD, year: 2026 }
     caseSize: 34
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13110342053001-16868b.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13110342053001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13110342053001
     price: { amount: 9400, currency: USD, year: 2026 }
     caseSize: 34
@@ -46,6 +48,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13120342063001-76f1ab.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13120342063001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13120342063001
     price: { amount: 14600, currency: USD, year: 2026 }
     caseSize: 34
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13128342055001-62bfbf.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13128342055001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13128342055001
     price: { amount: 19100, currency: USD, year: 2026 }
     caseSize: 34
@@ -79,6 +83,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13158342061001-d3fb9d.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13158342061001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-small-seconds-34-mm-13158342061001
     price: { amount: 32200, currency: USD, year: 2026 }
     caseSize: 34

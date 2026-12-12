@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70205140.png
       page: https://www.hamiltonwatch.com/en-us/h70205140-khaki-field-titanium-auto.html
+      view: front
     price: { amount: 1295, currency: USD, year: 2026 }
     metals: [titanium]
     movementType: mechanical
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70205830.png
       page: https://www.hamiltonwatch.com/en-us/h70205830-khaki-field-titanium-auto.html
+      view: front
     price: { amount: 1075, currency: USD, year: 2026 }
     caseSize: 38
     metals: [titanium]
@@ -39,6 +41,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70545140.png
       page: https://www.hamiltonwatch.com/en-us/h70545140-khaki-field-auto.html
+      view: front
     price: { amount: 1345, currency: USD, year: 2026 }
     metals: [titanium]
     movementType: mechanical
@@ -47,6 +50,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70545540_lowresweb.png
       page: https://www.hamiltonwatch.com/en-us/h70545540-khaki-field-titanium-auto.html
+      view: front
     price: { amount: 1195, currency: USD, year: 2026 }
     metals: [titanium]
     movementType: mechanical
@@ -55,6 +59,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70545550.png
       page: https://www.hamiltonwatch.com/en-us/h70545550-khaki-field-auto.html
+      view: front
     price: { amount: 1195, currency: USD, year: 2026 }
     metals: [titanium]
     movementType: mechanical
@@ -63,6 +68,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70575733.png
       page: https://www.hamiltonwatch.com/en-us/h70575733-khaki-field-titanium-auto.html
+      view: front
     price: { amount: 1245, currency: USD, year: 2026 }
     metals: [titanium]
     movementType: mechanical
@@ -71,12 +77,14 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70645533.png
       page: https://www.hamiltonwatch.com/en-us/h70645533-khaki-field-titanium-far-cry-6.html
+      view: front
     price: { amount: 1195, currency: USD, year: 2026 }
     metals: [titanium]
   - ref: H70665533
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70665533.png
       page: https://www.hamiltonwatch.com/en-us/h70665533-khaki-field-auto.html
+      view: front
     price: { amount: 1245, currency: USD, year: 2026 }
     metals: [titanium]
     movementType: mechanical

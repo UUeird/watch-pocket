@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/05/31/21/22/SUR579P1/SUR579P1.png
       page: https://www.seikowatches.com/us-en/products/diamondcollection/sur579
+      view: front
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 32
     gender: women

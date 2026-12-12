@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw6942e1a9/product-pictures/dd483b2a-1a26-4548-a9da-917295a9d913_T150-217-11-111-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1502171111100.html
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 36
     gender: women
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw0d613a46/product-pictures/660bfe97-9551-4fbf-994e-510f7a32883b_T150-217-11-131-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1502171113100.html
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 36
     gender: women
@@ -39,6 +41,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwabd5c47b/product-pictures/1e9795fd-64ee-460b-9a9d-3667dd7a7b43_T150-217-22-111-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1502172211100.html
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 36
     gender: women

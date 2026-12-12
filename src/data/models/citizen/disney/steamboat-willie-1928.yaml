@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xguj4fbwaq
       page: https://www.citizenwatch.com/us/en/product/AW1788-07W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 40

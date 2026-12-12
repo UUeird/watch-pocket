@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/k6ri172xqa
       page: https://www.citizenwatch.com/us/en/product/FE7053-51X
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 35
     metals: [steel]
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4mtkzm2c9h
       page: https://www.citizenwatch.com/us/en/product/FE7056-02D
+      view: front
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 35
     metals: [steel]
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/brhqx9jhto
       page: https://www.citizenwatch.com/us/en/product/FE7073-54A
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -57,6 +60,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/osdkyylqlq
       page: https://www.citizenwatch.com/us/en/product/FE7073-71A
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]

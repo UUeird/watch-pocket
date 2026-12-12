@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/y23hh658xu
       page: https://www.citizenwatch.com/us/en/product/EM0460-50N
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]

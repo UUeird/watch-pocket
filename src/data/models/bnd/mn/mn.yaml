@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://bnd-watches.com/wp-content/uploads/2025/11/BND-Watches-Vue-de-face-VERT.webp
       page: https://bnd-watches.com/produit/mnkha/
+      view: front
     price: { amount: 495, currency: EUR, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://bnd-watches.com/wp-content/uploads/2025/11/BND-Watches-Vue-de-face-BLANC.webp
       page: https://bnd-watches.com/produit/mnwhi/
+      view: front
     price: { amount: 495, currency: EUR, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -46,6 +48,7 @@ references:
     officialPhoto:
       src: https://bnd-watches.com/wp-content/uploads/2025/11/BND-Watches-Vue-de-face-GRIS.webp
       page: https://bnd-watches.com/produit/mngra/
+      view: front
     price: { amount: 495, currency: EUR, year: 2026 }
     caseSize: 39.5
     metals: [steel]

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/udhjhh3mam
       page: https://www.citizenwatch.com/us/en/product/BL8090-51E
+      view: front
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 42
     gender: men
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/x4xflexsic
       page: https://www.citizenwatch.com/us/en/product/BL8097-52E
+      view: front
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

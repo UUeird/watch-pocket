@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2026/05/IMG_1219.jpg
       page: https://www.horloscaphe-watches-paris.com/product/dive-watch-nc003-gmt-300-m-toolwatch/
+      view: front
     price: { amount: 3, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

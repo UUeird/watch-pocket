@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/22/SRPE27K1/SRPE27K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/srpe27
+      view: front
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 42.4
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/39/SRPG57K1/SRPG57K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/srpg57
+      view: front
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 42.4
     metals: [steel]

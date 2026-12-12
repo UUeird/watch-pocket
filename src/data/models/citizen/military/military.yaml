@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jwk3qqw2n2
       page: https://www.citizenwatch.com/us/en/product/AT0205-01E
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 39
     gender: men
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xl2q6m0imp
       page: https://www.citizenwatch.com/us/en/product/AT0205-52E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 39

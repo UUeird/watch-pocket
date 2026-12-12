@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/unzqmn6pms
       page: https://www.bulova.com/us/en/product/96A346
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 875, currency: USD, year: 2026 }
     caseSize: 40.5
@@ -31,6 +32,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/z5qtdzjuoy
       page: https://www.bulova.com/us/en/product/97A204
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 925, currency: USD, year: 2026 }
     caseSize: 40.5
@@ -51,6 +53,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8ygbpzyi5d
       page: https://www.bulova.com/us/en/product/97A205
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 850, currency: USD, year: 2026 }
     caseSize: 40.5

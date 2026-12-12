@@ -14,6 +14,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/files/SYE-Start-Your-engine-MOT1ON-Automatic-24-Estoril-Carbon_black-MAFE-ES-CB.webp
       page: https://www.syewatches.com/products/mot1on-automatic-24-estoril
+      view: front
     price: { amount: 799, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/files/SYE-Start-Your-engine-MOT1ON-Automatic-24-Bullitt-Titanium-Shadow-MATI-BU-SH.webp
       page: https://www.syewatches.com/products/mot1on-automatic-24-bullitt-titanium
+      view: front
     price: { amount: 850, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [titanium]
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/products/SYE_Start_Your_engine_MOT1ON_Automatic_24_Pebble_Carbon_black_packshot_MAFE-PE-CB_1000px.jpg
       page: https://www.syewatches.com/products/mot1on-automatic-24-pebble
+      view: front
     price: { amount: 799, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -59,6 +62,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/products/SYE_Start-Your-Engine_MOT1ON_Automatic_24_Black_edition_Carbon_black.jpg
       page: https://www.syewatches.com/products/sye-mot1on-automatic-24-black-edition
+      view: front
     price: { amount: 799, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -74,6 +78,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/products/SYE_Start-Your-Engine_MOT1ON_Automatic_24_Silver_edition_Whiskey.jpg
       page: https://www.syewatches.com/products/sye-mot1on-automatic-24-silver-edition
+      view: front
     price: { amount: 799, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -89,6 +94,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/files/SYE-Start-Your-engine-MOT1ON-Automatic_24-CUT_7-black-DLC-Shadow-MAFE-C7-SH-1200px.jpg
       page: https://www.syewatches.com/products/automatic-24-cut-7-black-dlc-steel-watch
+      view: front
     price: { amount: 850, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [steel]

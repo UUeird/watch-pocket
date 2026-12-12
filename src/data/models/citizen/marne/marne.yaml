@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kcjjmtzuit
       page: https://www.citizenwatch.com/us/en/product/EO1100-57A
+      view: front
     price: { amount: 1695, currency: USD, year: 2026 }
     caseSize: 33
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/7z8imbij7o
       page: https://www.citizenwatch.com/us/en/product/EO1116-57A
+      view: front
     periods: [{ from: 2013 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 33

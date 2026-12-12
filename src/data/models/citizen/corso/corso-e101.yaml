@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jbfchbkkoz
       page: https://www.citizenwatch.com/us/en/product/BM8224-51E
+      view: front
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 35
     gender: men
@@ -32,6 +33,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/q2l8t27j7s
       page: https://www.citizenwatch.com/us/en/product/BM8400-50A
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/drnn2adafe
       page: https://www.citizenwatch.com/us/en/product/BM8400-50L
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 39
     gender: men
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/cgpodjyxxl
       page: https://www.citizenwatch.com/us/en/product/BM8402-54P
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 39
     gender: men
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/eyf2sa6lze
       page: https://www.citizenwatch.com/us/en/product/BM8404-59L
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 39
     gender: men
@@ -94,6 +99,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qtnldzgarx
       page: https://www.citizenwatch.com/us/en/product/BM8430-59E
+      view: front
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 37
     gender: men
@@ -109,6 +115,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ismucoz1ny
       page: https://www.citizenwatch.com/us/en/product/BM8452-99P
+      view: front
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 36
     gender: men
@@ -125,6 +132,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/f9go1bkp8m
       page: https://www.citizenwatch.com/us/en/product/BM8454-93A
+      view: front
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 36
     gender: men

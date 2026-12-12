@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qpdfk96edr
       page: https://www.citizenwatch.com/us/en/product/EM0124-57B
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 29
     metals: [steel]

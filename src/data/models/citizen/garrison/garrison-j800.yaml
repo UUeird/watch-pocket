@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/i0u2miohd4
       page: https://www.citizenwatch.com/us/en/product/AW0050-82E
+      view: front
     periods: [{ from: 2016 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 43

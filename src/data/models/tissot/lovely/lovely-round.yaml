@@ -20,6 +20,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw01c25ef9/product-pictures/903ddf4a-a5b7-45c6-ad60-7436359e9b48_T058-009-11-031-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T0580091103100.html
+      view: front
     price: { amount: 400, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women
@@ -46,6 +47,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw2cde2a2b/product-pictures/8028383e-9244-4b79-af63-87955251dc93_T140-009-11-111-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T1400091111100.html
+      view: front
     price: { amount: 400, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women
@@ -60,6 +62,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwf1894625/product-pictures/5e136660-8ec8-4b18-8669-1298c68189c5_T140-009-22-111-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1400092211100.html
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women
@@ -75,6 +78,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw8a6d4fb5/product-pictures/d5b02d5c-b7db-43fc-aa38-fc6132a345d8_T140-009-22-111-01_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1400092211101.html
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women
@@ -90,6 +94,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw116239b9/product-pictures/90f81cee-d390-487f-a5aa-eb537eed5f2e_T140-009-36-041-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T1400093604100.html
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women
@@ -104,6 +109,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwc70ec713/product-pictures/4fc7a4dc-28b3-4d32-857e-162075fab5cd_T140-009-36-091-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T1400093609100.html
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women
@@ -118,6 +124,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw5763c5e7/product-pictures/42a176f6-271a-47d7-8c6c-cb08dd71a464_T140-009-36-371-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T1400093637100.html
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women
@@ -144,6 +151,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw2581e767/product-pictures/fa3d08fa-b0aa-4f35-8416-caef67e0dfd1_T140-009-63-026-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1400096302600.html
+      view: front
     price: { amount: 770, currency: USD, year: 2026 }
     caseSize: 19.5
     gender: women

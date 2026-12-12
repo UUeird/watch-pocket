@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2023/11/IMG_0842-scaled.jpg
       page: https://www.horloscaphe-watches-paris.com/product/dive-watch-made-in-france-military-nc003/
+      view: front
     price: { amount: 3, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2026/05/IMG_1314.jpg
       page: https://www.horloscaphe-watches-paris.com/product/watch-nc-003-orange/
+      view: front
     price: { amount: 3, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2023/11/IMG_0858-scaled.jpg
       page: https://www.horloscaphe-watches-paris.com/product/watch-nc-003-scaphtek/
+      view: front
     price: { amount: 3, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -54,6 +57,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2023/11/IMG_0824-scaled.jpg
       page: https://www.horloscaphe-watches-paris.com/product/watch-nc-003-fluide/
+      view: front
     price: { amount: 4, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

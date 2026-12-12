@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9nkdpxwna7
       page: https://www.citizenwatch.com/us/en/product/BY3005-56E
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 46
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/skzsmjtw4k
       page: https://www.citizenwatch.com/us/en/product/BY3005-56G
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 875, currency: USD, year: 2026 }
     caseSize: 46
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tyoeayzea7
       page: https://www.citizenwatch.com/us/en/product/BY3006-53H
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 825, currency: USD, year: 2026 }
     caseSize: 46
