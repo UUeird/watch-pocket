@@ -148,7 +148,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                       </>
                     ))}
                 </td>
-                <td class="cap">{brand.data.segment && label(brand.data.segment)}</td>
+                <td class="cap nowrap">{brand.data.segment && label(brand.data.segment)}</td>
                 <td class="measure">
                   {(() => {
                     const value = measures.get(brand.id)!.values[column.id];
