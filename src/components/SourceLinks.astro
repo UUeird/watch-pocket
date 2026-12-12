@@ -6,13 +6,21 @@ interface Props {
 }
 
 const { sources } = Astro.props;
+// Each link is named by its site; a second page from the same site is numbered, so two never read the same.
+const seen = new Map<string, number>();
+const labels = sources.map((source) => {
+  const host = sourceHost(source);
+  const count = (seen.get(host) ?? 0) + 1;
+  seen.set(host, count);
+  return count === 1 ? host : `${host} (${count})`;
+});
 ---
 
 {
   sources.map((source, index) => (
     <>
       {index > 0 && ', '}
-      <a href={source}>{sourceHost(source)}</a>
+      <a href={source}>{labels[index]}</a>
     </>
   ))
 }

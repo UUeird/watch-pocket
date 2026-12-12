@@ -1,0 +1,16 @@
+---
+// A country as a small pill, its flag and name, linking to its page: a brand's nation of origin at the head of its
+// page.
+import { countryHref } from '../lib/catalog';
+import type { CountryName } from '../lib/countries';
+import Flag from './Flag.astro';
+
+interface Props {
+  country: CountryName;
+  class?: string;
+}
+
+const { country, class: className } = Astro.props;
+---
+
+<a class:list={['badge', 'country-badge', className]} href={countryHref(country)} title="Nation of origin"><Flag country={country} /> {country}</a>

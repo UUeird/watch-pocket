@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
+import CountryBadge from '../../components/CountryBadge.astro';
 import CountryLink from '../../components/CountryLink.astro';
 import Holdings from '../../components/Holdings.astro';
 import Logo from '../../components/Logo.astro';
@@ -10,6 +11,7 @@ import Timeline from '../../components/Timeline.astro';
 import { heldBy, ownerSection } from '../../lib/timeline';
 import { linePhotos, movementPhotos } from '../../lib/tile-photos';
 import Sources from '../../components/Sources.astro';
+import WebsiteBadge from '../../components/WebsiteBadge.astro';
 import { brandStatus, controlNames, formatPeriods, formatStake, href, label, lineHref, loadCatalog, movementHref, ownerHref, plural, type Brand } from '../../lib/catalog';
 
 export async function getStaticPaths() {
@@ -46,9 +48,15 @@ const descriptors = [segment, brandStatus(brand)];
 
 <Base title={name}>
   <Breadcrumb brand={brand} self />
-  <Logo name={name} record={brand} />
-  <h1>{name}</h1>
-  <p class="lede cap">{descriptors.filter((value) => typeof value === 'string').map(label).join(' · ')}</p>
+  <Logo name={name} record={brand}>{origin && <CountryBadge slot="corner" country={origin} />}</Logo>
+  <div class="title-row">
+    <h1>{name}</h1>
+    {origin && !brand.data.logo && <CountryBadge country={origin} />}
+  </div>
+  <p class="lede">
+    <span class="cap">{descriptors.filter((value) => typeof value === 'string').map(label).join(' · ')}</span>
+    {website && <WebsiteBadge url={website} />}
+  </p>
 
   <dl class="facts">
     {
@@ -57,7 +65,11 @@ const descriptors = [segment, brandStatus(brand)];
           <dt>Owned by</dt>
           <dd>
             {currentOwnership.length === 0
-              ? 'Independent'
+              ? independent && (
+                  <>
+                    Independent (<SourceLinks sources={independent.sources} />)
+                  </>
+                )
               : currentOwnership.map((record, index) => (
                   <>
                     {index > 0 && '; '}
@@ -91,16 +103,6 @@ const descriptors = [segment, brandStatus(brand)];
         <>
           <dt>Makes</dt>
           <dd>{makes.map(label).join(', ').replace(/^./, (first) => first.toUpperCase())}</dd>
-        </>
-      )
-    }
-    {
-      origin && (
-        <>
-          <dt>Nation of origin</dt>
-          <dd>
-            <CountryLink country={origin} />
-          </dd>
         </>
       )
     }
@@ -153,16 +155,6 @@ const descriptors = [segment, brandStatus(brand)];
           <dt>Production</dt>
           <dd>
             {production.units.toLocaleString('en')} watches a year ({production.year})
-          </dd>
-        </>
-      )
-    }
-    {
-      website && (
-        <>
-          <dt>Website</dt>
-          <dd>
-            <a href={website}>{website}</a>
           </dd>
         </>
       )
@@ -227,18 +219,10 @@ const descriptors = [segment, brandStatus(brand)];
     )
   }
 
-  <h2>Ownership</h2>
   {
-    independent && (
-      <p>
-        Independent today: no group or other company owns it. Source: <SourceLinks sources={independent.sources} />
-      </p>
-    )
-  }
-  {
-    ownership.length === 0 ? (
-      !independent && <p>No owner on record.</p>
-    ) : (
+    ownership.length > 0 && (
+      <>
+      <h2>Ownership</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -271,6 +255,7 @@ const descriptors = [segment, brandStatus(brand)];
           </tbody>
         </table>
       </div>
+      </>
     )
   }
 
@@ -336,6 +321,25 @@ const descriptors = [segment, brandStatus(brand)];
 </Base>
 
 <style>
+  .title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 12px;
+    margin-bottom: 8px;
+  }
+
+  .title-row h1 {
+    margin: 0;
+  }
+
+  .lede {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+  }
+
   .timeline-note {
     margin: -4px 0 12px;
     color: var(--muted);
