@@ -139,7 +139,7 @@ test.describe('References filters', () => {
   });
 
   test('search matches a model number', async ({ page }) => {
-    await page.getByPlaceholder('Search reference and model numbers').fill('A2999');
+    await page.getByPlaceholder('Search references, nicknames and model numbers').fill('A2999');
     const rows = visibleRows(page, 'references');
     expect(await rows.count()).toBeGreaterThan(0);
     for (const reference of await column(rows, 2)) expect(reference).toContain('Series 10, 46 mm');

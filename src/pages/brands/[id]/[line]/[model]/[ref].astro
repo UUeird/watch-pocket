@@ -10,6 +10,7 @@ import {
   describeBracelet,
   describeDial,
   describeModelNumber,
+  describeNicknames,
   formatPeriods,
   label,
   loadCatalog,
@@ -35,6 +36,9 @@ const { ref, periods, price, caseSize, lugWidth, gender, metals, caseColors, mod
 const discontinued = periods.at(-1)?.to !== undefined;
 // Each fact with whether it reads from a fixed vocabulary (`rose-gold`), which is capitalized for display.
 const facts: [string, string | undefined, boolean?][] = [
+  // A brand that numbers none of its watches has its references named instead, which the page says rather than leave
+  // the name to pass for a number.
+  ['Reference number', brand.data.unnumberedReferences ? `None; ${brand.data.name} doesn't number its watches` : undefined],
   ['On sale', formatPeriods(periods) || 'Not recorded'],
   ['List price', price && `${price.currency} ${price.amount.toLocaleString('en-US')} (${price.year})`],
   ['Case size', caseSize ? `${caseSize} mm` : undefined],
@@ -58,7 +62,7 @@ const shown = facts.filter(([, value]) => value);
   <div class="head">
     <div class="title">
       <h1>{ref}</h1>
-      <p class="lede">{[referenceName(reference, model.data.references), 'Reference'].filter(Boolean).join(' · ')}{periods.length > 0 && (discontinued ? ' · discontinued' : ' · current')}</p>
+      <p class="lede">{[describeNicknames(reference), referenceName(reference, model.data.references), 'Reference'].filter(Boolean).join(' · ')}{periods.length > 0 && (discontinued ? ' · discontinued' : ' · current')}</p>
     </div>
     <div class="photo">
       <ModelPhoto model={model} brandName={brand.data.name} reference={reference} />

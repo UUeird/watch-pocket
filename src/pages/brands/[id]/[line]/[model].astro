@@ -14,6 +14,7 @@ import {
   describeComplications,
   describeBracelet,
   describeDial,
+  describeNicknames,
   formatPeriods,
   href,
   label,
@@ -119,7 +120,9 @@ const showThumbs = references.some((reference) => thumbOf(reference));
         tiles={references.map((reference) => ({
           href: refHref(model, reference),
           title: reference.ref,
-          detail: [referenceName(reference, references, { withSize: false }), formatPeriods(reference.periods)].filter(Boolean).join(' · '),
+          detail: [describeNicknames(reference), referenceName(reference, references, { withSize: false }), formatPeriods(reference.periods)]
+            .filter(Boolean)
+            .join(' · '),
           badge: reference.caseSize ? `${reference.caseSize}mm` : undefined,
           photos: referencePhotos(model, reference, brand.data.name),
         }))}
@@ -153,8 +156,9 @@ const showThumbs = references.some((reference) => thumbOf(reference));
                   })()}
                 </td>
               )}
-              <td class="num">
+              <td class:list={{ num: !brand.data.unnumberedReferences }}>
                 <a href={refHref(model, reference)}>{reference.ref}</a>
+                {reference.nicknames.length > 0 && <span class="nickname">{describeNicknames(reference)}</span>}
               </td>
               {columns.map(({ value, kind }) => <td class={kind}>{value(reference)}</td>)}
             </tr>
