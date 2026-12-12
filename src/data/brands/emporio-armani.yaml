@@ -8,8 +8,6 @@ origin: Italy
 periods: [{ from: 1981 }]
 segment: budget
 makes: [mechanical-watches, smartwatches]
-tags:
-  - fashion
 licensees:
   - licensee: fossil-group
 ownership:

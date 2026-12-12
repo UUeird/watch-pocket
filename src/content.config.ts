@@ -316,10 +316,6 @@ const brands = defineCollection({
             ]),
           )
           .default([]),
-        // What kind of business it is, where that is not simply a watch brand. A brand can carry several.
-        tags: z
-          .array(z.enum(["fashion", "direct-to-consumer", "early-digital"]))
-          .default([]),
         copycat: z.boolean().default(false),
         // How much research effort the brand gets. Normally computed (see `brandTier` in src/lib/consistency.ts):
         // core for brands with lines or revenue or production figures, notable for those with a Wikipedia source,

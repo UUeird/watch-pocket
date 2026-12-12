@@ -7,8 +7,6 @@ origin: Italy
 periods: [{ from: 1978 }]
 segment: budget
 makes: [smartwatches]
-tags:
-  - fashion
 licensees:
   - licensee: fossil-group
 logoBackground: '#e92d31'

@@ -7,8 +7,6 @@ origin: United States
 periods: [{ from: 1981 }]
 segment: budget
 makes: [quartz-watches, smartwatches]
-tags:
-  - fashion
 licensees:
   - licensee: timex-group
 sources:

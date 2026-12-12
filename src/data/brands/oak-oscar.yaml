@@ -2,8 +2,6 @@ name: Oak & Oscar
 origin: United States
 periods: [{ from: 2015 }]
 segment: mid-range
-tags:
-  - direct-to-consumer
 sources:
   - https://www.fox32chicago.com/news/chicago-watchmaker-oak-oscar
 control: private

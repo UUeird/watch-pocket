@@ -11,8 +11,6 @@ origin: United States
 periods: [{ from: 1985 }]
 segment: budget
 makes: [quartz-watches, smartwatches]
-tags:
-  - fashion
 licensees:
   - licensee: movado-group
 logoBackground: '#001c4b'

@@ -2,8 +2,6 @@ name: iTouch
 origin: United States
 status: active
 segment: budget
-tags:
-  - fashion
 ownership:
   - owner: american-exchange
     basis: reported

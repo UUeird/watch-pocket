@@ -3,8 +3,6 @@ origin: United States
 periods: [{ from: 2013 }]
 segment: budget
 makes: [quartz-watches]
-tags:
-  - direct-to-consumer
 ownership:
   - owner: movado-group
     from: 2018

@@ -7,8 +7,6 @@ origin: Germany
 periods: [{ from: 1924 }]
 segment: budget
 makes: [mechanical-watches, quartz-watches]
-tags:
-  - fashion
 licensees:
   - licensee: movado-group
 sources:
