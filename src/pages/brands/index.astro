@@ -257,7 +257,14 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
 <style>
   /* The A–Z bar is the header's first row, so it spans the table and stays pinned with the labels, which pin just
      under it at its measured height (--az-height). */
+  /* The table's collapsed top border doesn't pin with the header, so rows scrolling under it showed through a hairline
+     above the bar. The table has no top border here; the bar draws its own top line instead. */
+  .brand-list table {
+    border-top: 0;
+  }
+
   .az-row th {
+    box-shadow: inset 0 1px 0 var(--line);
     min-height: 36px;
     padding: 4px 8px;
     box-sizing: border-box;

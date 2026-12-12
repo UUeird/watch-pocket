@@ -260,7 +260,7 @@ const current = (path: string) => {
       outline: 2px solid var(--muted);
     }
 
-    nav {
+    #site-nav {
       display: none;
       flex-basis: 100%;
       flex-direction: column;
@@ -269,16 +269,16 @@ const current = (path: string) => {
       border-top: 1px solid var(--line);
     }
 
-    .menu-toggle[aria-expanded='true'] + nav {
+    .menu-toggle[aria-expanded='true'] + #site-nav {
       display: flex;
     }
 
-    nav a {
+    #site-nav a {
       padding: 10px 0;
       border-bottom: 1px solid var(--line);
     }
 
-    nav a:last-child {
+    #site-nav a:last-child {
       border-bottom: 0;
     }
 
