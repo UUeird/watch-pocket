@@ -51,6 +51,9 @@ const { name, references, sources, website, style, theme } = model.data;
 const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
 // The compare table's columns after the reference itself. `num` cells keep figures whole; `cap` capitalizes a fixed
 // vocabulary (`rose-gold`). A column no reference here has a value for is left out.
+// Dial and Bracelet read plural only where some reference here offers more than one.
+const plainOrMany = (one: string, many: string, count: (reference: Reference) => number) =>
+  references.some((reference) => count(reference) > 1) ? many : one;
 const columns = (
   [
     { name: 'Name', kind: '', value: (reference: Reference) => referenceName(reference, references) ?? '' },
@@ -64,8 +67,8 @@ const columns = (
     { name: 'Crystal', kind: 'cap', value: (reference: Reference) => reference.crystal },
     { name: 'Movement', kind: 'num', value: (reference: Reference) => describeMovement(reference) },
     { name: 'Complications', kind: 'cap', value: (reference: Reference) => describeComplications(reference.complications) },
-    { name: 'Dials', kind: 'cap', value: (reference: Reference) => reference.dials.map(describeDial).join(', ') },
-    { name: 'Bracelets', kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
+    { name: plainOrMany('Dial', 'Dials', (reference) => reference.dials.length), kind: 'cap', value: (reference: Reference) => reference.dials.map(describeDial).join(', ') },
+    { name: plainOrMany('Bracelet', 'Bracelets', (reference) => reference.bracelets.length), kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
   ] as const
 ).filter(({ value }) => references.some((reference) => value(reference)));
 // Each reference's first photo of its own, small; a stand-in photo of the model is left out here.

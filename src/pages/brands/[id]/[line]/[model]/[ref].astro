@@ -46,8 +46,8 @@ const facts: [string, string | undefined, boolean?][] = [
   ['Crystal', crystal, true],
   ['Movement', describeMovement({ ...reference, movement: reference.movement ?? (calibre && `${calibreMaker} ${calibre.data.name}`) })],
   ['Complications', describeComplications(complications), true],
-  ['Dials', dials.map(describeDial).join(', '), true],
-  ['Bracelets', bracelets.map(describeBracelet).join(', '), true],
+  [dials.length > 1 ? 'Dials' : 'Dial', dials.map(describeDial).join(', '), true],
+  [bracelets.length > 1 ? 'Bracelets' : 'Bracelet', bracelets.map(describeBracelet).join(', '), true],
 ];
 const shown = facts.filter(([, value]) => value);
 ---
