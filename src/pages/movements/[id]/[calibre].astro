@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../../../layouts/Base.astro';
 import Sources from '../../../components/Sources.astro';
 import Tiles from '../../../components/Tiles.astro';
@@ -31,9 +32,11 @@ interface Props {
 
 const { movement, maker } = Astro.props;
 const { movementsById, usersOf, versionsOf } = await loadCatalog(Astro.request);
-const { name, description, movementType, winding, designedFor, seconds, complications, diameter, height, jewels, frequency, powerReserve, basedOn, periods, website, sources } =
+const { photos, name, description, movementType, winding, designedFor, seconds, complications, diameter, height, jewels, frequency, powerReserve, basedOn, periods, website, sources } =
   movement.data;
 const base = basedOn && movementsById.get(basedOn.id);
+// The movement's own photo, where we have one, shown beside its facts with its credit under it.
+const photo = photos[0];
 const versions = versionsOf(movement.id);
 const users = usersOf(movement.id);
 const facts: [string, string | undefined][] = [
@@ -55,6 +58,19 @@ const facts: [string, string | undefined][] = [
   <p class="lede">Movement</p>
   {description && <p class="description">{description}</p>}
 
+  <div class:list={['head', { 'with-photo': photo }]}>
+  {
+    photo && (
+      <figure class="photo">
+        <Image src={photo.file} alt={`${maker.data.name} ${name} movement`} widths={[320, 640]} sizes="320px" />
+        <figcaption>
+          Photo{photo.credit.author && ` by ${photo.credit.author}`} ·{' '}
+          {photo.credit.licenseUrl ? <a href={photo.credit.licenseUrl}>{photo.credit.license}</a> : photo.credit.license} ·{' '}
+          <a href={photo.credit.source}>Source</a>
+        </figcaption>
+      </figure>
+    )
+  }
   <dl class="facts">
     <dt>Maker</dt>
     <dd>
@@ -106,6 +122,7 @@ const facts: [string, string | undefined][] = [
       )
     }
   </dl>
+  </div>
 
   <h2>Watches using it</h2>
   {
@@ -131,6 +148,45 @@ const facts: [string, string | undefined][] = [
 </Base>
 
 <style>
+  /* On a wide screen the photo sits to the right of the facts; on a narrow one it comes first. */
+  .head.with-photo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    grid-template-areas: 'facts photo';
+    gap: 24px;
+    align-items: start;
+  }
+
+  .head .facts {
+    grid-area: facts;
+  }
+
+  .photo {
+    grid-area: photo;
+    margin: 0;
+  }
+
+  .photo :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+
+  figcaption {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 0.75rem;
+  }
+
+  @media (max-width: 700px) {
+    .head.with-photo {
+      grid-template-columns: 1fr;
+      grid-template-areas: 'photo' 'facts';
+    }
+  }
+
   .description {
     max-width: 65ch;
     margin: -8px 0 24px;

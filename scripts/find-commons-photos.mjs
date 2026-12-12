@@ -5,6 +5,7 @@
 //   npm run photos:commons
 //   npm run photos:commons -- --brand richard-mille
 //   npm run photos:commons -- --brand rolex --refs   # also searches each reference number
+//   npm run photos:commons -- --movements             # calibres instead of models
 //
 // Each candidate lists, as `refs`, the model's references its title, description or categories name, so it can go to
 // that reference (`photos:add -- … --ref <ref>`) where the reference looks unlike the others.
@@ -16,6 +17,7 @@ import { freeLicense, headersFor, load, refsNamed } from './lib/data.mjs';
 const args = process.argv.slice(2);
 const brandOnly = args.includes('--brand') ? args[args.indexOf('--brand') + 1] : undefined;
 const byRef = args.includes('--refs');
+const forMovements = args.includes('--movements');
 
 const api = 'https://commons.wikimedia.org/w/api.php';
 
@@ -61,7 +63,13 @@ async function candidates(query) {
 }
 
 const brands = new Map(load('brands').map((brand) => [brand.id, brand.data]));
-const models = load('models').filter((model) => !brandOnly || model.id.startsWith(`${brandOnly}/`));
+// A calibre is searched as its maker names it: "Unitas" 6497. One made for another brand (ETA's Hamilton H-10) is
+// searched under that brand's name, which is how it is known.
+const calibreQuery = (movement) => {
+  const sold = movement.data.description?.match(/^Made by \S+ for (\S+),/)?.[1];
+  return `"${sold ?? brands.get(movement.data.brand)?.name}" "${movement.data.name}"`;
+};
+const models = (forMovements ? load('movements') : load('models')).filter((model) => !brandOnly || model.id.startsWith(`${brandOnly}/`));
 
 const found = {};
 const none = [];
@@ -71,7 +79,7 @@ for (const model of models) {
   // The model's name already starts with its number or line, so the brand's name is added in quotes to keep namesakes out.
   const have = new Set((model.data.photos ?? []).map((photo) => photo.credit?.source));
   const refs = (model.data.references ?? []).map(({ ref }) => String(ref));
-  const queries = [`"${brand.name}" ${model.data.name}`, ...(byRef ? refs.filter((ref) => /\d{3}/.test(ref)).map((ref) => `"${brand.name}" "${ref}"`) : [])];
+  const queries = forMovements ? [calibreQuery(model)] : [`"${brand.name}" ${model.data.name}`, ...(byRef ? refs.filter((ref) => /\d{3}/.test(ref)).map((ref) => `"${brand.name}" "${ref}"`) : [])];
   const seen = new Set();
   const list = [];
   for (const query of queries) {
@@ -90,13 +98,13 @@ for (const model of models) {
 }
 
 mkdirSync('scripts/out', { recursive: true });
-writeFileSync('scripts/out/commons-photos.json', JSON.stringify({ found, none }, null, 2) + '\n');
+writeFileSync(`scripts/out/commons-${forMovements ? 'movement-' : ''}photos.json`, JSON.stringify({ found, none }, null, 2) + '\n');
 
 for (const [model, list] of Object.entries(found)) {
   console.log(`\n${model}`);
   for (const candidate of list) console.log(`  ${candidate.title} · ${candidate.license}${candidate.author ? ` · ${candidate.author}` : ''}${candidate.refs.length ? ` · names ${candidate.refs.join(', ')}` : ''}\n    ${candidate.page}`);
 }
-console.log(`\n${Object.keys(found).length} of ${models.length} models have Commons candidates to review.`);
+console.log(`\n${Object.keys(found).length} of ${models.length} ${forMovements ? 'movements' : 'models'} have Commons candidates to review.`);
 if (none.length > 0) {
   console.log(`\nNo Commons photo; try the brand's press kit:`);
   for (const { model, pressKit } of none) console.log(`  ${model} · ${pressKit ?? 'no press kit on record'}`);

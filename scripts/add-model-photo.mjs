@@ -10,6 +10,9 @@
 // From a brand's press kit, with the page it came from and the terms it was given on:
 //   npm run photos:add -- richard-mille/rm-67/rm-67-02 ~/Downloads/rm67-02.jpg --source https://… --license "Press image, editorial use"
 //
+// A movement's id works the same way, for a photo of the calibre itself:
+//   npm run photos:add -- valjoux/72 "File:Calibro Valjoux 72.jpg"
+//
 // It refuses a Commons file whose license the site can't use, or one the model already has.
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, extname, join, relative } from 'node:path';
@@ -23,12 +26,14 @@ if (!modelId || !from) {
   process.exit(1);
 }
 
-const modelFile = join('src/data/models', `${modelId}.yaml`);
+// A model's id has three parts (brand/line/model), a movement's two (maker/calibre).
+const isMovement = modelId.split('/').length === 2;
+const modelFile = join(isMovement ? 'src/data/movements' : 'src/data/models', `${modelId}.yaml`);
 let yaml;
 try {
   yaml = readFileSync(modelFile, 'utf8');
 } catch {
-  console.error(`No model at ${modelFile}.`);
+  console.error(`No ${isMovement ? 'movement' : 'model'} at ${modelFile}.`);
   process.exit(1);
 }
 const doc = parseDocument(yaml);
@@ -58,7 +63,8 @@ const existing = (ref === undefined ? doc.get('photos') : doc.getIn(['references
 const quote = (text) => JSON.stringify(text);
 let credit;
 let saveTo;
-const photosDir = join('src/data/photos', dirname(modelId));
+// Movement photos keep to their own folder, apart from the same maker's watch photos.
+const photosDir = join('src/data/photos', isMovement ? 'movements' : '', dirname(modelId));
 mkdirSync(photosDir, { recursive: true });
 // Each photo gets its own file: the model's name, then -2, -3 and so on.
 const slug = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-');
