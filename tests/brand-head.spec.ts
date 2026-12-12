@@ -23,7 +23,7 @@ test.describe("A brand page's head", () => {
 
   test('shows its segment as a badge and its status beside its name', async ({ page }) => {
     await page.goto('brands/rolex/');
-    await expect(page.locator('.lede .segment')).toHaveText(/luxury/i);
+    await expect(page.locator('.lede .segment')).toHaveText(/💎\s*luxury/i);
     await expect(page.locator('.title-row .status')).toHaveText('Active since 1905');
   });
 

@@ -43,6 +43,9 @@ const showLicenseeSources = licensees.some((record) => record.sources.length > 0
 const control = brandControl(brand);
 // Today's owners, each with the companies above it, for the summary at the top; the full history is under Ownership.
 const currentOwnership = ownership.filter((record) => record.to === undefined);
+// An emoji for each segment, until it has its own art: a coin, a price tag, a gem, a crown, and a slider for a range
+// spanning the tiers.
+const segmentEmoji: Record<NonNullable<typeof segment>, string> = { budget: '🪙', 'mid-range': '🏷️', luxury: '💎', haute: '👑', broad: '🎚️' };
 // Whether the brand trades today, beside its name: a colored dot and the status in words, with its years.
 const status = brandStatus(brand);
 const statusText =
@@ -60,11 +63,28 @@ const statusText =
     <span class:list={['status', status]}>{statusText}</span>
   </div>
   <p class="lede">
-    {segment && <span class="badge segment cap">{label(segment)}</span>}
-    {website && <WebsiteBadge url={website} />}
+    {
+      segment && (
+        <span class="group">
+          Segment:
+          <span class="badge segment">
+            <span aria-hidden="true">{segmentEmoji[segment]}</span>
+            <span class="cap">{label(segment)}</span>
+          </span>
+        </span>
+      )
+    }
+    {
+      website && (
+        <span class="group">
+          Website:
+          <WebsiteBadge url={website} />
+        </span>
+      )
+    }
     {
       makes.length > 0 && (
-        <span class="makes">
+        <span class="group makes">
           Makes:
           {makes.map((made) => (
             <span class="badge">{label(made).replace(/^./, (first) => first.toUpperCase())}</span>
@@ -374,7 +394,8 @@ const statusText =
     font-weight: 600;
   }
 
-  .makes {
+  /* A label and its badges, kept together. */
+  .group {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: center;
