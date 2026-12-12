@@ -20,8 +20,6 @@ const usdPer: Record<Currency, number> = {
 export const toUsd = (amount: number, currency: Currency) => amount * usdPer[currency];
 
 const thisYear = new Date().getFullYear();
-// New references are averaged over this many recent years, since a single year is too lumpy to compare.
-const releaseWindow = 5;
 
 const latest = (revenue: Revenue[]) => revenue.reduce<Revenue | undefined>((best, r) => (!best || r.year > best.year ? r : best), undefined);
 const sum = (values: number[]) => values.reduce((total, value) => total + value, 0);
@@ -54,8 +52,6 @@ export type Metric = {
 
 const usd = (value: number) =>
   value >= 1e9 ? `$${(value / 1e9).toFixed(1)}B` : value >= 1e6 ? `$${Math.round(value / 1e6)}M` : `$${Math.round(value).toLocaleString('en-US')}`;
-
-const releaseYear = (reference: Reference) => reference.periods[0]?.from;
 
 export const metrics: Metric[] = [
   {
@@ -125,16 +121,6 @@ export const metrics: Metric[] = [
     format: (units) => `${units.toLocaleString('en-US')} watches a year`,
     value: ({ brand }) => brand.data.production?.units,
     includesLicensed: true,
-    additive: true,
-  },
-  {
-    id: 'annual-releases',
-    label: `New references a year (last ${releaseWindow} years)`,
-    format: (count) => `${count.toFixed(1)} a year`,
-    value: ({ references }) => {
-      const recent = references.filter((reference) => (releaseYear(reference) ?? 0) > thisYear - releaseWindow);
-      return recent.length === 0 ? undefined : recent.length / releaseWindow;
-    },
     additive: true,
   },
   {

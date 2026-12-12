@@ -316,7 +316,6 @@ const brands = defineCollection({
             ]),
           )
           .default([]),
-        copycat: z.boolean().default(false),
         // How much research effort the brand gets. Normally computed (see `brandTier` in src/lib/consistency.ts):
         // core for brands with lines or revenue or production figures, notable for those with a Wikipedia source,
         // a current owner or a luxury or haute segment, long-tail otherwise. Set it only to override that.
