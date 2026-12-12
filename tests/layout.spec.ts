@@ -24,3 +24,23 @@ test.describe('Filters on a phone', () => {
     expect(Math.abs(search!.y + search!.height / 2 - (button!.y + button!.height / 2))).toBeLessThan(4);
   });
 });
+
+test.describe('Search on a desktop', () => {
+  test.use({ viewport: { width: 1200, height: 800 } });
+
+  test('takes focus as the page opens, so typing searches', async ({ page }) => {
+    await page.goto('brands/');
+    await expect(page.getByRole('searchbox').first()).toBeFocused();
+    await page.keyboard.type('rolex');
+    await expect(page.getByRole('searchbox').first()).toHaveValue('rolex');
+  });
+});
+
+test.describe('Search on a phone', () => {
+  test.use({ viewport: { width: 390, height: 800 }, hasTouch: true, isMobile: true });
+
+  test("doesn't take focus, which would raise the keyboard", async ({ page }) => {
+    await page.goto('brands/');
+    await expect(page.getByRole('searchbox').first()).not.toBeFocused();
+  });
+});

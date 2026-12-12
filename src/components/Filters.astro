@@ -584,4 +584,12 @@ const findFrom = 12;
     form.addEventListener('submit', (event) => event.preventDefault());
     apply();
   }
+
+  // On a desktop (a wide window and a mouse), the page's first search box takes focus as it opens, so typing searches
+  // at once. Not on touch screens, where it would raise the keyboard over the list, nor where the address names a
+  // place on the page or something else already has focus.
+  const first = document.querySelector<HTMLInputElement>('[data-filters] input[name="q"]');
+  if (first && !location.hash && matchMedia('(min-width: 641px) and (pointer: fine)').matches && document.activeElement === document.body) {
+    first.focus({ preventScroll: true });
+  }
 </script>
