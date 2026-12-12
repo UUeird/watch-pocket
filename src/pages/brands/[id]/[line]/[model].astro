@@ -125,7 +125,8 @@ const showThumbs = references.some((reference) => thumbOf(reference));
           detail: [
             brand.data.unnumberedReferences ? reference.modelNumbers.map(({ number }) => number).join(', ') : '',
             describeNicknames(reference),
-            referenceName(reference, references, { withSize: false }),
+            // A named reference already says what sets it apart, so the generated name would repeat it.
+            brand.data.unnumberedReferences ? '' : referenceName(reference, references, { withSize: false }),
             formatPeriods(reference.periods),
           ]
             .filter(Boolean)
