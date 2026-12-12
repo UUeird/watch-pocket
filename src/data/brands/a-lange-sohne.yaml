@@ -4,7 +4,7 @@ logoCredit:
   source: https://commons.wikimedia.org/wiki/File:Alange_soehne_logo.svg
   license: Public domain
 origin: Germany
-periods: [{ from: 1845 }]
+periods: [{ from: 1845, to: 1948 }, { from: 1990 }]
 segment: haute
 makes: [mechanical-watches]
 ownership:
@@ -12,3 +12,6 @@ ownership:
     from: 2000
 sources:
   - https://en.wikipedia.org/wiki/A._Lange_%26_S%C3%B6hne
+  - https://www.richemont.com/our-maisons/a-lange-soehne/
+  - https://en.worldtempus.com/article/a-lange-et-sohne-20-years-german-reunification-8892.html
+  - https://quillandpad.com/2014/07/29/happy-90th-birthday-to-walter-lange-with-a-look-back-at-the-modern-a-lange-sohne/
