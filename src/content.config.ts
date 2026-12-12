@@ -317,8 +317,8 @@ const brands = defineCollection({
             ]),
           )
           .default([]),
-        // Set where the brand gives its watches no reference numbers (Apple, Beaubleu), so each reference's `ref` is a
-        // name telling it apart instead. Its pages then show the name as text rather than as a number, and say so.
+        // Set where the brand gives its watches no reference numbers (Apple, Beaubleu; Apple's per-region model numbers go in `modelNumbers`), so each reference's `ref` is a
+        // name telling it apart instead. Its pages then show the name as text rather than as a number, and say there is none.
         unnumberedReferences: z.boolean().optional(),
         // How much research effort the brand gets. Normally computed (see `brandTier` in src/lib/consistency.ts):
         // core for brands with lines or revenue or production figures, notable for those with a Wikipedia source,
