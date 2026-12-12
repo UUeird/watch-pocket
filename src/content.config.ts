@@ -312,7 +312,7 @@ const complications = z
     message: 'A `flyback` or `split-seconds` reference also lists `chronograph`.',
   });
 
-// A movement calibre made by a brand that supplies movements (`makes: [movements]`), e.g. Unitas 6497. Files live at
+// A movement calibre made by a brand that makes movements (`makes: [movements]`), for its own watches or others, e.g. Unitas 6497. Files live at
 // movements/<brand>/<calibre>.yaml. A watch reference names the one it uses in its `calibre`.
 const movements = defineCollection({
   loader: glob({ pattern: '*/*.yaml', base: './src/data/movements' }),
