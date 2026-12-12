@@ -43,9 +43,9 @@ const showLicenseeSources = licensees.some((record) => record.sources.length > 0
 const control = brandControl(brand);
 // Today's owners, each with the companies above it, for the summary at the top; the full history is under Ownership.
 const currentOwnership = ownership.filter((record) => record.to === undefined);
-// An emoji for each segment, until it has its own art: a coin, a price tag, a gem, a crown, and a slider for a range
-// spanning the tiers.
-const segmentEmoji: Record<NonNullable<typeof segment>, string> = { budget: '🪙', 'mid-range': '🏷️', luxury: '💎', haute: '👑', broad: '🎚️' };
+// An emoji for each segment, until it has its own art: bronze and silver medals, a gem, a crown, and a shuffle for a
+// range spanning the tiers.
+const segmentEmoji: Record<NonNullable<typeof segment>, string> = { budget: '🥉', 'mid-range': '🥈', luxury: '💎', haute: '👑', broad: '🔀' };
 // Whether the brand trades today, beside its name: a colored dot and the status in words, with its years.
 const status = brandStatus(brand);
 const statusText =
