@@ -13,3 +13,14 @@ test.describe('Brands A–Z bar', () => {
     expect((await bar.boundingBox())!.height).toBeLessThan(40);
   });
 });
+
+test.describe('Filters on a phone', () => {
+  test.use({ viewport: { width: 390, height: 800 } });
+
+  test('put the search box and the Filter button on one line', async ({ page }) => {
+    await page.goto('brands/');
+    const search = await page.getByRole('searchbox').first().boundingBox();
+    const button = await page.getByRole('button', { name: 'Filter' }).boundingBox();
+    expect(Math.abs(search!.y + search!.height / 2 - (button!.y + button!.height / 2))).toBeLessThan(4);
+  });
+});

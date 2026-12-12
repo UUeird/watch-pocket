@@ -356,9 +356,29 @@ const findFrom = 12;
     font-size: 0.875rem;
   }
 
+  /* On a phone the search box and the Filter button share one line: the box takes what the button leaves, and its
+     placeholder is cut short rather than pushing the button down. The count, where it stays here, goes under them. */
   @media (max-width: 640px) {
     .titled [data-count] {
       display: none;
+    }
+
+    .filters {
+      padding: 8px;
+    }
+
+    .search {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+
+    .search input {
+      min-width: 4em;
+      text-overflow: ellipsis;
+    }
+
+    .filter-button {
+      padding: 0 10px;
     }
   }
 
