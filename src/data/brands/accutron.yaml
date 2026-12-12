@@ -1,0 +1,30 @@
+name: Accutron
+logo: ../logos/accutron.png
+logomark: ../logos/accutron-logomark.png
+logoCredit:
+  source: https://commons.wikimedia.org/wiki/File:Accutron_logo.png
+  license: Public domain
+logomarkCredit:
+  source: https://commons.wikimedia.org/wiki/File:Accutron_logo.png
+  license: Public domain
+origin: United States
+periods: [{ from: 2020 }]
+heritage:
+  from: 1960
+  sources:
+    - https://en.wikipedia.org/wiki/Bulova
+    - https://americanheritage.com/buyable-past-10
+segment: luxury
+makes: [quartz-watches]
+website: https://www.accutronwatch.com
+ownership:
+  - owner: citizen
+    from: 2020
+    sources:
+      - http://www.europastar.com/the-watch-files/those-who-innovate/1004092195-accutron-becomes-a-brand-in-its-own-right.html
+      - https://hypebeast.com/2020/8/accutron-spaceview-2020-dna-release-info
+sources:
+  - http://www.europastar.com/the-watch-files/those-who-innovate/1004092195-accutron-becomes-a-brand-in-its-own-right.html
+  - https://hypebeast.com/2020/8/accutron-spaceview-2020-dna-release-info
+  - https://en.wikipedia.org/wiki/Bulova
+  - https://www.accutronwatch.com/us/en/collection/all-watches/
