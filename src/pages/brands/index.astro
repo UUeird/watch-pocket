@@ -1,10 +1,10 @@
 ---
 import BrandLogo from '../../components/BrandLogo.astro';
-import CountryLink from '../../components/CountryLink.astro';
+import Flag from '../../components/Flag.astro';
 import Filters from '../../components/Filters.astro';
 import Owners from '../../components/Owners.astro';
 import Base from '../../layouts/Base.astro';
-import { activeGroups, brandYears, controlNames, currentOwners, href, label, loadCatalog } from '../../lib/catalog';
+import { activeGroups, brandYears, controlNames, countryHref, currentOwners, href, label, loadCatalog } from '../../lib/catalog';
 import { measuresOf, metrics } from '../../lib/metrics';
 
 const catalog = await loadCatalog(Astro.request);
@@ -76,7 +76,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     <table>
       <thead>
         <tr class="az-row">
-          <th colspan="6">
+          <th colspan="5">
             <nav class="az" aria-label="Jump to letter">
               {
                 letters.map((letter) =>
@@ -94,11 +94,12 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
         </tr>
         <tr>
           <th>Brand</th>
+          <th class="origin-head">
+            <button type="button" class="origin-sort" aria-pressed="false" aria-label="Sort by nation of origin" title="Sort by nation of origin, A to Z">🌐</button>
+          </th>
           <th>Owner</th>
-          <th>Nation of origin</th>
-          <th>Years active</th>
-          <th>Segment</th>
           <th class="measure-head">
+            <span class="measure-title">Years active</span>
             <span class="measure-controls">
               <select class="measure-select" aria-label="Figure shown in this column">
                 {columnMetrics.map((metric) => <option value={metric.id} selected={metric === column}>{metric.label}</option>)}
@@ -108,6 +109,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
               </button>
             </span>
           </th>
+          <th>Segment</th>
         </tr>
       </thead>
       <tbody id="brands">
@@ -130,15 +132,24 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
               >
                 <td>
                   <div class="brand">
-                    {logo ? <BrandLogo record={brand} width={82} height={22} class="brand-logo" /> : <span class="brand-logo" />}
-                    <a href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
+                    <a class:list={['brand-tile', { 'no-logo': !logo }]} href={href(`/brands/${brand.id}/`)}>
+                      {logo && <BrandLogo record={brand} width={82} height={22} class="brand-logo" />}
+                      <span class="name">{brand.data.name}</span>
+                    </a>
                   </div>
+                </td>
+                <td class="origin-cell">
+                  {brand.data.origin && (
+                    <a class="origin" href={countryHref(brand.data.origin)} title={brand.data.origin} aria-label={brand.data.origin}>
+                      <Flag country={brand.data.origin} />
+                    </a>
+                  )}
                 </td>
                 <td>
                   <Owners brand={brand} />
                 </td>
-                <td>{brand.data.origin && <CountryLink country={brand.data.origin} />}</td>
-                <td>
+                <td class="years">
+                  <div>
                   {brandYears(brand)
                     .split(', ')
                     .map((span, index) => (
@@ -147,9 +158,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                         <span class="nowrap">{span}</span>
                       </>
                     ))}
-                </td>
-                <td class="cap nowrap">{brand.data.segment && label(brand.data.segment)}</td>
-                <td class="measure">
+                  </div>
+                  <div class="measure">
                   {(() => {
                     const value = measures.get(brand.id)!.values[column.id];
                     return value === undefined ? null : (
@@ -159,7 +169,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                       </>
                     );
                   })()}
+                  </div>
                 </td>
+                <td class="cap nowrap">{brand.data.segment && label(brand.data.segment)}</td>
               </tr>
             );
           })
@@ -178,6 +190,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   const values: Record<string, Record<string, number>> = JSON.parse(document.getElementById('measure-values')!.textContent!);
   const select = document.querySelector<HTMLSelectElement>('.measure-select')!;
   const sort = document.querySelector<HTMLButtonElement>('.measure-sort')!;
+  // The 🌐 heading sorts by nation of origin, A to Z, brands by name within each; those with none recorded go last.
+  // Only one sort is on at a time.
+  const originSort = document.querySelector<HTMLButtonElement>('.origin-sort')!;
   const body = document.getElementById('brands')!;
   const rows = [...body.querySelectorAll<HTMLTableRowElement>('tr[data-id]')];
   const valueOf = (row: HTMLElement, id: string) => values[row.dataset.id!]?.[id];
@@ -199,10 +214,16 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
       cell.append(bar, text);
     }
     const sorted = sort.getAttribute('aria-pressed') === 'true';
+    const byOrigin = originSort.getAttribute('aria-pressed') === 'true';
     // Without a sort, rows go back to name order, which is the order they were built in.
     const order = sorted
       ? [...rows].sort((a, b) => (valueOf(b, metric.id) ?? -Infinity) - (valueOf(a, metric.id) ?? -Infinity))
-      : rows;
+      : byOrigin
+        ? [...rows].sort((a, b) => {
+            const [x, y] = [a.dataset.origin, b.dataset.origin];
+            return x && y ? x.localeCompare(y) : x ? -1 : y ? 1 : 0;
+          })
+        : rows;
     body.append(...order);
   };
   // The A–Z bar jumps to the first row showing under a letter, so it still works with a filter or a sort on, and
@@ -246,6 +267,13 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   select.addEventListener('change', draw);
   sort.addEventListener('click', () => {
     sort.setAttribute('aria-pressed', String(sort.getAttribute('aria-pressed') !== 'true'));
+    originSort.setAttribute('aria-pressed', 'false');
+    draw();
+    markLetters();
+  });
+  originSort.addEventListener('click', () => {
+    originSort.setAttribute('aria-pressed', String(originSort.getAttribute('aria-pressed') !== 'true'));
+    sort.setAttribute('aria-pressed', 'false');
     draw();
     markLetters();
   });
@@ -352,8 +380,14 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     pointer-events: none;
   }
 
+  /* Years active and the chosen figure share a column: the years on top, the figure's bar under them. */
   .measure-head {
     min-width: 180px;
+  }
+
+  .measure-title {
+    display: block;
+    margin-bottom: 4px;
   }
 
   .measure-controls {
@@ -392,16 +426,20 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   .measure {
     position: relative;
     min-width: 180px;
+    margin-top: 4px;
+  }
+
+  .measure:empty {
+    display: none;
   }
 
   /* The bar sits behind the figure, scaled to the largest figure in the whole list. */
   .measure :global(.bar) {
     position: absolute;
-    top: 50%;
+    top: 0;
     left: 0;
-    height: 16px;
+    height: 100%;
     max-width: 100%;
-    translate: 0 -50%;
     background: color-mix(in srgb, var(--accent) 22%, transparent);
     border-radius: 0 4px 4px 0;
   }
@@ -420,15 +458,82 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     gap: 12px;
   }
 
-  /* A fixed slot, so the names line up: each logo on its fill (see src/lib/logo.ts), empty for a brand with none. */
-  .brand :global(.brand-logo) {
+  /* The brand's logo with its name in small type underneath, as one tile linking to the brand's page. A brand with
+     no logo shows its name alone, at the size a logo would take. Tiles share a width so the flags line up. */
+  .brand-tile {
     display: flex;
     flex: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    box-sizing: border-box;
+    width: 112px;
+    min-height: 52px;
+    padding: 4px 6px 5px;
+    color: var(--text);
+    text-decoration: none;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+
+  .brand-tile:hover,
+  .brand-tile:focus-visible {
+    border-color: var(--accent);
+  }
+
+  .brand-tile .name {
+    font-size: 0.6875rem;
+    line-height: 1.2;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  .brand-tile.no-logo .name {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .brand-tile :global(.brand-logo) {
+    display: flex;
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
     width: 88px;
     height: 28px;
     padding: 3px;
+    border-radius: 3px;
+  }
+
+  .origin {
+    text-decoration: none;
+  }
+
+  .origin-head,
+  .origin-cell {
+    width: 2em;
+    padding-left: 4px;
+    padding-right: 4px;
+    text-align: center;
+  }
+
+  /* Like the figure's Sort button: a light outline, the accent's when on, with room around the emoji. */
+  .origin-sort {
+    padding: 4px 6px;
+    font-size: 1rem;
+    line-height: 1;
+    background: none;
+    border: 1.5px solid var(--line);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .origin-sort:hover {
+    border-color: var(--muted);
+  }
+
+  .origin-sort[aria-pressed='true'] {
+    border-color: var(--accent);
   }
 </style>

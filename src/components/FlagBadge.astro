@@ -1,17 +1,18 @@
 ---
 import { countries, type CountryName } from '../lib/countries';
+import Flag from './Flag.astro';
 
 interface Props {
   country: CountryName;
 }
 
 const { country } = Astro.props;
-// A country with no flag emoji shows its name instead.
-const { flag } = countries[country];
+// A country with no flag at all shows its name instead.
+const { flag, flagImage } = countries[country] as { flag?: string; flagImage?: string };
 ---
 
 <button type="button" class="flag-badge" aria-label={country} data-label={country}>
-  <span aria-hidden="true">{flag ?? country}</span>
+  {flag || flagImage ? <Flag country={country} /> : <span aria-hidden="true">{country}</span>}
 </button>
 
 <style>

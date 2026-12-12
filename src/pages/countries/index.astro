@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Flag from '../../components/Flag.astro';
 import { countryHref, loadCatalog } from '../../lib/catalog';
 import { countries as countryInfo } from '../../lib/countries';
 
@@ -29,7 +30,7 @@ const unrecorded = brands.filter((brand) => !brand.data.origin);
           countries.map(([country, count]) => (
             <tr>
               <td>
-                <span class="flag">{countryInfo[country].flag}</span>
+                <span class="flag-slot"><Flag country={country} /></span>
                 <a href={countryHref(country)}>{country}</a>
               </td>
               <td class="num">{count}</td>
@@ -38,7 +39,7 @@ const unrecorded = brands.filter((brand) => !brand.data.origin);
         }
         <tr>
           <td>
-            <span class="flag" />
+            <span class="flag-slot" />
             Not recorded
           </td>
           <td class="num">{unrecorded.length}</td>
@@ -50,7 +51,7 @@ const unrecorded = brands.filter((brand) => !brand.data.origin);
 
 <style>
   /* Fixed width keeps the names aligned on rows with no flag. */
-  .flag {
+  .flag-slot {
     display: inline-block;
     width: 1.75em;
   }

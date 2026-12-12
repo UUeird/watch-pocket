@@ -32,13 +32,17 @@ const { target, noun, placeholder, filters } = Astro.props;
       <input type="search" name="q" placeholder={placeholder} autocomplete="off" />
     </label>
 
+    <button type="button" class="toggle" aria-controls={`${target}-fields`} aria-expanded="true" hidden>
+      Filters<span data-active-count aria-label="in use"></span>
+    </button>
+
     <div class="summary">
       <span data-count aria-live="polite"></span>
       <button type="reset" data-clear hidden>Clear filters</button>
     </div>
   </div>
 
-  <div class="fields">
+  <div class="fields" id={`${target}-fields`}>
     {
       filters.filter((filter) => filter.options.length > 0).map((filter) => (
         <label class="field">
@@ -180,6 +184,61 @@ const { target, noun, placeholder, filters } = Astro.props;
     cursor: pointer;
   }
 
+  /* On a narrow screen the dropdowns fold away behind a Filters button, so the list shows as soon as the page opens.
+     The button says how many are in use. Without the script they stay open. */
+  .toggle {
+    flex: none;
+    height: 40px;
+    padding: 0 12px;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    text-decoration: none;
+  }
+
+  [data-active-count]:not(:empty) {
+    margin-left: 6px;
+    padding: 0 7px;
+    font-size: 0.8125rem;
+    color: var(--surface);
+    background: var(--accent);
+    border-radius: 999px;
+  }
+
+  .toggle.active {
+    border-color: var(--accent);
+  }
+
+  @media (max-width: 700px) {
+    .toggle:not([hidden]) {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .filters[data-folded] .fields {
+      display: none;
+    }
+
+    /* The search box and the button share the first line; the count and Clear filters take the next. */
+    .top {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .summary {
+      flex-basis: 100%;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+
+  @media (min-width: 701px) {
+    .toggle {
+      display: none;
+    }
+  }
+
   .empty {
     margin: 0 0 16px;
     color: var(--muted);
@@ -199,6 +258,15 @@ const { target, noun, placeholder, filters } = Astro.props;
     const count = form.querySelector('[data-count]')!;
     const clear = form.querySelector<HTMLButtonElement>('[data-clear]')!;
     const empty = document.querySelector<HTMLElement>(`[data-empty-for="${target}"]`)!;
+    const toggle = form.querySelector<HTMLButtonElement>('.toggle')!;
+    const activeCount = form.querySelector('[data-active-count]')!;
+    toggle.hidden = false;
+    const fold = (folded: boolean) => {
+      form.toggleAttribute('data-folded', folded);
+      toggle.setAttribute('aria-expanded', String(!folded));
+    };
+    fold(true);
+    toggle.addEventListener('click', () => fold(!form.hasAttribute('data-folded')));
 
     // The filters fill as many rows as they need, with as even a count in each as fits: six that fit five to a row
     // go three and three, not five and one. Without this script the grid falls back to as many as fit.
@@ -230,6 +298,8 @@ const { target, noun, placeholder, filters } = Astro.props;
       for (const group of groups) group.hidden = filtering && !group.querySelector('[data-q]:not([hidden])');
       count.textContent = filtering ? `${shown} of ${total} ${form.dataset.noun}` : `${total} ${form.dataset.noun}`;
       clear.hidden = !filtering;
+      activeCount.textContent = wanted.length > 0 ? String(wanted.length) : '';
+      toggle.classList.toggle('active', wanted.length > 0);
       empty.hidden = shown > 0;
       // Anything else drawn from the same rows, such as a chart, redraws from what is left showing.
       document.dispatchEvent(new CustomEvent('filters:applied', { detail: { target } }));

@@ -1,4 +1,5 @@
-// Every country a brand can name, with its flag. East Germany no longer exists and has no flag emoji.
+// Every country a brand can name, with its flag. East Germany no longer exists and has no flag emoji, so it has a
+// picture of its flag instead: public domain, from https://commons.wikimedia.org/wiki/File:Flag_of_East_Germany.svg
 export const countries = {
   Australia: { flag: '🇦🇺' },
   Austria: { flag: '🇦🇹' },
@@ -10,7 +11,7 @@ export const countries = {
   Croatia: { flag: '🇭🇷' },
   'Czech Republic': { flag: '🇨🇿' },
   Denmark: { flag: '🇩🇰' },
-  'East Germany': { flag: undefined },
+  'East Germany': { flag: undefined, flagImage: '/flags/east-germany.svg' },
   Estonia: { flag: '🇪🇪' },
   Finland: { flag: '🇫🇮' },
   France: { flag: '🇫🇷' },
@@ -42,7 +43,7 @@ export const countries = {
   Ukraine: { flag: '🇺🇦' },
   'United Kingdom': { flag: '🇬🇧' },
   'United States': { flag: '🇺🇸' },
-} satisfies Record<string, { flag: string | undefined }>;
+} satisfies Record<string, { flag: string | undefined; flagImage?: string }>;
 
 export type CountryName = keyof typeof countries;
 export const countryNames = Object.keys(countries) as [CountryName, ...CountryName[]];

@@ -36,7 +36,7 @@ test.describe('Brands filters', () => {
     const total = await allRows(page, 'brands').count();
     await filter(page, 'owner').selectOption('richemont');
     await expect(filter(page, 'owner')).toHaveClass(/active/);
-    const owners = await column(visibleRows(page, 'brands'), 2);
+    const owners = await column(visibleRows(page, 'brands'), 3);
     expect(owners.length).toBeGreaterThan(0);
     expect(new Set(owners)).toEqual(new Set(['Richemont']));
 
@@ -49,8 +49,8 @@ test.describe('Brands filters', () => {
     await filter(page, 'owner').selectOption('independent');
     const rows = visibleRows(page, 'brands');
     await expect(rows).toContainText(['Audemars Piguet', 'Patek Philippe']);
-    expect(new Set(await column(rows, 2))).toEqual(new Set(['Independent']));
-    await expect(rows.locator('td:nth-child(2) a')).toHaveCount(0);
+    expect(new Set(await column(rows, 3))).toEqual(new Set(['Independent']));
+    await expect(rows.locator('td:nth-child(3) a')).toHaveCount(0);
   });
 
   test('filters combine', async ({ page }) => {
@@ -58,7 +58,11 @@ test.describe('Brands filters', () => {
     await filter(page, 'segment').selectOption('haute');
     const rows = visibleRows(page, 'brands');
     expect(await rows.count()).toBeGreaterThan(0);
-    expect(new Set(await column(rows, 3))).toEqual(new Set(['🇨🇭 Switzerland']));
+    // A brand's nation of origin is the flag after its name, labeled with the nation.
+    expect(new Set(await rows.locator('a.origin').evaluateAll((links) => links.map((link) => link.getAttribute('aria-label'))))).toEqual(
+      new Set(['Switzerland']),
+    );
+    expect(await rows.locator('a.origin').count()).toBe(await rows.count());
     expect(new Set(await column(rows, 5))).toEqual(new Set(['haute']));
   });
 

@@ -1,0 +1,34 @@
+---
+// A country's flag: its emoji, or for a country with none (East Germany) a picture of its flag at the same size.
+// Decorative unless given a label; a flag that links somewhere is labeled by its link.
+import { href } from '../lib/catalog';
+import { countries, type CountryName } from '../lib/countries';
+
+interface Props {
+  country: CountryName;
+  class?: string;
+}
+
+const { country, class: className } = Astro.props;
+const { flag, flagImage } = countries[country] as { flag?: string; flagImage?: string };
+---
+
+{
+  flag ? (
+    <span class:list={['flag', className]} aria-hidden="true">{flag}</span>
+  ) : flagImage ? (
+    <img class:list={['flag', 'flag-image', className]} src={href(flagImage)} alt="" width="20" height="12" />
+  ) : null
+}
+
+<style>
+  /* Sized and set on the line like an emoji flag beside it. */
+  .flag-image {
+    display: inline-block;
+    width: 1.25em;
+    height: 0.75em;
+    vertical-align: -0.05em;
+    border-radius: 1px;
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--text) 15%, transparent);
+  }
+</style>

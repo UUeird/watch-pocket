@@ -1,16 +1,16 @@
 ---
 import { countryHref } from '../lib/catalog';
-import { countries, type CountryName } from '../lib/countries';
+import type { CountryName } from '../lib/countries';
+import Flag from './Flag.astro';
 
 interface Props {
   country: CountryName;
 }
 
 const { country } = Astro.props;
-const { flag } = countries[country];
 ---
 
-<span class="country">{flag && <span aria-hidden="true">{flag} </span>}<a href={countryHref(country)}>{country}</a></span>
+<span class="country"><Flag country={country} /> <a href={countryHref(country)}>{country}</a></span>
 
 <style>
   .country {
