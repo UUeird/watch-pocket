@@ -1,4 +1,13 @@
 name: Akrone
+logo: ../logos/akrone.svg
+logomark: ../logos/akrone-logomark.svg
+logoOnDark: ../logos/akrone-on-dark.svg
+logoCredit:
+  source: https://akrone.fr/
+  license: © Akrone
+logoOnDarkCredit:
+  source: https://akrone.fr/
+  license: © Akrone
 origin: France
 periods: [{ from: 2015 }]
 segment: mid-range

@@ -53,7 +53,9 @@ const credit = z
   })
   .optional();
 
-// A brand's or group's logo, with where the file came from and on what terms.
+// A brand's or group's logo, with where the file came from and on what terms: from Wikimedia Commons under a free
+// license, or failing that from the brand's own website, credited to it (`license: © Akrone`, `source` the page it
+// shows on).
 const logoFields = (image: SchemaContext["image"]) => ({
   // An image file, given as a path from the record's own file, e.g. `../logos/rolex.svg`. A missing file fails the build.
   logo: image().optional(),
