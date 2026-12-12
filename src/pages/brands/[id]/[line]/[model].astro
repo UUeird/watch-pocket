@@ -51,7 +51,8 @@ const { name, references, sources, website, style, theme } = model.data;
 const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
 // The compare table's columns after the reference itself. `num` cells keep figures whole; `cap` capitalizes a fixed
 // vocabulary (`rose-gold`). A column no reference here has a value for is left out.
-// Dial and Bracelet read plural only where some reference here offers more than one.
+// Metal, Complication, Dial and Bracelet read plural only where some reference here offers more than one; Time only
+// (no complications) reads as plural too.
 const plainOrMany = (one: string, many: string, count: (reference: Reference) => number) =>
   references.some((reference) => count(reference) > 1) ? many : one;
 const columns = (
@@ -61,12 +62,12 @@ const columns = (
     { name: 'Case', kind: 'num', value: (reference: Reference) => (reference.caseSize ? `${reference.caseSize} mm` : '') },
     { name: 'Lugs', kind: 'num', value: (reference: Reference) => (reference.lugWidth ? `${reference.lugWidth} mm` : '') },
     { name: 'Gender', kind: '', value: (reference: Reference) => (reference.gender ? genderLabel(reference.gender) : '') },
-    { name: 'Metals', kind: 'cap', value: (reference: Reference) => reference.metals.map(label).join(', ') },
+    { name: plainOrMany('Metal', 'Metals', (reference) => reference.metals.length), kind: 'cap', value: (reference: Reference) => reference.metals.map(label).join(', ') },
     { name: 'Case colors', kind: 'cap', value: (reference: Reference) => reference.caseColors.map(describeDial).join(', ') },
     { name: 'Bezel', kind: 'cap', value: (reference: Reference) => describeBezel(reference.bezel) },
     { name: 'Crystal', kind: 'cap', value: (reference: Reference) => reference.crystal },
     { name: 'Movement', kind: 'num', value: (reference: Reference) => describeMovement(reference) },
-    { name: 'Complications', kind: 'cap', value: (reference: Reference) => describeComplications(reference.complications) },
+    { name: plainOrMany('Complication', 'Complications', (reference) => (reference.complications?.length === 0 ? 2 : (reference.complications?.length ?? 0))), kind: 'cap', value: (reference: Reference) => describeComplications(reference.complications) },
     { name: plainOrMany('Dial', 'Dials', (reference) => reference.dials.length), kind: 'cap', value: (reference: Reference) => reference.dials.map(describeDial).join(', ') },
     { name: plainOrMany('Bracelet', 'Bracelets', (reference) => reference.bracelets.length), kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
   ] as const

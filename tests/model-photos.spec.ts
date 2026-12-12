@@ -47,6 +47,14 @@ test.describe('Model photos', () => {
   });
 
   test('the enlarged photo grows out of the page photo and shrinks back into it, by any way of closing', async ({ page }) => {
+    // Animations run ten times slower here, so a busy machine cannot finish one before the test looks for it.
+    await page.addInitScript(() => {
+      const animate = Element.prototype.animate;
+      Element.prototype.animate = function (keyframes, options) {
+        const slow = typeof options === 'object' && options.duration ? { ...options, duration: Number(options.duration) * 10 } : options;
+        return animate.call(this, keyframes, slow);
+      };
+    });
     await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');
     const lightbox = page.locator('[data-lightbox]');
     const enlarge = page.locator('.model-photo figure:visible .zoom');
@@ -60,11 +68,14 @@ test.describe('Model photos', () => {
     await expect(lightbox).toHaveJSProperty('open', true);
     await expect(lightbox).toHaveJSProperty('open', false);
 
+    await expect.poll(growing).toBe(false);
     await enlarge.click();
+    await expect.poll(growing).toBe(false);
     await page.getByRole('button', { name: 'Close' }).click();
     await expect(lightbox).toHaveJSProperty('open', false);
 
     await enlarge.click();
+    await expect.poll(growing).toBe(false);
     await page.mouse.click(5, 5);
     await expect(lightbox).toHaveJSProperty('open', false);
     // Closed for good: nothing left mid-animation, and it opens again at full size.
