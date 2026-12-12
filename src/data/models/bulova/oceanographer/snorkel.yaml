@@ -18,6 +18,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     caseColors: [{ color: blue, name: "Blue" }]
     crystal: mineral
@@ -35,6 +36,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     caseColors: [{ color: green, name: "Green" }]
     crystal: mineral
@@ -52,6 +54,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     caseColors: [{ color: white, name: "White" }]
     crystal: mineral
@@ -69,6 +72,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     caseColors: [{ color: white, name: "White" }]
     crystal: mineral
@@ -86,6 +90,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     caseColors: [{ color: gray, name: "Gray" }]
     crystal: mineral
@@ -103,6 +108,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     caseColors: [{ color: white, name: "White" }]
     crystal: mineral

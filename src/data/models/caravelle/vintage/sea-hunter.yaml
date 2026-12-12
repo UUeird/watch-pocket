@@ -21,6 +21,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: mineral
@@ -39,6 +40,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: mineral
@@ -57,6 +59,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: mineral
@@ -75,6 +78,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: mineral
@@ -93,6 +97,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: mineral
@@ -110,6 +115,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: mineral
@@ -127,6 +133,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -146,6 +153,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -165,6 +173,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
@@ -184,6 +193,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]

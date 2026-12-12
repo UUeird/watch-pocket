@@ -13,6 +13,7 @@ references:
     periods: [{ from: 2023 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 30
+    lugWidth: 30
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]

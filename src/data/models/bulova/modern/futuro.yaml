@@ -13,6 +13,7 @@ references:
     periods: [{ from: 2017 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 42
+    lugWidth: 22
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -30,6 +31,7 @@ references:
     periods: [{ from: 2017 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 42
+    lugWidth: 22
     gender: men
     metals: [steel]
     caseColors: [{ color: black, name: "Black" }]

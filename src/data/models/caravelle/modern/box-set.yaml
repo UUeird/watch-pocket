@@ -12,6 +12,7 @@ references:
     periods: [{ from: 2022 }]
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 40
+    lugWidth: 12.1
     gender: men
     metals: [steel]
     crystal: mineral

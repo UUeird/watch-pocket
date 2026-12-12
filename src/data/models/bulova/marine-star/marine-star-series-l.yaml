@@ -12,6 +12,7 @@ references:
     periods: [{ from: 2017 }]
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 32
+    lugWidth: 16
     gender: women
     metals: [steel]
     crystal: sapphire

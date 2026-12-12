@@ -20,6 +20,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 195, currency: USD, year: 2026 }
     caseSize: 40
+    lugWidth: 12.7
     gender: men
     metals: [steel]
     crystal: mineral
@@ -36,6 +37,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 135, currency: USD, year: 2026 }
     caseSize: 25
+    lugWidth: 12
     gender: women
     metals: [steel]
     crystal: mineral
@@ -52,6 +54,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 150, currency: USD, year: 2026 }
     caseSize: 18.5
+    lugWidth: 8
     gender: women
     metals: [steel]
     crystal: mineral
@@ -68,6 +71,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 215, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -85,6 +89,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 195, currency: USD, year: 2026 }
     caseSize: 18.5
+    lugWidth: 8
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -102,6 +107,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 195, currency: USD, year: 2026 }
     caseSize: 18.5
+    lugWidth: 8
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -119,6 +125,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 215, currency: USD, year: 2026 }
     caseSize: 28
+    lugWidth: 14
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -136,6 +143,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 215, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: mineral
@@ -152,6 +160,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 215, currency: USD, year: 2026 }
     caseSize: 28
+    lugWidth: 14
     gender: women
     metals: [steel]
     crystal: mineral

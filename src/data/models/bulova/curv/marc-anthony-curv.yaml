@@ -13,6 +13,7 @@ references:
     periods: [{ from: 2024 }]
     price: { amount: 1295, currency: USD, year: 2026 }
     caseSize: 44
+    lugWidth: 25
     gender: men
     metals: [steel]
     caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]

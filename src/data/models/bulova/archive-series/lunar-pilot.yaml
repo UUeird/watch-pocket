@@ -15,6 +15,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 1650, currency: USD, year: 2026 }
     caseSize: 41.2
+    lugWidth: 20
     gender: men
     metals: [steel]
     caseColors: [{ color: black, name: "Black" }]
@@ -32,6 +33,7 @@ references:
     periods: [{ from: 2023 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 43.5
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: sapphire

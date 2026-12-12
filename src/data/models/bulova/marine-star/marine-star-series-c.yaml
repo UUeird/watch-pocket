@@ -15,6 +15,7 @@ references:
     periods: [{ from: 2017 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 45
+    lugWidth: 22
     gender: men
     metals: [steel]
     crystal: mineral
@@ -31,6 +32,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 45
+    lugWidth: 22
     gender: men
     metals: [steel]
     crystal: mineral
@@ -47,6 +49,7 @@ references:
     periods: [{ from: 2017 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 45
+    lugWidth: 22
     gender: men
     metals: [steel]
     crystal: mineral
@@ -63,6 +66,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 45
+    lugWidth: 22
     gender: men
     metals: [steel]
     crystal: mineral

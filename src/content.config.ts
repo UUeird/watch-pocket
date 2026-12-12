@@ -401,6 +401,8 @@ const models = defineCollection({
             // The maker's list price in a given year, in its home currency where it publishes one.
             price: z.object({ amount: z.number().positive(), currency, year: z.number().int() }).optional(),
             caseSize: z.number().optional(),
+            // The width between the lugs in millimeters, which is the width of strap or bracelet that fits.
+            lugWidth: z.number().positive().optional(),
             // Who the maker sells it to: its men's or women's range, or both (`unisex`), as the maker itself files it.
             // Left out where the maker doesn't say; never inferred from case size.
             gender: z.enum(['men', 'women', 'unisex']).optional(),

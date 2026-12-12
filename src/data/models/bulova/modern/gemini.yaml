@@ -13,6 +13,7 @@ references:
     periods: [{ from: 2023 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 22.5
+    lugWidth: 12.3
     gender: women
     metals: [steel]
     crystal: mineral
@@ -29,6 +30,7 @@ references:
     periods: [{ from: 2023 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 22.5
+    lugWidth: 12.3
     gender: women
     metals: [steel]
     crystal: mineral

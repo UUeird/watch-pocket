@@ -16,6 +16,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: sapphire
@@ -34,6 +35,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: sapphire
@@ -52,6 +54,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: sapphire
@@ -70,6 +73,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: sapphire
@@ -88,6 +92,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 41
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: sapphire

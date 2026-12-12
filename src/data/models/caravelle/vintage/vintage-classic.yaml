@@ -16,6 +16,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 150, currency: USD, year: 2026 }
     caseSize: 19
+    lugWidth: 6.5
     gender: women
     metals: [steel]
     crystal: mineral
@@ -32,6 +33,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 135, currency: USD, year: 2026 }
     caseSize: 18.5
+    lugWidth: 8
     gender: women
     metals: [steel]
     crystal: mineral
@@ -48,6 +50,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 195, currency: USD, year: 2026 }
     caseSize: 19
+    lugWidth: 6.5
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -65,6 +68,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 165, currency: USD, year: 2026 }
     caseSize: 18.5
+    lugWidth: 8
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -82,6 +86,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 165, currency: USD, year: 2026 }
     caseSize: 18.5
+    lugWidth: 8
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]

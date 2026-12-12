@@ -13,6 +13,7 @@ references:
     periods: [{ from: 2020 }]
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 42
+    lugWidth: 20
     gender: men
     metals: [steel]
     crystal: sapphire

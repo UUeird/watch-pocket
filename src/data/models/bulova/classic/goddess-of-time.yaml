@@ -21,6 +21,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 17
+    lugWidth: 12
     gender: women
     metals: [steel]
     crystal: sapphire
@@ -72,6 +73,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 17
+    lugWidth: 12
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -90,6 +92,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 17
+    lugWidth: 12
     gender: women
     metals: [steel]
     caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
@@ -126,6 +129,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 18
+    lugWidth: 6
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]

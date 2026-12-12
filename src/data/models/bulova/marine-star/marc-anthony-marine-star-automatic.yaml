@@ -14,6 +14,7 @@ references:
     periods: [{ from: 2026 }]
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 44
+    lugWidth: 24
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -33,6 +34,7 @@ references:
     periods: [{ from: 2023 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 45
+    lugWidth: 24
     gender: men
     metals: [steel]
     crystal: mineral

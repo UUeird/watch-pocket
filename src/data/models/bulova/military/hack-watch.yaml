@@ -13,6 +13,7 @@ references:
     periods: [{ from: 2020 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 38
+    lugWidth: 18
     gender: men
     metals: [steel]
     crystal: mineral
@@ -30,6 +31,7 @@ references:
     periods: [{ from: 2020 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 38
+    lugWidth: 18
     gender: men
     metals: [steel]
     crystal: mineral

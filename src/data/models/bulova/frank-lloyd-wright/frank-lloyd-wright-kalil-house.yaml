@@ -12,6 +12,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 39
+    lugWidth: 20
     gender: men
     metals: [steel]
     caseColors: [{ color: gray, name: "Gray" }]

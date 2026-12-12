@@ -16,6 +16,7 @@ references:
     periods: [{ from: 2021 }]
     price: { amount: 1095, currency: USD, year: 2026 }
     caseSize: 45
+    lugWidth: 15
     gender: men
     metals: [steel]
     crystal: sapphire
@@ -66,6 +67,7 @@ references:
     periods: [{ from: 2024 }]
     price: { amount: 1525, currency: USD, year: 2026 }
     caseSize: 44.5
+    lugWidth: 24
     gender: men
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -83,6 +85,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 950, currency: USD, year: 2026 }
     caseSize: 42
+    lugWidth: 22.8
     gender: men
     metals: [steel]
     crystal: sapphire

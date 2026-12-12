@@ -20,6 +20,7 @@ references:
     periods: [{ from: 2024 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 28.8
+    lugWidth: 8
     gender: women
     metals: [steel]
     crystal: sapphire
@@ -36,6 +37,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 30.5
+    lugWidth: 13
     gender: women
     metals: [steel]
     crystal: sapphire
@@ -53,6 +55,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 30.5
+    lugWidth: 6
     gender: women
     metals: [steel]
     crystal: sapphire
@@ -69,6 +72,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 30.5
+    lugWidth: 13
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -87,6 +91,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 1125, currency: USD, year: 2026 }
     caseSize: 30.5
+    lugWidth: 6
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -104,6 +109,7 @@ references:
     periods: [{ from: 2025 }]
     price: { amount: 1475, currency: USD, year: 2026 }
     caseSize: 30.5
+    lugWidth: 6
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]
@@ -121,6 +127,7 @@ references:
     periods: [{ from: 2024 }]
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 28.8
+    lugWidth: 8
     gender: women
     metals: [steel]
     crystal: sapphire
@@ -137,6 +144,7 @@ references:
     periods: [{ from: 2017 }]
     price: { amount: 1025, currency: USD, year: 2026 }
     caseSize: 35
+    lugWidth: 7
     gender: women
     metals: [steel]
     crystal: sapphire
@@ -153,6 +161,7 @@ references:
     periods: [{ from: 2017 }]
     price: { amount: 3125, currency: USD, year: 2026 }
     caseSize: 35
+    lugWidth: 7
     gender: women
     metals: [steel]
     caseColors: [{ color: gold, name: "Gold-Tone" }]

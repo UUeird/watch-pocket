@@ -56,6 +56,7 @@ const columns = (
     { name: 'Name', kind: '', value: (reference: Reference) => referenceName(reference, references) ?? '' },
     { name: 'On sale', kind: 'num', value: (reference: Reference) => formatPeriods(reference.periods) },
     { name: 'Case', kind: 'num', value: (reference: Reference) => (reference.caseSize ? `${reference.caseSize} mm` : '') },
+    { name: 'Lugs', kind: 'num', value: (reference: Reference) => (reference.lugWidth ? `${reference.lugWidth} mm` : '') },
     { name: 'Gender', kind: '', value: (reference: Reference) => (reference.gender ? genderLabel(reference.gender) : '') },
     { name: 'Metals', kind: 'cap', value: (reference: Reference) => reference.metals.map(label).join(', ') },
     { name: 'Case colors', kind: 'cap', value: (reference: Reference) => reference.caseColors.map(describeDial).join(', ') },
