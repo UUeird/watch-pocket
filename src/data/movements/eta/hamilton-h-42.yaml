@@ -4,6 +4,9 @@ description: Made by ETA for Hamilton, which sells it under this name.
 movementType: mechanical
 winding: manual
 designedFor: wrist
+seconds: small
+complications: []
+powerReserve: 57
 sources:
   - https://www.hamiltonwatch.com/en-us/h36109710-american-classic-cushion-small-second-mechanical.html
   - https://watchbase.com/hamilton/caliber/h-42

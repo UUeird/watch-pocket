@@ -4,6 +4,8 @@ description: Made by ETA for Hamilton, which sells it under this name.
 movementType: mechanical
 winding: manual
 designedFor: wrist
+complications: [chronograph]
+powerReserve: 60
 sources:
   - https://www.hamiltonwatch.com/en-us/h76409140-khaki-aviation-pioneer-mechanical-chrono.html
   - https://watchbase.com/hamilton/caliber/h-51-si

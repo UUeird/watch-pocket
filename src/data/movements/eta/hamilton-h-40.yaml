@@ -4,6 +4,8 @@ description: Made by ETA for Hamilton, which sells it under this name.
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+complications: [day, date]
+powerReserve: 80
 sources:
   - https://www.hamiltonwatch.com/en-us/h32505131-jazzmaster-day-date-auto.html
   - https://watchbase.com/hamilton/caliber/h-40
