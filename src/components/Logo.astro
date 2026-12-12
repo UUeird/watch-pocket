@@ -42,13 +42,14 @@ const credits = [
     position: relative;
     width: fit-content;
     max-width: 100%;
-    margin-top: 12px;
+    margin-top: 24px;
   }
 
   .logo-head > :global(.badge) {
     position: absolute;
     top: 0;
     left: 0;
-    transform: translate(-8px, -50%);
+    /* Into the plate by 6px only, half its 12px padding, so a gap stays between it and a logo that fills the plate. */
+    transform: translate(-12px, calc(-100% + 6px));
   }
 </style>
