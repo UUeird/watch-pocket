@@ -120,7 +120,14 @@ const showThumbs = references.some((reference) => thumbOf(reference));
         tiles={references.map((reference) => ({
           href: refHref(model, reference),
           title: reference.ref,
-          detail: [describeNicknames(reference), referenceName(reference, references, { withSize: false }), formatPeriods(reference.periods)]
+          // A brand without reference numbers names its references, so their model numbers (Apple's A2986) take the
+          // number's place under the name.
+          detail: [
+            brand.data.unnumberedReferences ? reference.modelNumbers.map(({ number }) => number).join(', ') : '',
+            describeNicknames(reference),
+            referenceName(reference, references, { withSize: false }),
+            formatPeriods(reference.periods),
+          ]
             .filter(Boolean)
             .join(' · '),
           badge: reference.caseSize ? `${reference.caseSize}mm` : undefined,
