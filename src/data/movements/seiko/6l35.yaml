@@ -4,7 +4,11 @@ movementType: mechanical
 winding: automatic
 designedFor: wrist
 complications: [date]
+diameter: 25.6
+height: 3.7
 jewels: 26
+frequency: 28800
 powerReserve: 45
 sources:
   - https://www.seikowatches.com/us-en/products/kingseiko/sje109j1
+  - https://calibercorner.com/seiko-caliber-6l35/

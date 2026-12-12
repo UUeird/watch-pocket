@@ -5,6 +5,8 @@ winding: automatic
 designedFor: wrist
 complications: [date]
 jewels: 24
+frequency: 21600
 powerReserve: 70
 sources:
   - https://www.seikowatches.com/us-en/products/prospex/spb155j1
+  - https://calibercorner.com/seiko-caliber-6r35/

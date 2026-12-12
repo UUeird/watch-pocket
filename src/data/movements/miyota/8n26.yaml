@@ -3,6 +3,12 @@ brand: miyota
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 26
+height: 5.55
+jewels: 21
+frequency: 21600
+powerReserve: 42
 sources:
   - https://calibercorner.com/miyota-caliber-8n24/
   - https://www.bulova.com/us/en/product/97A207
+  - https://calibercorner.com/miyota-caliber-8n26/

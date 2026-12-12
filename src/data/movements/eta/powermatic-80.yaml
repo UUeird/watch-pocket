@@ -3,6 +3,9 @@ brand: eta
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 25.6
+frequency: 21600
 powerReserve: 80
 sources:
   - https://www.tissotwatches.com/en-us/T1564081103300.html
+  - https://calibercorner.com/tissot-caliber-powermatic-80/

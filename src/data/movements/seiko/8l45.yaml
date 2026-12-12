@@ -4,8 +4,11 @@ movementType: mechanical
 winding: automatic
 designedFor: wrist
 complications: [date]
+diameter: 28.4
+height: 6
 jewels: 35
 frequency: 28800
 powerReserve: 72
 sources:
   - https://www.seikowatches.com/us-en/products/kingseiko/hkf005j1
+  - https://calibercorner.com/seiko-caliber-8l45/

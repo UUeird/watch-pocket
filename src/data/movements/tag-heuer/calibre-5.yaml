@@ -3,5 +3,9 @@ brand: tag-heuer
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 26
+frequency: 28800
+powerReserve: 38
 sources:
   - https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-aquaracer/40-mm-calibre-5-automatic/WBP2111.BA0627.html
+  - https://calibercorner.com/tag-heuer-caliber-5/

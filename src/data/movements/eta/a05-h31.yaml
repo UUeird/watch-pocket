@@ -4,6 +4,10 @@ movementType: mechanical
 winding: automatic
 designedFor: wrist
 complications: [chronograph]
+diameter: 30
+jewels: 27
+frequency: 28800
 powerReserve: 65
 sources:
   - https://www.tissotwatches.com/en-us/T1374271101100.html
+  - https://calibercorner.com/eta-valjoux-caliber-a05-h31/

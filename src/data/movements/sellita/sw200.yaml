@@ -3,5 +3,11 @@ brand: sellita
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 25.6
+height: 4.6
+jewels: 26
+frequency: 28800
+powerReserve: 38
 sources:
   - https://akrone.fr/products/c-02-atlantique
+  - https://calibercorner.com/sellita-caliber-sw200/

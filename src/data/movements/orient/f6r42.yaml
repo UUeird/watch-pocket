@@ -3,6 +3,8 @@ brand: orient
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+jewels: 22
 powerReserve: 50
 sources:
   - https://www.orientwatchusa.com/products/re-at0201g00b
+  - https://calibercorner.com/orient-caliber-f6r42/

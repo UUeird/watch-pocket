@@ -4,6 +4,10 @@ movementType: mechanical
 winding: automatic
 designedFor: wrist
 seconds: small
+diameter: 26
+jewels: 21
+frequency: 21600
 powerReserve: 60
 sources:
   - https://www.citizenwatch.com/us/en/product/NK5010-01H
+  - https://calibercorner.com/citizen-caliber-8322/

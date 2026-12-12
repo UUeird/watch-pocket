@@ -4,6 +4,12 @@ description: Made by ETA for Hamilton, which sells it under this name.
 movementType: mechanical
 winding: manual
 designedFor: wrist
+diameter: 30
+height: 7.28
+jewels: 25
+frequency: 28800
+powerReserve: 60
 sources:
   - https://www.hamiltonwatch.com/en-us/h38429541-american-classic-chronograph-h-mechanical-chrono.html
   - https://watchbase.com/hamilton/caliber/h-51
+  - https://calibercorner.com/hamilton-caliber-h-51/

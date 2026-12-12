@@ -3,5 +3,10 @@ brand: sellita
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 25.6
+height: 3.6
+jewels: 25
+frequency: 28800
 sources:
   - https://zrc1904.com/product/gf42168ph-edition-limitee/
+  - https://calibercorner.com/sellita-caliber-sw300-1/

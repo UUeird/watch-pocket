@@ -1,9 +1,13 @@
 name: "5R65"
 brand: seiko
 movementType: mechanical
+winding: automatic
 designedFor: wrist
 complications: [power-reserve, date]
+diameter: 30
+height: 5.1
 jewels: 30
 powerReserve: 72
 sources:
   - https://www.seikowatches.com/us-en/products/prospex/snr029j1
+  - https://calibercorner.com/seiko-caliber-5r65/

@@ -3,5 +3,9 @@ brand: tag-heuer
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+jewels: 33
+frequency: 28800
+powerReserve: 80
 sources:
   - https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/39-mm-calibre-heuer02-automatic/CBK221A.EB0171.html
+  - https://calibercorner.com/tag-heuer-caliber-heuer-02/

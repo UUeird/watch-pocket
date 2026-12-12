@@ -3,5 +3,11 @@ brand: citizen
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 25.6
+height: 5.67
+jewels: 21
+frequency: 21600
+powerReserve: 40
 sources:
   - https://www.watch.co.uk/citizen-promaster-sea-automatic-black-20-atm-daydate-diver-with-rubber-strap-ny0040-09ee.htm
+  - https://calibercorner.com/miyota-caliber-8203/

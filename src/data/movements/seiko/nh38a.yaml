@@ -3,5 +3,11 @@ brand: seiko
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 27.4
+height: 5.32
+jewels: 24
+frequency: 21600
+powerReserve: 41
 sources:
   - https://bnd-watches.com/produit/mnkha/
+  - https://calibercorner.com/seiko-sii-caliber-nh38a/

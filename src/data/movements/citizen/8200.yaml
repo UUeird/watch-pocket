@@ -3,6 +3,11 @@ brand: citizen
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 26
+height: 5.32
+jewels: 21
+frequency: 21600
 powerReserve: 42
 sources:
   - https://www.citizenwatch.com/us/en/product/NH7530-52L
+  - https://calibercorner.com/citizen-caliber-8200/

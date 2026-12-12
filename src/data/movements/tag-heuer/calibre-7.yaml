@@ -3,5 +3,8 @@ brand: tag-heuer
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 26.2
+frequency: 28800
 sources:
   - https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/36-mm-calibre-7-automatic/WBN2311.BA0001.html
+  - https://calibercorner.com/tag-heuer-caliber-7/

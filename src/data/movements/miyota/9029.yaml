@@ -3,5 +3,10 @@ brand: miyota
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 26
+height: 5.64
+jewels: 24
+frequency: 28800
 sources:
   - https://miyotamovement.com/product/9029/
+  - https://calibercorner.com/miyota-caliber-9029/

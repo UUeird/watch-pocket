@@ -4,6 +4,10 @@ description: Made by ETA for Hamilton, which sells it under this name.
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+jewels: 25
+frequency: 28800
+powerReserve: 60
 sources:
   - https://www.hamiltonwatch.com/en-us/h77616533-khaki-aviation-x-wind-auto-chrono.html
   - https://watchbase.com/hamilton/caliber/h-21
+  - https://calibercorner.com/hamilton-caliber-h-21/

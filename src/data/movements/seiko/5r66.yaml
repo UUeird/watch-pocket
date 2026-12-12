@@ -1,9 +1,12 @@
 name: "5R66"
 brand: seiko
 movementType: mechanical
+winding: automatic
 designedFor: wrist
 complications: [gmt, power-reserve, date]
+diameter: 30
 jewels: 30
 powerReserve: 72
 sources:
   - https://www.seikowatches.com/us-en/products/prospex/snr033j1
+  - https://calibercorner.com/seiko-caliber-5r66/

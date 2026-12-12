@@ -3,5 +3,11 @@ brand: soprod
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 25.6
+height: 4.1
+jewels: 25
+frequency: 28800
+powerReserve: 42
 sources:
   - https://serica-watches.com/en/products/8315-1-chronometre-voyage
+  - https://calibercorner.com/soprod-caliber-c125/

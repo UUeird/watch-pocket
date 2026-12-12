@@ -3,7 +3,10 @@ brand: omega
 movementType: mechanical
 winding: automatic
 designedFor: wrist
+diameter: 26
+jewels: 35
 frequency: 25200
 powerReserve: 55
 sources:
   - https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-39-mm-13110392002001
+  - https://calibercorner.com/omega-caliber-8800/

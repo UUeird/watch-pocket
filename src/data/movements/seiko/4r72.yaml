@@ -4,7 +4,10 @@ movementType: mechanical
 winding: automatic
 designedFor: wrist
 complications: []
+diameter: 27.4
 jewels: 24
+frequency: 21600
 powerReserve: 41
 sources:
   - https://www.seikowatches.com/us-en/products/presage/ssa461j1
+  - https://calibercorner.com/seiko-caliber-4r72/
