@@ -58,8 +58,12 @@ test.describe('Brands filters', () => {
     await filter(page, 'segment').selectOption('haute');
     const rows = visibleRows(page, 'brands');
     expect(await rows.count()).toBeGreaterThan(0);
-    expect(new Set(await column(rows, 3))).toEqual(new Set(['🇨🇭 Switzerland']));
-    expect(new Set(await column(rows, 5))).toEqual(new Set(['haute']));
+    // A brand's nation of origin is the flag after its name, labeled with the nation.
+    expect(new Set(await rows.locator('a.origin').evaluateAll((links) => links.map((link) => link.getAttribute('aria-label'))))).toEqual(
+      new Set(['Switzerland']),
+    );
+    expect(await rows.locator('a.origin').count()).toBe(await rows.count());
+    expect(new Set(await column(rows, 4))).toEqual(new Set(['haute']));
   });
 
   test('a multi-value field matches any of its values', async ({ page }) => {

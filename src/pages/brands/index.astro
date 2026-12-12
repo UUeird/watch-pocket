@@ -76,7 +76,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     <table>
       <thead>
         <tr class="az-row">
-          <th colspan="5">
+          <th colspan="4">
             <nav class="az" aria-label="Jump to letter">
               {
                 letters.map((letter) =>
@@ -95,9 +95,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
         <tr>
           <th>Brand</th>
           <th>Owner</th>
-          <th>Years active</th>
-          <th>Segment</th>
           <th class="measure-head">
+            <span class="measure-title">Years active</span>
             <span class="measure-controls">
               <select class="measure-select" aria-label="Figure shown in this column">
                 {columnMetrics.map((metric) => <option value={metric.id} selected={metric === column}>{metric.label}</option>)}
@@ -107,6 +106,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
               </button>
             </span>
           </th>
+          <th>Segment</th>
         </tr>
       </thead>
       <tbody id="brands">
@@ -143,7 +143,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                 <td>
                   <Owners brand={brand} />
                 </td>
-                <td>
+                <td class="years">
+                  <div>
                   {brandYears(brand)
                     .split(', ')
                     .map((span, index) => (
@@ -152,9 +153,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                         <span class="nowrap">{span}</span>
                       </>
                     ))}
-                </td>
-                <td class="cap nowrap">{brand.data.segment && label(brand.data.segment)}</td>
-                <td class="measure">
+                  </div>
+                  <div class="measure">
                   {(() => {
                     const value = measures.get(brand.id)!.values[column.id];
                     return value === undefined ? null : (
@@ -164,7 +164,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                       </>
                     );
                   })()}
+                  </div>
                 </td>
+                <td class="cap nowrap">{brand.data.segment && label(brand.data.segment)}</td>
               </tr>
             );
           })
@@ -357,8 +359,14 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     pointer-events: none;
   }
 
+  /* Years active and the chosen figure share a column: the years on top, the figure's bar under them. */
   .measure-head {
     min-width: 180px;
+  }
+
+  .measure-title {
+    display: block;
+    margin-bottom: 4px;
   }
 
   .measure-controls {
@@ -397,16 +405,20 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   .measure {
     position: relative;
     min-width: 180px;
+    margin-top: 4px;
+  }
+
+  .measure:empty {
+    display: none;
   }
 
   /* The bar sits behind the figure, scaled to the largest figure in the whole list. */
   .measure :global(.bar) {
     position: absolute;
-    top: 50%;
+    top: 0;
     left: 0;
-    height: 16px;
+    height: 100%;
     max-width: 100%;
-    translate: 0 -50%;
     background: color-mix(in srgb, var(--accent) 22%, transparent);
     border-radius: 0 4px 4px 0;
   }
