@@ -10,7 +10,6 @@ sources:
   - https://www.seikowatches.com/us-en/products/coutura/ssg022p9
 references:
   - ref: SSG009
-    name: " "
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSG009P9/SSG009P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssg009p9
@@ -25,7 +24,6 @@ references:
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
   - ref: SSG010
-    name: " "
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSG010P9/SSG010P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssg010p9
@@ -40,7 +38,6 @@ references:
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
   - ref: SSG021
-    name: " "
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSG021P9/SSG021P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssg021p9

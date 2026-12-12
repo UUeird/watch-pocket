@@ -52,5 +52,5 @@ references:
     movementType: mechanical
     winding: automatic
     complications: [date]
-    dials: [{ color: green }]
+    dials: [{ color: teal }]
     bracelets: [{ type: bracelet }]

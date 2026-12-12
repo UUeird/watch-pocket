@@ -108,6 +108,10 @@ export const sharedMovementType = (references: Reference[]) => {
 };
 export const describeBracelet = (bracelet: Reference['bracelets'][number]) => bracelet.name ?? label(bracelet.type);
 
+// What collectors call a reference, quoted: “Pepsi”, “Batman”. Empty when it has no nickname on record.
+export const describeNicknames = (reference: Pick<Reference, 'nicknames'>) =>
+  reference.nicknames.map((nickname) => `“${nickname}”`).join(', ');
+
 // What tells a reference apart from the model's others (`siblings`, itself included): its own `name`, or else its dial,
 // metals, case size and bracelet, each only where the references that record it differ in it. Undefined when nothing does.
 // `withSize: false` leaves the case size out, where it is shown on its own (the badge on a reference's tile).

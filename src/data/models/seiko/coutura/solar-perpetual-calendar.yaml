@@ -22,7 +22,6 @@ references:
     dials: [{ color: black }]
     bracelets: [{ type: bracelet }]
   - ref: SSC700
-    name: " "
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSC700P9/SSC700P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssc700p9

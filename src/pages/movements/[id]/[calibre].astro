@@ -6,6 +6,7 @@ import Tiles from '../../../components/Tiles.astro';
 import { referencePhotos } from '../../../lib/tile-photos';
 import {
   describeComplications,
+  describeNicknames,
   formatPeriods,
   href,
   label,
@@ -136,7 +137,7 @@ const facts: [string, string | undefined][] = [
         tiles={users.map(({ reference, model, brand }) => ({
           href: refHref(model, reference),
           title: `${brand.data.name} ${model.data.name}`,
-          detail: [reference.ref, referenceName(reference, model.data.references)].filter(Boolean).join(' · '),
+          detail: [reference.ref, describeNicknames(reference), referenceName(reference, model.data.references)].filter(Boolean).join(' · '),
           photos: referencePhotos(model, reference, brand.data.name),
           brandName: brand.data.name,
         }))}

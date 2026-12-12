@@ -176,6 +176,7 @@ const color = z.enum([
   "gray",
   "blue",
   "green",
+  "teal",
   "red",
   "yellow",
   "orange",
@@ -316,6 +317,10 @@ const brands = defineCollection({
             ]),
           )
           .default([]),
+        // Set where the brand gives its watches no reference numbers (Apple, Beaubleu), so each reference's `ref` is a
+        // name telling it apart instead. Its pages then show the name as text rather than as a number, and say there is
+        // none. Apple's per-region model numbers (A2986) go in each reference's `modelNumbers`.
+        unnumberedReferences: z.boolean().optional(),
         // How much research effort the brand gets. Normally computed (see `brandTier` in src/lib/consistency.ts):
         // core for brands with lines or revenue or production figures, notable for those with a Wikipedia source,
         // a current owner or a luxury or haute segment, long-tail otherwise. Set it only to override that.
@@ -610,7 +615,10 @@ const models = defineCollection({
               ref: z.string(),
               // A short name telling this reference apart from the model's others: "Steve McQueen", "Blue dial", "Titanium".
               // Without one, the site describes it from what differs between them (see referenceName in src/lib/catalog.ts).
-              name: z.string().optional(),
+              name: z.string().trim().min(1).optional(),
+              // What collectors call it, where that isn't the maker's own name ("Pepsi", "Hulk", "Kermit"), which goes
+              // in `name` instead. Shown in quotes beside the reference and found by search; cite it in the model's `sources`.
+              nicknames: z.array(z.string().trim().min(1)).default([]),
               // The maker's own page for this reference, linked from the reference's page.
               website: z.url().optional(),
               // Photos of this reference in particular, where it looks unlike the model's others (a different bezel or

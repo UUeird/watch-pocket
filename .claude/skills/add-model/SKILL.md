@@ -40,6 +40,12 @@ maker's product data stay scripted.
    of date. Check, and update with sources.
 7. **Collaborators exist.** Brands named in `collaborators` must have their own
    brand file (use `add-brand`).
+8. **Names, nicknames and numbers.** `ref` is the maker's reference number.
+   A maker's own name for a reference ("Limited Edition", "Steve McQueen") goes
+   in `name`. A name only collectors use ("Pepsi", "Hulk") goes in `nicknames`,
+   cited in the model's `sources`. Where the brand numbers none of its watches,
+   `ref` holds the maker's product name instead, and the brand file needs
+   `unnumberedReferences: true`.
 
 Then run `npm run check` and `npm run build`. If anything in the brand's file
 changed, say so in the PR.
