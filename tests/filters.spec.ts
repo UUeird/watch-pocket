@@ -63,7 +63,7 @@ test.describe('Brands filters', () => {
       new Set(['Switzerland']),
     );
     expect(await rows.locator('a.origin').count()).toBe(await rows.count());
-    expect(new Set(await column(rows, 4))).toEqual(new Set(['haute']));
+    expect(new Set(await column(rows, 5))).toEqual(new Set(['haute']));
   });
 
   test('a multi-value field matches any of its values', async ({ page }) => {
