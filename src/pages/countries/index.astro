@@ -1,4 +1,5 @@
 ---
+import PageTitle from '../../components/PageTitle.astro';
 import Base from '../../layouts/Base.astro';
 import Flag from '../../components/Flag.astro';
 import { countryHref, loadCatalog } from '../../lib/catalog';
@@ -14,8 +15,7 @@ const unrecorded = brands.filter((brand) => !brand.data.origin);
 ---
 
 <Base title="Countries">
-  <h1>Countries</h1>
-  <p class="lede">Brands by country of origin: where each was founded, whoever owns it or makes it today.</p>
+  <PageTitle title="Countries" lede="Brands by country of origin: where each was founded, whoever owns it or makes it today." />
 
   <div class="table-wrap">
     <table>

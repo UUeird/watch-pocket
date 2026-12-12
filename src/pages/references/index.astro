@@ -1,4 +1,5 @@
 ---
+import PageTitle from '../../components/PageTitle.astro';
 import Filters from '../../components/Filters.astro';
 import ListThumb from '../../components/ListThumb.astro';
 import PhotoCredits from '../../components/PhotoCredits.astro';
@@ -41,8 +42,7 @@ const filters = [
 ---
 
 <Base title="References">
-  <h1>References</h1>
-  <p class="lede">Every reference number on record, across all brands.</p>
+  <PageTitle title="References" lede="Every reference number on record, across all brands." count="references" />
 
   <Filters target="references" noun="references" placeholder="Search reference and model numbers" filters={filters} />
 

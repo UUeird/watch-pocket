@@ -1,4 +1,5 @@
 ---
+import PageTitle from '../../components/PageTitle.astro';
 import Base from '../../layouts/Base.astro';
 import { formatPeriods, href, label, loadCatalog, movementHref } from '../../lib/catalog';
 
@@ -12,8 +13,7 @@ const kind = ({ data: { movementType, winding } }: (typeof movements)[number]) =
 ---
 
 <Base title="Movements">
-  <h1>Movements</h1>
-  <p class="lede">Calibres made by movement makers and fitted to other brands' watches.</p>
+  <PageTitle title="Movements" lede="Calibres made by movement makers and fitted to other brands' watches." />
 
   <div class="table-wrap">
     <table>

@@ -110,12 +110,13 @@ export const describeBracelet = (bracelet: Reference['bracelets'][number]) => br
 
 // What tells a reference apart from the model's others (`siblings`, itself included): its own `name`, or else its dial,
 // metals, case size and bracelet, each only where the references that record it differ in it. Undefined when nothing does.
-export const referenceName = (reference: Reference, siblings: Reference[]) => {
+// `withSize: false` leaves the case size out, where it is shown on its own (the badge on a reference's tile).
+export const referenceName = (reference: Reference, siblings: Reference[], { withSize = true } = {}) => {
   if (reference.name) return reference.name;
   const parts = [
     (r: Reference) => (r.dials.length ? `${r.dials.map(describeDial).join(', ')} dial` : ''),
     (r: Reference) => r.metals.map(label).join(' and '),
-    (r: Reference) => (r.caseSize ? `${r.caseSize} mm` : ''),
+    (r: Reference) => (withSize && r.caseSize ? `${r.caseSize} mm` : ''),
     (r: Reference) => r.bracelets.map(describeBracelet).join(' or '),
   ];
   const text = parts

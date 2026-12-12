@@ -1,4 +1,5 @@
 ---
+import PageTitle from '../../components/PageTitle.astro';
 import Filters from '../../components/Filters.astro';
 import ListThumb from '../../components/ListThumb.astro';
 import PhotoCredits from '../../components/PhotoCredits.astro';
@@ -33,8 +34,7 @@ const years = (model: (typeof models)[number]) => {
 ---
 
 <Base title="Models">
-  <h1>Models</h1>
-  <p class="lede">Every model on record, each one named design within a line.</p>
+  <PageTitle title="Models" lede="Every model on record, each one named design within a line." count="models" />
 
   <Filters
     target="models"

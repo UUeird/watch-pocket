@@ -1,0 +1,55 @@
+---
+// A list page's title and the line describing it. On narrow screens the line moves behind an "i" button beside the
+// title, and where the page has filters (`count` naming their target) the count of items sits beside the title too,
+// so neither takes a row of its own.
+import Info from './Info.astro';
+
+interface Props {
+  title: string;
+  lede?: string;
+  count?: string;
+}
+
+const { title, lede, count } = Astro.props;
+---
+
+<div class="page-title">
+  <h1>{title}{count && <span class="count" data-count-for={count}></span>}</h1>
+  {lede && <Info text={lede} label="About this page" mobileOnly />}
+</div>
+{lede && <p class="lede">{lede}</p>}
+
+<style>
+  .page-title {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+  }
+
+  .count {
+    display: none;
+    margin-left: 10px;
+    color: var(--muted);
+    font-family: system-ui, sans-serif;
+    font-size: 0.9375rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (max-width: 640px) {
+    .page-title {
+      margin-bottom: 12px;
+    }
+
+    .page-title h1 {
+      margin: 0;
+    }
+
+    .count {
+      display: inline;
+    }
+
+    .page-title + .lede {
+      display: none;
+    }
+  }
+</style>

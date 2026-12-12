@@ -356,6 +356,12 @@ const findFrom = 12;
     font-size: 0.875rem;
   }
 
+  @media (max-width: 640px) {
+    .titled [data-count] {
+      display: none;
+    }
+  }
+
   .clear {
     padding: 0;
     font: inherit;
@@ -383,6 +389,9 @@ const findFrom = 12;
     const search = form.querySelector<HTMLInputElement>('input[name="q"]')!;
     const pills = form.querySelector<HTMLElement>('[data-pills]')!;
     const count = form.querySelector('[data-count]')!;
+    // On narrow screens the count moves up beside the page title, where the page has one for it (see PageTitle.astro).
+    const titleCount = document.querySelector(`[data-count-for="${target}"]`);
+    form.classList.toggle('titled', titleCount !== null);
     const clear = form.querySelector<HTMLButtonElement>('[data-clear]')!;
     const empty = document.querySelector<HTMLElement>(`[data-empty-for="${target}"]`)!;
     const button = form.querySelector<HTMLButtonElement>('.filter-button');
@@ -409,6 +418,7 @@ const findFrom = 12;
       const filtering = q !== '' || chosen.size > 0;
       for (const group of groups) group.hidden = filtering && !group.querySelector('[data-q]:not([hidden])');
       count.textContent = filtering ? `${shown} of ${total} ${form.dataset.noun}` : `${total} ${form.dataset.noun}`;
+      if (titleCount) titleCount.textContent = filtering ? `${shown} of ${total}` : `${total}`;
       clear.hidden = !filtering;
       empty.hidden = shown > 0;
       // Anything else drawn from the same rows, such as a chart, redraws from what is left showing.
