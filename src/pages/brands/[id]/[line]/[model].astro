@@ -67,7 +67,7 @@ const columns = (
     { name: 'Bezel', kind: 'cap', value: (reference: Reference) => describeBezel(reference.bezel) },
     { name: 'Crystal', kind: 'cap', value: (reference: Reference) => reference.crystal },
     { name: 'Movement', kind: 'num', value: (reference: Reference) => describeMovement(reference) },
-    { name: plainOrMany('Complication', 'Complications', (reference) => reference.complications?.length ?? 0), kind: 'cap', value: (reference: Reference) => (reference.complications?.length ? describeComplications(reference.complications) : '') },
+    { name: plainOrMany('Complication', 'Complications', (reference) => reference.complications?.length ?? 0), kind: 'cap', value: (reference: Reference) => describeComplications(reference.complications) ?? '' },
     { name: plainOrMany('Dial', 'Dials', (reference) => reference.dials.length), kind: 'cap', value: (reference: Reference) => reference.dials.map(describeDial).join(', ') },
     { name: plainOrMany('Bracelet', 'Bracelets', (reference) => reference.bracelets.length), kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
   ] as const

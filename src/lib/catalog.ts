@@ -76,9 +76,10 @@ export const refHref = (model: Model, reference: Reference) => href(`/brands/${m
 // Movement ids are `<maker>/<calibre>`, which is also the path under /movements/.
 export const movementHref = ({ id }: { id: string }) => href(`/movements/${id}/`);
 
-// A reference's complications in words: "Time only" for an empty list, nothing when they are not recorded.
+// A watch's or movement's complications in words. Nothing when it has none, so it shows no line for them, nor when they
+// are not recorded.
 export const describeComplications = (complications: Reference['complications']) =>
-  complications && (complications.length === 0 ? 'Time only' : complications.map((entry) => (entry === 'gmt' ? 'GMT' : label(entry))).join(', '));
+  complications?.length ? complications.map((entry) => (entry === 'gmt' ? 'GMT' : label(entry))).join(', ') : undefined;
 
 export const describeBezel = (bezel: Reference['bezel']) =>
   bezel ? [bezel.colors.join(' and '), bezel.material, bezel.style].filter(Boolean).map((part) => label(part!)).join(', ') : '';

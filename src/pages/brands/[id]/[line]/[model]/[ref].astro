@@ -46,7 +46,7 @@ const facts: [string, string | undefined, boolean?][] = [
   ['Crystal', crystal, true],
   ['Movement', describeMovement({ ...reference, movement: reference.movement ?? (calibre && `${calibreMaker} ${calibre.data.name}`) })],
   // A watch with no complications has no line for them.
-  [complications?.length === 1 ? 'Complication' : 'Complications', complications?.length ? describeComplications(complications) : undefined, true],
+  [complications?.length === 1 ? 'Complication' : 'Complications', describeComplications(complications), true],
   [dials.length > 1 ? 'Dials' : 'Dial', dials.map(describeDial).join(', '), true],
   [bracelets.length > 1 ? 'Bracelets' : 'Bracelet', bracelets.map(describeBracelet).join(', '), true],
 ];

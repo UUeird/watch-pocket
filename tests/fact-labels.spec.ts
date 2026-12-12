@@ -33,4 +33,11 @@ test.describe('Dial and Bracelet labels', () => {
     await expect(page.getByText(/^Complications?$/)).toHaveCount(0);
     await expect(page.getByText('Time only')).toHaveCount(0);
   });
+
+  test('a movement with no complications has no Complications line', async ({ page }) => {
+    await page.goto('movements/blancpain/1153/');
+    await expect(page.getByText('Kind', { exact: true })).toBeVisible();
+    await expect(page.getByText(/^Complications?$/)).toHaveCount(0);
+    await expect(page.getByText('Time only')).toHaveCount(0);
+  });
 });

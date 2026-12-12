@@ -43,7 +43,7 @@ const facts: [string, string | undefined][] = [
   ['Kind', winding === 'automatic' ? 'Automatic' : winding === 'manual' ? 'Hand-wound' : label(movementType)],
   ['Designed for', designedFor && `${label(designedFor)} watches`],
   ['Seconds', seconds && { small: 'Small seconds', center: 'Center seconds', none: 'None' }[seconds]],
-  ['Complications', describeComplications(complications)],
+  [complications?.length === 1 ? 'Complication' : 'Complications', describeComplications(complications)],
   ['Diameter', diameter === undefined ? undefined : `${diameter} mm`],
   ['Height', height === undefined ? undefined : `${height} mm`],
   ['Jewels', jewels?.toString()],
