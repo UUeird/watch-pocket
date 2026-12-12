@@ -147,7 +147,7 @@ const { target, noun, placeholder, filters } = Astro.props;
 
   .fields {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
     gap: 12px;
   }
 
@@ -199,6 +199,17 @@ const { target, noun, placeholder, filters } = Astro.props;
     const count = form.querySelector('[data-count]')!;
     const clear = form.querySelector<HTMLButtonElement>('[data-clear]')!;
     const empty = document.querySelector<HTMLElement>(`[data-empty-for="${target}"]`)!;
+
+    // The filters fill as many rows as they need, with as even a count in each as fits: six that fit five to a row
+    // go three and three, not five and one. Without this script the grid falls back to as many as fit.
+    const fields = form.querySelector<HTMLElement>('.fields')!;
+    const fieldCount = fields.children.length;
+    new ResizeObserver(() => {
+      const gap = parseFloat(getComputedStyle(fields).columnGap) || 0;
+      const fit = Math.max(1, Math.floor((fields.clientWidth + gap) / (130 + gap)));
+      const rowsNeeded = Math.ceil(fieldCount / fit);
+      fields.style.gridTemplateColumns = `repeat(${Math.ceil(fieldCount / rowsNeeded)}, minmax(0, 1fr))`;
+    }).observe(fields);
 
     const apply = () => {
       const q = search.value.trim().toLowerCase();
