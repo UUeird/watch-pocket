@@ -19,7 +19,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-nike-1_big.jpg.large.jpg
       page: https://www.apple.com/newsroom/2016/10/apple-watch-nike-plus-arrives-friday-october-28/
-      view: three-quarter-left
+      view: three-quarter-right
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 38
     metals: [aluminum]
@@ -30,7 +30,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-nike-1_big.jpg.large.jpg
       page: https://www.apple.com/newsroom/2016/10/apple-watch-nike-plus-arrives-friday-october-28/
-      view: three-quarter-left
+      view: three-quarter-right
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 42
     metals: [aluminum]

@@ -75,7 +75,8 @@ const logoFields = (image: SchemaContext["image"]) => ({
   logomarkOnDark: image().optional(),
   logomarkOnDarkCredit: credit,
   // The color the logo is drawn on, where the brand sets it on one (Rolex's green), as `#rrggbb`. The logo files
-  // must read on it. Without one, a logo is drawn on white (see src/lib/logo.ts).
+  // must read on it. Without one, a logo is drawn on the solid background its file brings along, if any, and
+  // otherwise on white (see src/lib/logo.ts); `#ffffff` keeps a file's own background (Leonidas's gray) off the fill.
   logoBackground: z
     .string()
     .regex(/^#[0-9a-fA-F]{6}$/, "A `logoBackground` is a color as `#rrggbb`.")
@@ -453,7 +454,8 @@ const lines = defineCollection({
 // Photos we may show, the first being the primary, each with a `credit` saying where it came from and on what terms.
 // No photo may be listed twice.
 // Which way a photo shows the watch, required of every photo. The three-quarter views are named for the side of the
-// watch that shows: on most watches the crown sits on the right. The rest are close-ups, which a gallery shows but
+// watch that shows, which with the dial toward the camera is also the viewer's side: a watch turned so its crown
+// shows, as most catalog shots are, is `three-quarter-right`. The rest are close-ups, which a gallery shows but
 // which never lead a tile: the `dial`, the `caseback`, the `crown`, the `clasp`, the `movement` out of its case, or
 // any other `detail`.
 export const view = z.enum([

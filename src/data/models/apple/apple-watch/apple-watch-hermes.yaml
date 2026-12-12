@@ -24,7 +24,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-2-hermes_inline-01.jpg.large.jpg
       page: https://www.apple.com/newsroom/2016/09/apple-watch-hermes-introduces-new-styles-colors/
-      view: three-quarter-left
+      view: three-quarter-right
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 38
     metals: [steel]
@@ -35,7 +35,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-2-hermes_inline-01.jpg.large.jpg
       page: https://www.apple.com/newsroom/2016/09/apple-watch-hermes-introduces-new-styles-colors/
-      view: three-quarter-left
+      view: three-quarter-right
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 42
     metals: [steel]
@@ -72,7 +72,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_hermes-double-tour_09122018_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
-      view: three-quarter-left
+      view: three-quarter-right
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 40
     metals: [steel]
@@ -84,7 +84,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_hermes-double-tour_09122018_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
-      view: three-quarter-left
+      view: three-quarter-right
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 44
     metals: [steel]

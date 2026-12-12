@@ -37,7 +37,7 @@ references:
     name: "Steve McQueen"
     photos:
       - file: ../../../photos/tag-heuer/monaco/monaco-chronograph-cw2118.jpg
-        view: three-quarter-left
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:Steve_McQueen_Monaco_White_face_CW2118.jpg
           license: CC BY-SA 4.0
