@@ -1,3 +1,10 @@
+photos:
+  - file: ../../photos/movements/omega/1861.jpg
+    credit:
+      source: https://commons.wikimedia.org/wiki/File:Omega_Cal._1861_Chronograph_Movement.jpg
+      license: CC BY-SA 2.0
+      licenseUrl: https://creativecommons.org/licenses/by-sa/2.0
+      author: Shane Lin
 name: "1861"
 brand: omega
 movementType: mechanical
