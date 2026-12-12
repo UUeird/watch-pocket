@@ -197,6 +197,7 @@ const descriptors = [segment, ...tags, copycat && 'copycat', brandStatus(brand)]
         <Tiles
           label="Movements"
           brandName={name}
+          placeholder="movement"
           tiles={movements.map((movement) => {
             const users = usersOf(movement.id).length;
             return {
