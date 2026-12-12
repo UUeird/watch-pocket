@@ -27,6 +27,7 @@ references:
   - ref: "114270"
     photos:
       - file: ../../../photos/rolex/explorer/explorer-36.png
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Oyster_Perpetual_Explorer_Ref._114270_Cal._3130.png
           license: CC BY-SA 4.0

@@ -6,6 +6,7 @@ collaborators: [nike]
 website: https://www.apple.com/apple-watch-nike/
 photos:
   - file: ../../../photos/apple/apple-watch/apple-watch-nike.jpg
+    view: front
     credit:
       source: https://commons.wikimedia.org/wiki/File:Apple_Watch_Nike%2B_(28956976313).jpg
       license: CC BY 2.0

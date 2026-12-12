@@ -12,6 +12,7 @@ references:
   - ref: "16710"
     photos:
       - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_Pepsi.jpg
           license: CC BY-SA 4.0
@@ -24,12 +25,14 @@ references:
           licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
           author: Peter WILSON
       - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-4.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_(without_background).jpg
           license: CC BY-SA 4.0
           licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
           author: "File:Rolex GMT Master II - 16710 in it sitting on top of the box.jpg: Peter WILSON derivative work: Pittigrilli"
       - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-5.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_(without_background,_cropped_to_casing).jpg
           license: CC BY-SA 4.0
@@ -63,6 +66,7 @@ references:
   - ref: 116710BLNR
     photos:
       - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-2.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_116710BLNR_Batman.jpg
           license: Public domain

@@ -37,36 +37,42 @@ references:
       page: https://www.omegawatches.com/en-us/watch-omega-speedmaster-moonwatch-professional-chronograph-42-mm-31130423001005
     photos:
       - file: ../../../photos/omega/speedmaster/moonwatch-professional.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Classic_Speedy_(24067321725).jpg
           license: CC BY 2.0
           licenseUrl: https://creativecommons.org/licenses/by/2.0
           author: Daniel Zimmermann from Bayern, Deutschland (Germany)
       - file: ../../../photos/omega/speedmaster/moonwatch-professional-2.jpg
+        view: detail
         credit:
           source: https://commons.wikimedia.org/wiki/File:Omega_(23497183123).jpg
           license: CC BY 2.0
           licenseUrl: https://creativecommons.org/licenses/by/2.0
           author: Daniel Zimmermann from Bayern, Deutschland (Germany)
       - file: ../../../photos/omega/speedmaster/moonwatch-professional-3.jpg
+        view: caseback
         credit:
           source: https://commons.wikimedia.org/wiki/File:Flight-Qualified_by_NASA_(23456599843).jpg
           license: CC BY 2.0
           licenseUrl: https://creativecommons.org/licenses/by/2.0
           author: Daniel Zimmermann from Bayern, Deutschland (Germany)
       - file: ../../../photos/omega/speedmaster/moonwatch-professional-4.jpg
+        view: detail
         credit:
           source: https://commons.wikimedia.org/wiki/File:Moonwatch_(24023224706).jpg
           license: CC BY 2.0
           licenseUrl: https://creativecommons.org/licenses/by/2.0
           author: Daniel Zimmermann from Bayern, Deutschland (Germany)
       - file: ../../../photos/omega/speedmaster/moonwatch-professional-5.jpg
+        view: detail
         credit:
           source: https://commons.wikimedia.org/wiki/File:ColaReb_(23478513323).jpg
           license: CC BY 2.0
           licenseUrl: https://creativecommons.org/licenses/by/2.0
           author: Daniel Zimmermann from Bayern, Deutschland (Germany)
       - file: ../../../photos/omega/speedmaster/moonwatch-professional-6.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Speedmaster_(23456608783).jpg
           license: CC BY 2.0

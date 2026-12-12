@@ -3,6 +3,7 @@ line: tag-heuer/carrera
 website: https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/39-mm-calibre-5-automatic/WBN2110.BA0639.html
 photos:
   - file: ../../../photos/tag-heuer/carrera/carrera-date.jpg
+    view: front
     credit:
       source: https://commons.wikimedia.org/wiki/File:TAG_Heuer_Carrera_Calibre_5,_anni_2010.jpg
       license: CC BY-SA 4.0

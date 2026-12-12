@@ -71,6 +71,7 @@ references:
   - ref: "116508"
     photos:
       - file: ../../../photos/rolex/cosmograph-daytona/cosmograph-daytona-2.png
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Cosmograph_Daytona.png
           license: CC BY 2.0
@@ -91,6 +92,7 @@ references:
   - ref: "116509"
     photos:
       - file: ../../../photos/rolex/cosmograph-daytona/cosmograph-daytona-3.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Daytona116509.jpg
           license: Public domain
@@ -121,6 +123,7 @@ references:
   - ref: 126500LN
     photos:
       - file: ../../../photos/rolex/cosmograph-daytona/cosmograph-daytona-126500ln.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Cosmograph_Daytona_Panda.jpg
           license: CC BY-SA 4.0

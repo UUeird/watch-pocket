@@ -4,6 +4,7 @@ style: dive
 website: https://www.blancpain.com/en/fifty-fathoms/fifty-fathoms-automatique-5007-36b40-o64b
 photos:
   - file: ../../../photos/blancpain/fifty-fathoms/fifty-fathoms-automatique.jpg
+    view: front
     credit:
       source: https://commons.wikimedia.org/wiki/File:Blancpain.jpg
       license: Public domain

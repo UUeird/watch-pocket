@@ -5,6 +5,7 @@ theme: motor-racing
 website: https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/39-mm-calibre-heuer02-automatic/CBK221A.EB0171.html
 photos:
   - file: ../../../photos/tag-heuer/carrera/carrera-chronograph-2.jpg
+    view: front
     credit:
       source: https://commons.wikimedia.org/wiki/File:TAG_Heuer_Carrera_blue.jpg
       license: CC BY-SA 3.0
@@ -34,6 +35,7 @@ references:
   - ref: "CV2010"
     photos:
       - file: ../../../photos/tag-heuer/carrera/carrera-chronograph.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:TAG_Heuer_Carrera_chronograph_CV2010_retusche.jpg
           license: CC BY-SA 3.0

@@ -12,6 +12,7 @@ references:
     website: https://www.casio.com/ph/watches/casio/product.MRW-200H-4BV/
     photos:
       - file: ../../../photos/casio/casio-collection/mrw-200h.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Casio_watch_MRW-200H_in_201804.jpg
           license: CC BY-SA 4.0

@@ -22,6 +22,7 @@ references:
       page: https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
     photos:
       - file: ../../../photos/apple/apple-watch/apple-watch-ultra.jpg
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_2.jpg
           license: CC BY-SA 4.0

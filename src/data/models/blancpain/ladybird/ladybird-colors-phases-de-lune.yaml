@@ -4,6 +4,7 @@ style: jewelry
 website: https://www.blancpain.com/en/ladybird/ladybird-colors-phases-lune-3662f-2954-55a
 photos:
   - file: ../../../photos/blancpain/ladybird/ladybird-colors-phases-de-lune.jpg
+    view: front
     credit:
       source: https://commons.wikimedia.org/wiki/File:Blancpain_Ladybird_Colors_Phase_de_Lune_ref._3662A-2954-55B.jpg
       license: CC BY-SA 4.0

@@ -8,6 +8,7 @@ references:
   - ref: "126000"
     photos:
       - file: ../../../photos/rolex/oyster-perpetual/oyster-perpetual-36-126000.jpg
+        view: detail
         credit:
           source: https://commons.wikimedia.org/wiki/File:Quadrante_Med_Blue_del_Rolex_Oyster_Perpetual_ref._126000.jpg
           license: CC BY-SA 4.0

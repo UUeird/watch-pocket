@@ -108,6 +108,14 @@ export const sharedMovementType = (references: Reference[]) => {
 };
 export const describeBracelet = (bracelet: Reference['bracelets'][number]) => bracelet.name ?? label(bracelet.type);
 
+// A photo's `view` as shown in a caption: "Three-quarter left", "Caseback".
+type View = NonNullable<Reference['photos'][number]['view']>;
+export const viewLabel = (view: View) => view.charAt(0).toUpperCase() + view.slice(1).replaceAll('-', ' ');
+// Close-ups of one part of a watch, which follow its whole-watch photos and never lead a tile.
+export const isCloseUp = (view: View | undefined) => view === 'caseback' || view === 'crown' || view === 'clasp' || view === 'detail';
+// Photos with whole-watch views first, keeping their order otherwise.
+export const wholeFirst = <T extends { view?: View }>(photos: T[]) => [...photos].sort((a, b) => Number(isCloseUp(a.view)) - Number(isCloseUp(b.view)));
+
 // What collectors call a reference, quoted: “Pepsi”, “Batman”. Empty when it has no nickname on record.
 export const describeNicknames = (reference: Pick<Reference, 'nicknames'>) =>
   reference.nicknames.map((nickname) => `“${nickname}”`).join(', ');

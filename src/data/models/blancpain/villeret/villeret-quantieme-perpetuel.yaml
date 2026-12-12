@@ -8,6 +8,7 @@ references:
   - ref: "6656 3653 55B"
     photos:
       - file: ../../../photos/blancpain/villeret/villeret-quantieme-perpetuel-6656-3653-55b.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Blancpain_Villeret_Perpetual_Calendar_ref._6656_3653_55B.jpg
           license: CC BY-SA 4.0

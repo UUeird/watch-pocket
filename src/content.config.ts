@@ -452,9 +452,23 @@ const lines = defineCollection({
 
 // Photos we may show, the first being the primary, each with a `credit` saying where it came from and on what terms.
 // No photo may be listed twice.
+// Which way a photo shows the watch. The three-quarter views are named for the side of the watch that shows: on most
+// watches the crown sits on the right. `caseback`, `crown`, `clasp` and `detail` are close-ups, which a gallery shows
+// but which never lead a tile. Left out where it isn't clear.
+export const view = z.enum([
+  "front",
+  "three-quarter-left",
+  "three-quarter-right",
+  "side",
+  "caseback",
+  "crown",
+  "clasp",
+  "detail",
+]);
+
 const photos = (image: SchemaContext["image"]) =>
   z
-    .array(z.object({ file: image(), credit: credit.unwrap() }))
+    .array(z.object({ file: image(), credit: credit.unwrap(), view: view.optional() }))
     .refine(
       (list) =>
         new Set(list.map(({ credit }) => credit.source)).size === list.length,
@@ -627,7 +641,7 @@ const models = defineCollection({
               // The maker's own image of this reference in particular, from the page it appears on. Shown loaded from
               // their site and credited to them, where the reference has no photo of our own.
               officialPhoto: z
-                .object({ src: z.url(), page: z.url() })
+                .object({ src: z.url(), page: z.url(), view: view.optional() })
                 .optional(),
               // The first period's `from` is the year the reference was released.
               periods,

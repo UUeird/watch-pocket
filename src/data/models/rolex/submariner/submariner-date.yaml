@@ -3,12 +3,14 @@ line: rolex/submariner
 style: dive
 photos:
   - file: ../../../photos/rolex/submariner/submariner-date.jpg
+    view: front
     credit:
       source: https://commons.wikimedia.org/wiki/File:The_Rolex_Submariner_Professional.JPG
       license: CC BY-SA 3.0
       licenseUrl: http://creativecommons.org/licenses/by-sa/3.0/
       author: Dr.K. (talk) 17:56, 28 January 2007 (UTC)
   - file: ../../../photos/rolex/submariner/submariner-date-3.jpg
+    view: detail
     credit:
       source: https://commons.wikimedia.org/wiki/File:Rolex_Submariner_300m_Chonometer.jpg
       license: CC BY-SA 3.0
@@ -49,6 +51,7 @@ references:
   - ref: "16613"
     photos:
       - file: ../../../photos/rolex/submariner/submariner-date-2.jpg
+        view: detail
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Oyster_Perpetual_Date_Submariner_Watch.JPG
           license: Public domain
@@ -67,6 +70,7 @@ references:
   - ref: 116610LN
     photos:
       - file: ../../../photos/rolex/submariner/submariner-date-4.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Submariner_diving_watch.jpg
           license: CC BY 2.0

@@ -26,6 +26,7 @@ references:
   - ref: "16550"
     photos:
       - file: ../../../photos/rolex/explorer-ii/explorer-ii.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Explorer_II_ref._16550_Pannone,_met%C3%A0_anni_Ottanta.jpg
           license: CC BY-SA 4.0
@@ -44,6 +45,7 @@ references:
     nicknames: ["Freccione"]
     photos:
       - file: ../../../photos/rolex/explorer-ii/explorer-ii-2.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Explorer_II_del_1972,_ref._1655,_ribattezzato_%22Freccione%22.jpg
           license: CC BY-SA 4.0

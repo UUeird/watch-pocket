@@ -43,6 +43,7 @@ references:
     price: { amount: 745, currency: USD, year: 2026 }
     photos:
       - file: ../../../photos/hamilton/khaki-field/khaki-field-mechanical.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Hamilton_Khaki_Field_Mechanical_39.jpg
           license: CC BY-SA 4.0

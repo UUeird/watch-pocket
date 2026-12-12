@@ -8,6 +8,7 @@ references:
     website: https://www.casio.com/intl/watches/casio/product.W-59-1VQ/
     photos:
       - file: ../../../photos/casio/casio-collection/w-59.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Casio_W-59_digital_watch.jpg
           license: Public domain

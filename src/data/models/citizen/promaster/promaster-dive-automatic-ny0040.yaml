@@ -9,6 +9,7 @@ references:
   - ref: NY0040-09EE
     photos:
       - file: ../../../photos/citizen/promaster/promaster-dive-automatic-ny0040-ny0040-09ee.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Citizen_Promaster_Automatic_NY0040-09EE_Diver_200_m.jpg
           license: CC BY-SA 4.0
