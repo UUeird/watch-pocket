@@ -1,0 +1,6 @@
+name: Accu•Swiss
+brand: bulova
+description: Swiss-made Bulova watches sold from 2012 in place of the retired Accutron line, discontinued in 2015 at Citizen's direction.
+periods: [{ from: 2012, to: 2015 }]
+sources:
+  - https://en.wikipedia.org/wiki/Bulova
