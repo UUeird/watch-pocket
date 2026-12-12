@@ -132,7 +132,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
 
     // Picking a photo opens a larger copy over the page, with its credit. Where there are several, the arrows (or the
     // arrow keys) step through them, and the page is left showing the last one seen. Escape, the close button or a
-    // click outside the photo closes it.
+    // click outside the photo closes it, shrinking back into the photo on the page.
     const lightbox = gallery.querySelector<HTMLDialogElement>('[data-lightbox]');
     const large = lightbox?.querySelector('img');
     const caption = lightbox?.querySelector<HTMLElement>('[data-caption]');
@@ -163,12 +163,73 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
       const shown = zoom.closest<HTMLElement>('figure')?.dataset.photo;
       if (shown !== undefined) select(Number(shown));
     };
-    zooms.forEach((zoom) =>
-      zoom.addEventListener('click', () => {
-        show(zooms.indexOf(zoom));
-        lightbox.showModal();
-      }),
-    );
+    // The enlarged photo grows out of the photo on the page and shrinks back into it on closing, while the backdrop
+    // fades; its credit and buttons fade in once it has grown. Not for those who ask for less motion.
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    const growMs = 280;
+    const shrinkMs = 220;
+    const easing = 'cubic-bezier(0.2, 0.8, 0.2, 1)';
+    const chrome = () => [caption, ...lightbox.querySelectorAll<HTMLElement>('.nav, .close')];
+    const pagePhoto = () => zooms[current]?.querySelector('img') ?? undefined;
+    // The keyframe that lays the enlarged photo over the page's photo, scaled about the enlarged photo's corner.
+    const over = (from: DOMRect) => {
+      const box = lightbox.getBoundingClientRect();
+      const to = large.getBoundingClientRect();
+      lightbox.style.transformOrigin = `${to.left - box.left}px ${to.top - box.top}px`;
+      return {
+        transform: `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})`,
+      };
+    };
+    const fade = (target: Element, keyframes: Keyframe[], options: KeyframeAnimationOptions) => target.animate(keyframes, options);
+    const backdrop = (keyframes: Keyframe[], duration: number) => {
+      try {
+        lightbox.animate(keyframes, { duration, easing: 'ease', pseudoElement: '::backdrop' });
+      } catch {
+        // A browser that cannot animate the backdrop just shows it.
+      }
+    };
+    let closing = false;
+    const open = async (zoom: HTMLButtonElement) => {
+      show(zooms.indexOf(zoom));
+      // Wait briefly for the larger copy, so the photo grows to its real size; a slow one opens without growing.
+      const ready = await Promise.race([
+        large.decode().then(() => true, () => false),
+        new Promise<boolean>((resolve) => setTimeout(() => resolve(false), 600)),
+      ]);
+      const from = pagePhoto()?.getBoundingClientRect();
+      lightbox.showModal();
+      if (still.matches) return;
+      backdrop([{ opacity: 0 }, { opacity: 1 }], growMs);
+      if (ready && from && from.width > 0 && large.getBoundingClientRect().width > 0) {
+        lightbox.animate([over(from), { transform: 'none' }], { duration: growMs, easing });
+        for (const element of chrome()) fade(element, [{ opacity: 0 }, { opacity: 0, offset: 0.6 }, { opacity: 1 }], { duration: growMs + 80 });
+      } else {
+        lightbox.animate([{ opacity: 0, transform: 'scale(0.96)' }, { opacity: 1, transform: 'none' }], { duration: growMs, easing });
+      }
+    };
+    const close = () => {
+      if (!lightbox.open || closing) return;
+      const to = pagePhoto()?.getBoundingClientRect();
+      if (still.matches || !to || to.width === 0 || large.getBoundingClientRect().width === 0) {
+        lightbox.close();
+        return;
+      }
+      closing = true;
+      for (const element of chrome()) fade(element, [{ opacity: 1 }, { opacity: 0 }], { duration: shrinkMs / 2, fill: 'forwards' });
+      backdrop([{ opacity: 1 }, { opacity: 0 }], shrinkMs);
+      const shrink = lightbox.animate([{ transform: 'none' }, over(to)], { duration: shrinkMs, easing: 'cubic-bezier(0.4, 0, 0.6, 1)', fill: 'forwards' });
+      shrink.finished.then(() => {
+        lightbox.close();
+        for (const animation of lightbox.getAnimations({ subtree: true })) animation.cancel();
+        closing = false;
+      });
+    };
+    zooms.forEach((zoom) => zoom.addEventListener('click', () => open(zoom)));
+    // Escape closes it the same way.
+    lightbox.addEventListener('cancel', (event) => {
+      event.preventDefault();
+      close();
+    });
     for (const step of lightbox.querySelectorAll<HTMLButtonElement>('[data-step]')) {
       step.addEventListener('click', () => show(current + Number(step.dataset.step)));
     }
@@ -179,10 +240,10 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
       else return;
       event.preventDefault();
     });
-    lightbox.querySelector('[data-close]')?.addEventListener('click', () => lightbox.close());
+    lightbox.querySelector('[data-close]')?.addEventListener('click', close);
     // A click on the dialog itself, not on anything in it, landed on the backdrop.
     lightbox.addEventListener('click', (event) => {
-      if (event.target === lightbox) lightbox.close();
+      if (event.target === lightbox) close();
     });
     lightbox.addEventListener('close', () => large.removeAttribute('src'));
   }
@@ -268,7 +329,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     max-height: 95vh;
     padding: 0;
     overflow: visible;
-    background: #ffffff;
+    background: none;
     border: 0;
     border-radius: 8px;
   }
@@ -291,6 +352,8 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     height: auto;
     margin: 0 auto;
     object-fit: contain;
+    /* The white plate is the photo's own, not the dialog's, so nothing white shows under it while it grows. */
+    background: #ffffff;
     border-radius: 8px 8px 0 0;
   }
 
