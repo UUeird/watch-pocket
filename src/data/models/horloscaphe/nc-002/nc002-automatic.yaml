@@ -14,6 +14,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "STP 1-11"
+    calibre: stp/stp1-11
     movementType: mechanical
     winding: automatic
     complications: []

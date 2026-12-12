@@ -1,0 +1,17 @@
+name: France Ébauches
+origin: France
+headquarters: France
+manufacturing: [France]
+periods: [{ from: 1967, to: 2009 }, { from: 2017 }]
+segment: mid-range
+makes: [movements]
+ownership:
+  - owner: festina-group
+    from: 2017
+    sources:
+      - http://www.europastar.com/the-watch-files/watchmaking-in-france/1004113788-france-ebauches-rises-from-its-ashes.html
+      - https://fr.wikipedia.org/wiki/France_%C3%89bauches
+sources:
+  - https://fr.wikipedia.org/wiki/France_%C3%89bauches
+  - http://www.europastar.com/the-watch-files/watchmaking-in-france/1004113788-france-ebauches-rises-from-its-ashes.html
+  - https://beaubleu-paris.com/en/blogs/news/beaubleu-france-ebauches

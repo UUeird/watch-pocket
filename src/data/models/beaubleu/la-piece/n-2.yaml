@@ -15,6 +15,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "France Ébauches FE"
+    calibre: france-ebauches/fe
     movementType: mechanical
     winding: automatic
     complications: []
@@ -29,6 +30,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "France Ébauches FE"
+    calibre: france-ebauches/fe
     movementType: mechanical
     winding: automatic
     complications: []
@@ -43,6 +45,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "France Ébauches FE"
+    calibre: france-ebauches/fe
     movementType: mechanical
     winding: automatic
     complications: []
