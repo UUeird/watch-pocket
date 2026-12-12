@@ -1,0 +1,118 @@
+name: "CURV"
+line: bulova/curv
+style: chronograph
+sources:
+  - https://www.bulova.com/us/en/product/96A338
+  - https://www.bulova.com/us/en/product/96A339
+  - https://www.bulova.com/us/en/product/96K117
+  - https://www.bulova.com/us/en/product/98A162
+  - https://www.bulova.com/us/en/product/98A185
+  - https://www.bulova.com/us/en/product/98A328
+references:
+  - ref: 96A338
+    website: https://www.bulova.com/us/en/product/96A338
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/amizkao2ku
+      page: https://www.bulova.com/us/en/product/96A338
+    periods: [{ from: 2026 }]
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 41.5
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NR20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96A339
+    website: https://www.bulova.com/us/en/product/96A339
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vgeyptjvkl
+      page: https://www.bulova.com/us/en/product/96A339
+    periods: [{ from: 2026 }]
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 41.5
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NR20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96K117
+    name: "10th Anniversary Edition"
+    website: https://www.bulova.com/us/en/product/96K117
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zcc9huw50g
+      page: https://www.bulova.com/us/en/product/96K117
+    periods: [{ from: 2026 }]
+    price: { amount: 1450, currency: USD, year: 2026 }
+    caseSize: 41.5
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "NR20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A162
+    website: https://www.bulova.com/us/en/product/98A162
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/odbsnnfn0g
+      page: https://www.bulova.com/us/en/product/98A162
+    periods: [{ from: 2016 }]
+    price: { amount: 1050, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 25
+    gender: men
+    metals: [steel, titanium]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: sapphire
+    movement: "NR20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A185
+    website: https://www.bulova.com/us/en/product/98A185
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vjhjrtaqlw
+      page: https://www.bulova.com/us/en/product/98A185
+    periods: [{ from: 2017 }]
+    price: { amount: 1075, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 25
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold" }]
+    crystal: sapphire
+    movement: "NR20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A328
+    name: "Forged Carbon"
+    website: https://www.bulova.com/us/en/product/98A328
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b4nz0n7f0x
+      page: https://www.bulova.com/us/en/product/98A328
+    periods: [{ from: 2025 }]
+    price: { amount: 2075, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 25
+    gender: men
+    metals: [steel, carbon]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: sapphire
+    movement: "NR20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]

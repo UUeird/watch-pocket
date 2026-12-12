@@ -16,6 +16,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     dials: [{ color: black }]
@@ -32,6 +33,7 @@ references:
     caseColors: [{ color: black, name: "Black" }]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     dials: [{ color: blue }]

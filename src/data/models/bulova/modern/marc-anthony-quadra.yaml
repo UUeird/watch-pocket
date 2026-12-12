@@ -1,0 +1,25 @@
+name: "Marc Anthony Quadra"
+line: bulova/modern
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97D132
+references:
+  - ref: 97D132
+    website: https://www.bulova.com/us/en/product/97D132
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q1uxf4gmhm
+      page: https://www.bulova.com/us/en/product/97D132
+    periods: [{ from: 2023 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 30
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

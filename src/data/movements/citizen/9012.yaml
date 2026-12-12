@@ -1,0 +1,9 @@
+name: "9012"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+powerReserve: 42
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB0070-06E

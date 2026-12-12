@@ -18,6 +18,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9011"
+    calibre: citizen/9011
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -34,6 +35,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9011"
+    calibre: citizen/9011
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -50,6 +52,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9011"
+    calibre: citizen/9011
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -67,6 +70,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9011"
+    calibre: citizen/9011
     movementType: mechanical
     winding: automatic
     complications: [date]

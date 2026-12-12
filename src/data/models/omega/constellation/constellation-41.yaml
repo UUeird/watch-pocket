@@ -33,6 +33,7 @@ references:
     bezel: { material: ceramic, colors: [blue] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -49,6 +50,7 @@ references:
     bezel: { material: ceramic, colors: [blue] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -65,6 +67,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -80,6 +83,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -96,6 +100,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -112,6 +117,7 @@ references:
     bezel: { material: titanium }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -128,6 +134,7 @@ references:
     bezel: { material: ceramic, colors: [blue] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -144,6 +151,7 @@ references:
     bezel: { material: ceramic, colors: [green] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -160,6 +168,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -176,6 +185,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -192,6 +202,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -208,6 +219,7 @@ references:
     bezel: { material: ceramic, colors: [blue] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -224,6 +236,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -240,6 +253,7 @@ references:
     bezel: { material: ceramic, colors: [brown] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -256,6 +270,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8900"
+    calibre: omega/8900
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -272,6 +287,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8901"
+    calibre: omega/8901
     movementType: mechanical
     complications: [date]
     dials: [{ color: black }]
@@ -286,6 +302,7 @@ references:
     metals: [yellow-gold]
     crystal: sapphire
     movement: "8901"
+    calibre: omega/8901
     movementType: mechanical
     complications: [date]
     dials: [{ color: gray, name: "Meteorite" }]

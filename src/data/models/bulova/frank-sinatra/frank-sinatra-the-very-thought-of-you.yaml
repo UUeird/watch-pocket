@@ -1,0 +1,58 @@
+name: "Frank Sinatra The Very Thought Of You"
+line: bulova/frank-sinatra
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/96B461
+  - https://www.bulova.com/us/en/product/96L341
+  - https://www.bulova.com/us/en/product/96X166
+references:
+  - ref: 96B461
+    website: https://www.bulova.com/us/en/product/96B461
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/c5glpzana8
+      page: https://www.bulova.com/us/en/product/96B461
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 14
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "GN12"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96L341
+    website: https://www.bulova.com/us/en/product/96L341
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/r2egspnl5w
+      page: https://www.bulova.com/us/en/product/96L341
+    periods: [{ from: 2025 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 21
+    lugWidth: 14
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "GL22"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96X166
+    name: "Box Set"
+    website: https://www.bulova.com/us/en/product/96X166
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/67psbbn0bf
+      page: https://www.bulova.com/us/en/product/96X166
+    periods: [{ from: 2025 }]
+    price: { amount: 995, currency: USD, year: 2026 }
+    metals: [steel]
+    crystal: sapphire
+    movement: "GN12"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

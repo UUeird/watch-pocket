@@ -19,6 +19,7 @@ references:
     metals: [steel, rose-gold]
     crystal: sapphire
     movement: "8936"
+    calibre: omega/8936
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -34,6 +35,7 @@ references:
     metals: [steel, rose-gold]
     crystal: sapphire
     movement: "8936"
+    calibre: omega/8936
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -49,6 +51,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8936"
+    calibre: omega/8936
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -64,6 +67,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8936"
+    calibre: omega/8936
     movementType: mechanical
     winding: automatic
     complications: [date]

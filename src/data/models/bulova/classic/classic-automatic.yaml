@@ -1,0 +1,25 @@
+name: "Classic Automatic"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/98A139
+references:
+  - ref: 98A139
+    website: https://www.bulova.com/us/en/product/98A139
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/4mddhtdstt
+      page: https://www.bulova.com/us/en/product/98A139
+    periods: [{ from: 2014 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 45
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "82S6"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

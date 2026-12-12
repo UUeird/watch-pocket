@@ -1,0 +1,13 @@
+name: "8310"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 26
+height: 5.67
+jewels: 21
+frequency: 21600
+powerReserve: 60
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK0030-51E
+  - https://calibercorner.com/citizen-caliber-8310/

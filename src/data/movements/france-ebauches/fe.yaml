@@ -1,0 +1,9 @@
+name: "FE"
+brand: france-ebauches
+description: The automatic calibre France Ébauches has made at Maîche since its revival, beating at 4 Hz.
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+frequency: 28800
+sources:
+  - https://beaubleu-paris.com/en/blogs/news/beaubleu-france-ebauches

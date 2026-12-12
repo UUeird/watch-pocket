@@ -1,0 +1,60 @@
+name: "Regatta"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96P221
+  - https://www.bulova.com/us/en/product/97P173
+  - https://www.bulova.com/us/en/product/98P202
+references:
+  - ref: 96P221
+    website: https://www.bulova.com/us/en/product/96P221
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jvm7kxkcgm
+      page: https://www.bulova.com/us/en/product/96P221
+    periods: [{ from: 2020 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 24
+    lugWidth: 11
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "9T22"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97P173
+    website: https://www.bulova.com/us/en/product/97P173
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/muczjcnayy
+      page: https://www.bulova.com/us/en/product/97P173
+    periods: [{ from: 2024 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 24
+    lugWidth: 11
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "9T22"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98P202
+    website: https://www.bulova.com/us/en/product/98P202
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/opaxie4lao
+      page: https://www.bulova.com/us/en/product/98P202
+    periods: [{ from: 2020 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 24
+    lugWidth: 11
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "9T22"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

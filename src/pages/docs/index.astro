@@ -4,12 +4,6 @@ import { href } from '../../lib/catalog';
 
 const guides = [
   {
-    path: '/docs/charts/',
-    title: 'Reading the chart',
-    image: 'chart-overview.png',
-    summary: 'How the Chart page shows owners, brands, lines, models and references as one tree, and how to filter, group, zoom and search it.',
-  },
-  {
     path: '/docs/logos/',
     title: 'How logos are shown',
     image: 'groups-revenue.png',
@@ -23,11 +17,12 @@ const guides = [
   lede="WatchPocket maps the names and corporations behind the world's watch brands. These pages explain how to read what it shows."
 >
   <p>
-    The site has five sections: <a href={href('/brands/')}>Brands</a>, <a href={href('/ownership-groups/')}>Ownership Groups</a>,{' '}
-    <a href={href('/chart/')}>Chart</a>, <a href={href('/countries/')}>Countries</a> and{' '}
-    <a href={href('/references/')}>References</a>. The Chart draws every brand inside the group that owns it, sized by a figure you
-    choose. The guides below cover it in detail. Each group's page, and the page of any brand that owns others, draws a timeline of the
-    brands it has held, with a band for as long as each owner held it.
+    The site is organized from the top down: <a href={href('/ownership-groups/')}>Ownership Groups</a> own{' '}
+    <a href={href('/brands/')}>Brands</a>, a brand has lines and models, and a model has its{' '}
+    <a href={href('/references/')}>References</a>. Each page's breadcrumb trail leads back up that chain to the group at the top.
+    Each group's page, and the page of any brand that owns others, draws a timeline of the brands it has held, with a band for as
+    long as each owner held it. <a href={href('/chart/')}>Charts</a> holds charts across the whole catalog, such as brands founded by
+    decade.
   </p>
 
   <ul class="guides">
@@ -47,7 +42,7 @@ const guides = [
   <h2>About these pages</h2>
   <p>
     Every screenshot and recording here is captured from the live site by an automated browser, the same way the site's tests run.
-    When the charts change, the captures are taken again, so what you see here matches what the site does.
+    When the pages they show change, the captures are taken again, so what you see here matches what the site does.
   </p>
   <p>
     The data is a sample and has not yet been verified. Each brand's page lists the sources its figures came from.

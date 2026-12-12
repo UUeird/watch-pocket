@@ -1,0 +1,27 @@
+name: "Frank Sinatra Young at Heart"
+line: bulova/frank-sinatra
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97B198
+references:
+  - ref: 97B198
+    website: https://www.bulova.com/us/en/product/97B198
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ox3bluompq
+      page: https://www.bulova.com/us/en/product/97B198
+    periods: [{ from: 2020 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 33.5
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]

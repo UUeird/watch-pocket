@@ -11,6 +11,7 @@ references:
     caseSize: 40
     metals: [steel]
     movement: "Calibre 5"
+    calibre: tag-heuer/calibre-5
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -21,6 +22,7 @@ references:
     caseSize: 30
     metals: [steel]
     movement: "Calibre 9"
+    calibre: tag-heuer/calibre-9
     movementType: mechanical
     winding: automatic
     complications: [date]

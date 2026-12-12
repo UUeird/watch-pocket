@@ -1,0 +1,15 @@
+name: "H-50"
+brand: eta
+description: Made by ETA for Hamilton, which sells it under this name.
+movementType: mechanical
+winding: manual
+designedFor: wrist
+diameter: 25.6
+height: 3.35
+jewels: 17
+frequency: 21600
+powerReserve: 80
+sources:
+  - https://www.hamiltonwatch.com/en-us/h76419931-khaki-pilot.html
+  - https://watchbase.com/hamilton/caliber/h-50
+  - https://calibercorner.com/hamilton-caliber-h-50/

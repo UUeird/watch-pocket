@@ -126,7 +126,7 @@ export function checkModelsAgreeWithBrands(models: Model[], lines: Line[], brand
   }
 }
 
-// A movement is filed under its maker, which must exist, supply movements and have been founded by the time the
+// A movement is filed under its maker, which must exist, list `movements` in `makes` and have been founded by the time the
 // calibre was made. A reference naming a calibre must name one we hold, and its movement type and winding, where
 // given, must agree with the calibre's.
 export function checkMovements(movements: Movement[], models: Model[], brands: Brand[]) {

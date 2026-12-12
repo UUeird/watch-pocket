@@ -22,6 +22,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     dials: [{ color: blue }]
@@ -38,6 +39,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     dials: [{ color: red, name: "Burgundy" }]
@@ -53,6 +55,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -70,6 +73,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -88,6 +92,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     dials: [{ color: brown }]
@@ -104,6 +109,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     dials: [{ color: brown }]
@@ -119,6 +125,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]

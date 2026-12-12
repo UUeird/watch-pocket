@@ -1,0 +1,12 @@
+name: "3185"
+brand: rolex
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 28.5
+height: 6.45
+jewels: 31
+frequency: 28800
+sources:
+  - https://en.wikipedia.org/wiki/Rolex_GMT_Master_II
+  - https://calibercorner.com/rolex-caliber-3185/

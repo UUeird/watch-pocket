@@ -18,6 +18,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "Seiko NH38A"
+    calibre: seiko/nh38a
     movementType: mechanical
     winding: automatic
     complications: []
@@ -34,6 +35,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "Seiko NH38A"
+    calibre: seiko/nh38a
     movementType: mechanical
     winding: automatic
     complications: []
@@ -50,6 +52,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "Seiko NH38A"
+    calibre: seiko/nh38a
     movementType: mechanical
     winding: automatic
     complications: []

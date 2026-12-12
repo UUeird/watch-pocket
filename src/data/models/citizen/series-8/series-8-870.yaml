@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "0950"
+    calibre: citizen/0950
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -33,6 +34,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "0950"
+    calibre: citizen/0950
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -49,6 +51,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "0950"
+    calibre: citizen/0950
     movementType: mechanical
     winding: automatic
     complications: [date]

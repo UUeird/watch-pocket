@@ -27,6 +27,7 @@ references:
     bezel: { material: aluminum, colors: [black], style: dive }
     crystal: sapphire
     movement: "3035"
+    calibre: rolex/3035
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -38,6 +39,7 @@ references:
     metals: [steel]
     bezel: { material: aluminum, colors: [black], style: dive }
     movement: "3135"
+    calibre: rolex/3135
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -56,6 +58,7 @@ references:
     metals: [steel, yellow-gold]
     bezel: { material: aluminum, style: dive }
     movement: "3135"
+    calibre: rolex/3135
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -74,6 +77,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [black], style: dive }
     movement: "3135"
+    calibre: rolex/3135
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -85,6 +89,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [green], style: dive }
     movement: "3135"
+    calibre: rolex/3135
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -96,6 +101,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [black], style: dive }
     movement: "3235"
+    calibre: rolex/3235
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -107,6 +113,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [green], style: dive }
     movement: "3235"
+    calibre: rolex/3235
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -118,6 +125,7 @@ references:
     metals: [steel, yellow-gold]
     bezel: { material: ceramic, colors: [blue], style: dive }
     movement: "3235"
+    calibre: rolex/3235
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -129,6 +137,7 @@ references:
     metals: [yellow-gold]
     bezel: { material: ceramic, colors: [black], style: dive }
     movement: "3235"
+    calibre: rolex/3235
     movementType: mechanical
     winding: automatic
     complications: [date]

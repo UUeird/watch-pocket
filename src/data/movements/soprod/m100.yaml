@@ -1,0 +1,13 @@
+name: "M100"
+brand: soprod
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 26.2
+height: 3.6
+jewels: 25
+frequency: 28800
+powerReserve: 42
+sources:
+  - https://serica-watches.com/en/products/5303-1-chronometre-plongee
+  - https://calibercorner.com/soprod-caliber-m100/

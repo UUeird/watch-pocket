@@ -14,6 +14,7 @@ references:
     caseSize: 38
     metals: [steel]
     movement: "1150"
+    calibre: blancpain/1150
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -26,6 +27,7 @@ references:
     caseSize: 38
     metals: [steel]
     movement: "1150"
+    calibre: blancpain/1150
     movementType: mechanical
     winding: automatic
     complications: [date]

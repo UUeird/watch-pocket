@@ -1,0 +1,22 @@
+name: "American Girl"
+line: bulova/archive-series
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96L333
+references:
+  - ref: 96L333
+    website: https://www.bulova.com/us/en/product/96L333
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6e0ehjakwp
+      page: https://www.bulova.com/us/en/product/96L333
+    periods: [{ from: 2024 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 16.7
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "5R21"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]

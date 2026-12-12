@@ -22,6 +22,7 @@ references:
     bezel: { material: steel, style: smooth }
     crystal: sapphire
     movement: "3230"
+    calibre: rolex/3230
     movementType: mechanical
     winding: automatic
     complications: []

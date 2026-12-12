@@ -21,6 +21,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R35"
+    calibre: seiko/4r35
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -35,6 +36,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R35"
+    calibre: seiko/4r35
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -49,6 +51,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R35"
+    calibre: seiko/4r35
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -63,6 +66,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R35"
+    calibre: seiko/4r35
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -77,6 +81,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R34"
+    calibre: seiko/4r34
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -91,6 +96,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R39"
+    calibre: seiko/4r39
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -104,6 +110,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R72"
+    calibre: seiko/4r72
     movementType: mechanical
     complications: []
     dials: [{ color: black }]

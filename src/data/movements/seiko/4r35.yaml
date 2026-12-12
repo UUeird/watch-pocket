@@ -1,0 +1,13 @@
+name: "4R35"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+diameter: 27.4
+jewels: 23
+frequency: 21600
+powerReserve: 41
+sources:
+  - https://www.seikowatches.com/us-en/products/presage/hcb001j1
+  - https://calibercorner.com/seiko-caliber-4r35/

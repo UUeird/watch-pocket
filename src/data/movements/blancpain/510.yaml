@@ -1,0 +1,12 @@
+name: "510"
+brand: blancpain
+movementType: mechanical
+winding: manual
+designedFor: wrist
+complications: []
+height: 2.6
+jewels: 23
+frequency: 21600
+powerReserve: 52
+sources:
+  - https://www.blancpain.com/en/ladybird/ladybird-tribute-0091m-9442-63a

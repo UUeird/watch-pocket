@@ -1,0 +1,42 @@
+name: "Aqualuxx"
+line: caravelle/sport
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/43B182
+  - https://www.bulova.com/us/en/product/44B136
+references:
+  - ref: 43B182
+    website: https://www.bulova.com/us/en/product/43B182
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tqumlofvfk
+      page: https://www.bulova.com/us/en/product/43B182
+    periods: [{ from: 2026 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "OS20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44B136
+    website: https://www.bulova.com/us/en/product/44B136
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w8dnvkjdqn
+      page: https://www.bulova.com/us/en/product/44B136
+    periods: [{ from: 2026 }]
+    price: { amount: 325, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "OS20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]

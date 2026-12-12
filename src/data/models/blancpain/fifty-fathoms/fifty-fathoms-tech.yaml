@@ -14,6 +14,7 @@ references:
     metals: [titanium]
     bezel: { material: ceramic, colors: [black], style: dive }
     movement: "13P5A"
+    calibre: blancpain/13p5a
     movementType: mechanical
     winding: automatic
     dials: [{ color: black }]

@@ -1,0 +1,14 @@
+name: "82S7"
+brand: miyota
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: small
+diameter: 26
+height: 5.67
+jewels: 21
+frequency: 21600
+powerReserve: 42
+sources:
+  - https://miyotamovement.com/product/82S7/
+  - https://calibercorner.com/miyota-caliber-82s7/

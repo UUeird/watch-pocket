@@ -1,0 +1,14 @@
+name: "72"
+brand: valjoux
+movementType: mechanical
+winding: manual
+designedFor: wrist
+complications: [chronograph]
+diameter: 29.5
+height: 6.95
+jewels: 17
+frequency: 18000
+powerReserve: 48
+sources:
+  - https://en.wikipedia.org/wiki/Rolex_Cosmograph_Daytona
+  - https://reference.grail-watch.com/movement/valjoux-72/

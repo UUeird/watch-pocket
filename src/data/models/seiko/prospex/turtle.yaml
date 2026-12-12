@@ -20,6 +20,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "4R36"
+    calibre: seiko/4r36
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -34,6 +35,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R36"
+    calibre: seiko/4r36
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -48,6 +50,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "4R36"
+    calibre: seiko/4r36
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -62,6 +65,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "4R36"
+    calibre: seiko/4r36
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -76,6 +80,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "4R36"
+    calibre: seiko/4r36
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -90,6 +95,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "4R36"
+    calibre: seiko/4r36
     movementType: mechanical
     winding: automatic
     complications: [date, day]

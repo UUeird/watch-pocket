@@ -1,0 +1,41 @@
+name: "Quadra"
+line: bulova/modern
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/97D120
+  - https://www.bulova.com/us/en/product/97P140
+references:
+  - ref: 97D120
+    website: https://www.bulova.com/us/en/product/97D120
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5w9y9trfri
+      page: https://www.bulova.com/us/en/product/97D120
+    periods: [{ from: 2019 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 30.75
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97P140
+    website: https://www.bulova.com/us/en/product/97P140
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iw4gkktn54
+      page: https://www.bulova.com/us/en/product/97P140
+    periods: [{ from: 2019 }]
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 20.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "GL36"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

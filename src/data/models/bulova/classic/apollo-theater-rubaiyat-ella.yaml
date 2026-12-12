@@ -1,0 +1,24 @@
+name: "Apollo Theater Rubaiyat 'Ella'"
+line: bulova/classic
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97P180
+references:
+  - ref: 97P180
+    website: https://www.bulova.com/us/en/product/97P180
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z5fixgyftf
+      page: https://www.bulova.com/us/en/product/97P180
+    periods: [{ from: 2025 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 28.8
+    lugWidth: 13
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]

@@ -1,0 +1,11 @@
+name: "F6N43"
+brand: orient
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+jewels: 22
+frequency: 21600
+powerReserve: 50
+sources:
+  - https://www.orientwatchusa.com/products/re-au0004b00b
+  - https://calibercorner.com/orient-caliber-f6n43/

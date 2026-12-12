@@ -1,0 +1,26 @@
+name: "Frank Lloyd Wright Perforated Panels"
+line: bulova/frank-lloyd-wright
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/97A192
+references:
+  - ref: 97A192
+    website: https://www.bulova.com/us/en/product/97A192
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8uka9eo15b
+      page: https://www.bulova.com/us/en/product/97A192
+    periods: [{ from: 2025 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "82S0"
+    calibre: miyota/82s0
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

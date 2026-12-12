@@ -1,0 +1,171 @@
+name: "Classic"
+line: caravelle/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/43B181
+  - https://www.bulova.com/us/en/product/43L229
+  - https://www.bulova.com/us/en/product/43L230
+  - https://www.bulova.com/us/en/product/44B132
+  - https://www.bulova.com/us/en/product/44L274
+  - https://www.bulova.com/us/en/product/44L275
+  - https://www.bulova.com/us/en/product/44M117
+  - https://www.bulova.com/us/en/product/45B163
+  - https://www.bulova.com/us/en/product/45M121
+references:
+  - ref: 43B181
+    website: https://www.bulova.com/us/en/product/43B181
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8vr6nnlndz
+      page: https://www.bulova.com/us/en/product/43B181
+    periods: [{ from: 2026 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 12.7
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43L229
+    website: https://www.bulova.com/us/en/product/43L229
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/k2grfyrhk6
+      page: https://www.bulova.com/us/en/product/43L229
+    periods: [{ from: 2026 }]
+    price: { amount: 135, currency: USD, year: 2026 }
+    caseSize: 25
+    lugWidth: 12
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 43L230
+    website: https://www.bulova.com/us/en/product/43L230
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uoysiolhqq
+      page: https://www.bulova.com/us/en/product/43L230
+    periods: [{ from: 2026 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 18.5
+    lugWidth: 8
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "5Y30"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44B132
+    website: https://www.bulova.com/us/en/product/44B132
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1olilnz8ay
+      page: https://www.bulova.com/us/en/product/44B132
+    periods: [{ from: 2026 }]
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44L274
+    website: https://www.bulova.com/us/en/product/44L274
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t7lkwqrbvn
+      page: https://www.bulova.com/us/en/product/44L274
+    periods: [{ from: 2026 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 18.5
+    lugWidth: 8
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "5Y30"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44L275
+    website: https://www.bulova.com/us/en/product/44L275
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7mvwhmfvb1
+      page: https://www.bulova.com/us/en/product/44L275
+    periods: [{ from: 2026 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 18.5
+    lugWidth: 8
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "5Y30"
+    movementType: quartz
+    complications: []
+    dials: [{ color: brown }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44M117
+    website: https://www.bulova.com/us/en/product/44M117
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/orbytqthap
+      page: https://www.bulova.com/us/en/product/44M117
+    periods: [{ from: 2026 }]
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 28
+    lugWidth: 14
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45B163
+    website: https://www.bulova.com/us/en/product/45B163
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wzsr5sjhwf
+      page: https://www.bulova.com/us/en/product/45B163
+    periods: [{ from: 2026 }]
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45M121
+    website: https://www.bulova.com/us/en/product/45M121
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/nz56o9ipe3
+      page: https://www.bulova.com/us/en/product/45M121
+    periods: [{ from: 2026 }]
+    price: { amount: 215, currency: USD, year: 2026 }
+    caseSize: 28
+    lugWidth: 14
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]

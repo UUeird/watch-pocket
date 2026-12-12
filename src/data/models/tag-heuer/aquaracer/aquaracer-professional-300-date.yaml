@@ -12,6 +12,7 @@ references:
     caseSize: 42
     metals: [steel]
     movement: "TH31-00"
+    calibre: tag-heuer/th31-00
     movementType: mechanical
     complications: [date]
     dials: [{ color: blue }]
@@ -21,6 +22,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, style: dive }
     movement: "Calibre 5"
+    calibre: tag-heuer/calibre-5
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -31,6 +33,7 @@ references:
     caseSize: 43
     metals: [titanium]
     movement: "Calibre 5"
+    calibre: tag-heuer/calibre-5
     movementType: mechanical
     winding: automatic
     complications: [date]

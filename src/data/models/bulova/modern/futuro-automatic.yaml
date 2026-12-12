@@ -1,0 +1,46 @@
+name: "Futuro Automatic"
+line: bulova/modern
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96A204
+  - https://www.bulova.com/us/en/product/98A203
+references:
+  - ref: 96A204
+    website: https://www.bulova.com/us/en/product/96A204
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cyndkdyez5
+      page: https://www.bulova.com/us/en/product/96A204
+    periods: [{ from: 2018 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 42
+    lugWidth: 15
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "8N26"
+    calibre: miyota/8n26
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A203
+    website: https://www.bulova.com/us/en/product/98A203
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ygpw9p4ikf
+      page: https://www.bulova.com/us/en/product/98A203
+    periods: [{ from: 2018 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 42
+    lugWidth: 15
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "8N26"
+    calibre: miyota/8n26
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

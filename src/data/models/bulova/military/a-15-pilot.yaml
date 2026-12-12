@@ -1,0 +1,25 @@
+name: "A-15 Pilot"
+line: bulova/military
+style: pilot
+theme: aviation
+sources:
+  - https://www.bulova.com/us/en/product/96A245
+references:
+  - ref: 96A245
+    website: https://www.bulova.com/us/en/product/96A245
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7vs2un3t00
+      page: https://www.bulova.com/us/en/product/96A245
+    periods: [{ from: 2020 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 42
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "82S6"
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

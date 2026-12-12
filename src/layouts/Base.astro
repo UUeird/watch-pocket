@@ -15,7 +15,7 @@ const sections = [
   { path: '/models/', name: 'Models' },
   { path: '/references/', name: 'References' },
   { path: '/movements/', name: 'Movements' },
-  { path: '/chart/', name: 'Chart' },
+  { path: '/chart/', name: 'Charts' },
   // The Docs stay off the published site (see astro.config.mjs), so they're only linked where they're built.
   ...(import.meta.env.SHOW_DOCS ? [{ path: '/docs/', name: 'Docs' }] : []),
 ];
@@ -44,7 +44,10 @@ const current = (path: string) => {
   </head>
   <body>
     <header>
-      <a class="wordmark" href={href('/')}>WatchPocket</a>
+      <span class="brandline">
+        <a class="wordmark" href={href('/')}>WatchPocket</a>
+        <span class="note">Sample data only. Not yet verified.</span>
+      </span>
       <nav>
         {sections.map(({ path, name }) => <a href={href(path)} aria-current={current(path)}>{name}</a>)}
       </nav>
@@ -52,7 +55,6 @@ const current = (path: string) => {
     <main>
       <slot />
     </main>
-    <footer>Sample data only. Not yet verified.</footer>
   </body>
 </html>
 
@@ -132,8 +134,7 @@ const current = (path: string) => {
 
   /* Everything spans the window up to a wide cap, so the charts have room for more brands in each box. */
   header,
-  main,
-  footer {
+  main {
     max-width: 1488px;
     margin: 0 auto;
     padding: 0 24px;
@@ -183,10 +184,17 @@ const current = (path: string) => {
     padding-bottom: 48px;
   }
 
-  footer {
-    padding-bottom: 32px;
+  /* The data notice sits beside the wordmark, so pages need no footer row for it. */
+  .brandline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 12px;
+  }
+
+  .note {
     color: var(--muted);
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
   }
 
   a {

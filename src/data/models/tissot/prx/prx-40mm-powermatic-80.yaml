@@ -28,6 +28,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -45,6 +46,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -76,6 +78,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -92,6 +95,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -108,6 +112,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -124,6 +129,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -140,6 +146,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -156,6 +163,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -172,6 +180,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -188,6 +197,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -205,6 +215,7 @@ references:
     caseColors: [{ color: gold, name: "Yellow gold PVD" }]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -222,6 +233,7 @@ references:
     caseColors: [{ color: rose-gold, name: "Rose gold PVD" }]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -237,6 +249,7 @@ references:
     caseColors: [{ color: gold, name: "Yellow gold PVD" }]
     crystal: sapphire
     movement: "Powermatic 80"
+    calibre: eta/powermatic-80
     movementType: mechanical
     winding: automatic
     complications: [date]

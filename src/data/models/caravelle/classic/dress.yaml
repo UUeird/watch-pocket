@@ -1,0 +1,311 @@
+name: "Dress"
+line: caravelle/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/43A158
+  - https://www.bulova.com/us/en/product/43B151
+  - https://www.bulova.com/us/en/product/43B158
+  - https://www.bulova.com/us/en/product/43B163
+  - https://www.bulova.com/us/en/product/43B174
+  - https://www.bulova.com/us/en/product/43L202
+  - https://www.bulova.com/us/en/product/43L203
+  - https://www.bulova.com/us/en/product/43L224
+  - https://www.bulova.com/us/en/product/43M124
+  - https://www.bulova.com/us/en/product/44A123
+  - https://www.bulova.com/us/en/product/44B121
+  - https://www.bulova.com/us/en/product/44L234
+  - https://www.bulova.com/us/en/product/45A141
+  - https://www.bulova.com/us/en/product/45B148
+  - https://www.bulova.com/us/en/product/45B162
+  - https://www.bulova.com/us/en/product/45L167
+  - https://www.bulova.com/us/en/product/45M112
+references:
+  - ref: 43A158
+    website: https://www.bulova.com/us/en/product/43A158
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qwefqoakx7
+      page: https://www.bulova.com/us/en/product/43A158
+    periods: [{ from: 2024 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "JS25"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43B151
+    website: https://www.bulova.com/us/en/product/43B151
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fsntc4d6b3
+      page: https://www.bulova.com/us/en/product/43B151
+    periods: [{ from: 2017 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43B158
+    website: https://www.bulova.com/us/en/product/43B158
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/dr0cmlswpf
+      page: https://www.bulova.com/us/en/product/43B158
+    periods: [{ from: 2017 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43B163
+    website: https://www.bulova.com/us/en/product/43B163
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xk8ji937zh
+      page: https://www.bulova.com/us/en/product/43B163
+    periods: [{ from: 2018 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43B174
+    website: https://www.bulova.com/us/en/product/43B174
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jcvmbh10vf
+      page: https://www.bulova.com/us/en/product/43B174
+    periods: [{ from: 2025 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    bracelets: [{ type: bracelet }]
+  - ref: 43L202
+    website: https://www.bulova.com/us/en/product/43L202
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d7xinerzpx
+      page: https://www.bulova.com/us/en/product/43L202
+    periods: [{ from: 2017 }]
+    price: { amount: 100, currency: USD, year: 2026 }
+    caseSize: 21
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 43L203
+    website: https://www.bulova.com/us/en/product/43L203
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/7mamdso0vg
+      page: https://www.bulova.com/us/en/product/43L203
+    periods: [{ from: 2017 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 21
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43L224
+    website: https://www.bulova.com/us/en/product/43L224
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rvdd78irsc
+      page: https://www.bulova.com/us/en/product/43L224
+    periods: [{ from: 2025 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 21
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43M124
+    website: https://www.bulova.com/us/en/product/43M124
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/8fspr377gy
+      page: https://www.bulova.com/us/en/product/43M124
+    periods: [{ from: 2025 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 32
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    bracelets: [{ type: bracelet }]
+  - ref: 44A123
+    website: https://www.bulova.com/us/en/product/44A123
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rkbbxtmmn2
+      page: https://www.bulova.com/us/en/product/44A123
+    periods: [{ from: 2024 }]
+    price: { amount: 295, currency: USD, year: 2026 }
+    caseSize: 40
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "JS25"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44B121
+    website: https://www.bulova.com/us/en/product/44B121
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ggtdyk4oyi
+      page: https://www.bulova.com/us/en/product/44B121
+    periods: [{ from: 2017 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44L234
+    website: https://www.bulova.com/us/en/product/44L234
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/guvajps0xd
+      page: https://www.bulova.com/us/en/product/44L234
+    periods: [{ from: 2017 }]
+    price: { amount: 135, currency: USD, year: 2026 }
+    caseSize: 21
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 45A141
+    website: https://www.bulova.com/us/en/product/45A141
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/w5gpbftrqx
+      page: https://www.bulova.com/us/en/product/45A141
+    periods: [{ from: 2017 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "JS20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45B148
+    website: https://www.bulova.com/us/en/product/45B148
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/brk0ovma6c
+      page: https://www.bulova.com/us/en/product/45B148
+    periods: [{ from: 2017 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45B162
+    website: https://www.bulova.com/us/en/product/45B162
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/humvu1clt8
+      page: https://www.bulova.com/us/en/product/45B162
+    periods: [{ from: 2024 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2315"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45L167
+    website: https://www.bulova.com/us/en/product/45L167
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/prsy0owh02
+      page: https://www.bulova.com/us/en/product/45L167
+    periods: [{ from: 2017 }]
+    price: { amount: 185, currency: USD, year: 2026 }
+    caseSize: 21
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45M112
+    website: https://www.bulova.com/us/en/product/45M112
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/3tgobkl2la
+      page: https://www.bulova.com/us/en/product/45M112
+    periods: [{ from: 2017 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 32
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2115"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]

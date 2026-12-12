@@ -1,0 +1,12 @@
+name: "1315"
+brand: blancpain
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+height: 5.65
+jewels: 35
+frequency: 28800
+powerReserve: 120
+sources:
+  - https://www.blancpain.com/en/fifty-fathoms/fifty-fathoms-automatique-5010-12b40-o64b

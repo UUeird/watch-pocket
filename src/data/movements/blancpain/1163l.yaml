@@ -1,0 +1,13 @@
+name: "1163L"
+brand: blancpain
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: small
+complications: [moonphase]
+height: 4.58
+jewels: 30
+frequency: 21600
+powerReserve: 100
+sources:
+  - https://www.blancpain.com/en/ladybird/ladybird-colors-phases-lune-3662f-2954-55a

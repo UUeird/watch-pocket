@@ -1,0 +1,12 @@
+name: "9054"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 26
+jewels: 24
+frequency: 28800
+powerReserve: 50
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6044-54L
+  - https://calibercorner.com/citizen-caliber-9054/

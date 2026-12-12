@@ -1,0 +1,131 @@
+name: "Phantom"
+line: bulova/crystal
+style: jewelry
+sources:
+  - https://www.bulova.com/us/en/product/96B296
+  - https://www.bulova.com/us/en/product/96L243
+  - https://www.bulova.com/us/en/product/96L276
+  - https://www.bulova.com/us/en/product/96L311
+  - https://www.bulova.com/us/en/product/97L176
+  - https://www.bulova.com/us/en/product/98B323
+  - https://www.bulova.com/us/en/product/98L306
+references:
+  - ref: 96B296
+    website: https://www.bulova.com/us/en/product/96B296
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6m96kkhzpw
+      page: https://www.bulova.com/us/en/product/96B296
+    periods: [{ from: 2018 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2317"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96L243
+    website: https://www.bulova.com/us/en/product/96L243
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ozlaxvtt4h
+      page: https://www.bulova.com/us/en/product/96L243
+    periods: [{ from: 2017 }]
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 32
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "GL36"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96L276
+    website: https://www.bulova.com/us/en/product/96L276
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/rawqtvlww7
+      page: https://www.bulova.com/us/en/product/96L276
+    periods: [{ from: 2019 }]
+    price: { amount: 450, currency: USD, year: 2026 }
+    caseSize: 32.5
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "203A"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96L311
+    website: https://www.bulova.com/us/en/product/96L311
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/wmxuabgofy
+      page: https://www.bulova.com/us/en/product/96L311
+    periods: [{ from: 2023 }]
+    price: { amount: 395, currency: USD, year: 2026 }
+    caseSize: 28.5
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97L176
+    website: https://www.bulova.com/us/en/product/97L176
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/d3em81omzh
+      page: https://www.bulova.com/us/en/product/97L176
+    periods: [{ from: 2024 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 32.5
+    lugWidth: 15.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "203A"
+    movementType: quartz
+    complications: []
+    dials: [{ color: gold, name: "Gold-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B323
+    website: https://www.bulova.com/us/en/product/98B323
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kgcu5eqnjg
+      page: https://www.bulova.com/us/en/product/98B323
+    periods: [{ from: 2018 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2317"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98L306
+    website: https://www.bulova.com/us/en/product/98L306
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/onpo0kfm3t
+      page: https://www.bulova.com/us/en/product/98L306
+    periods: [{ from: 2023 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 28.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

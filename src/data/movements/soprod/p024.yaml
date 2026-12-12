@@ -1,0 +1,13 @@
+name: "P024"
+brand: soprod
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 26
+height: 4.6
+jewels: 25
+frequency: 28800
+powerReserve: 38
+sources:
+  - https://akrone.fr/products/c-03-horizon-austral-41mm
+  - https://calibercorner.com/soprod-caliber-p024/

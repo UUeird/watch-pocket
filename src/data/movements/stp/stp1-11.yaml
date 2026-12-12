@@ -1,0 +1,15 @@
+name: "STP1-11"
+brand: stp
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: center
+complications: [date]
+diameter: 26
+height: 4.6
+jewels: 26
+frequency: 28800
+powerReserve: 44
+sources:
+  - https://calibercorner.com/stp-caliber-stp1-11/
+  - https://reference.grail-watch.com/brand/stp/

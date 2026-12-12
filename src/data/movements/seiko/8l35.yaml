@@ -1,0 +1,11 @@
+name: "8L35"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+jewels: 26
+frequency: 28800
+powerReserve: 50
+sources:
+  - https://www.seikowatches.com/us-en/products/prospex/sla077j1

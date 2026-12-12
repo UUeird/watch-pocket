@@ -1,0 +1,14 @@
+name: "9075"
+brand: miyota
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: center
+complications: [gmt]
+diameter: 25.94
+height: 4.92
+jewels: 24
+frequency: 28800
+powerReserve: 42
+sources:
+  - https://miyotamovement.com/product/9075/

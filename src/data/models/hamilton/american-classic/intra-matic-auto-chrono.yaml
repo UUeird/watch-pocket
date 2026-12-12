@@ -50,6 +50,7 @@ references:
     caseColors: [{ color: black, name: Black PVD }]
     crystal: sapphire
     movement: "H-31"
+    calibre: eta/hamilton-h-31
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]

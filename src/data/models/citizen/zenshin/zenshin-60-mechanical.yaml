@@ -18,6 +18,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "8322"
+    calibre: citizen/8322
     movementType: mechanical
     winding: automatic
     complications: []
@@ -35,6 +36,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "8322"
+    calibre: citizen/8322
     movementType: mechanical
     winding: automatic
     complications: []
@@ -51,6 +53,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "8322"
+    calibre: citizen/8322
     movementType: mechanical
     winding: automatic
     complications: []

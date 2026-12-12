@@ -1,0 +1,9 @@
+name: "8807"
+brand: omega
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+frequency: 25200
+powerReserve: 55
+sources:
+  - https://www.omegawatches.com/en-us/watch-omega-seamaster-diver-300m-co-axial-master-chronometer-42-mm-21055422099001

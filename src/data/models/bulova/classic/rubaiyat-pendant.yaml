@@ -1,0 +1,40 @@
+name: "Rubaiyat Pendant"
+line: bulova/classic
+style: jewelry
+sources:
+  - https://www.bulova.com/us/en/product/96L351
+  - https://www.bulova.com/us/en/product/97L182
+references:
+  - ref: 96L351
+    website: https://www.bulova.com/us/en/product/96L351
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/byca6pzvqf
+      page: https://www.bulova.com/us/en/product/96L351
+    periods: [{ from: 2025 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 25.5
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "9T22"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97L182
+    website: https://www.bulova.com/us/en/product/97L182
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zvfef9uxzv
+      page: https://www.bulova.com/us/en/product/97L182
+    periods: [{ from: 2025 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 25.5
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "9T22"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

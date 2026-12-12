@@ -1,0 +1,14 @@
+name: "6R54"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [gmt]
+diameter: 27.4
+height: 5.3
+jewels: 24
+frequency: 21600
+powerReserve: 72
+sources:
+  - https://www.seikowatches.com/us-en/products/presage/spb447j1
+  - https://calibercorner.com/seiko-caliber-6r54/

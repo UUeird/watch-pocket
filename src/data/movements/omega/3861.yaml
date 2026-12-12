@@ -1,0 +1,12 @@
+name: "3861"
+brand: omega
+movementType: mechanical
+winding: manual
+designedFor: wrist
+diameter: 27
+jewels: 26
+frequency: 21600
+powerReserve: 50
+sources:
+  - https://www.omegawatches.com/en-us/watch-omega-speedmaster-moonwatch-professional-co-axial-master-chronometer-chronograph-42-mm-31030425004001
+  - https://calibercorner.com/omega-caliber-3861/

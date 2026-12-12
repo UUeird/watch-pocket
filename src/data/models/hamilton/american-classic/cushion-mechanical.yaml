@@ -26,6 +26,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "H-42"
+    calibre: eta/hamilton-h-42
     movementType: mechanical
     winding: manual
     complications: []

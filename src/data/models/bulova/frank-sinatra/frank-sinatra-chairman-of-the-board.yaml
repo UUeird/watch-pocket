@@ -1,0 +1,26 @@
+name: "Frank Sinatra Chairman of the Board"
+line: bulova/frank-sinatra
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97B224
+references:
+  - ref: 97B224
+    website: https://www.bulova.com/us/en/product/97B224
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/q7ltkmwvsb
+      page: https://www.bulova.com/us/en/product/97B224
+    periods: [{ from: 2024 }]
+    price: { amount: 2250, currency: USD, year: 2026 }
+    caseSize: 25.5
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "SW100a"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]

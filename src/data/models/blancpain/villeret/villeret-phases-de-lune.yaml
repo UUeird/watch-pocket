@@ -13,6 +13,7 @@ references:
     caseSize: 29.2
     metals: [rose-gold]
     movement: "913QL"
+    calibre: blancpain/913ql
     movementType: mechanical
     winding: automatic
     complications: [date, moonphase]

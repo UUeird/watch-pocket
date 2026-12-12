@@ -1,0 +1,148 @@
+name: "Marine Star Series A Automatic"
+line: bulova/marine-star
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/96L324
+  - https://www.bulova.com/us/en/product/98A225
+  - https://www.bulova.com/us/en/product/98A226
+  - https://www.bulova.com/us/en/product/98A227
+  - https://www.bulova.com/us/en/product/98A272
+  - https://www.bulova.com/us/en/product/98A273
+  - https://www.bulova.com/us/en/product/98A302
+references:
+  - ref: 96L324
+    website: https://www.bulova.com/us/en/product/96L324
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/uhatayjsuk
+      page: https://www.bulova.com/us/en/product/96L324
+    periods: [{ from: 2024 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 35
+    lugWidth: 18
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "9029"
+    calibre: miyota/9029
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A225
+    website: https://www.bulova.com/us/en/product/98A225
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/2wek2dvv92
+      page: https://www.bulova.com/us/en/product/98A225
+    periods: [{ from: 2019 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A226
+    website: https://www.bulova.com/us/en/product/98A226
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/cfsh4g3nlu
+      page: https://www.bulova.com/us/en/product/98A226
+    periods: [{ from: 2019 }]
+    price: { amount: 675, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A227
+    website: https://www.bulova.com/us/en/product/98A227
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1ffxwtxvza
+      page: https://www.bulova.com/us/en/product/98A227
+    periods: [{ from: 2019 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A272
+    website: https://www.bulova.com/us/en/product/98A272
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z9p0smbyiy
+      page: https://www.bulova.com/us/en/product/98A272
+    periods: [{ from: 2020 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98A273
+    website: https://www.bulova.com/us/en/product/98A273
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hjaje9t0lr
+      page: https://www.bulova.com/us/en/product/98A273
+    periods: [{ from: 2020 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A302
+    website: https://www.bulova.com/us/en/product/98A302
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/66gchnge1c
+      page: https://www.bulova.com/us/en/product/98A302
+    periods: [{ from: 2023 }]
+    price: { amount: 725, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

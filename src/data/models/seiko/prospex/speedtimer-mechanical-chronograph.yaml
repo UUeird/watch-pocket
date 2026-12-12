@@ -24,6 +24,7 @@ references:
     caseColors: [{ color: black }]
     crystal: sapphire
     movement: "8R46"
+    calibre: seiko/8r46
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -38,6 +39,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -52,6 +54,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -66,6 +69,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -80,6 +84,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -95,6 +100,7 @@ references:
     caseColors: [{ color: black }]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -109,6 +115,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -123,6 +130,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]
@@ -137,6 +145,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8R48"
+    calibre: seiko/8r48
     movementType: mechanical
     winding: automatic
     complications: [date, chronograph]

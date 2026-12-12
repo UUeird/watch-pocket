@@ -21,6 +21,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -35,6 +36,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -49,6 +51,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -63,6 +66,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -77,6 +81,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -91,6 +96,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 8315"
+    calibre: miyota/8315
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -105,6 +111,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 82S0"
+    calibre: miyota/82s0
     movementType: mechanical
     winding: automatic
     complications: []
@@ -119,6 +126,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 82S0"
+    calibre: miyota/82s0
     movementType: mechanical
     winding: automatic
     complications: []
@@ -133,6 +141,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 82S0"
+    calibre: miyota/82s0
     movementType: mechanical
     winding: automatic
     complications: []

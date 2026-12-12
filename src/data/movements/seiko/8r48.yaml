@@ -1,0 +1,12 @@
+name: "8R48"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [chronograph, date]
+jewels: 34
+frequency: 28800
+powerReserve: 45
+sources:
+  - https://www.seikowatches.com/us-en/products/prospex/srq047j1
+  - https://reference.grail-watch.com/movement/seiko-8r48/

@@ -1,0 +1,25 @@
+name: "Marc Anthony CURV"
+line: bulova/curv
+style: chronograph
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97A185
+references:
+  - ref: 97A185
+    website: https://www.bulova.com/us/en/product/97A185
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/mxbtvyb7mo
+      page: https://www.bulova.com/us/en/product/97A185
+    periods: [{ from: 2024 }]
+    price: { amount: 1295, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 25
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: sapphire
+    movement: "NR20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]

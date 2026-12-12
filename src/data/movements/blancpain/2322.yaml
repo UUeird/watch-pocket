@@ -1,0 +1,11 @@
+name: "2322"
+brand: blancpain
+movementType: mechanical
+winding: manual
+designedFor: wrist
+height: 5.85
+jewels: 70
+frequency: 21600
+powerReserve: 168
+sources:
+  - https://www.blancpain.com/en/villeret/villeret-tourbillon-carrousel-2322-3653-55b

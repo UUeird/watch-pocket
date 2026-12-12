@@ -1,0 +1,12 @@
+name: "SW200-1"
+brand: sellita
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 25.6
+height: 4.6
+jewels: 26
+frequency: 28800
+sources:
+  - https://zrc1904.com/product/gf3811121113-s2-metal/
+  - https://calibercorner.com/sellita-caliber-sw200-1/

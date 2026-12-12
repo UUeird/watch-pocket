@@ -1,0 +1,23 @@
+name: "Marine Star Series L"
+line: bulova/marine-star
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/98R234
+references:
+  - ref: 98R234
+    website: https://www.bulova.com/us/en/product/98R234
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/ppz9a4ojdx
+      page: https://www.bulova.com/us/en/product/98R234
+    periods: [{ from: 2017 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 32
+    lugWidth: 16
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2117"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

@@ -30,6 +30,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: dive }
     crystal: sapphire
     movement: "8912"
+    calibre: omega/8912
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -45,6 +46,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: dive }
     crystal: sapphire
     movement: "8912"
+    calibre: omega/8912
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -60,6 +62,7 @@ references:
     bezel: { material: ceramic, colors: [blue], style: dive }
     crystal: sapphire
     movement: "8912"
+    calibre: omega/8912
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -75,6 +78,7 @@ references:
     bezel: { material: ceramic, colors: [blue], style: dive }
     crystal: sapphire
     movement: "8912"
+    calibre: omega/8912
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -90,6 +94,7 @@ references:
     bezel: { material: ceramic, colors: [orange], style: dive }
     crystal: sapphire
     movement: "8912"
+    calibre: omega/8912
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -105,6 +110,7 @@ references:
     bezel: { material: ceramic, colors: [orange], style: dive }
     crystal: sapphire
     movement: "8912"
+    calibre: omega/8912
     movementType: mechanical
     complications: []
     dials: [{ color: black }]
@@ -120,6 +126,7 @@ references:
     bezel: { material: ceramic, colors: [orange], style: dive }
     crystal: sapphire
     movement: "8912"
+    calibre: omega/8912
     movementType: mechanical
     complications: []
     dials: [{ color: black }]

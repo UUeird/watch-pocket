@@ -1,0 +1,47 @@
+name: "Marc Anthony Marine Star Automatic"
+line: bulova/marine-star
+style: sport
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/97A200
+  - https://www.bulova.com/us/en/product/98D184
+references:
+  - ref: 97A200
+    website: https://www.bulova.com/us/en/product/97A200
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/e5nukonboe
+      page: https://www.bulova.com/us/en/product/97A200
+    periods: [{ from: 2026 }]
+    price: { amount: 995, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98D184
+    website: https://www.bulova.com/us/en/product/98D184
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5uifum5cnz
+      page: https://www.bulova.com/us/en/product/98D184
+    periods: [{ from: 2023 }]
+    price: { amount: 795, currency: USD, year: 2026 }
+    caseSize: 45
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S5"
+    calibre: miyota/82s5
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

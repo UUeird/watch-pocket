@@ -1,0 +1,13 @@
+name: "8204"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 25.6
+height: 5.67
+jewels: 21
+frequency: 21600
+powerReserve: 42
+sources:
+  - https://www.citizenwatch.com/us/en/product/NY0130-08E
+  - https://calibercorner.com/miyota-caliber-8204/

@@ -1,0 +1,45 @@
+name: "Hudson Automatic"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96B441
+  - https://www.bulova.com/us/en/product/96B447
+references:
+  - ref: 96B441
+    website: https://www.bulova.com/us/en/product/96B441
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/1ndh8bo9y1
+      page: https://www.bulova.com/us/en/product/96B441
+    periods: [{ from: 2024 }]
+    price: { amount: 650, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: leather-strap }]
+  - ref: 96B447
+    website: https://www.bulova.com/us/en/product/96B447
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/hpccfkgbby
+      page: https://www.bulova.com/us/en/product/96B447
+    periods: [{ from: 2024 }]
+    price: { amount: 750, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

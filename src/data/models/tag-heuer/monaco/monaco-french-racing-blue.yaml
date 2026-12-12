@@ -10,6 +10,7 @@ references:
     website: https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-monaco/39-mm-calibre-11-automatic/CAW218C.FC6548.html
     caseSize: 39
     movement: "Calibre 11"
+    calibre: tag-heuer/calibre-11
     movementType: mechanical
     winding: automatic
     complications: [chronograph]

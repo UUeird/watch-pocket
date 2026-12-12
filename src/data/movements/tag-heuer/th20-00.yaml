@@ -1,0 +1,11 @@
+name: "TH20-00"
+brand: tag-heuer
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+jewels: 33
+frequency: 28800
+powerReserve: 80
+sources:
+  - https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-monaco/39-mm-th20-00/CBL2115.FC6494.html
+  - https://calibercorner.com/tag-heuer-caliber-th20-00/

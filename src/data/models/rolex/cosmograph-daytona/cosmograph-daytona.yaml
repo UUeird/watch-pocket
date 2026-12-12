@@ -20,6 +20,7 @@ references:
     bezel: { material: steel, style: tachymeter }
     crystal: acrylic
     movement: Valjoux 72
+    calibre: valjoux/72
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -30,6 +31,7 @@ references:
     bezel: { colors: [black], style: tachymeter }
     crystal: acrylic
     movement: Valjoux 727
+    calibre: valjoux/727
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -47,6 +49,7 @@ references:
     bezel: { material: steel, style: tachymeter }
     crystal: sapphire
     movement: "4030"
+    calibre: rolex/4030
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -59,6 +62,7 @@ references:
     bezel: { material: steel, style: tachymeter }
     crystal: sapphire
     movement: "4130"
+    calibre: rolex/4130
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -78,6 +82,7 @@ references:
     bezel: { material: yellow-gold, style: tachymeter }
     crystal: sapphire
     movement: "4130"
+    calibre: rolex/4130
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -95,6 +100,7 @@ references:
     bezel: { material: white-gold, style: tachymeter }
     crystal: sapphire
     movement: "4130"
+    calibre: rolex/4130
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -106,6 +112,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "4130"
+    calibre: rolex/4130
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -125,6 +132,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "4131"
+    calibre: rolex/4131
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -137,6 +145,7 @@ references:
     bezel: { material: ceramic, colors: [brown], style: tachymeter }
     crystal: sapphire
     movement: "4131"
+    calibre: rolex/4131
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -148,6 +157,7 @@ references:
     bezel: { material: yellow-gold, style: tachymeter }
     crystal: sapphire
     movement: "4131"
+    calibre: rolex/4131
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -159,6 +169,7 @@ references:
     bezel: { material: white-gold, style: tachymeter }
     crystal: sapphire
     movement: "4131"
+    calibre: rolex/4131
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -170,6 +181,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "4131"
+    calibre: rolex/4131
     movementType: mechanical
     winding: automatic
     complications: [chronograph]
@@ -181,6 +193,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "4131"
+    calibre: rolex/4131
     movementType: mechanical
     winding: automatic
     complications: [chronograph]

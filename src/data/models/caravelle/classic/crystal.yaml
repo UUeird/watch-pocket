@@ -1,0 +1,60 @@
+name: "Crystal"
+line: caravelle/classic
+style: jewelry
+sources:
+  - https://www.bulova.com/us/en/product/43L204
+  - https://www.bulova.com/us/en/product/44X100
+  - https://www.bulova.com/us/en/product/45L168
+references:
+  - ref: 43L204
+    website: https://www.bulova.com/us/en/product/43L204
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/6hujgp8nlj
+      page: https://www.bulova.com/us/en/product/43L204
+    periods: [{ from: 2017 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 18
+    lugWidth: 5.16
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "5Y30"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 44X100
+    website: https://www.bulova.com/us/en/product/44X100
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tihhvgnkes
+      page: https://www.bulova.com/us/en/product/44X100
+    periods: [{ from: 2021 }]
+    price: { amount: 275, currency: USD, year: 2026 }
+    caseSize: 26
+    lugWidth: 3
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45L168
+    website: https://www.bulova.com/us/en/product/45L168
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/5sjkuucpld
+      page: https://www.bulova.com/us/en/product/45L168
+    periods: [{ from: 2017 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 18
+    lugWidth: 10
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "5Y30"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

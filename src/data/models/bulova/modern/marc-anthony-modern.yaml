@@ -1,0 +1,62 @@
+name: "Marc Anthony Modern"
+line: bulova/modern
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/96P241
+  - https://www.bulova.com/us/en/product/97P163
+  - https://www.bulova.com/us/en/product/97P164
+references:
+  - ref: 96P241
+    website: https://www.bulova.com/us/en/product/96P241
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gqgiye8rt6
+      page: https://www.bulova.com/us/en/product/96P241
+    periods: [{ from: 2023 }]
+    price: { amount: 425, currency: USD, year: 2026 }
+    caseSize: 26
+    lugWidth: 9
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97P163
+    website: https://www.bulova.com/us/en/product/97P163
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qlhhf4isag
+      page: https://www.bulova.com/us/en/product/97P163
+    periods: [{ from: 2022 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 26
+    lugWidth: 9
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: rose-gold, name: "Rose Gold-Tone" }]
+    crystal: mineral
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97P164
+    website: https://www.bulova.com/us/en/product/97P164
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yh8smakt4w
+      page: https://www.bulova.com/us/en/product/97P164
+    periods: [{ from: 2022 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 26
+    lugWidth: 9
+    gender: women
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "GL24"
+    movementType: quartz
+    complications: []
+    dials: [{ color: champagne }]
+    bracelets: [{ type: bracelet }]

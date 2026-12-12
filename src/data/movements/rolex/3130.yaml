@@ -1,0 +1,13 @@
+name: "3130"
+brand: rolex
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 28.5
+height: 5.85
+jewels: 31
+frequency: 28800
+powerReserve: 48
+sources:
+  - https://en.wikipedia.org/wiki/Rolex
+  - https://reference.grail-watch.com/movement/rolex-3130/

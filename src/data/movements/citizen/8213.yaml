@@ -1,0 +1,13 @@
+name: "8213"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 25.6
+height: 5.2
+jewels: 21
+frequency: 21600
+powerReserve: 45
+sources:
+  - https://www.citizenwatch.com/us/en/product/NJ0180-80A
+  - https://calibercorner.com/citizen-caliber-8213/

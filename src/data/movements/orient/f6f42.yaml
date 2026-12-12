@@ -1,0 +1,11 @@
+name: "F6F42"
+brand: orient
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: small
+jewels: 24
+powerReserve: 50
+sources:
+  - https://www.orientwatchusa.com/products/re-av0001s00b
+  - https://calibercorner.com/orient-caliber-f6f42/

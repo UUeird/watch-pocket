@@ -1,0 +1,12 @@
+name: "13P5A"
+brand: blancpain
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date]
+height: 5.65
+jewels: 35
+frequency: 28800
+powerReserve: 120
+sources:
+  - https://www.blancpain.com/en/fifty-fathoms/fifty-fathoms-tech-5019a-12b30-94a

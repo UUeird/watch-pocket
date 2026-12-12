@@ -17,6 +17,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9040"
+    calibre: citizen/9040
     movementType: mechanical
     winding: automatic
     complications: []
@@ -34,6 +35,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9040"
+    calibre: citizen/9040
     movementType: mechanical
     winding: automatic
     complications: []

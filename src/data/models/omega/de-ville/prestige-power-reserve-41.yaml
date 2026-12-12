@@ -23,6 +23,7 @@ references:
     metals: [rose-gold]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -38,6 +39,7 @@ references:
     metals: [yellow-gold]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -53,6 +55,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -68,6 +71,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -83,6 +87,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -98,6 +103,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -113,6 +119,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]
@@ -128,6 +135,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8810"
+    calibre: omega/8810
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]

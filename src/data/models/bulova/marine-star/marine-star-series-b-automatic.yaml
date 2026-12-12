@@ -1,0 +1,105 @@
+name: "Marine Star Series B Automatic"
+line: bulova/marine-star
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/98B465
+  - https://www.bulova.com/us/en/product/98B466
+  - https://www.bulova.com/us/en/product/98B467
+  - https://www.bulova.com/us/en/product/98B471
+  - https://www.bulova.com/us/en/product/98B472
+references:
+  - ref: 98B465
+    website: https://www.bulova.com/us/en/product/98B465
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lv8sbq7myy
+      page: https://www.bulova.com/us/en/product/98B465
+    periods: [{ from: 2026 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B466
+    website: https://www.bulova.com/us/en/product/98B466
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tsiom9tjwa
+      page: https://www.bulova.com/us/en/product/98B466
+    periods: [{ from: 2026 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B467
+    website: https://www.bulova.com/us/en/product/98B467
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zbfknrni5s
+      page: https://www.bulova.com/us/en/product/98B467
+    periods: [{ from: 2026 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B471
+    website: https://www.bulova.com/us/en/product/98B471
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/svhfekzk59
+      page: https://www.bulova.com/us/en/product/98B471
+    periods: [{ from: 2026 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B472
+    website: https://www.bulova.com/us/en/product/98B472
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/t8pkmcdcib
+      page: https://www.bulova.com/us/en/product/98B472
+    periods: [{ from: 2026 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: red }]
+    bracelets: [{ type: bracelet }]

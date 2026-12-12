@@ -1,0 +1,13 @@
+name: "H-31"
+brand: eta
+description: Made by ETA for Hamilton, which sells it under this name.
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+jewels: 27
+frequency: 28800
+powerReserve: 60
+sources:
+  - https://www.hamiltonwatch.com/en-us/h38416111-american-classic-intra-matic-auto-chrono.html
+  - https://watchbase.com/hamilton/caliber/h-31
+  - https://calibercorner.com/hamilton-caliber-h31/

@@ -16,6 +16,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "H-51"
+    calibre: eta/hamilton-h-51
     movementType: mechanical
     winding: manual
     complications: [chronograph]

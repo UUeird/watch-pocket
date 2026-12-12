@@ -1,0 +1,13 @@
+name: "9011"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 26
+height: 3.9
+jewels: 24
+frequency: 28800
+powerReserve: 42
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB0040-07A
+  - https://calibercorner.com/citizen-caliber-9011/

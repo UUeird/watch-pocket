@@ -1,0 +1,13 @@
+name: "9184"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 30.2
+height: 5.52
+jewels: 26
+frequency: 28800
+powerReserve: 40
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB3016-05E
+  - https://calibercorner.com/citizen-caliber-9184/

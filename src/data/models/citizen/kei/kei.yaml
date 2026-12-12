@@ -18,6 +18,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8310"
+    calibre: citizen/8310
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -35,6 +36,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8310"
+    calibre: citizen/8310
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -52,6 +54,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8310"
+    calibre: citizen/8310
     movementType: mechanical
     winding: automatic
     complications: [date]

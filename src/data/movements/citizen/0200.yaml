@@ -1,0 +1,12 @@
+name: "0200"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+height: 5
+jewels: 26
+frequency: 28800
+powerReserve: 60
+sources:
+  - https://www.citizenwatch.com/us/en/product/NC0201-54A
+  - https://calibercorner.com/citizen-caliber-0200/

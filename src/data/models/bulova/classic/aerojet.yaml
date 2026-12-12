@@ -1,0 +1,25 @@
+name: "Aerojet"
+line: bulova/classic
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/98A187
+references:
+  - ref: 98A187
+    website: https://www.bulova.com/us/en/product/98A187
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xhp5qpgm9s
+      page: https://www.bulova.com/us/en/product/98A187
+    periods: [{ from: 2017 }]
+    price: { amount: 575, currency: USD, year: 2026 }
+    caseSize: 41
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S0"
+    calibre: miyota/82s0
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: leather-strap }]

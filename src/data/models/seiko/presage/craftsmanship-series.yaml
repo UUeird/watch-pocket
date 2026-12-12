@@ -21,6 +21,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5H"
+    calibre: seiko/6r5h
     movementType: mechanical
     winding: automatic
     complications: []
@@ -36,6 +37,7 @@ references:
     caseColors: [{ color: gold }]
     crystal: sapphire
     movement: "6R5H"
+    calibre: seiko/6r5h
     movementType: mechanical
     winding: automatic
     complications: []
@@ -50,6 +52,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R54"
+    calibre: seiko/6r54
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -64,6 +67,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5H"
+    calibre: seiko/6r5h
     movementType: mechanical
     winding: automatic
     complications: []
@@ -78,6 +82,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R51"
+    calibre: seiko/6r51
     movementType: mechanical
     winding: automatic
     complications: []
@@ -92,6 +97,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5H"
+    calibre: seiko/6r5h
     movementType: mechanical
     winding: automatic
     complications: []
@@ -106,6 +112,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5H"
+    calibre: seiko/6r5h
     movementType: mechanical
     winding: automatic
     complications: []

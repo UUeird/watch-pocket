@@ -1,0 +1,95 @@
+name: "Light Up"
+line: caravelle/sport
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/43C124
+  - https://www.bulova.com/us/en/product/43C125
+  - https://www.bulova.com/us/en/product/43C126
+  - https://www.bulova.com/us/en/product/44C113
+  - https://www.bulova.com/us/en/product/45C121
+references:
+  - ref: 43C124
+    website: https://www.bulova.com/us/en/product/43C124
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gdi1pdxmgx
+      page: https://www.bulova.com/us/en/product/43C124
+    periods: [{ from: 2021 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2105 & Light Up Mod"
+    movementType: quartz
+    complications: [day, date]
+    bracelets: [{ type: bracelet }]
+  - ref: 43C125
+    website: https://www.bulova.com/us/en/product/43C125
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/zbeuxm99eq
+      page: https://www.bulova.com/us/en/product/43C125
+    periods: [{ from: 2025 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2105 & Light Up Mod"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: 43C126
+    website: https://www.bulova.com/us/en/product/43C126
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/a3eyqbsg9c
+      page: https://www.bulova.com/us/en/product/43C126
+    periods: [{ from: 2025 }]
+    price: { amount: 195, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2105 & Light Up Mod"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: 44C113
+    website: https://www.bulova.com/us/en/product/44C113
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/z3zxczz9tb
+      page: https://www.bulova.com/us/en/product/44C113
+    periods: [{ from: 2025 }]
+    price: { amount: 235, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "2105 & Light Up Mod"
+    movementType: quartz
+    complications: [day, date]
+    bracelets: [{ type: fabric-strap }]
+  - ref: 45C121
+    website: https://www.bulova.com/us/en/product/45C121
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xslkmreixr
+      page: https://www.bulova.com/us/en/product/45C121
+    periods: [{ from: 2025 }]
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "2105 & Light Up Mod"
+    movementType: quartz
+    complications: [day, date]
+    dials: [{ color: green }]
+    bracelets: [{ type: fabric-strap }]

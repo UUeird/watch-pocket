@@ -1,0 +1,47 @@
+name: "Octava Automatic"
+line: bulova/crystal
+style: jewelry
+sources:
+  - https://www.bulova.com/us/en/product/98A292
+  - https://www.bulova.com/us/en/product/98A293
+references:
+  - ref: 98A292
+    website: https://www.bulova.com/us/en/product/98A292
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/kl0postm4j
+      page: https://www.bulova.com/us/en/product/98A292
+    periods: [{ from: 2022 }]
+    price: { amount: 895, currency: USD, year: 2026 }
+    caseSize: 41.7
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "8N26"
+    calibre: miyota/8n26
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: gold, name: "Gold-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98A293
+    website: https://www.bulova.com/us/en/product/98A293
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/f9v9fdvisl
+      page: https://www.bulova.com/us/en/product/98A293
+    periods: [{ from: 2022 }]
+    price: { amount: 875, currency: USD, year: 2026 }
+    caseSize: 41.7
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "8N26"
+    calibre: miyota/8n26
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: gray }]
+    bracelets: [{ type: bracelet }]

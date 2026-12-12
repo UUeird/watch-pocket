@@ -1,0 +1,25 @@
+name: "Frank Lloyd Wright David & Gladys Wright House"
+line: bulova/frank-lloyd-wright
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96B486
+references:
+  - ref: 96B486
+    website: https://www.bulova.com/us/en/product/96B486
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/xol0qj9mxk
+      page: https://www.bulova.com/us/en/product/96B486
+    periods: [{ from: 2026 }]
+    price: { amount: 625, currency: USD, year: 2026 }
+    caseSize: 38
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

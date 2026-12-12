@@ -15,6 +15,7 @@ references:
     bezel: { material: steel, style: dive }
     crystal: sapphire
     movement: "STP 1-11"
+    calibre: stp/stp1-11
     movementType: mechanical
     winding: automatic
     complications: []
@@ -30,6 +31,7 @@ references:
     bezel: { material: steel, style: dive }
     crystal: sapphire
     movement: "STP 1-11"
+    calibre: stp/stp1-11
     movementType: mechanical
     winding: automatic
     complications: []

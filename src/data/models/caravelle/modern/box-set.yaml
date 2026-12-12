@@ -1,0 +1,23 @@
+name: "Box Set"
+line: caravelle/modern
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/43K101
+references:
+  - ref: 43K101
+    website: https://www.bulova.com/us/en/product/43K101
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/iadi9pgviw
+      page: https://www.bulova.com/us/en/product/43K101
+    periods: [{ from: 2022 }]
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 12.1
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "2035"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

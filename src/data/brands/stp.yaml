@@ -1,0 +1,25 @@
+name: STP (Swiss Technology Production)
+origin: Switzerland
+headquarters: Switzerland
+manufacturing: [Switzerland]
+periods: [{ from: 2006 }]
+segment: mid-range
+makes: [movements]
+ownership:
+  - owner: fossil-group
+    stake: 51
+    basis: reported
+    from: 2012
+    to: 2015
+    sources:
+      - https://www.watch-wiki.net/doku.php?id=stp
+      - https://www.watchtraderhub.com/brands/swiss-technology-production
+  - owner: fossil-group
+    from: 2015
+    sources:
+      - https://www.watchtraderhub.com/brands/swiss-technology-production
+      - https://calibercorner.com/tag/stp/
+sources:
+  - https://www.watch-wiki.net/doku.php?id=stp
+  - https://reference.grail-watch.com/brand/stp/
+  - https://formexwatch.com/blogs/formex-world/eta-sellita-or-stp-whats-the-difference-

@@ -1,0 +1,14 @@
+name: "8R46"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: small
+diameter: 28.6
+height: 7.62
+jewels: 34
+frequency: 28800
+powerReserve: 45
+sources:
+  - https://www.seikowatches.com/us-en/products/prospex/srq045j1
+  - https://calibercorner.com/seiko-caliber-8r46/

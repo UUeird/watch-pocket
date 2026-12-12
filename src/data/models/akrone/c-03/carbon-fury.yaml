@@ -15,6 +15,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "Soprod P024"
+    calibre: soprod/p024
     movementType: mechanical
     winding: automatic
     bracelets: [{ type: rubber-strap }, { type: bracelet }]
@@ -27,6 +28,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "Soprod P024"
+    calibre: soprod/p024
     movementType: mechanical
     winding: automatic
     bracelets: [{ type: rubber-strap }, { type: bracelet }]
@@ -39,6 +41,7 @@ references:
     metals: [titanium]
     crystal: sapphire
     movement: "Soprod P024"
+    calibre: soprod/p024
     movementType: mechanical
     winding: automatic
     bracelets: [{ type: rubber-strap }]

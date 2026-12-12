@@ -1,0 +1,14 @@
+name: "8215"
+brand: miyota
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+seconds: center
+complications: [date]
+diameter: 25.94
+height: 5.67
+jewels: 21
+frequency: 21600
+powerReserve: 42
+sources:
+  - https://miyotamovement.com/product/8215/

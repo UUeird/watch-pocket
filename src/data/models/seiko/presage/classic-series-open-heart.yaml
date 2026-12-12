@@ -18,6 +18,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5J"
+    calibre: seiko/6r5j
     movementType: mechanical
     winding: automatic
     complications: []
@@ -32,6 +33,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5J"
+    calibre: seiko/6r5j
     movementType: mechanical
     winding: automatic
     complications: []
@@ -46,6 +48,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5J"
+    calibre: seiko/6r5j
     movementType: mechanical
     winding: automatic
     complications: []
@@ -60,6 +63,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6R5J"
+    calibre: seiko/6r5j
     movementType: mechanical
     winding: automatic
     complications: []

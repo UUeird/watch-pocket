@@ -10,6 +10,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [black], style: dive }
     movement: "3130"
+    calibre: rolex/3130
     movementType: mechanical
     winding: automatic
     complications: []
@@ -21,6 +22,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [black], style: dive }
     movement: "3230"
+    calibre: rolex/3230
     movementType: mechanical
     winding: automatic
     complications: []

@@ -1,0 +1,46 @@
+name: "Tony Bennett NYC"
+line: bulova/classic
+style: dress
+theme: music
+sources:
+  - https://www.bulova.com/us/en/product/96B484
+  - https://www.bulova.com/us/en/product/97B244
+references:
+  - ref: 96B484
+    website: https://www.bulova.com/us/en/product/96B484
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fiffkmcbnp
+      page: https://www.bulova.com/us/en/product/96B484
+    periods: [{ from: 2026 }]
+    price: { amount: 825, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    crystal: sapphire
+    movement: "8205"
+    calibre: miyota/8205
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: purple }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B244
+    website: https://www.bulova.com/us/en/product/97B244
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/sjin1v1x6s
+      page: https://www.bulova.com/us/en/product/97B244
+    periods: [{ from: 2026 }]
+    price: { amount: 775, currency: USD, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "8205"
+    calibre: miyota/8205
+    movementType: mechanical
+    winding: automatic
+    complications: [day, date]
+    dials: [{ color: brown }]

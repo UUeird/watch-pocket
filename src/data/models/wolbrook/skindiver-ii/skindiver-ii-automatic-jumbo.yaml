@@ -16,6 +16,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "Miyota 9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []
@@ -30,6 +31,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "Miyota 9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []
@@ -45,6 +47,7 @@ references:
     bezel: { style: dive }
     crystal: sapphire
     movement: "Miyota 9039"
+    calibre: miyota/9039
     movementType: mechanical
     winding: automatic
     complications: []

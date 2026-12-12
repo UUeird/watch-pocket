@@ -16,6 +16,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9040"
+    calibre: citizen/9040
     movementType: mechanical
     winding: automatic
     complications: []
@@ -33,6 +34,7 @@ references:
     caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
     crystal: sapphire
     movement: "9040"
+    calibre: citizen/9040
     movementType: mechanical
     winding: automatic
     complications: []

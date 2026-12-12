@@ -6,9 +6,10 @@ logoCredit:
 origin: Japan
 periods: [{ from: 1881 }]
 segment: broad
-makes: [mechanical-watches, quartz-watches]
+makes: [mechanical-watches, quartz-watches, movements]
 ownership:
   - owner: seiko-group
 sources:
+  - https://www.timemodule.com/en/product_line_up/mechanical/mechanical/mechanical_NH0_NH3/
   - https://www.wikidata.org/wiki/Q322601
   - https://en.wikipedia.org/wiki/Seiko

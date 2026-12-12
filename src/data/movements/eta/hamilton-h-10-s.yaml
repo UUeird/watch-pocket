@@ -1,0 +1,9 @@
+name: "H-10-S"
+brand: eta
+description: Made by ETA for Hamilton, which sells it under this name.
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+sources:
+  - https://www.hamiltonwatch.com/en-us/h24635330-ventura-skeleton-auto.html
+  - https://watchbase.com/hamilton/caliber/h-10-s

@@ -1,0 +1,80 @@
+name: "Icon"
+line: bulova/icon
+style: dress
+sources:
+  - https://www.bulova.com/us/en/product/96B175
+  - https://www.bulova.com/us/en/product/98B229
+  - https://www.bulova.com/us/en/product/98D149
+  - https://www.bulova.com/us/en/product/98J120
+references:
+  - ref: 96B175
+    website: https://www.bulova.com/us/en/product/96B175
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/n6qcn8f1vk
+      page: https://www.bulova.com/us/en/product/96B175
+    periods: [{ from: 2012 }]
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 46
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "NN50"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98B229
+    website: https://www.bulova.com/us/en/product/98B229
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/b8xa2m5k3o
+      page: https://www.bulova.com/us/en/product/98B229
+    periods: [{ from: 2014 }]
+    price: { amount: 1095, currency: USD, year: 2026 }
+    caseSize: 46.5
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gray, name: "Gray" }]
+    crystal: mineral
+    movement: "NN50"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98D149
+    website: https://www.bulova.com/us/en/product/98D149
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/tuaahrmov5
+      page: https://www.bulova.com/us/en/product/98D149
+    periods: [{ from: 2018 }]
+    price: { amount: 1025, currency: USD, year: 2026 }
+    caseSize: 46.5
+    lugWidth: 24
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "NM50"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98J120
+    website: https://www.bulova.com/us/en/product/98J120
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vdxzws5mui
+      page: https://www.bulova.com/us/en/product/98J120
+    periods: [{ from: 2022 }]
+    price: { amount: 2425, currency: USD, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: sapphire
+    movement: "NM50"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]

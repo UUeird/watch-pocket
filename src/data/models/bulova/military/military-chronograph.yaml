@@ -1,0 +1,23 @@
+name: "Military Chronograph"
+line: bulova/military
+style: chronograph
+sources:
+  - https://www.bulova.com/us/en/product/96B482
+references:
+  - ref: 96B482
+    website: https://www.bulova.com/us/en/product/96B482
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/jtv8kwflhe
+      page: https://www.bulova.com/us/en/product/96B482
+    periods: [{ from: 2026 }]
+    price: { amount: 695, currency: USD, year: 2026 }
+    caseSize: 42.5
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "NP20"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }]

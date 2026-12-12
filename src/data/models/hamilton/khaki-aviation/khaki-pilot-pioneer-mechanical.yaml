@@ -24,6 +24,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "H-50"
+    calibre: eta/hamilton-h-50
     movementType: mechanical
     winding: manual
     complications: []

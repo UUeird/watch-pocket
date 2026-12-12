@@ -1,0 +1,96 @@
+name: "Sport"
+line: caravelle/sport
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/43M120
+  - https://www.bulova.com/us/en/product/43M123
+  - https://www.bulova.com/us/en/product/43M125
+  - https://www.bulova.com/us/en/product/45B150
+  - https://www.bulova.com/us/en/product/45B152
+references:
+  - ref: 43M120
+    website: https://www.bulova.com/us/en/product/43M120
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/i2x8yirbz9
+      page: https://www.bulova.com/us/en/product/43M120
+    periods: [{ from: 2017 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 28
+    lugWidth: 14
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: silver, name: "Silver-Tone" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43M123
+    website: https://www.bulova.com/us/en/product/43M123
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/0aupkulkd9
+      page: https://www.bulova.com/us/en/product/43M123
+    periods: [{ from: 2024 }]
+    price: { amount: 150, currency: USD, year: 2026 }
+    caseSize: 28
+    lugWidth: 14
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }]
+  - ref: 43M125
+    website: https://www.bulova.com/us/en/product/43M125
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/emstt9fdv2
+      page: https://www.bulova.com/us/en/product/43M125
+    periods: [{ from: 2026 }]
+    price: { amount: 175, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 14
+    gender: women
+    metals: [steel]
+    crystal: mineral
+    movement: "2015"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue, name: "Light Blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45B150
+    website: https://www.bulova.com/us/en/product/45B150
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/bia54hngkp
+      page: https://www.bulova.com/us/en/product/45B150
+    periods: [{ from: 2017 }]
+    price: { amount: 225, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: black, name: "Black" }]
+    crystal: mineral
+    movement: "JS25"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 45B152
+    website: https://www.bulova.com/us/en/product/45B152
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/fagsgnb2ve
+      page: https://www.bulova.com/us/en/product/45B152
+    periods: [{ from: 2018 }]
+    price: { amount: 250, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "JS15"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]

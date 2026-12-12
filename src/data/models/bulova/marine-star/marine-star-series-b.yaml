@@ -1,0 +1,114 @@
+name: "Marine Star Series B"
+line: bulova/marine-star
+style: sport
+sources:
+  - https://www.bulova.com/us/en/product/96B256
+  - https://www.bulova.com/us/en/product/96B382
+  - https://www.bulova.com/us/en/product/96P248
+  - https://www.bulova.com/us/en/product/97B168
+  - https://www.bulova.com/us/en/product/98B384
+  - https://www.bulova.com/us/en/product/98P227
+references:
+  - ref: 96B256
+    website: https://www.bulova.com/us/en/product/96B256
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lto4mzvyuw
+      page: https://www.bulova.com/us/en/product/96B256
+    periods: [{ from: 2016 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96B382
+    website: https://www.bulova.com/us/en/product/96B382
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/qwizncfuwb
+      page: https://www.bulova.com/us/en/product/96B382
+    periods: [{ from: 2022 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "GM12"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: 96P248
+    website: https://www.bulova.com/us/en/product/96P248
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/lb3xeysw9x
+      page: https://www.bulova.com/us/en/product/96P248
+    periods: [{ from: 2024 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 18
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 97B168
+    website: https://www.bulova.com/us/en/product/97B168
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/vzprmffv3u
+      page: https://www.bulova.com/us/en/product/97B168
+    periods: [{ from: 2018 }]
+    price: { amount: 595, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    caseColors: [{ color: gold, name: "Gold-Tone" }]
+    crystal: mineral
+    movement: "6S20"
+    movementType: quartz
+    complications: [date, chronograph]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: 98B384
+    website: https://www.bulova.com/us/en/product/98B384
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/gafzyvevuw
+      page: https://www.bulova.com/us/en/product/98B384
+    periods: [{ from: 2022 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "GM12"
+    movementType: quartz
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }]
+  - ref: 98P227
+    website: https://www.bulova.com/us/en/product/98P227
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/h5qvnlh3lb
+      page: https://www.bulova.com/us/en/product/98P227
+    periods: [{ from: 2024 }]
+    price: { amount: 550, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 18
+    gender: women
+    metals: [steel]
+    crystal: sapphire
+    movement: "2036"
+    movementType: quartz
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }]

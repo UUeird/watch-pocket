@@ -15,6 +15,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
     complications: []
@@ -30,6 +31,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
     complications: []

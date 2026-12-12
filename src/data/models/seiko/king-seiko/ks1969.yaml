@@ -19,6 +19,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6L35"
+    calibre: seiko/6l35
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -34,6 +35,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6L35"
+    calibre: seiko/6l35
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -49,6 +51,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6L35"
+    calibre: seiko/6l35
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -65,6 +68,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "6L35"
+    calibre: seiko/6l35
     movementType: mechanical
     winding: automatic
     complications: [date]

@@ -1,0 +1,12 @@
+name: "0950"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+diameter: 30.2
+jewels: 24
+frequency: 28800
+powerReserve: 50
+sources:
+  - https://www.citizenwatch.com/us/en/product/NA1034-51H
+  - https://calibercorner.com/citizen-caliber-0950/

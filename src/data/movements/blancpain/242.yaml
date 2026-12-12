@@ -1,0 +1,12 @@
+name: "242"
+brand: blancpain
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [tourbillon, power-reserve]
+height: 6.15
+jewels: 43
+frequency: 21600
+powerReserve: 288
+sources:
+  - https://www.blancpain.com/en/metiers-dart/metiers-dart-email-cloisonne-66240-3433-55b

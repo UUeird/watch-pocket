@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
 import CountryLink from '../../components/CountryLink.astro';
 import Holdings from '../../components/Holdings.astro';
 import Logo from '../../components/Logo.astro';
@@ -21,7 +22,7 @@ interface Props {
 }
 
 const { brand } = Astro.props;
-const { brands, groupsById, ownerName, brandControl, holdingsOf, linesOf, modelsOf, collaborationsOf, movementsOf, usersOf } = await loadCatalog(Astro.request);
+const { brands, groupsById, ownerName, ownersAbove, brandControl, holdingsOf, linesOf, modelsOf, collaborationsOf, movementsOf, usersOf } = await loadCatalog(Astro.request);
 const movements = movementsOf(brand.id);
 const self = { collection: 'brands' as const, id: brand.id };
 const holdings = holdingsOf(self);
@@ -38,15 +39,42 @@ const showBasis = ownership.some((record) => record.basis !== undefined);
 const showOwnerSources = ownership.some((record) => record.sources.length > 0);
 const showLicenseeSources = licensees.some((record) => record.sources.length > 0);
 const control = brandControl(brand);
+// Today's owners, each with the companies above it, for the summary at the top; the full history is under Ownership.
+const currentOwnership = ownership.filter((record) => record.to === undefined);
 const descriptors = [segment, ...tags, copycat && 'copycat', brandStatus(brand)];
 ---
 
 <Base title={name}>
+  <Breadcrumb brand={brand} self />
   <Logo name={name} record={brand} />
   <h1>{name}</h1>
   <p class="lede cap">{descriptors.filter((value) => typeof value === 'string').map(label).join(' · ')}</p>
 
   <dl class="facts">
+    {
+      (currentOwnership.length > 0 || independent) && (
+        <>
+          <dt>Owned by</dt>
+          <dd>
+            {currentOwnership.length === 0
+              ? 'Independent'
+              : currentOwnership.map((record, index) => (
+                  <>
+                    {index > 0 && '; '}
+                    <a href={ownerHref(record.owner)}>{ownerName(record.owner)}</a>
+                    {record.stake !== undefined && ` (${formatStake(record.stake)})`}
+                    {ownersAbove(record.owner).map((above) => (
+                      <>
+                        {', part of '}
+                        <a href={ownerHref(above)}>{ownerName(above)}</a>
+                      </>
+                    ))}
+                  </>
+                ))}
+          </dd>
+        </>
+      )
+    }
     {
       control && (
         <>

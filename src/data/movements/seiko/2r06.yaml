@@ -1,0 +1,10 @@
+name: "2R06"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [day, date]
+jewels: 21
+powerReserve: 40
+sources:
+  - https://www.seikowatches.com/us-en/products/5sports/sre021

@@ -16,6 +16,7 @@ references:
     bezel: { style: dive }
     crystal: acrylic
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -31,6 +32,7 @@ references:
     bezel: { style: dive }
     crystal: acrylic
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -46,6 +48,7 @@ references:
     bezel: { style: dive }
     crystal: acrylic
     movement: "Miyota 9015"
+    calibre: miyota/9015
     movementType: mechanical
     winding: automatic
     complications: [date]

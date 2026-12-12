@@ -1,0 +1,44 @@
+name: "Hack Watch"
+line: bulova/military
+style: field
+sources:
+  - https://www.bulova.com/us/en/product/96A246
+  - https://www.bulova.com/us/en/product/96A259
+references:
+  - ref: 96A246
+    website: https://www.bulova.com/us/en/product/96A246
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/yf9zqh90s2
+      page: https://www.bulova.com/us/en/product/96A246
+    periods: [{ from: 2020 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 38
+    lugWidth: 18
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S0"
+    calibre: miyota/82s0
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    bracelets: [{ type: leather-strap }]
+  - ref: 96A259
+    website: https://www.bulova.com/us/en/product/96A259
+    officialPhoto:
+      src: https://citizenwatch.widen.net/content/spkarh9osm
+      page: https://www.bulova.com/us/en/product/96A259
+    periods: [{ from: 2020 }]
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 38
+    lugWidth: 18
+    gender: men
+    metals: [steel]
+    crystal: mineral
+    movement: "82S0"
+    calibre: miyota/82s0
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: black }]
+    bracelets: [{ type: fabric-strap }]

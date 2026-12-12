@@ -1,0 +1,8 @@
+name: "821D"
+brand: miyota
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+sources:
+  - https://www.bulova.com/us/en/product/96B350
+  - https://calibercorner.com/miyota-caliber-821a/

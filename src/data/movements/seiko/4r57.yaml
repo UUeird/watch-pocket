@@ -1,0 +1,12 @@
+name: "4R57"
+brand: seiko
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+complications: [date, power-reserve]
+jewels: 29
+frequency: 21600
+powerReserve: 41
+sources:
+  - https://www.seikowatches.com/us-en/products/presage/ssa459j1
+  - https://calibercorner.com/seiko-caliber-4r57/
