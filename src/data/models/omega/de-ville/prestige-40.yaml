@@ -181,7 +181,7 @@ references:
     movementType: mechanical
     winding: automatic
     complications: [date]
-    dials: [{ color: yellow }]
+    dials: [{ color: gold, name: "Moonshine Gold" }]
     bracelets: [{ type: bracelet, name: "Yellow gold" }]
   - ref: 434.23.40.20.02.002
     officialPhoto:

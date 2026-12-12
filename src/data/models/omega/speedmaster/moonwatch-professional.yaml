@@ -418,7 +418,7 @@ references:
     movementType: mechanical
     winding: manual
     complications: [chronograph]
-    dials: [{ color: yellow }]
+    dials: [{ color: gold, name: "Moonshine Gold" }]
     bracelets: [{ type: bracelet, name: "Moonshine gold" }]
   - ref: 310.62.42.50.99.001
     officialPhoto:
@@ -435,7 +435,7 @@ references:
     movementType: mechanical
     winding: manual
     complications: [chronograph]
-    dials: [{ color: yellow }]
+    dials: [{ color: gold, name: "Moonshine Gold" }]
     bracelets: [{ type: rubber-strap }]
   - ref: 310.60.42.50.02.001
     officialPhoto:

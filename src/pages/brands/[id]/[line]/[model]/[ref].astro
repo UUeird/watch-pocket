@@ -40,14 +40,15 @@ const facts: [string, string | undefined, boolean?][] = [
   ['Case size', caseSize ? `${caseSize} mm` : undefined],
   ['Lug width', lugWidth ? `${lugWidth} mm` : undefined],
   ['Gender', gender && genderLabel(gender)],
-  ['Metals', metals.map(label).join(', '), true],
+  [metals.length > 1 ? 'Metals' : 'Metal', metals.map(label).join(', '), true],
   ['Case colors', caseColors.map(describeDial).join(', '), true],
   ['Bezel', describeBezel(bezel), true],
   ['Crystal', crystal, true],
   ['Movement', describeMovement({ ...reference, movement: reference.movement ?? (calibre && `${calibreMaker} ${calibre.data.name}`) })],
-  ['Complications', describeComplications(complications), true],
-  ['Dials', dials.map(describeDial).join(', '), true],
-  ['Bracelets', bracelets.map(describeBracelet).join(', '), true],
+  // A watch with no complications has no line for them.
+  [complications?.length === 1 ? 'Complication' : 'Complications', describeComplications(complications), true],
+  [dials.length > 1 ? 'Dials' : 'Dial', dials.map(describeDial).join(', '), true],
+  [bracelets.length > 1 ? 'Bracelets' : 'Bracelet', bracelets.map(describeBracelet).join(', '), true],
 ];
 const shown = facts.filter(([, value]) => value);
 ---
