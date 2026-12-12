@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dj9eloegcg
       page: https://www.citizenwatch.com/us/en/product/NH7530-52L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 42
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vmpaiynpiw
       page: https://www.citizenwatch.com/us/en/product/NH7530-52M
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 42
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/axlaselr6k
       page: https://www.citizenwatch.com/us/en/product/NH7531-50E
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 42

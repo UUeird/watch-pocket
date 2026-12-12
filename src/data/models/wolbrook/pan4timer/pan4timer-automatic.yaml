@@ -7,6 +7,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/Pan4Timer-black-dial-camel-leather-strap-front-25-PAN-001-LR6-CAM-STL.jpg
       page: https://wolbrook.com/products/pan4timer-automatic-watch
+      view: front
     price: { amount: 487, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

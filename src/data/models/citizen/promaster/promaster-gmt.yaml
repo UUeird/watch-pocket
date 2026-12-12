@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kwndsficxa
       page: https://www.citizenwatch.com/us/en/product/BJ7128-59E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 44
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fdtobdryux
       page: https://www.citizenwatch.com/us/en/product/BJ7128-59G
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 44
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/j268mcvzrv
       page: https://www.citizenwatch.com/us/en/product/BJ7129-56E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 44

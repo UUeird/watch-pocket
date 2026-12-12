@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ql9kjhpfbt
       page: https://www.citizenwatch.com/us/en/product/BN0085-01E
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jeqjsdbnyf
       page: https://www.citizenwatch.com/us/en/product/BN0088-03E
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]

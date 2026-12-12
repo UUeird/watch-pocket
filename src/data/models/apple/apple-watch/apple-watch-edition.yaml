@@ -65,6 +65,10 @@ references:
       - { number: A1891, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A1892, connectivity: gps-cellular, regions: "CN" }
   - ref: "Edition Series 5, 40 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-natural-brushed-titanium-case-viper-natural-band-091019_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 40
     metals: [titanium]
@@ -81,6 +85,10 @@ references:
       - { number: A2094, connectivity: gps-cellular, regions: "NA" }
       - { number: A2156, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 5, 44 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-natural-brushed-titanium-case-viper-natural-band-091019_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 44
     metals: [titanium]

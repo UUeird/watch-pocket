@@ -1,0 +1,51 @@
+---
+// Supporting detail a reader rarely needs, such as the sources a page's facts came from or the credits its photos
+// carry: folded away under one small line, opened by clicking it. Every such list goes through here, so they look
+// and behave the same on every page.
+interface Props {
+  // The line shown while folded, such as "Sources".
+  label: string;
+  // How many entries it holds, shown after the label.
+  count?: number;
+  // Where it sits: at the foot of the page; tucked into the gap under a grid of tiles; or just under a table, which
+  // has no gap below it.
+  placement?: 'page' | 'under-tiles' | 'under-table';
+  class?: string;
+}
+
+const { label, count, placement = 'page', class: className } = Astro.props;
+---
+
+<details class:list={['footnote', placement, className]}>
+  <summary>{label}{count !== undefined && ` (${count})`}</summary>
+  <slot />
+</details>
+
+<style>
+  .footnote {
+    margin: 32px 0;
+    color: var(--muted);
+    font-size: 0.75rem;
+  }
+
+  .footnote.under-tiles {
+    margin: -20px 0 32px;
+  }
+
+  .footnote.under-table {
+    margin: 8px 0 32px;
+  }
+
+  .footnote summary {
+    cursor: pointer;
+  }
+
+  .footnote :global(ul) {
+    margin: 6px 0 0;
+    padding-left: 18px;
+  }
+
+  .footnote :global(li) {
+    overflow-wrap: anywhere;
+  }
+</style>

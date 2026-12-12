@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dwlj7psuxy
       page: https://www.citizenwatch.com/us/en/product/AT2390-74L
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wummm0hmuu
       page: https://www.citizenwatch.com/us/en/product/AT2393-25H
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 40
     gender: men

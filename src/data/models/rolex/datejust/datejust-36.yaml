@@ -3,6 +3,7 @@ line: rolex/datejust
 style: everyday
 photos:
   - file: ../../../photos/rolex/datejust/datejust-36.jpg
+    view: dial
     credit:
       source: https://commons.wikimedia.org/wiki/File:Rolex_Datejust_36_-_Rolex_Crown_(50826142188).jpg
       license: CC BY 2.0

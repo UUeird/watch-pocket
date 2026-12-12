@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/7oklnxhkkn
       page: https://www.citizenwatch.com/us/en/product/BY0000-05E
+      view: front
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 45
     gender: men
@@ -31,6 +32,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fyphvlqux7
       page: https://www.citizenwatch.com/us/en/product/BY0000-56L
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 45
     gender: men
@@ -46,6 +48,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/szpi4kdwde
       page: https://www.citizenwatch.com/us/en/product/BY0005-01E
+      view: front
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 45
     gender: men
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mlfs6doeqn
       page: https://www.citizenwatch.com/us/en/product/BY0100-51H
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -77,6 +81,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mcelty3qdi
       page: https://www.citizenwatch.com/us/en/product/BY0103-02A
+      view: front
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -93,6 +98,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/i2tkrrlxcb
       page: https://www.citizenwatch.com/us/en/product/BY0106-55H
+      view: front
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -109,6 +115,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/htszz7s9ze
       page: https://www.citizenwatch.com/us/en/product/BY0108-50E
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -125,6 +132,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/nxvbzee4pi
       page: https://www.citizenwatch.com/us/en/product/BY0119-02E
+      view: front
     price: { amount: 950, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

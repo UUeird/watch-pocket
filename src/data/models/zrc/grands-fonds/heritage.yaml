@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://zrc1904.com/wp-content/uploads/2022/07/ZRC-GF3811121113-HERITAGE-S2-METAL-SOLDAT.png
       page: https://zrc1904.com/product/gf3811121113-s2-metal/
+      view: front
     price: { amount: 3290, currency: CHF, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://zrc1904.com/wp-content/uploads/2026/05/ZRC-GF3811121118-HERITAGE-S2-RUBBER-SOLDAT.png
       page: https://zrc1904.com/product/s2-rubber-new/
+      view: front
     price: { amount: 3090, currency: CHF, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -46,6 +48,7 @@ references:
     officialPhoto:
       src: https://zrc1904.com/wp-content/uploads/2024/01/ZRC-GF3811231314-HERITAGE-MILANESE-SOLDAT.png
       page: https://zrc1904.com/product/gf3811231314-milanese/
+      view: front
     price: { amount: 3290, currency: CHF, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://zrc1904.com/wp-content/uploads/2025/03/ZRC-GF3813121318-HERITAGE-SMOKE-SOLDAT.png
       page: https://zrc1904.com/product/heritage-smoke-gf3813121318/
+      view: front
     price: { amount: 3090, currency: CHF, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://zrc1904.com/wp-content/uploads/2026/04/ZRC-HERITAGE-GF3813231114-CHESNUT-SOLDAT.png
       page: https://zrc1904.com/product/gf3813231114-chestnut/
+      view: front
     price: { amount: 3290, currency: CHF, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -95,6 +100,7 @@ references:
     officialPhoto:
       src: https://zrc1904.com/wp-content/uploads/2026/04/ZRC-GF3815235118-CRIMSON-SOLDAT.png
       page: https://zrc1904.com/product/crimson-gf3815235118/
+      view: front
     price: { amount: 3090, currency: CHF, year: 2026 }
     caseSize: 39
     metals: [steel]

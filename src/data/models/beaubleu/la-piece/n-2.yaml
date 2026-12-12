@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/LP_SOLDAT_BLACKMetal.webp
       page: https://beaubleu-paris.com/products/la-piece-n-2-noir
+      view: front
     price: { amount: 1790, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/LP_SOLDAT_ORBlackC.webp
       page: https://beaubleu-paris.com/products/la-piece-n-2-or-rose
+      view: front
     price: { amount: 1890, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/LP_SOLDAT_SILVERBlackc_489a8ee8-91c4-4078-8f62-8a7da9cb5913.webp
       page: https://beaubleu-paris.com/products/la-piece-n-2-argent
+      view: front
     price: { amount: 1890, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

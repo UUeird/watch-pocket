@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xhtit0ktv2
       page: https://www.citizenwatch.com/us/en/product/JR4061-00F
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vim1zisayq
       page: https://www.citizenwatch.com/us/en/product/JR4068-01E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 44

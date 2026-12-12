@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38429541.png
       page: https://www.hamiltonwatch.com/en-us/h38429541-american-classic-chronograph-h-mechanical-chrono.html
+      view: front
     price: { amount: 2445, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38429591.png
       page: https://www.hamiltonwatch.com/en-us/h38429591-american-classic-chronograph-h-mechanical-chrono.html
+      view: front
     price: { amount: 2445, currency: USD, year: 2026 }
     movementType: mechanical
     winding: manual
@@ -33,6 +35,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h38429861.png
       page: https://www.hamiltonwatch.com/en-us/h38429861-american-classic-chronograph-h-mechanical-chrono.html
+      view: front
     price: { amount: 2445, currency: USD, year: 2026 }
     movementType: mechanical
     winding: manual

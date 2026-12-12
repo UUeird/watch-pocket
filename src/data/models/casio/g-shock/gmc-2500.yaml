@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-01.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]
@@ -18,6 +19,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-02.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]
@@ -26,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-03.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]
@@ -35,6 +38,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-04.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]
@@ -43,6 +47,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-05.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     caseColors: [{ color: gold }]
     movementType: quartz

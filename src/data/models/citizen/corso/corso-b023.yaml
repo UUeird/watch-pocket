@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vx9x44opti
       page: https://www.citizenwatch.com/us/en/product/EW9334-52E
+      view: front
     periods: [{ from: 2006 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 21

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yoqav3aunc
       page: https://www.bulova.com/ca/en/product/96C139
+      view: front
     periods: [{ from: 2019 }]
     caseSize: 31
     lugWidth: 19
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/k4epamsg2b
       page: https://www.bulova.com/ca/en/product/98C135
+      view: front
     periods: [{ from: 2019 }]
     caseSize: 31
     lugWidth: 19
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/as7bodiipk
       page: https://www.bulova.com/ca/en/product/98C140
+      view: front
     periods: [{ from: 2022 }]
     caseSize: 32
     lugWidth: 19
@@ -57,6 +60,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/f9tq7ivetm
       page: https://www.bulova.com/ca/en/product/98C141
+      view: front
     periods: [{ from: 2022 }]
     caseSize: 31
     lugWidth: 19

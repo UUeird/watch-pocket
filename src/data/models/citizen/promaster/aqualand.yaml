@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/q1wdknjxab
       page: https://www.citizenwatch.com/us/en/product/JV0030-01E
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 48
     gender: men
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/quirriv8nz
       page: https://www.citizenwatch.com/us/en/product/JV0030-19F
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 48
     gender: men

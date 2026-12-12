@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/e2zynjejlt
       page: https://www.citizenwatch.com/us/en/product/BJ6539-50W
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 41

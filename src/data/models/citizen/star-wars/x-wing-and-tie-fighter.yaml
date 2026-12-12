@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2blxhgajvk
       page: https://www.citizenwatch.com/us/en/product/AW1738-05W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 45

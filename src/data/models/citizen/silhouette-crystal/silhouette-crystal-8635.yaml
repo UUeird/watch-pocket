@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sblsflqisx
       page: https://www.citizenwatch.com/us/en/product/FD1030-56Y
+      view: front
     periods: [{ from: 2012 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 32

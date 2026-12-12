@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/to8ab4xdh3
       page: https://www.citizenwatch.com/us/en/product/AW1578-51W
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 42

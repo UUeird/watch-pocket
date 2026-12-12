@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uo7338hagu
       page: https://www.citizenwatch.com/us/en/product/EG7051-51A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 14.3
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/teosensaye
       page: https://www.citizenwatch.com/us/en/product/EG7052-59P
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 14.3
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lfehtnnlrm
       page: https://www.citizenwatch.com/us/en/product/EG7055-51E
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 15
     metals: [steel]

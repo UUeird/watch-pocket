@@ -11,12 +11,14 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/5/h52304130.png
       page: https://www.hamiltonwatch.com/en-us/h52304130-american-classic-psr-74-digital-quartz.html
+      view: front
     price: { amount: 875, currency: USD, year: 2026 }
     movementType: quartz
   - ref: H52314130
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/5/h52314130.png
       page: https://www.hamiltonwatch.com/en-us/h52314130-american-classic-psr-74-digital-quartz.html
+      view: front
     price: { amount: 975, currency: USD, year: 2026 }
     caseSize: 26
     metals: [steel]
@@ -30,5 +32,6 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/5/h52314530.png
       page: https://www.hamiltonwatch.com/en-us/h52314530-american-classic-74-quartz.html
+      view: front
     price: { amount: 975, currency: USD, year: 2026 }
     movementType: quartz

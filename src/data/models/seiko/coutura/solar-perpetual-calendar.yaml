@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSC376P9/SSC376P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssc376p9
+      view: front
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSC700P9/SSC700P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssc700p9
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/v9164uxdse
       page: https://www.citizenwatch.com/us/en/product/BY1004-50E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1500, currency: USD, year: 2026 }
     caseSize: 41.5

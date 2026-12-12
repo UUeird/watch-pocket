@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hv6yaqt3kr
       page: https://www.citizenwatch.com/us/en/product/BL8042-54E
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 39
     gender: men
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rahfei2lgw
       page: https://www.citizenwatch.com/us/en/product/BL8044-59E
+      view: front
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 39
     gender: men
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/5ycjlyykyz
       page: https://www.citizenwatch.com/us/en/product/BL8142-50E
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 42
     gender: men
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dxrfqtnefu
       page: https://www.citizenwatch.com/us/en/product/BL8144-54H
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

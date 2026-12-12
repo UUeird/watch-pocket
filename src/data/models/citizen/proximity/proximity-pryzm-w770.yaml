@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/35yl9li5vb
       page: https://www.citizenwatch.com/us/en/product/BZ1021-54L
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 48
     gender: men

@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bq1hom2hoj
       page: https://www.bulova.com/us/en/product/45C116
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 195, currency: USD, year: 2026 }
     caseSize: 41

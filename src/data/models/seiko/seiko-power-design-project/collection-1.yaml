@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/19/21/10/SSEH021J/SSEH021J.png
       page: https://www.seikowatches.com/us-en/products/seiko-power-design-project/sseh021j
+      view: front
     caseSize: 20.2
     metals: [steel]
     crystal: mineral
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/19/21/11/SSEH023J/SSEH023J.png
       page: https://www.seikowatches.com/us-en/products/seiko-power-design-project/sseh023j
+      view: front
     caseSize: 20.2
     metals: [steel]
     caseColors: [{ color: black }]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/19/21/11/SSEH024J/SSEH024J.png
       page: https://www.seikowatches.com/us-en/products/seiko-power-design-project/sseh024j
+      view: front
     caseSize: 20.2
     metals: [steel]
     caseColors: [{ color: gold }]

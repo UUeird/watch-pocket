@@ -1,0 +1,25 @@
+name: "Planet Ocean Chronograph"
+line: omega/seamaster
+style: dive
+sources:
+  - https://www.omegawatches.com/media/pdf/watches/product-sheet/de/de-de/22105100-de-de.pdf
+references:
+  - ref: 2210.51.00
+    photos:
+      - file: ../../../photos/omega/seamaster/planet-ocean-chronograph.jpg
+        view: three-quarter-right
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Omega_Seamaster_Planet_Ocean_Chronograph_2210.51.00.jpg
+          license: CC BY-SA 3.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+          author: John Torcasio
+    caseSize: 45.5
+    metals: [steel]
+    bezel: { colors: [black], style: dive }
+    crystal: sapphire
+    movement: "3313"
+    movementType: mechanical
+    winding: automatic
+    complications: [chronograph, date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]

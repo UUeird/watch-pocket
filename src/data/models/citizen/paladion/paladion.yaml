@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fqxajnksn5
       page: https://www.citizenwatch.com/us/en/product/EW1594-55D
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 26
     metals: [steel]

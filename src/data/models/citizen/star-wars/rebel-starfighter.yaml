@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/11sor0kfev
       page: https://www.citizenwatch.com/us/en/product/CA0870-43W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 44

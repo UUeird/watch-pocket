@@ -18,6 +18,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64455133.png
       page: https://www.hamiltonwatch.com/en-us/h64455133-khaki-field-king-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64455523.png
       page: https://www.hamiltonwatch.com/en-us/h64455523-khaki-field-king-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -32,6 +34,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64455533.png
       page: https://www.hamiltonwatch.com/en-us/h64455533-khaki-field-kingauto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -47,6 +50,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64465733.png
       page: https://www.hamiltonwatch.com/en-us/h64465733-khaki-field-king.html
+      view: front
     price: { amount: 925, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -54,6 +58,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64475131.png
       page: https://www.hamiltonwatch.com/en-us/h64475131-khaki-field-king-day-date-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     caseSize: 40
     movementType: mechanical
@@ -62,6 +67,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64475140.png
       page: https://www.hamiltonwatch.com/en-us/h64475140-khaki-field-king-day-date-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     caseSize: 40
     movementType: mechanical
@@ -70,6 +76,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64475160.png
       page: https://www.hamiltonwatch.com/en-us/h64475160-khaki-field-king-day-date-auto.html
+      view: front
     price: { amount: 845, currency: USD, year: 2026 }
     caseSize: 40
     movementType: mechanical
@@ -78,6 +85,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64475531.png
       page: https://www.hamiltonwatch.com/en-us/h64475531-khaki-field-king-day-date-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 40
     movementType: mechanical
@@ -86,6 +94,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64475540.png
       page: https://www.hamiltonwatch.com/en-us/h64475540-khaki-field-king-day-date-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -101,6 +110,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h64475560.png
       page: https://www.hamiltonwatch.com/en-us/h64475560-khaki-field-king-day-date-auto.html
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 40
     movementType: mechanical

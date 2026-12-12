@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/08/19/21/13/SJE105J1/SJE105J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sje105j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 38.6
     gender: men
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/08/19/21/13/SJE107J1/SJE107J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sje107j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 38.6
     gender: men
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/05/01/11/39/SJE089J1/SJE089J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sje089j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 38.6
     gender: men
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/08/19/21/13/SJE103J1/SJE103J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sje103j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 38.6
     gender: men

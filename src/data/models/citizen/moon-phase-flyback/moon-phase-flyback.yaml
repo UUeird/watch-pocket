@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ufx0d2obni
       page: https://www.citizenwatch.com/us/en/product/AV3006-09E
+      view: front
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/w2sr8mecht
       page: https://www.citizenwatch.com/us/en/product/AV3006-50H
+      view: front
     price: { amount: 1225, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

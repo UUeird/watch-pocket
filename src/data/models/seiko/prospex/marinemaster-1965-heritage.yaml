@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/10/16/11/56/SJE099J1/SJE099J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sje099j1
+      view: front
     price: { amount: 2800, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/10/16/11/56/SJE101J1/SJE101J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sje101j1
+      view: front
     price: { amount: 2800, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/05/28/21/17/SJE117J1/SJE117J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sje117j1
+      view: front
     price: { amount: 2800, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]
@@ -58,6 +61,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/05/28/21/18/SJE119J1/SJE119J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sje119j1
+      view: front
     price: { amount: 2800, currency: USD, year: 2026 }
     caseSize: 39.5
     metals: [steel]

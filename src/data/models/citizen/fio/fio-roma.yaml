@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1sz9bq8axq
       page: https://www.citizenwatch.com/us/en/product/EG2790-12A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 24.5
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/5hfrd7vpcj
       page: https://www.citizenwatch.com/us/en/product/EG2797-13A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 24.5
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/heqch0gv0l
       page: https://www.citizenwatch.com/us/en/product/EG2799-18W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 24.5

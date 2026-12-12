@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/iqjafr5dl2
       page: https://www.citizenwatch.com/us/en/product/EG7120-00A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 14.3
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kami7aqfzr
       page: https://www.citizenwatch.com/us/en/product/EG7120-51A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 14.3
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wz3evixscr
       page: https://www.citizenwatch.com/us/en/product/EG7122-04A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 14.3
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xnlesnff13
       page: https://www.citizenwatch.com/us/en/product/EG7123-01A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 14.3
@@ -71,6 +75,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tjicvtsg0h
       page: https://www.citizenwatch.com/us/en/product/EG7128-59E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 14.3

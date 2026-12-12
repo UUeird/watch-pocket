@@ -6,6 +6,10 @@ sources:
   - https://support.apple.com/en-us/108056
 references:
   - ref: "SE (1st generation), 40 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/lifestyle/Apple_watch-se-watchface_09152020_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2020/09/apple-watch-se-the-ultimate-combination-of-design-function-and-value/
+      view: three-quarter-right
     periods: [{ from: 2020, to: 2022 }]
     caseSize: 40
     metals: [aluminum]
@@ -15,6 +19,10 @@ references:
       - { number: A2353, connectivity: gps-cellular, regions: "NA" }
       - { number: A2355, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "SE (1st generation), 44 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/lifestyle/Apple_watch-se-watchface_09152020_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2020/09/apple-watch-se-the-ultimate-combination-of-design-function-and-value/
+      view: three-quarter-right
     periods: [{ from: 2020, to: 2022 }]
     caseSize: 44
     metals: [aluminum]
@@ -24,6 +32,10 @@ references:
       - { number: A2354, connectivity: gps-cellular, regions: "NA" }
       - { number: A2356, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "SE 2, 40 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/lifestyle/Apple-Watch-SE-aluminum-silver-220907_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2025 }]
     caseSize: 40
     metals: [aluminum]
@@ -34,6 +46,10 @@ references:
       - { number: A2725, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2855, connectivity: gps-cellular, regions: "CN" }
   - ref: "SE 2, 44 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/lifestyle/Apple-Watch-SE-aluminum-silver-220907_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2025 }]
     caseSize: 44
     metals: [aluminum]

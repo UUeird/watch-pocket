@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gvingr3g5x
       page: https://www.citizenwatch.com/us/en/product/EW1920-53L
+      view: front
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 29
     metals: [steel]

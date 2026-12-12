@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xsyo5kkulh
       page: https://www.citizenwatch.com/us/en/product/BN0147-57E
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 43
     metals: [titanium]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1db5a7ycwb
       page: https://www.citizenwatch.com/us/en/product/BN0200-56E
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0hm3weqput
       page: https://www.citizenwatch.com/us/en/product/BN0207-06H
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 43.5
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qnitjmkhj4
       page: https://www.citizenwatch.com/us/en/product/BN0200-05E
+      view: front
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44
     metals: [titanium]

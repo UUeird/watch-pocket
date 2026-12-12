@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bkwmyptqqh
       page: https://www.citizenwatch.com/us/en/product/AN3668-55W
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 38
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/y692qowhow
       page: https://www.citizenwatch.com/us/en/product/CA0766-02W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44

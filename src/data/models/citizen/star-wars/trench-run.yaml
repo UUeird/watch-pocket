@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mygooeg2gb
       page: https://www.citizenwatch.com/us/en/product/JG2109-50W
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 33

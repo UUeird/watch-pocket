@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qxsrjx9mpn
       page: https://www.citizenwatch.com/us/en/product/AW1910-48W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 43

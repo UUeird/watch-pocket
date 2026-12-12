@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/05/01/21/05/HCC005J1/HCC005J1.png
       page: https://www.seikowatches.com/us-en/products/presage/hcc005j1
+      view: front
     price: { amount: 1400, currency: USD, year: 2026 }
     caseSize: 39.6
     metals: [steel]
@@ -31,6 +32,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/05/01/21/05/HCC006J1/HCC006J1.png
       page: https://www.seikowatches.com/us-en/products/presage/hcc006j1
+      view: front
     price: { amount: 1650, currency: USD, year: 2026 }
     caseSize: 39.6
     metals: [steel]
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/08/20/21/16/SPB447J1/SPB447J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb447j1
+      view: front
     price: { amount: 1750, currency: USD, year: 2026 }
     caseSize: 40.2
     metals: [steel]
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/01/20/21/09/SPB495J1/SPB495J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb495j1
+      view: front
     price: { amount: 1400, currency: USD, year: 2026 }
     caseSize: 40.2
     metals: [steel]
@@ -77,6 +81,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/05/26/21/10/SPB497J1/SPB497J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb497j1
+      view: front
     price: { amount: 1850, currency: USD, year: 2026 }
     caseSize: 40.6
     metals: [steel]
@@ -92,6 +97,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/06/06/21/11/SPB499J1/SPB499J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb499j1
+      view: front
     price: { amount: 1650, currency: USD, year: 2026 }
     caseSize: 40.2
     metals: [steel]
@@ -107,6 +113,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/11/19/21/17/SPB537J1/SPB537J1.png
       page: https://www.seikowatches.com/us-en/products/presage/spb537j1
+      view: front
     price: { amount: 1600, currency: USD, year: 2026 }
     caseSize: 35.9
     metals: [steel]

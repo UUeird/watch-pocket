@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4mhxmgwrwu
       page: https://www.citizenwatch.com/us/en/product/AW1789-04W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 40

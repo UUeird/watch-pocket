@@ -18,7 +18,14 @@ const credits = [
 ].filter((entry) => logo && entry.credit);
 ---
 
-{logo && <BrandLogo record={record} width={216} height={72} class="logo" alt={`${name} logo`} loading="eager" />}
+{
+  logo && (
+    <div class="logo-head">
+      <BrandLogo record={record} width={216} height={72} class="logo" alt={`${name} logo`} loading="eager" />
+      <slot name="corner" />
+    </div>
+  )
+}
 {
   credits.map(({ label, credit }) => (
     <p class="logo-credit">
@@ -28,3 +35,21 @@ const credits = [
     </p>
   ))
 }
+
+<style>
+  /* Whatever sits on the logo's top left corner (a brand's country) straddles its edge, clear of the logo itself. */
+  .logo-head {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    margin-top: 24px;
+  }
+
+  .logo-head > :global(.badge) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    /* Into the plate by 6px only, half its 12px padding, so a gap stays between it and a logo that fills the plate. */
+    transform: translate(-12px, calc(-100% + 6px));
+  }
+</style>

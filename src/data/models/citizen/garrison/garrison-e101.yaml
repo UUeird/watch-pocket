@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gzoliud0hm
       page: https://www.citizenwatch.com/us/en/product/BM8180-03E
+      view: front
     periods: [{ from: 2005 }]
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 37
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ip1t49sqzy
       page: https://www.citizenwatch.com/us/en/product/BM8475-00F
+      view: front
     periods: [{ from: 2011 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 42
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pwxaxkut4t
       page: https://www.citizenwatch.com/us/en/product/BM8560-02X
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 42
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yuikivrs9e
       page: https://www.citizenwatch.com/us/en/product/BM8560-53E
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 42

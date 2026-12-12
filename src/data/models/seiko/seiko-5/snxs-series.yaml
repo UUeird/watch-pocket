@@ -21,6 +21,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/03/29/21/12/SRPK87K1/SRPK87K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpk87
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 415, currency: USD, year: 2026 }
     caseSize: 37.4
@@ -37,6 +38,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/03/29/21/12/SRPK89K1/SRPK89K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpk89
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 415, currency: USD, year: 2026 }
     caseSize: 37.4
@@ -53,6 +55,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/03/29/21/12/SRPK91K1/SRPK91K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpk91
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 415, currency: USD, year: 2026 }
     caseSize: 37.4
@@ -69,6 +72,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/19/21/10/SRPL55K1/SRPL55K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpl55
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 415, currency: USD, year: 2026 }
     caseSize: 37.4
@@ -85,6 +89,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/19/21/10/SRPL57K1/SRPL57K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpl57
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 415, currency: USD, year: 2026 }
     caseSize: 37.4
@@ -101,6 +106,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/19/21/10/SRPL59K1/SRPL59K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/srpl59
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 415, currency: USD, year: 2026 }
     caseSize: 37.4
@@ -117,6 +123,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/10/21/21/10/SRE021K1/SRE021K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/sre021
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 385, currency: USD, year: 2026 }
     caseSize: 32
@@ -132,6 +139,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/10/21/21/10/SRE023K1/SRE023K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/sre023
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 385, currency: USD, year: 2026 }
     caseSize: 32
@@ -147,6 +155,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/10/21/21/11/SRE024K1/SRE024K1.png
       page: https://www.seikowatches.com/us-en/products/5sports/sre024
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 415, currency: USD, year: 2026 }
     caseSize: 32

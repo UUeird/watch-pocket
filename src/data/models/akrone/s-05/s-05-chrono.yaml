@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/S05_CHRONO_SOLDAT_04.jpg
       page: https://akrone.fr/products/s-05-gris-bleu
+      view: front
     price: { amount: 299, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [titanium]
@@ -23,6 +24,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/S05_CHRONO_SOLDAT_01.jpg
       page: https://akrone.fr/products/s-05-noire-jaune
+      view: front
     price: { amount: 299, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [titanium]
@@ -34,6 +36,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/S05_CHRONO_SOLDAT_07bis.jpg
       page: https://akrone.fr/products/s-05-chrono-bleu
+      view: front
     price: { amount: 299, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [titanium]
@@ -45,6 +48,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0708/7813/4492/files/S05_CHRONO_SOLDAT_05bis.jpg
       page: https://akrone.fr/products/s-05-chrono-multicolore
+      view: front
     price: { amount: 299, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [titanium]

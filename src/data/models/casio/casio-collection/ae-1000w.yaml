@@ -6,6 +6,7 @@ references:
   - ref: "AE-1000W"
     photos:
       - file: ../../../photos/casio/casio-collection/ae-1000w-ae-1000w.jpg
+        view: three-quarter-left
         credit:
           source: https://commons.wikimedia.org/wiki/File:Casio-AE-1000W.jpg
           license: CC BY 3.0

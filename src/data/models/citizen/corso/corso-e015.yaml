@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qafbus7cyl
       page: https://www.citizenwatch.com/us/en/product/EW2291-51L
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 27
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tgzr9cmp5h
       page: https://www.citizenwatch.com/us/en/product/EW2291-51X
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 27
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8icsjbwqmv
       page: https://www.citizenwatch.com/us/en/product/EW2291-51Z
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 27

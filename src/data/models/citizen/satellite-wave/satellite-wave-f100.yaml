@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gh4j7sezwy
       page: https://www.citizenwatch.com/us/en/product/CC2006-61E
+      view: front
     price: { amount: 1800, currency: USD, year: 2026 }
     caseSize: 46
     gender: men

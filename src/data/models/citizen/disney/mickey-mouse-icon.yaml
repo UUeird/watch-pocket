@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/3hgedj38uf
       page: https://www.citizenwatch.com/us/en/product/FE7090-55LDY22
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 250, currency: USD, year: 2026 }
     metals: [steel]

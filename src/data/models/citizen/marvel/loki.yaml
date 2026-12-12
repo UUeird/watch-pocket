@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wq5zkq0nce
       page: https://www.citizenwatch.com/us/en/product/AW1363-06W
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 45

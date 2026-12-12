@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/p3ywpqdoxm
       page: https://www.citizenwatch.com/us/en/product/EM0590-54A
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mmkf0g4zgp
       page: https://www.citizenwatch.com/us/en/product/EM0591-01E
+      view: front
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -39,6 +41,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4e4ljimnca
       page: https://www.citizenwatch.com/us/en/product/EM0593-56A
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bshw2s7a6r
       page: https://www.citizenwatch.com/us/en/product/AR3077-56W
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 39

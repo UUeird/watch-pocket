@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/0129-dw6900tr/img02.jpg
       page: https://www.casio.com/intl/news/2025/0129-dw6900tr/
+      view: front
     name: "30th anniversary"
     periods: [{ from: 2025 }]
     movementType: quartz
@@ -16,6 +17,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/0129-dw6900tr/img03.jpg
       page: https://www.casio.com/intl/news/2025/0129-dw6900tr/
+      view: front
     name: "30th anniversary"
     periods: [{ from: 2025 }]
     movementType: quartz
@@ -23,6 +25,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/0129-dw6900tr/img04.jpg
       page: https://www.casio.com/intl/news/2025/0129-dw6900tr/
+      view: front
     name: "30th anniversary"
     periods: [{ from: 2025 }]
     movementType: quartz

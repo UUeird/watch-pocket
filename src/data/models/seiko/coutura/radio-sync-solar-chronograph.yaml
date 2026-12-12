@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSG009P9/SSG009P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssg009p9
+      view: front
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 45.3
     gender: men
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSG010P9/SSG010P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssg010p9
+      view: front
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 45.3
     gender: men
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSG021P9/SSG021P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssg021p9
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 44.6
     gender: men
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/coutura/SSG022P9/SSG022P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/ssg022p9
+      view: front
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 45.5
     gender: men

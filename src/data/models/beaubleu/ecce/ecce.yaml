@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/sBB_BLUE_-_Vblue.webp
       page: https://beaubleu-paris.com/products/ecce-smalt
+      view: front
     price: { amount: 990, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/beaubleu_vesperal_acier.webp
       page: https://beaubleu-paris.com/products/ecce-vesperal
+      view: front
     price: { amount: 1090, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/BBGOLD-NEWCOGNAC.webp
       page: https://beaubleu-paris.com/products/ecce-lys
+      view: front
     price: { amount: 990, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/unqmmhidam
       page: https://www.citizenwatch.com/us/en/product/EE4030-51D
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 33
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a7ukx1pkvx
       page: https://www.citizenwatch.com/us/en/product/EE4033-52A
+      view: front
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 33
     metals: [steel]

@@ -5,6 +5,10 @@ sources:
   - https://support.apple.com/en-us/108056
 references:
   - ref: "Ultra, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-Orange-Alpine-Loop-Wayfinder-face-220907_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/
+      view: front
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 49
     metals: [titanium]
@@ -14,8 +18,13 @@ references:
       - { number: A2684, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2859, connectivity: gps-cellular, regions: "CN" }
   - ref: "Ultra 2, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2023/09/apple-unveils-apple-watch-ultra-2/article/Apple-Watch-Ultra-2-Alpine-Loop-Blue-230912_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
+      view: front
     photos:
       - file: ../../../photos/apple/apple-watch/apple-watch-ultra.jpg
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_2.jpg
           license: CC BY-SA 4.0

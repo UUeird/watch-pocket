@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/d7gj8clcmp
       page: https://www.citizenwatch.com/us/en/product/AW1430-86ESY22
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 43

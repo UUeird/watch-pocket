@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/21/SRPE05K1/SRPE05K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/srpe05
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/27/SRPE93K1/SRPE93K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/srpe93
+      view: front
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/28/SRPE99K1/SRPE99K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/srpe99
+      view: front
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2022/02/20/02/34/SRPF77K1/SRPF77K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/srpf77
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]
@@ -75,6 +79,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/04/28/11/49/SRPK01K1/SRPK01K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/srpk01
+      view: front
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]
@@ -90,6 +95,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/05/21/13/HBB002K1/HBB002K1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbb002
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 45
     metals: [steel]

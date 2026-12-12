@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/83nco7dbgh
       page: https://www.citizenwatch.com/us/en/product/BZ4000-07L
+      view: front
     price: { amount: 700, currency: USD, year: 2026 }
     caseSize: 41
     gender: unisex

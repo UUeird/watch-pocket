@@ -2,21 +2,16 @@ name: "GMW-B5000"
 line: casio/g-shock
 style: sport
 website: https://www.casio.com/intl/news/2023/0315-recrystallized/
-photos:
-  - file: ../../../photos/casio/g-shock/gmw-b5000.jpg
-    credit:
-      source: https://commons.wikimedia.org/wiki/File:Wikipedia-Casio-G-Shock-Edelstahl-800.jpg
-      license: CC BY-SA 4.0
-      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-      author: Minzoblate
 sources:
   - https://www.casio.com/intl/news/2023/0315-recrystallized/
   - https://www.casio.com/intl/news/2023/0912-g-shock/
+  - https://commons.wikimedia.org/wiki/File:Wikipedia-Casio-G-Shock-Edelstahl-800.jpg
 references:
   - ref: "GMW-B5000PS"
     officialPhoto:
       src: https://gshock.casio.com/content/experience-fragments/casio/locales/intl/en/common/header/g-shock-brand/_jcr_content/root/responsivegrid/visual_header_copy_c/globalContainer/globalItem1/tab/item_1650423114672/content_panel_list/content_panel_202204201201354460/image.casiocoreimg.png/1718173262250/gmw-b5000ps-1.png
       page: https://gshock.casio.com/intl/products/
+      view: front
     name: "Recrystallized"
     periods: [{ from: 2023 }]
     metals: [steel]
@@ -42,3 +37,15 @@ references:
     periods: [{ from: 2023 }]
     movementType: quartz
     complications: [world-time, alarm]
+  - ref: "GMW-B5000D-1"
+    photos:
+      - file: ../../../photos/casio/g-shock/gmw-b5000.jpg
+        view: front
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Wikipedia-Casio-G-Shock-Edelstahl-800.jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: Minzoblate
+    metals: [steel]
+    movementType: quartz
+    bracelets: [{ type: bracelet }]

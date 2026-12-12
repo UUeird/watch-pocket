@@ -32,10 +32,15 @@ test.describe('Model photos', () => {
     await expect(shown.locator('figcaption')).toContainText('Peter WILSON');
   });
 
-  test("shows the model's own photos on a reference with none of its own, saying so", async ({ page }) => {
+  test('photos say which way they show the watch, close-ups after the whole watch', async ({ page }) => {
+    await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
+    const views = await page.locator('.model-photo figure .view').allTextContents();
+    expect(views.map((text) => text.replace(' · ', '').trim())).toEqual(['Front', 'Front', 'Front', 'Dial', 'Caseback', 'Dial', 'Detail']);
+  });
+
+  test("a reference with no photo of its own doesn't borrow the model's", async ({ page }) => {
     await page.goto('brands/rolex/submariner/submariner-date/126610ln/');
-    await expect(page.locator('.model-photo figure:visible figcaption')).toContainText('CC BY-SA');
-    await expect(page.locator('.model-photo')).toContainText('Shows the Submariner Date in general, not this reference in particular.');
+    await expect(page.locator('.model-photo figure')).toHaveCount(0);
   });
 
   test('a model with references shows them, not a gallery, each with its photo and credit', async ({ page }) => {

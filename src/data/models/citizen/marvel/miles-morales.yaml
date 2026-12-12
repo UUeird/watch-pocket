@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pvpysrgxit
       page: https://www.citizenwatch.com/us/en/product/AW1685-00W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 42

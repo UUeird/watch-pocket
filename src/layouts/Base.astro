@@ -260,7 +260,7 @@ const current = (path: string) => {
       outline: 2px solid var(--muted);
     }
 
-    nav {
+    #site-nav {
       display: none;
       flex-basis: 100%;
       flex-direction: column;
@@ -269,16 +269,16 @@ const current = (path: string) => {
       border-top: 1px solid var(--line);
     }
 
-    .menu-toggle[aria-expanded='true'] + nav {
+    .menu-toggle[aria-expanded='true'] + #site-nav {
       display: flex;
     }
 
-    nav a {
+    #site-nav a {
       padding: 10px 0;
       border-bottom: 1px solid var(--line);
     }
 
-    nav a:last-child {
+    #site-nav a:last-child {
       border-bottom: 0;
     }
 
@@ -325,6 +325,28 @@ const current = (path: string) => {
     margin: 0 0 4px;
     padding: 12px;
     border: 1px solid var(--line);
+  }
+
+  /* A small pill at the head of a page: a brand's country or its website. */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 9px;
+    font-family: system-ui, sans-serif;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    white-space: nowrap;
+    color: var(--muted);
+    text-decoration: none;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+  }
+
+  a.badge:hover {
+    color: var(--text);
+    border-color: var(--muted);
   }
 
   .logo-credit {

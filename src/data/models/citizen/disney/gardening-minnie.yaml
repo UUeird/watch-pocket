@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gapiese2pf
       page: https://www.citizenwatch.com/us/en/product/FE6087-04W
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 36

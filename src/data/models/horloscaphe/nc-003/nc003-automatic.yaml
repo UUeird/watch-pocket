@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2023/11/IMG_0836-scaled.jpg
       page: https://www.horloscaphe-watches-paris.com/product/watch-nc003-automatic-pvd-fnrs/
+      view: front
     price: { amount: 7, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://www.horloscaphe-watches-paris.com/wp-content/uploads/2025/03/20250321145954_IMG_1142-rotated.jpg
       page: https://www.horloscaphe-watches-paris.com/product/watch-nc003-automatique-pvd-bezel-copy/
+      view: front
     price: { amount: 6, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

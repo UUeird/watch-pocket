@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/buymm71imx
       page: https://www.citizenwatch.com/us/en/product/AW0015-08E
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

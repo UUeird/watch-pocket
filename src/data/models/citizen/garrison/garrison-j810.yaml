@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rf4aeecewm
       page: https://www.citizenwatch.com/us/en/product/AW1430-86A
+      view: front
     periods: [{ from: 2015 }]
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 43
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/n2iu3hw242
       page: https://www.citizenwatch.com/us/en/product/AW1430-86E
+      view: front
     periods: [{ from: 2015 }]
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 43

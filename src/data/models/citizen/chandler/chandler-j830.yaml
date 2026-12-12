@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uju8aokmbn
       page: https://www.citizenwatch.com/us/en/product/FE7030-14A
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 225, currency: USD, year: 2026 }
     caseSize: 37
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fyckwssiwq
       page: https://www.citizenwatch.com/us/en/product/FE7032-51D
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 37
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hojugglrk3
       page: https://www.citizenwatch.com/us/en/product/FE7030-57D
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 37
     metals: [steel]

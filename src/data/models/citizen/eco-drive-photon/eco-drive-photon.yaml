@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/f6cmiphib1
       page: https://www.citizenwatch.com/us/en/product/BJ6560-53W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 39.6
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/e0l1gkwyea
       page: https://www.citizenwatch.com/us/en/product/BJ6569-59X
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 39.6

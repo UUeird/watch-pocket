@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/w3gpli5gok
       page: https://www.citizenwatch.com/us/en/product/EW1228-53D
+      view: front
     periods: [{ from: 2015 }]
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 29
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/63apvmdvly
       page: https://www.citizenwatch.com/us/en/product/EW1220-55D
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     metals: [steel]
     crystal: mineral
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uqurxpllkj
       page: https://www.citizenwatch.com/us/en/product/EW1901-58A
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/idv10hzlsl
       page: https://www.citizenwatch.com/us/en/product/EW1903-52A
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]
@@ -71,6 +75,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/npjavmwokg
       page: https://www.citizenwatch.com/us/en/product/EW1992-52D
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 26
     metals: [steel]

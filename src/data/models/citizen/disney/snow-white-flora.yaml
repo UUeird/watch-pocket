@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vm857oze5m
       page: https://www.citizenwatch.com/us/en/product/GA1079-41W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 29.5

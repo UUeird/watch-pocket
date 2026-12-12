@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/f1xsnroklw
       page: https://www.citizenwatch.com/us/en/product/FE2101-58W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 29.2

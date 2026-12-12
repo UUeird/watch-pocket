@@ -6,6 +6,7 @@ references:
   - ref: "F-100"
     photos:
       - file: ../../../photos/casio/casio-collection/f-100-f-100.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:RARE_%D0%95LIEN_CASIO_CHRONOGRAPH_52-F-100.jpg
           license: CC BY-SA 4.0

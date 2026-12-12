@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uafqsgqbg6
       page: https://www.citizenwatch.com/us/en/product/FD3003-58X
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 33
     metals: [steel]

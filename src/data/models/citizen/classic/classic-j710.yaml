@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/luoa7jbqcp
       page: https://www.citizenwatch.com/us/en/product/FE1087-28A
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 29.5

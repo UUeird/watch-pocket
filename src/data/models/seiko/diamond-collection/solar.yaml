@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/diamondcollection/SUT068P9/SUT068P9.png
       page: https://www.seikowatches.com/us-en/products/diamondcollection/sut068p9
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 27
     gender: women

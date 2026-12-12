@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tp7bryfrso
       page: https://www.citizenwatch.com/us/en/product/AW1730-07W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 44.3

@@ -21,6 +21,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/03/02/21/10/HEE002J/HEE002J.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/hee002j
+      view: front
     price: { amount: 79200, currency: JPY, year: 2026 }
     caseSize: 27.7
     metals: [steel]
@@ -34,6 +35,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/12/18/21/13/SSQW100/SSQW100.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/ssqw100
+      view: front
     price: { amount: 100100, currency: JPY, year: 2026 }
     caseSize: 27.7
     metals: [titanium]
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/12/18/21/13/SSQW101/SSQW101.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/ssqw101
+      view: front
     price: { amount: 102300, currency: JPY, year: 2026 }
     caseSize: 27.7
     metals: [titanium]
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/12/18/21/13/SSQW103/SSQW103.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/ssqw103
+      view: front
     price: { amount: 127600, currency: JPY, year: 2026 }
     caseSize: 27.7
     metals: [titanium]
@@ -76,6 +80,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/12/18/21/13/SSQW104/SSQW104.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/ssqw104
+      view: front
     price: { amount: 127600, currency: JPY, year: 2026 }
     caseSize: 27.7
     metals: [titanium]
@@ -89,6 +94,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/08/08/21/08/SSWA015/SSWA015.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/sswa015
+      view: front
     price: { amount: 95700, currency: JPY, year: 2026 }
     caseSize: 21
     metals: [steel]
@@ -102,6 +108,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/08/08/21/08/SSWA016/SSWA016.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/sswa016
+      view: front
     price: { amount: 99000, currency: JPY, year: 2026 }
     caseSize: 21
     metals: [steel]
@@ -116,6 +123,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/12/18/21/15/SSWA011/SSWA011.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/sswa011
+      view: front
     price: { amount: 63800, currency: JPY, year: 2026 }
     caseSize: 21
     metals: [steel]
@@ -129,6 +137,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/12/18/21/16/SSWA012/SSWA012.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/sswa012
+      view: front
     price: { amount: 67100, currency: JPY, year: 2026 }
     caseSize: 21
     metals: [steel]
@@ -142,6 +151,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2023/04/04/11/45/SSVW213/SSVW213.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/ssvw213
+      view: front
     price: { amount: 74800, currency: JPY, year: 2026 }
     caseSize: 27.7
     metals: [steel]
@@ -155,6 +165,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2023/04/04/11/45/SSVW214/SSVW214.png
       page: https://www.seikowatches.com/jp-ja/products/lukia/ssvw214
+      view: front
     price: { amount: 74800, currency: JPY, year: 2026 }
     caseSize: 27.7
     metals: [steel]

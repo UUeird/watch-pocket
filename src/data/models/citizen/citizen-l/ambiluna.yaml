@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/i9mycif4oc
       page: https://www.citizenwatch.com/us/en/product/EM0640-58D
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 32
     gender: women
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bol8bymvnh
       page: https://www.citizenwatch.com/us/en/product/EM0642-52P
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 32
     gender: women
@@ -42,6 +44,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yzlfwd6bvo
       page: https://www.citizenwatch.com/us/en/product/EM0643-50X
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 32
     gender: women

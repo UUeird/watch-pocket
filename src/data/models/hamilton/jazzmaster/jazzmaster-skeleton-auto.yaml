@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h32405111.png
       page: https://www.hamiltonwatch.com/en-us/h32405111-jazzmaster-auto.html
+      view: front
     price: { amount: 1475, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/3/h32405811.png
       page: https://www.hamiltonwatch.com/en-us/h32405811-jazzmaster-viewmatic-skeleton-auto.html
+      view: front
     price: { amount: 1395, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -37,6 +39,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/4/h42535141.png
       page: https://www.hamiltonwatch.com/en-us/h42535141-jazzmaster-skeleton-auto.html
+      view: front
     price: { amount: 1545, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -44,6 +47,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/4/h42535160.png
       page: https://www.hamiltonwatch.com/en-us/h42535160-jazzmaster-skeleton-auto.html
+      view: front
     price: { amount: 1545, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -51,6 +55,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/4/h42535541_1.png
       page: https://www.hamiltonwatch.com/en-us/h42535541-jazzmaster-skeleton-auto.html
+      view: front
     price: { amount: 1495, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -58,6 +63,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/4/h42535560.png
       page: https://www.hamiltonwatch.com/en-us/h42535560-jazzmaster-skeleton-auto.html
+      view: front
     price: { amount: 1495, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -73,6 +79,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/4/h42535810.png
       page: https://www.hamiltonwatch.com/en-us/h42535810-jazzmaster-skeleton-auto.html
+      view: front
     price: { amount: 1495, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

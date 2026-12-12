@@ -34,11 +34,13 @@ const calibre = reference.calibre && movementsById.get(reference.calibre.id);
 const calibreMaker = calibre && brands.find((candidate) => candidate.id === calibre.data.brand.id)?.data.name;
 const { ref, periods, price, caseSize, lugWidth, gender, metals, caseColors, modelNumbers, bezel, crystal, complications, dials, bracelets } = reference;
 const discontinued = periods.at(-1)?.to !== undefined;
-// Each fact with whether it reads from a fixed vocabulary (`rose-gold`), which is capitalized for display.
-const facts: [string, string | undefined, boolean?][] = [
+// Each fact with whether it reads from a fixed vocabulary (`rose-gold`), which is capitalized for display. A fact with
+// several values, each a line of its own, is a list.
+const facts: [string, string | string[] | undefined, boolean?][] = [
   // A brand that gives its watches no reference numbers has them named instead, which the page says rather than leave
   // the name to pass for a number.
   ['Reference number', brand.data.unnumberedReferences ? `None; ${brand.data.name} doesn't use reference numbers` : undefined],
+  [modelNumbers.length > 1 ? 'Model numbers' : 'Model number', modelNumbers.map(describeModelNumber)],
   ['On sale', formatPeriods(periods) || 'Not recorded'],
   ['List price', price && `${price.currency} ${price.amount.toLocaleString('en-US')} (${price.year})`],
   ['Case size', caseSize ? `${caseSize} mm` : undefined],
@@ -54,7 +56,7 @@ const facts: [string, string | undefined, boolean?][] = [
   [dials.length > 1 ? 'Dials' : 'Dial', dials.map(describeDial).join(', '), true],
   [bracelets.length > 1 ? 'Bracelets' : 'Bracelet', bracelets.map(describeBracelet).join(', '), true],
 ];
-const shown = facts.filter(([, value]) => value);
+const shown = facts.filter(([, value]) => (Array.isArray(value) ? value.length > 0 : value));
 ---
 
 <Base title={`${brand.data.name} ${ref}`}>
@@ -74,30 +76,27 @@ const shown = facts.filter(([, value]) => value);
             <>
               <dt>{term}</dt>
               <dd class:list={{ cap: vocabulary }}>
-                {term === 'Movement' && calibre ? <a href={movementHref(calibre)}>{value}</a> : value}
+                {term === 'Movement' && calibre ? (
+                  <a href={movementHref(calibre)}>{value}</a>
+                ) : Array.isArray(value) ? (
+                  value.map((line) => <span class="line">{line}</span>)
+                ) : (
+                  value
+                )}
               </dd>
             </>
           ))
         }
       </dl>
-
-      {
-        modelNumbers.length > 0 && (
-          <>
-            <h2>Model numbers</h2>
-            <ul>
-              {modelNumbers.map((modelNumber) => (
-                <li>{describeModelNumber(modelNumber)}</li>
-              ))}
-            </ul>
-          </>
-        )
-      }
     </div>
   </div>
 </Base>
 
 <style>
+  .line {
+    display: block;
+  }
+
   /* On a wide screen the facts sit beside the photo, under the reference number; on a narrow one the photo comes
      between the two. */
   .head {
@@ -108,6 +107,10 @@ const shown = facts.filter(([, value]) => value);
 
   .title {
     grid-area: title;
+  }
+
+  .title .lede {
+    margin-bottom: 0;
   }
 
   .photo {

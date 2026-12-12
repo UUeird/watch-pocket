@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1ractqfpwq
       page: https://www.citizenwatch.com/us/en/product/FE7105-09W
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 36.6

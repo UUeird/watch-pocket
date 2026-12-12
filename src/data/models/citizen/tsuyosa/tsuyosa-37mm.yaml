@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/5tiu65nrte
       page: https://www.citizenwatch.com/us/en/product/NJ0200-50E
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
@@ -32,6 +33,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/asuw0kwwux
       page: https://www.citizenwatch.com/us/en/product/NJ0200-50L
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
@@ -49,6 +51,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wpjvmpoawf
       page: https://www.citizenwatch.com/us/en/product/NJ0200-50M
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
@@ -66,6 +69,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4mihm6d9cl
       page: https://www.citizenwatch.com/us/en/product/NJ0200-50W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
@@ -83,6 +87,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/srydhd9tim
       page: https://www.citizenwatch.com/us/en/product/NJ0200-50X
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37
@@ -100,6 +105,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jnyg4di171
       page: https://www.citizenwatch.com/us/en/product/NJ0200-50Z
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 37

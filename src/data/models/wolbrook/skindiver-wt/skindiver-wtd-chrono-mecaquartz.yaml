@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/vintage-telemeter-panda-chronograph-black-leather-strap-24-SWCM-101-LR3B-BLK-NACA.jpg
       page: https://wolbrook.com/products/skindiver-wt-chrono-mecaquartz-telemeter-decimeter-panda-chronograph-naca-edition
+      view: front
     price: { amount: 389, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -23,6 +24,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/vintage-telemeter-chronograph-black-leather-strap-24-SWCM-102-LR3B-BRN-NACA.jpg
       page: https://wolbrook.com/products/skindiver-wt-chrono-mecaquartz-telemeter-decimeter-vintage-chronograph-naca-edition
+      view: front
     price: { amount: 389, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

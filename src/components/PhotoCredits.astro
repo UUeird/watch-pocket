@@ -1,5 +1,7 @@
 ---
-// The credits for every photo a grid or list shows, once each, as their licenses ask. Folded away under the photos.
+// The credits for every photo a grid or list shows, once each, as their licenses ask. Folded away under the photos
+// (see Footnote.astro).
+import Footnote from './Footnote.astro';
 import { creditOf, type TilePhoto } from '../lib/tile-photos';
 
 interface Props {
@@ -17,15 +19,14 @@ const credits = items.flatMap(({ title, brandName, photos }) =>
     const credit = creditOf(photo, brandName);
     if (seen.has(credit.source)) return [];
     seen.add(credit.source);
-    return [{ title: photo.general ? 'Model photo' : title, ...credit }];
+    return [{ title: title, ...credit }];
   }),
 );
 ---
 
 {
   credits.length > 0 && (
-    <details class:list={['credits', { 'under-table': underTable }]}>
-      <summary>Photo credits</summary>
+    <Footnote label="Photo credits" class="credits" placement={underTable ? 'under-table' : 'under-tiles'}>
       <ul>
         {credits.map(({ title, by, license, licenseUrl, source, host }) => (
           <li>
@@ -33,27 +34,6 @@ const credits = items.flatMap(({ title, brandName, photos }) =>
           </li>
         ))}
       </ul>
-    </details>
+    </Footnote>
   )
 }
-
-<style>
-  .credits {
-    margin: -20px 0 32px;
-    color: var(--muted);
-    font-size: 0.75rem;
-  }
-
-  .credits.under-table {
-    margin: 8px 0 32px;
-  }
-
-  .credits summary {
-    cursor: pointer;
-  }
-
-  .credits ul {
-    margin: 6px 0 0;
-    padding-left: 18px;
-  }
-</style>

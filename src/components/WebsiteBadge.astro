@@ -1,0 +1,12 @@
+---
+// A brand's own website as a small pill, by its host name, opening the site.
+import { sourceHost } from '../lib/catalog';
+
+interface Props {
+  url: string;
+}
+
+const { url } = Astro.props;
+---
+
+<a class="badge website-badge" href={url} title="Official website">{sourceHost(url)} <span aria-hidden="true">↗</span></a>

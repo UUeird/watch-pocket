@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/24-SDA-001-RB1-BLK.jpg
       page: https://wolbrook.com/products/skindiver-decompression-automatic-watch
+      view: front
     price: { amount: 454, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/24-SDA-004-RB1-BLE.jpg
       page: https://wolbrook.com/products/skindiver-decompression-automatic-watch-blue-dial
+      view: front
     price: { amount: 454, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

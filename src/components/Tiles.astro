@@ -27,7 +27,6 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
       <li>
         <a href={href} data-cycle={photos.length > 1 ? '' : undefined}>
           <span class="frame">
-            {photos[0]?.general && <span class="general">Model photo</span>}
             {badge && <span class="badge">{badge}</span>}
             {photos.map((photo, index) =>
               'file' in photo ? (
@@ -184,7 +183,6 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
     transition: none;
   }
 
-  .general,
   .badge {
     position: absolute;
     z-index: 2;

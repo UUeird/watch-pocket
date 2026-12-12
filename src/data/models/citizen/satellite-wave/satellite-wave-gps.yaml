@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xpyyffk89d
       page: https://www.citizenwatch.com/us/en/product/CC4004-58E
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 2495, currency: USD, year: 2026 }
     caseSize: 44

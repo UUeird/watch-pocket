@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vb4bfqvbrf
       page: https://www.citizenwatch.com/us/en/product/BV1140-00W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 40

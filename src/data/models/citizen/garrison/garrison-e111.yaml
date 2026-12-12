@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yf0ickymks
       page: https://www.citizenwatch.com/us/en/product/BM6835-15E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 42

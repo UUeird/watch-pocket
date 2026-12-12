@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/beaubleu_date_acier_bleu.webp
       page: https://beaubleu-paris.com/products/vitruve-date-acier
+      view: front
     price: { amount: 950, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/beaubleu_date_noir_noir.webp
       page: https://beaubleu-paris.com/products/vitruve-date-noir
+      view: front
     price: { amount: 950, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

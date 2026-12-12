@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8gzhztx0cf
       page: https://www.citizenwatch.com/us/en/product/HVC-LIFESTYLE
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 46

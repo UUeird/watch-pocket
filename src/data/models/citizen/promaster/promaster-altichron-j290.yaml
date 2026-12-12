@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/h8hm3sv0tg
       page: https://www.citizenwatch.com/us/en/product/BN5030-06E
+      view: front
     price: { amount: 850, currency: USD, year: 2026 }
     caseSize: 50
     metals: [titanium]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dsu10qaw7f
       page: https://www.citizenwatch.com/us/en/product/BN5035-02F
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 50
     metals: [titanium]
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jzg1btw26e
       page: https://www.citizenwatch.com/us/en/product/BN5050-09X
+      view: front
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -58,6 +61,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sfhfwwdtlg
       page: https://www.citizenwatch.com/us/en/product/BN5055-05E
+      view: front
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -73,6 +77,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/aca9lk5ogh
       page: https://www.citizenwatch.com/us/en/product/BN5057-00E
+      view: front
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -88,6 +93,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kohcimnvan
       page: https://www.citizenwatch.com/us/en/product/BN5058-07E
+      view: front
     periods: [{ from: 2017 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 47
@@ -105,6 +111,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hbsenkprnc
       page: https://www.citizenwatch.com/us/en/product/BN5048-01E
+      view: front
     price: { amount: 2650, currency: USD, year: 2026 }
     caseSize: 50
     gender: men

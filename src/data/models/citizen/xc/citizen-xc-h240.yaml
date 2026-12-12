@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mxei1di0fc
       page: https://www.citizenwatch.com/us/en/product/EC1030-50L
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2rfgdcdsyj
       page: https://www.citizenwatch.com/us/en/product/EC1114-51W
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 28
     metals: [titanium]
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hp6ijlj20f
       page: https://www.citizenwatch.com/us/en/product/EC1142-05B
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/v2vs7jfbq4
       page: https://www.citizenwatch.com/us/en/product/EC1144-51W
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 28
     metals: [steel]

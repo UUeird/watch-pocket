@@ -2,6 +2,7 @@ name: Deepsea
 line: rolex/deepsea
 photos:
   - file: ../../../photos/rolex/deepsea/deepsea.jpg
+    view: detail
     credit:
       source: https://commons.wikimedia.org/wiki/File:He_release_valve_seadweller.jpg
       license: CC BY-SA 3.0
@@ -17,12 +18,14 @@ references:
   - ref: "116660"
     photos:
       - file: ../../../photos/rolex/deepsea/deepsea-116660-3.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_Deepsea_Sea-Dweller_116660_Blue_Dial_%27James_Cameron%27_(without_background,_upright).jpg
           license: CC0
           licenseUrl: http://creativecommons.org/publicdomain/zero/1.0/deed.en
           author: "File:Rolex Deepsea Sea-Dweller 116660 Blue Dial 'James Cameron'.jpg: amh1988 derivative work: Pittigrilli"
       - file: ../../../photos/rolex/deepsea/deepsea-116660-2.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Rolex_deepsea.jpg
           license: CC BY-SA 3.0

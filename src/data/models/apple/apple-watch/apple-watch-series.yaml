@@ -3,6 +3,7 @@ line: apple/apple-watch
 style: smartwatch
 photos:
   - file: ../../../photos/apple/apple-watch/apple-watch-series.jpg
+    view: caseback
     credit:
       source: https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_7;_January_2022_(03).jpg
       license: CC BY 2.0
@@ -129,6 +130,10 @@ references:
       - { number: A1975, connectivity: gps-cellular, regions: "NA" }
       - { number: A2007, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 4, 40 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_gold-stainless-steel_09122018_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
+      view: front
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 40
     metals: [steel]
@@ -146,6 +151,10 @@ references:
       - { number: A1976, connectivity: gps-cellular, regions: "NA" }
       - { number: A2008, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 4, 44 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_gold-stainless-steel_09122018_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
+      view: front
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 44
     metals: [steel]
@@ -154,6 +163,10 @@ references:
       - { number: A1976, connectivity: gps-cellular, regions: "NA" }
       - { number: A2008, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 5, 40 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-silver-aluminum-case-camel-band-091019_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 40
     metals: [aluminum]
@@ -171,6 +184,10 @@ references:
       - { number: A2094, connectivity: gps-cellular, regions: "NA" }
       - { number: A2156, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 5, 44 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-silver-aluminum-case-camel-band-091019_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 44
     metals: [aluminum]
@@ -188,6 +205,10 @@ references:
       - { number: A2095, connectivity: gps-cellular, regions: "NA" }
       - { number: A2157, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 6, 40 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series-6-aluminum-blue-case_09152020_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2020/09/apple-watch-series-6-delivers-breakthrough-wellness-and-fitness-capabilities/
+      view: front
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 40
     metals: [aluminum]
@@ -205,6 +226,10 @@ references:
       - { number: A2293, connectivity: gps-cellular, regions: "NA" }
       - { number: A2375, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 6, 44 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series-6-aluminum-blue-case_09152020_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2020/09/apple-watch-series-6-delivers-breakthrough-wellness-and-fitness-capabilities/
+      view: front
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 44
     metals: [aluminum]
@@ -222,6 +247,10 @@ references:
       - { number: A2294, connectivity: gps-cellular, regions: "NA" }
       - { number: A2376, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 7, 41 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_modular-face_09142021_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+      view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [aluminum]
@@ -239,6 +268,10 @@ references:
       - { number: A2475, connectivity: gps-cellular, regions: "NA" }
       - { number: A2476, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 7, 45 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_modular-face_09142021_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+      view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [aluminum]
@@ -256,6 +289,10 @@ references:
       - { number: A2477, connectivity: gps-cellular, regions: "NA" }
       - { number: A2478, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 8, 41 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-aluminum-silver-220907_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 41
     metals: [aluminum]
@@ -266,6 +303,10 @@ references:
       - { number: A2773, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2857, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 8, 41 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-stainless-steel-silver-220907_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 41
     metals: [steel]
@@ -275,6 +316,10 @@ references:
       - { number: A2773, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2857, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 8, 45 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-aluminum-silver-220907_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 45
     metals: [aluminum]
@@ -285,6 +330,10 @@ references:
       - { number: A2775, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2858, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 8, 45 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-stainless-steel-silver-220907_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 45
     metals: [steel]
@@ -294,6 +343,10 @@ references:
       - { number: A2775, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2858, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 9, 41 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-silver-aluminum-Solo-Loop-olive-230912_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+      view: three-quarter-right
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 41
     metals: [aluminum]
@@ -311,6 +364,10 @@ references:
       - { number: A2982, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2983, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 9, 45 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-silver-aluminum-Solo-Loop-olive-230912_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+      view: three-quarter-right
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 45
     metals: [aluminum]
@@ -328,6 +385,10 @@ references:
       - { number: A2984, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2985, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 10, 42 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-aluminum-silver-240909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 42
     metals: [aluminum]
@@ -338,6 +399,10 @@ references:
       - { number: A3001, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3002, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 10, 42 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-titanium-natural-240909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 42
     metals: [titanium]
@@ -346,6 +411,10 @@ references:
       - { number: A3001, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3002, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 10, 46 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-aluminum-silver-240909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 46
     metals: [aluminum]
@@ -356,6 +425,10 @@ references:
       - { number: A3003, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3206, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 10, 46 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-titanium-natural-240909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 46
     metals: [titanium]
@@ -364,6 +437,10 @@ references:
       - { number: A3003, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3206, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 11, 42 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-aluminum-silver-250909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 42
     metals: [aluminum]
@@ -374,6 +451,10 @@ references:
       - { number: A3335, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3452, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 11, 42 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-titanium-natural-250909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 42
     metals: [titanium]
@@ -382,6 +463,10 @@ references:
       - { number: A3335, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3452, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 11, 46 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-aluminum-silver-250909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 46
     metals: [aluminum]
@@ -392,6 +477,10 @@ references:
       - { number: A3337, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3453, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 11, 46 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-titanium-natural-250909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 46
     metals: [titanium]
@@ -400,6 +489,10 @@ references:
       - { number: A3337, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3453, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 12, 42 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Dark-Bronze-Aluminum-with-Olive-Sport-Band-260909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 42
     metals: [aluminum]
@@ -410,6 +503,10 @@ references:
       - { number: A3582, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3586, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 12, 42 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Natural-Titanium-with-Milanese-Loop-260909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 42
     metals: [titanium]
@@ -418,6 +515,10 @@ references:
       - { number: A3582, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3586, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 12, 42 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Pearl-White-Ceramic-with-Sand-Sport-Band-260909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 42
     metals: [ceramic]
@@ -426,6 +527,10 @@ references:
       - { number: A3582, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3586, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 12, 46 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Dark-Bronze-Aluminum-with-Olive-Sport-Band-260909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 46
     metals: [aluminum]
@@ -436,6 +541,10 @@ references:
       - { number: A3587, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3588, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 12, 46 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Natural-Titanium-with-Milanese-Loop-260909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 46
     metals: [titanium]
@@ -444,6 +553,10 @@ references:
       - { number: A3587, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3588, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 12, 46 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Pearl-White-Ceramic-with-Sand-Sport-Band-260909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 46
     metals: [ceramic]

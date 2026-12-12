@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/SF_19.24_Blanc_vnoir.webp
       page: https://beaubleu-paris.com/products/seconde-francaise-blanc-ivoire
+      view: front
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/SF_19.24_Bleu_vnoir_8dfa598b-35a6-4fdc-bd2b-dd431b4d4a6b.webp
       page: https://beaubleu-paris.com/products/seconde-francaise-bleu-de-minuit
+      view: front
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/19.24-gray-caiman-black.webp
       page: https://beaubleu-paris.com/products/seconde-francaise-gris-anthracite
+      view: front
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/SF_19.24_vert_vnoir.webp
       page: https://beaubleu-paris.com/products/seconde-francaise-vert-imperial
+      view: front
     price: { amount: 1490, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]

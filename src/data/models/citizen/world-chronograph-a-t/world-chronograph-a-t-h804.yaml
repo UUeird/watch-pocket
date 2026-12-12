@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zhnunl0uyd
       page: https://www.citizenwatch.com/us/en/product/AT8110-53E
+      view: front
     periods: [{ from: 2015 }]
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 43
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/my0ma7rrkh
       page: https://www.citizenwatch.com/us/en/product/AT8113-04H
+      view: front
     periods: [{ from: 2015 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 43
@@ -46,6 +48,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bgkzj3gowz
       page: https://www.citizenwatch.com/us/en/product/AT8110-02A
+      view: front
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 43
     gender: men
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0zwvuozxkb
       page: https://www.citizenwatch.com/us/en/product/AT8113-55A
+      view: front
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 43
     gender: men
@@ -77,6 +81,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sjrsjnb7gt
       page: https://www.citizenwatch.com/us/en/product/AT8116-57E
+      view: front
     price: { amount: 675, currency: USD, year: 2026 }
     caseSize: 43
     gender: men

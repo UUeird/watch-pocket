@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ovqio2p9ll
       page: https://www.citizenwatch.com/us/en/product/AW1780-09L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 40
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/cbzpebcvc7
       page: https://www.citizenwatch.com/us/en/product/AW1780-25A
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 40

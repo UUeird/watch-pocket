@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/o0sl6wxw5i
       page: https://www.citizenwatch.com/us/en/product/AW1691-66W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40.2

@@ -14,6 +14,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/BB2Alba-Acier.webp
       page: https://beaubleu-paris.com/products/ecce-figura-alba
+      view: front
     price: { amount: 1090, currency: EUR, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/BB2Lys-RG_ed6ca85e-09e1-4fd4-91b3-c61b35cd7d2f.webp
       page: https://beaubleu-paris.com/products/ecce-figura-lys
+      view: front
     price: { amount: 1090, currency: EUR, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -46,6 +48,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/BB2Onyx-noir.webp
       page: https://beaubleu-paris.com/products/ecce-figura-onyx
+      view: front
     price: { amount: 990, currency: EUR, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/BB2Sienna-RG.webp
       page: https://beaubleu-paris.com/products/ecce-figura-sienna
+      view: front
     price: { amount: 1090, currency: EUR, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/BB2Smalt-Bleu.webp
       page: https://beaubleu-paris.com/products/ecce-figura-smalt
+      view: front
     price: { amount: 990, currency: EUR, year: 2026 }
     caseSize: 30
     metals: [steel]
@@ -94,6 +99,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0844/2573/6468/files/BB2Vesperal-Acier_72327125-640d-479e-b813-2f4b2b34ac75.webp
       page: https://beaubleu-paris.com/products/ecce-figura-vesperal
+      view: front
     price: { amount: 1090, currency: EUR, year: 2026 }
     caseSize: 30
     metals: [steel]

@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8acvicejvi
       page: https://www.citizenwatch.com/us/en/product/CA4660-61A
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pzxetlyey6
       page: https://www.citizenwatch.com/us/en/product/CA4664-60E
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/do4uwmrtd7
       page: https://www.citizenwatch.com/us/en/product/CA4664-60W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/eagxysidam
       page: https://www.citizenwatch.com/us/en/product/CA4664-60X
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
@@ -75,6 +79,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/oa9lujfwtw
       page: https://www.citizenwatch.com/us/en/product/CA4666-56E
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
@@ -90,6 +95,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hj2k54xl7z
       page: https://www.citizenwatch.com/us/en/product/CA4667-53L
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40
@@ -105,6 +111,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fjvueutjes
       page: https://www.citizenwatch.com/us/en/product/CA4668-51X
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 40

@@ -17,6 +17,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/18/21/09/SUR595J1/SUR595J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur595j1
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/18/21/09/SUR597J1/SUR597J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur597j1
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/01/21/21/17/SUR605J1/SUR605J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur605j1
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]
@@ -56,6 +59,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/01/21/21/17/SUR607J1/SUR607J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur607j1
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]
@@ -69,6 +73,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/01/21/21/17/SUR608J1/SUR608J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur608j1
+      view: front
     price: { amount: 875, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]
@@ -82,6 +87,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/18/21/09/SUR618J1/SUR618J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur618j1
+      view: front
     price: { amount: 1150, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]
@@ -95,6 +101,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/18/21/09/SUR620J1/SUR620J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur620j1
+      view: front
     price: { amount: 1150, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]
@@ -108,6 +115,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/08/18/21/09/SUR622J1/SUR622J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/sur622j1
+      view: front
     price: { amount: 2950, currency: USD, year: 2026 }
     caseSize: 34
     metals: [steel]

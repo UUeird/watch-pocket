@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/09/06/21/23/SSH165J1/SSH165J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/ssh165j1
+      view: front
     price: { amount: 2200, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/09/06/21/23/SSH167J1/SSH167J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/ssh167j1
+      view: front
     price: { amount: 2200, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]

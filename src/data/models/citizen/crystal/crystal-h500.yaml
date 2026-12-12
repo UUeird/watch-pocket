@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/n6f7u4cicv
       page: https://www.citizenwatch.com/us/en/product/AT2450-58E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 42
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mq4v2qzcsp
       page: https://www.citizenwatch.com/us/en/product/AT2452-52E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 42

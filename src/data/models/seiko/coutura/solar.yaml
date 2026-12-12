@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/America/Seiko/discovermore/SNE506P9/SNE506P9.png
       page: https://www.seikowatches.com/us-en/products/coutura/sne506p9
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 42.5
     gender: men

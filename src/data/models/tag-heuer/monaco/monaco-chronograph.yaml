@@ -5,6 +5,7 @@ theme: motor-racing
 website: https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-monaco/39-mm-th20-00/CBL2111.FC6453.html
 photos:
   - file: ../../../photos/tag-heuer/monaco/monaco-chronograph-2.jpg
+    view: front
     credit:
       source: https://commons.wikimedia.org/wiki/File:TAG_Heuer_Monaco,_2020.jpg
       license: CC BY-SA 4.0
@@ -36,6 +37,7 @@ references:
     name: "Steve McQueen"
     photos:
       - file: ../../../photos/tag-heuer/monaco/monaco-chronograph-cw2118.jpg
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:Steve_McQueen_Monaco_White_face_CW2118.jpg
           license: CC BY-SA 4.0

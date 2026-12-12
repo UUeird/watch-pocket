@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/files/contemporary-date-5869474.png
       page: https://www.orientwatchusa.com/products/re-au0107e00b
+      view: front
     price: { amount: 580, currency: USD, year: 2026 }
     caseSize: 38.5
     metals: [steel]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/files/contemporary-date-2435809.png
       page: https://www.orientwatchusa.com/products/re-au0108g00b
+      view: front
     price: { amount: 580, currency: USD, year: 2026 }
     caseSize: 38.5
     metals: [steel]
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/files/contemporary-date-8198319.png
       page: https://www.orientwatchusa.com/products/re-au0109l00b
+      view: front
     price: { amount: 580, currency: USD, year: 2026 }
     caseSize: 38.5
     metals: [steel]
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0026/4978/4385/files/contemporary-date-6380128.png
       page: https://www.orientwatchusa.com/products/re-au0110n00b
+      view: front
     price: { amount: 580, currency: USD, year: 2026 }
     caseSize: 38.5
     metals: [steel]

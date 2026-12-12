@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hh2xdijews
       page: https://www.citizenwatch.com/us/en/product/AW5007-17W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 42.3

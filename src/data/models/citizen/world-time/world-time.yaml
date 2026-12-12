@@ -14,6 +14,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kieyslbira
       page: https://www.citizenwatch.com/us/en/product/BX1000-06L
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 41
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wqly9izir6
       page: https://www.citizenwatch.com/us/en/product/BX1000-57E
+      view: front
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4xwwszwrly
       page: https://www.citizenwatch.com/us/en/product/BX1003-08E
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pprz3czxsb
       page: https://www.citizenwatch.com/us/en/product/FC8000-55D
+      view: front
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -75,6 +79,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hilwkaihqg
       page: https://www.citizenwatch.com/us/en/product/FC8003-06D
+      view: front
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]
@@ -90,6 +95,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dtklxlq5aa
       page: https://www.citizenwatch.com/us/en/product/FC8004-54D
+      view: front
     price: { amount: 395, currency: USD, year: 2026 }
     caseSize: 36
     metals: [steel]

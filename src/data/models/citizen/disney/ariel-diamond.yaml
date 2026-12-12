@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/m4rss3izkd
       page: https://www.citizenwatch.com/us/en/product/EX1499-50W
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 30

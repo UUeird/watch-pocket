@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-ii-automatic-dive-watch-black-dial-jumbo-indicies-vintage-lum-black-rubber-strap-23-s2aj-003-rb1-blk-cxo.jpg
       page: https://wolbrook.com/products/skindiver-ii-automatic-dive-watch-jumbo-vintage-lum-black-dial
+      view: front
     price: { amount: 589, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/skindiver-II-automatic-dive-watch-green-dial-jumbo-indicies-vintage-lum-green-rubber-strap-23-s2aJ-005-rb1-grn-cxo.jpg
       page: https://wolbrook.com/products/skindiver-ii-automatic-dive-watch-jumbo-indices-green-dial
+      view: front
     price: { amount: 589, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/23-S2AJ-004-RB1-BLU.jpg
       page: https://wolbrook.com/products/skindiver-ii-automatic-dive-watch-jumbo-indices-smoked-blue
+      view: front
     price: { amount: 589, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

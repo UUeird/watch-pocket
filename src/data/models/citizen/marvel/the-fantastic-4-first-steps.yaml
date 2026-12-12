@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9lgnmlaw6h
       page: https://www.citizenwatch.com/us/en/product/AW0131-66W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 39

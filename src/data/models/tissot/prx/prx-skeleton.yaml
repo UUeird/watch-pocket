@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw600754ab/product-pictures/23b62427-6dde-4027-845c-0dc381949fec_T137-405-17-371-00_Shadow.png
       page: https://www.tissotwatches.com/en-us/T1374051737100.html
+      view: front
     price: { amount: 2075, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

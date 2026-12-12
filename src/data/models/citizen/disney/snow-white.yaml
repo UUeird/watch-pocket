@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zelkjxszfe
       page: https://www.citizenwatch.com/us/en/product/EW5564-54D
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 33
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fj7hcp1dht
       page: https://www.citizenwatch.com/us/en/product/GA1070-53W
+      view: front
     periods: [{ from: 2021 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 30

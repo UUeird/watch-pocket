@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
+import CountryBadge from '../../components/CountryBadge.astro';
 import CountryLink from '../../components/CountryLink.astro';
 import Holdings from '../../components/Holdings.astro';
 import Logo from '../../components/Logo.astro';
@@ -10,6 +11,7 @@ import Timeline from '../../components/Timeline.astro';
 import { heldBy, ownerSection } from '../../lib/timeline';
 import { linePhotos, movementPhotos } from '../../lib/tile-photos';
 import Sources from '../../components/Sources.astro';
+import WebsiteBadge from '../../components/WebsiteBadge.astro';
 import { brandStatus, controlNames, formatPeriods, formatStake, href, label, lineHref, loadCatalog, movementHref, ownerHref, plural, type Brand } from '../../lib/catalog';
 
 export async function getStaticPaths() {
@@ -41,14 +43,56 @@ const showLicenseeSources = licensees.some((record) => record.sources.length > 0
 const control = brandControl(brand);
 // Today's owners, each with the companies above it, for the summary at the top; the full history is under Ownership.
 const currentOwnership = ownership.filter((record) => record.to === undefined);
-const descriptors = [segment, brandStatus(brand)];
+// An emoji for each segment, until it has its own art: bronze and silver medals, a gem, a crown, and a shuffle for a
+// range spanning the tiers.
+const segmentEmoji: Record<NonNullable<typeof segment>, string> = { budget: '🥉', 'mid-range': '🥈', luxury: '💎', haute: '👑', broad: '🔀' };
+// Whether the brand trades today, beside its name: a colored dot and the status in words, with its years.
+const status = brandStatus(brand);
+const statusText =
+  status === 'active' && periods.length === 1
+    ? `Active since ${periods[0].from}`
+    : [status[0].toUpperCase() + status.slice(1), formatPeriods(periods)].filter(Boolean).join(' · ');
 ---
 
 <Base title={name}>
   <Breadcrumb brand={brand} self />
-  <Logo name={name} record={brand} />
-  <h1>{name}</h1>
-  <p class="lede cap">{descriptors.filter((value) => typeof value === 'string').map(label).join(' · ')}</p>
+  <Logo name={name} record={brand}>{origin && <CountryBadge slot="corner" country={origin} />}</Logo>
+  <div class="title-row">
+    <h1>{name}</h1>
+    {origin && !brand.data.logo && <CountryBadge country={origin} />}
+    <span class:list={['status', status]}>{statusText}</span>
+  </div>
+  <p class="lede">
+    {
+      segment && (
+        <span class="group">
+          Segment:
+          <span class="badge segment">
+            <span aria-hidden="true">{segmentEmoji[segment]}</span>
+            <span class="cap">{label(segment)}</span>
+          </span>
+        </span>
+      )
+    }
+    {
+      website && (
+        <span class="group">
+          Website:
+          <WebsiteBadge url={website} />
+        </span>
+      )
+    }
+    {
+      makes.length > 0 && (
+        <span class="group makes">
+          Makes:
+          {makes.map((made) => (
+            <span class="badge">{label(made).replace(/^./, (first) => first.toUpperCase())}</span>
+          ))}
+        </span>
+      )
+    }
+  </p>
 
   <dl class="facts">
     {
@@ -57,7 +101,11 @@ const descriptors = [segment, brandStatus(brand)];
           <dt>Owned by</dt>
           <dd>
             {currentOwnership.length === 0
-              ? 'Independent'
+              ? independent && (
+                  <>
+                    Independent (<SourceLinks sources={independent.sources} />)
+                  </>
+                )
               : currentOwnership.map((record, index) => (
                   <>
                     {index > 0 && '; '}
@@ -82,24 +130,6 @@ const descriptors = [segment, brandStatus(brand)];
           <dd>
             {controlNames[control.control]}
             {control.via && `, through ${control.via}`}
-          </dd>
-        </>
-      )
-    }
-    {
-      makes.length > 0 && (
-        <>
-          <dt>Makes</dt>
-          <dd>{makes.map(label).join(', ').replace(/^./, (first) => first.toUpperCase())}</dd>
-        </>
-      )
-    }
-    {
-      origin && (
-        <>
-          <dt>Nation of origin</dt>
-          <dd>
-            <CountryLink country={origin} />
           </dd>
         </>
       )
@@ -130,14 +160,6 @@ const descriptors = [segment, brandStatus(brand)];
       )
     }
     {
-      periods.length > 0 && (
-        <>
-          <dt>Active</dt>
-          <dd>{formatPeriods(periods)}</dd>
-        </>
-      )
-    }
-    {
       heritage && (
         <>
           <dt>Heritage</dt>
@@ -153,16 +175,6 @@ const descriptors = [segment, brandStatus(brand)];
           <dt>Production</dt>
           <dd>
             {production.units.toLocaleString('en')} watches a year ({production.year})
-          </dd>
-        </>
-      )
-    }
-    {
-      website && (
-        <>
-          <dt>Website</dt>
-          <dd>
-            <a href={website}>{website}</a>
           </dd>
         </>
       )
@@ -227,18 +239,10 @@ const descriptors = [segment, brandStatus(brand)];
     )
   }
 
-  <h2>Ownership</h2>
   {
-    independent && (
-      <p>
-        Independent today: no group or other company owns it. Source: <SourceLinks sources={independent.sources} />
-      </p>
-    )
-  }
-  {
-    ownership.length === 0 ? (
-      !independent && <p>No owner on record.</p>
-    ) : (
+    ownership.length > 0 && (
+      <>
+      <h2>Ownership</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -271,6 +275,7 @@ const descriptors = [segment, brandStatus(brand)];
           </tbody>
         </table>
       </div>
+      </>
     )
   }
 
@@ -336,6 +341,67 @@ const descriptors = [segment, brandStatus(brand)];
 </Base>
 
 <style>
+  .title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 12px;
+    margin-bottom: 8px;
+  }
+
+  .title-row h1 {
+    margin: 0;
+  }
+
+  .lede {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+  }
+
+  /* The dot's color says the status at a glance: green trading, blue revived, amber dormant, gray defunct. */
+  .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  .status::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2e9d4f;
+  }
+
+  .status.revived::before {
+    background: #2f7fc1;
+  }
+
+  .status.dormant::before {
+    background: #d19a1f;
+  }
+
+  .status.defunct::before {
+    background: #8a8a8a;
+  }
+
+  .segment {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  /* A label and its badges, kept together. */
+  .group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
   .timeline-note {
     margin: -4px 0 12px;
     color: var(--muted);

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h69459510_1.png
       page: https://www.hamiltonwatch.com/en-us/h69459510-khaki-field-mechanical-bronze.html
+      view: front
     price: { amount: 1025, currency: USD, year: 2026 }
     metals: [bronze]
     movementType: mechanical
@@ -18,6 +19,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h69459530.png
       page: https://www.hamiltonwatch.com/en-us/h69459530-khaki-field-mechanical-bronze.html
+      view: front
     price: { amount: 1025, currency: USD, year: 2026 }
     caseSize: 38
     metals: [bronze, titanium]

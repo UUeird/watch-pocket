@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.tissotwatches.com/dw/image/v2/BKKD_PRD/on/demandware.static/-/Sites-Tissot-Catalogue/default/dwca93be2e/product-pictures/dba55532-a5c2-4766-90ec-be5d0c648114_T141-462-27-051-00_shadow.png
       page: https://www.tissotwatches.com/en-us/T1414622705100.html
+      view: front
     price: { amount: 2375, currency: USD, year: 2026 }
     caseSize: 45
     gender: men

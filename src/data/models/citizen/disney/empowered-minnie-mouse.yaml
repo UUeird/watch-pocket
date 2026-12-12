@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ditbkqq2ic
       page: https://www.citizenwatch.com/us/en/product/FE6084-70W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 375, currency: USD, year: 2026 }
     caseSize: 36

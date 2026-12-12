@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1112-gm-6900xg/img-02.jpg
       page: https://www.casio.com/intl/news/2026/1112-gm-6900xg/
+      view: front
     name: "XG collaboration"
     periods: [{ from: 2026 }]
     movementType: quartz

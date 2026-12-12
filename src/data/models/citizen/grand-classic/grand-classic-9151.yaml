@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/b2dxeyuvrl
       page: https://www.citizenwatch.com/us/en/product/NB5006-59H
+      view: front
     price: { amount: 1250, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

@@ -24,6 +24,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/01/15/21/10/SBPY181/SBPY181.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpy181
+      view: front
     price: { amount: 49500, currency: JPY, year: 2026 }
     caseSize: 42.2
     gender: men
@@ -38,6 +39,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/01/15/21/10/SBPY183/SBPY183.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpy183
+      view: front
     price: { amount: 49500, currency: JPY, year: 2026 }
     caseSize: 42.2
     gender: men
@@ -52,6 +54,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/01/15/21/10/SBPY185/SBPY185.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpy185
+      view: front
     price: { amount: 49500, currency: JPY, year: 2026 }
     caseSize: 42.2
     gender: men
@@ -66,6 +69,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/01/15/21/10/SBPY187/SBPY187.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpy187
+      view: front
     price: { amount: 55000, currency: JPY, year: 2026 }
     caseSize: 42.2
     gender: men
@@ -82,6 +86,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/12/06/21/14/SBPY179/SBPY179.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpy179
+      view: front
     price: { amount: 49500, currency: JPY, year: 2026 }
     caseSize: 42.2
     gender: men
@@ -96,6 +101,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/09/18/21/10/SBPX153/SBPX153.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx153
+      view: front
     price: { amount: 35200, currency: JPY, year: 2026 }
     caseSize: 38.7
     gender: men
@@ -110,6 +116,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/09/18/21/10/SBPX155/SBPX155.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx155
+      view: front
     price: { amount: 35200, currency: JPY, year: 2026 }
     caseSize: 38.7
     gender: men
@@ -124,6 +131,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/09/18/21/10/SBPX157/SBPX157.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx157
+      view: front
     price: { amount: 37400, currency: JPY, year: 2026 }
     caseSize: 38.7
     gender: men
@@ -138,6 +146,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/08/20/11/40/SBPX143/SBPX143.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx143
+      view: front
     price: { amount: 35200, currency: JPY, year: 2026 }
     caseSize: 38.7
     gender: men
@@ -152,6 +161,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/08/20/11/40/SBPX145/SBPX145.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx145
+      view: front
     price: { amount: 35200, currency: JPY, year: 2026 }
     caseSize: 38.7
     gender: men
@@ -166,6 +176,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/08/20/11/40/SBPX147/SBPX147.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx147
+      view: front
     price: { amount: 35200, currency: JPY, year: 2026 }
     caseSize: 38.7
     gender: men
@@ -180,6 +191,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/13/34/SBPX101/SBPX101.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx101
+      view: front
     price: { amount: 40700, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -194,6 +206,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/13/34/SBPX103/SBPX103.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx103
+      view: front
     price: { amount: 40700, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -208,6 +221,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/13/33/SBPX083/SBPX083.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx083
+      view: front
     price: { amount: 29700, currency: JPY, year: 2026 }
     caseSize: 37.4
     gender: men
@@ -222,6 +236,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/13/33/SBPX085/SBPX085.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbpx085
+      view: front
     price: { amount: 30800, currency: JPY, year: 2026 }
     caseSize: 37.4
     gender: men

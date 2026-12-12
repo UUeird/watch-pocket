@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zsftrc6f9m
       page: https://www.citizenwatch.com/us/en/product/AW1609-08W
+      view: front
     price: { amount: 325, currency: USD, year: 2026 }
     caseSize: 45
     gender: men

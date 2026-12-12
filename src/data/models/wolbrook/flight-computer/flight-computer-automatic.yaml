@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0270/7495/3268/files/enac-special-edition-fligt-computer-automatic-watch-blue-dial-blue-leather-strap-25-fca-005-lr4-blu-enac.jpg
       page: https://wolbrook.com/products/flight-computer-automatic-watch-blue-enac-special-edition
+      view: front
     price: { amount: 555, currency: EUR, year: 2026 }
     caseSize: 40
     metals: [steel]

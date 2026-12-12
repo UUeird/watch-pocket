@@ -1,0 +1,27 @@
+---
+// A country as a small pill showing its flag, linking to its page and naming it on hover and to screen readers: a
+// brand's nation of origin at the head of its page. A country with no flag shows its name instead.
+import { countryHref } from '../lib/catalog';
+import { countries, type CountryName } from '../lib/countries';
+import Flag from './Flag.astro';
+
+interface Props {
+  country: CountryName;
+  class?: string;
+}
+
+const { country, class: className } = Astro.props;
+const { flag, flagImage } = countries[country] as { flag?: string; flagImage?: string };
+---
+
+<a class:list={['badge', 'country-badge', className]} href={countryHref(country)} title={`Nation of origin: ${country}`} aria-label={`Nation of origin: ${country}`}>
+  {flag || flagImage ? <Flag country={country} /> : country}
+</a>
+
+<style>
+  /* The flag alone, a little larger than badge text, so it reads at a glance. */
+  .country-badge {
+    padding: 1px 8px;
+    font-size: 1rem;
+  }
+</style>

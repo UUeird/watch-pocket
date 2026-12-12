@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/5mjqbmojrn
       page: https://www.citizenwatch.com/us/en/product/AO9030-05E
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 43
     gender: men
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1vz77xwvog
       page: https://www.citizenwatch.com/us/en/product/AO9030-21E
+      view: front
     price: { amount: 250, currency: USD, year: 2026 }
     caseSize: 43
     gender: men

@@ -16,6 +16,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/06/11/21/10/HCB004J1/HCB004J1.png
       page: https://www.seikowatches.com/us-en/products/presage/hcb004j1
+      view: front
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -32,6 +33,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/06/16/21/10/HCB005J1/HCB005J1.png
       page: https://www.seikowatches.com/us-en/products/presage/hcb005j1
+      view: front
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -48,6 +50,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/06/16/21/10/HCB006J1/HCB006J1.png
       page: https://www.seikowatches.com/us-en/products/presage/hcb006j1
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -63,6 +66,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/04/30/21/16/SSK037J1/SSK037J1.png
       page: https://www.seikowatches.com/us-en/products/presage/ssk037j1
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -78,6 +82,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/04/30/21/16/SSK039J1/SSK039J1.png
       page: https://www.seikowatches.com/us-en/products/presage/ssk039j1
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -93,6 +98,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2024/06/03/21/22/SSK041J1/SSK041J1.png
       page: https://www.seikowatches.com/us-en/products/presage/ssk041j1
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -108,6 +114,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/10/21/15/SSK049J1/SSK049J1.png
       page: https://www.seikowatches.com/us-en/products/presage/ssk049j1
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 40.5
     metals: [steel]

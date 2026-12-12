@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-06.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]
@@ -18,6 +19,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-07.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]
@@ -26,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-08.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]
@@ -34,6 +37,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2026/1022-gac-2500gmc-2500/img-09.jpg
       page: https://www.casio.com/intl/news/2026/1022-gac-2500gmc-2500/
+      view: front
     periods: [{ from: 2026 }]
     movementType: quartz
     complications: [date, chronograph]

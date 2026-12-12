@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/igh0sd1cdb
       page: https://www.citizenwatch.com/us/en/product/BU0050-02L
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 44
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yawpgzdz1t
       page: https://www.citizenwatch.com/us/en/product/BU0054-52L
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 44
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/scqgpmtkdw
       page: https://www.citizenwatch.com/us/en/product/BU0056-57A
+      view: front
     price: { amount: 550, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/idadvueaod
       page: https://www.citizenwatch.com/us/en/product/BU0057-54E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 44

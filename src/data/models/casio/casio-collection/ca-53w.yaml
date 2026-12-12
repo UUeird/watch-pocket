@@ -6,6 +6,7 @@ references:
   - ref: "CA-53W"
     photos:
       - file: ../../../photos/casio/casio-collection/ca-53w-ca-53w.jpg
+        view: three-quarter-right
         credit:
           source: https://commons.wikimedia.org/wiki/File:Casio_Rechneruhr_CA-53W-1EZ_schraegseitlich_Hochformat_2022.jpg
           license: CC BY-SA 4.0

@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2023/02/02/11/42/SPB381J1/SPB381J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/spb381j1
+      view: front
     price: { amount: 1500, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/04/16/21/10/SPB519J1/SPB519J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/spb519j1
+      view: front
     price: { amount: 1800, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/05/21/14/HBC001J1/HBC001J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbc001j1
+      view: front
     price: { amount: 1800, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -58,6 +61,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/05/21/14/HBC002J1/HBC002J1.png
       page: https://www.seikowatches.com/us-en/products/prospex/hbc002j1
+      view: front
     price: { amount: 1800, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]

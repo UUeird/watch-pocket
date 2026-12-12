@@ -8,6 +8,7 @@ references:
     website: https://www.casio.com/us/watches/casio/product.A100WE-1A/
     photos:
       - file: ../../../photos/casio/casio-collection/a100we-a100we-1a.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Casio_A100WE-1A.jpg
           license: CC BY-SA 4.0

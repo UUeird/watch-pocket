@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vd38np2lrq
       page: https://www.citizenwatch.com/us/en/product/FC5000-51L
+      view: front
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -24,6 +25,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jmnpdayno2
       page: https://www.citizenwatch.com/us/en/product/FC5006-55A
+      view: front
     price: { amount: 950, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]

@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fkemepk46k
       page: https://www.citizenwatch.com/us/en/product/EM0596-58W
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 37
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qie3ez8v5p
       page: https://www.citizenwatch.com/us/en/product/FE6101-05W
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 37

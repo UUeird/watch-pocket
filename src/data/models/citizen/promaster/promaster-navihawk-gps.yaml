@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/p5insmpyde
       page: https://www.citizenwatch.com/us/en/product/CC9025-85E
+      view: front
     price: { amount: 2095, currency: USD, year: 2026 }
     caseSize: 47
     metals: [titanium]
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/djc6bpanir
       page: https://www.citizenwatch.com/us/en/product/CC9030-00E
+      view: front
     price: { amount: 1295, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -40,6 +42,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/m9nog4gr8q
       page: https://www.citizenwatch.com/us/en/product/CC9030-51E
+      view: front
     price: { amount: 1395, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]

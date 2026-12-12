@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/vmzrm3xrzx
       page: https://www.citizenwatch.com/us/en/product/BN4065-07L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 1050, currency: USD, year: 2026 }
     caseSize: 47

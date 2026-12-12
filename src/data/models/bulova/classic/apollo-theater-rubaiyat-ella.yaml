@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/z5fixgyftf
       page: https://www.bulova.com/us/en/product/97P180
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 28.8

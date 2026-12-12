@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/v7woeikquv
       page: https://www.citizenwatch.com/us/en/product/CA0750-53E
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 42
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pqjhrf4lzn
       page: https://www.citizenwatch.com/us/en/product/CA0752-58L
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 42
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/z16c65rfjc
       page: https://www.citizenwatch.com/us/en/product/CA0753-55E
+      view: front
     periods: [{ from: 2020 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 42
@@ -62,6 +65,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/rtiq5awqvl
       page: https://www.citizenwatch.com/us/en/product/FB3002-53P
+      view: front
     periods: [{ from: 2014 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 42

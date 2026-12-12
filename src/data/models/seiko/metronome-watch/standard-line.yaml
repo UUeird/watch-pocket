@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW001A-1.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     caseColors: [{ color: gold }]
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW002A.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     caseColors: [{ color: rose-gold }]
@@ -43,6 +45,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW003A.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     caseColors: [{ color: gold }]
@@ -57,6 +60,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW004A-1.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     caseColors: [{ color: black }]
@@ -71,6 +75,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW005A-2.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     caseColors: [{ color: gold }]
@@ -85,6 +90,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/%E9%9F%B3%E9%9F%BF/SMW006A-1.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     caseSize: 36.5
     metals: [steel]
     crystal: mineral
@@ -98,6 +104,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/SMW001E_ss.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     price: { amount: 240, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]
@@ -113,6 +120,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/SMW003E_ss.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     price: { amount: 240, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]
@@ -128,6 +136,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/SMW004E_ss.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     price: { amount: 240, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]
@@ -143,6 +152,7 @@ references:
     officialPhoto:
       src: https://music.sii.co.jp/hubfs/SMW006E_ss.png
       page: https://music.sii.co.jp/en/mw
+      view: front
     price: { amount: 240, currency: USD, year: 2026 }
     caseSize: 36.5
     metals: [steel]

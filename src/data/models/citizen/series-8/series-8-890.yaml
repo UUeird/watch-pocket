@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/olacaejxnj
       page: https://www.citizenwatch.com/us/en/product/NB6060-07A
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 1295, currency: USD, year: 2026 }
     caseSize: 42.6
@@ -33,6 +34,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4qnpsrlr6s
       page: https://www.citizenwatch.com/us/en/product/NB6060-58H
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1395, currency: USD, year: 2026 }
     caseSize: 42.6
@@ -50,6 +52,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ez3z1s2bf6
       page: https://www.citizenwatch.com/us/en/product/NB6060-58L
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1425, currency: USD, year: 2026 }
     caseSize: 42.6
@@ -67,6 +70,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/abl4qz5bpz
       page: https://www.citizenwatch.com/us/en/product/NB6060-58X
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1425, currency: USD, year: 2026 }
     caseSize: 42.6
@@ -85,6 +89,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xzigqt0lnx
       page: https://www.citizenwatch.com/us/en/product/NB6062-52P
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1545, currency: USD, year: 2026 }
     caseSize: 42.6
@@ -104,6 +109,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/s43xpxw2uh
       page: https://www.citizenwatch.com/us/en/product/NB6066-51W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1395, currency: USD, year: 2026 }
     caseSize: 42.6
@@ -121,6 +127,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/5k5zalembo
       page: https://www.citizenwatch.com/us/en/product/NB6069-53H
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1545, currency: USD, year: 2026 }
     caseSize: 42.6

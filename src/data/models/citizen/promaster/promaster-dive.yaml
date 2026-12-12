@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ef08n3trd4
       page: https://www.citizenwatch.com/us/en/product/BN0175-19E
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 48
     gender: men

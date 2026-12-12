@@ -36,6 +36,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lk7fvlxdnj
       page: https://www.citizenwatch.com/us/en/product/JY8050-51E
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -50,6 +51,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yrbbfgawnq
       page: https://www.citizenwatch.com/us/en/product/JY8051-08E
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -64,6 +66,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/j2t4pvr9cz
       page: https://www.citizenwatch.com/us/en/product/JY8051-59E
+      view: front
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -79,6 +82,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kv8qmzhbxs
       page: https://www.citizenwatch.com/us/en/product/JY8056-04E
+      view: front
     price: { amount: 950, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -95,6 +99,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wwmjwakgo1
       page: https://www.citizenwatch.com/us/en/product/JY8057-01E
+      view: front
     price: { amount: 950, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -109,6 +114,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ushz46lo8d
       page: https://www.citizenwatch.com/us/en/product/JY8075-51E
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 45
@@ -125,6 +131,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9m8mgrwkqb
       page: https://www.citizenwatch.com/us/en/product/JY8078-01L
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 45
@@ -141,6 +148,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/mzecb3exsu
       page: https://www.citizenwatch.com/us/en/product/JY8078-52L
+      view: front
     periods: [{ from: 2018 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 45
@@ -156,6 +164,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dsxazebu5h
       page: https://www.citizenwatch.com/us/en/product/JY8084-09H
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 45
@@ -172,6 +181,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fgw2fd5o1s
       page: https://www.citizenwatch.com/us/en/product/JY8108-53E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 1025, currency: USD, year: 2026 }
     caseSize: 45
@@ -188,6 +198,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ag7ov33ss2
       page: https://www.citizenwatch.com/us/en/product/JY8125-54L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 925, currency: USD, year: 2026 }
     caseSize: 46
@@ -205,6 +216,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/v8fsgmpswc
       page: https://www.citizenwatch.com/us/en/product/JY8144-50E
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 46
@@ -222,6 +234,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pqntqe9xom
       page: https://www.citizenwatch.com/us/en/product/JY8146-54E
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1025, currency: USD, year: 2026 }
     caseSize: 45.7
@@ -238,6 +251,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gqqwfzmzvg
       page: https://www.citizenwatch.com/us/en/product/JY8058-50L
+      view: front
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -253,6 +267,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hg0vr4xlz7
       page: https://www.citizenwatch.com/us/en/product/JY8068-56E
+      view: front
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 47
     metals: [titanium]
@@ -268,6 +283,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bwoxfabym6
       page: https://www.citizenwatch.com/us/en/product/JY8097-58L
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 47
     metals: [steel]
@@ -283,6 +299,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/c3k8qbnpkx
       page: https://www.citizenwatch.com/us/en/product/JY8101-52L
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 975, currency: USD, year: 2026 }
     caseSize: 45
@@ -299,6 +316,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/781embtioq
       page: https://www.citizenwatch.com/us/en/product/JY8128-56L
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 925, currency: USD, year: 2026 }
     caseSize: 46
@@ -315,6 +333,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/c1xckqji40
       page: https://www.citizenwatch.com/us/en/product/JY8156-00L
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1025, currency: USD, year: 2026 }
     caseSize: 46
@@ -330,6 +349,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/gtlr4447ig
       page: https://www.citizenwatch.com/us/en/product/JY8120-58E
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 850, currency: USD, year: 2026 }
     caseSize: 46
@@ -346,6 +366,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xhbmjnpjnt
       page: https://www.citizenwatch.com/us/en/product/JY8127-59E
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 46
@@ -363,6 +384,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/kozevk0izq
       page: https://www.citizenwatch.com/us/en/product/JY8147-01X
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 46
@@ -379,6 +401,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/inmxnspe6o
       page: https://www.citizenwatch.com/us/en/product/JY8148-08L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 46
@@ -395,6 +418,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a3uzsgzjm4
       page: https://www.citizenwatch.com/us/en/product/JY8149-05E
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 775, currency: USD, year: 2026 }
     caseSize: 46
@@ -411,6 +435,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tyodfhqw3b
       page: https://www.citizenwatch.com/us/en/product/JY8059-57E
+      view: front
     price: { amount: 795, currency: USD, year: 2026 }
     caseSize: 47
     gender: men
@@ -426,6 +451,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dq2wwavg0j
       page: https://www.citizenwatch.com/us/en/product/JY8070-54E
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 46
     gender: men
@@ -442,6 +468,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/g5ny49mkhx
       page: https://www.citizenwatch.com/us/en/product/JY8076-07E
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 46
     gender: men
@@ -459,6 +486,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/5jbekqtnvk
       page: https://www.citizenwatch.com/us/en/product/JY8077-04H
+      view: front
     price: { amount: 750, currency: USD, year: 2026 }
     caseSize: 46
     gender: men

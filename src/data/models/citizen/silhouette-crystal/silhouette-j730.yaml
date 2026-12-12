@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/k52fbg8mfo
       page: https://www.citizenwatch.com/us/en/product/FE2070-84A
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 31
     metals: [steel]

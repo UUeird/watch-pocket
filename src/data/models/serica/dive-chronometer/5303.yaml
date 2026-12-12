@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/5303-black-3h-packshot-01.jpg
       page: https://serica-watches.com/en/products/5303-1-chronometre-plongee
+      view: front
     price: { amount: 1590, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/5303-white-3h-packshot-01.jpg
       page: https://serica-watches.com/en/products/5303-2-chronometre-plongee
+      view: front
     price: { amount: 1590, currency: EUR, year: 2026 }
     caseSize: 39
     metals: [steel]
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/5303-blue-3h-packshot-01.jpg
       page: https://serica-watches.com/en/products/5303-3-chronometre-plongee
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 1590, currency: EUR, year: 2026 }
     caseSize: 39
@@ -65,6 +68,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0933/3194/7784/files/5303-pld-3h-packshot-ok_1.jpg
       page: https://serica-watches.com/en/products/ref-5303-pld
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1690, currency: EUR, year: 2026 }
     caseSize: 39

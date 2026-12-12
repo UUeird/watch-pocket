@@ -23,10 +23,22 @@ async function measure(path: string): Promise<Tone> {
     .toBuffer({ resolveWithObject: true });
   const { width, height } = info;
   const pixel = (x: number, y: number) => [...data.subarray((y * width + x) * 4, (y * width + x) * 4 + 4)];
-  // A logo with its own background brings it along: opaque corners, taken as the average of the four.
+  // A logo with its own background brings it along: opaque corners. The background is the color most of its border
+  // has, so a mark that runs to one edge (Minerva's underline) doesn't tint it, as an average of the corners would.
   const corners = [pixel(0, 0), pixel(width - 1, 0), pixel(0, height - 1), pixel(width - 1, height - 1)];
   if (corners.every((corner) => corner[3] > 200)) {
-    const [r, g, b] = [0, 1, 2].map((channel) => Math.round(corners.reduce((sum, corner) => sum + corner[channel], 0) / 4));
+    const border = [
+      ...Array.from({ length: width }, (_, x) => [pixel(x, 0), pixel(x, height - 1)]).flat(),
+      ...Array.from({ length: height }, (_, y) => [pixel(0, y), pixel(width - 1, y)]).flat(),
+    ];
+    // Colors close enough to look the same are counted together, in steps of 16 per channel.
+    const counts = new Map<string, number[][]>();
+    for (const color of border) {
+      const key = color.slice(0, 3).map((channel) => channel >> 4).join();
+      counts.set(key, [...(counts.get(key) ?? []), color]);
+    }
+    const common = [...counts.values()].sort((a, b) => b.length - a.length)[0];
+    const [r, g, b] = [0, 1, 2].map((channel) => Math.round(common.reduce((sum, color) => sum + color[channel], 0) / common.length));
     return { background: hex(r, g, b), onWhite: true };
   }
   let drawn = 0;

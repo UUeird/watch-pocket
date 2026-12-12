@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/1028-gst-b1000d/img02.jpg
       page: https://www.casio.com/intl/news/2025/1028-gst-b1000d/
+      view: front
     periods: [{ from: 2025 }]
     movementType: quartz
     dials: [{ color: black }]
@@ -16,6 +17,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/1028-gst-b1000d/img03.jpg
       page: https://www.casio.com/intl/news/2025/1028-gst-b1000d/
+      view: front
     periods: [{ from: 2025 }]
     movementType: quartz
     dials: [{ color: blue }]
@@ -23,6 +25,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2025/1028-gst-b1000d/img04.jpg
       page: https://www.casio.com/intl/news/2025/1028-gst-b1000d/
+      view: front
     periods: [{ from: 2025 }]
     movementType: quartz
     dials: [{ color: green }]

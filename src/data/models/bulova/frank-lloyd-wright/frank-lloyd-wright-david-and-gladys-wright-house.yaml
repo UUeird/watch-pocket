@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xol0qj9mxk
       page: https://www.bulova.com/us/en/product/96B486
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 38

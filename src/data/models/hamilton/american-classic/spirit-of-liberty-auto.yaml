@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/4/h42415541.png
       page: https://www.hamiltonwatch.com/en-us/h42415541-american-classic-spirit-of-liberty-auto.html
+      view: front
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 42
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/4/h42415551.png
       page: https://www.hamiltonwatch.com/en-us/h42415551-american-classic-spirit-of-liberty-auto.html
+      view: front
     price: { amount: 1195, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic

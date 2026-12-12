@@ -24,6 +24,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jmchwtmo4r
       page: https://www.citizenwatch.com/us/en/product/AR5020-52A
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 3295, currency: USD, year: 2026 }
     gender: men
@@ -38,6 +39,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/pf3degp64y
       page: https://www.citizenwatch.com/us/en/product/AR5024-01E
+      view: front
     periods: [{ from: 2017 }]
     price: { amount: 3500, currency: USD, year: 2026 }
     caseSize: 39
@@ -53,6 +55,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4yvikopw3v
       page: https://www.citizenwatch.com/us/en/product/AR5026-05A
+      view: front
     periods: [{ from: 2017 }]
     price: { amount: 3500, currency: USD, year: 2026 }
     caseSize: 39
@@ -69,6 +72,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/husecdxxgf
       page: https://www.citizenwatch.com/us/en/product/AR5026-56A
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 3295, currency: USD, year: 2026 }
     gender: men
@@ -84,6 +88,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/moy7bkemxt
       page: https://www.citizenwatch.com/us/en/product/AR5050-51L
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 3495, currency: USD, year: 2026 }
     caseSize: 39
@@ -99,6 +104,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yuvkddntag
       page: https://www.citizenwatch.com/us/en/product/AR5054-51E
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 3995, currency: USD, year: 2026 }
     caseSize: 39
@@ -115,6 +121,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/lgzkzgk04h
       page: https://www.citizenwatch.com/us/en/product/AR5055-58E
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 3750, currency: USD, year: 2026 }
     caseSize: 39
@@ -130,6 +137,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/exvw1e7ez0
       page: https://www.citizenwatch.com/us/en/product/AR5060-58E
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 4750, currency: USD, year: 2026 }
     caseSize: 38
@@ -145,6 +153,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/fnrdsnumtn
       page: https://www.citizenwatch.com/us/en/product/AR5064-57L
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 4995, currency: USD, year: 2026 }
     caseSize: 38.6
@@ -162,6 +171,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bzxrjmpjki
       page: https://www.citizenwatch.com/us/en/product/AR5065-54W
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 3395, currency: USD, year: 2026 }
     caseSize: 38
@@ -178,6 +188,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/bpkuadttjy
       page: https://www.citizenwatch.com/us/en/product/AR5075-69E
+      view: front
     periods: [{ from: 2022 }]
     price: { amount: 3750, currency: USD, year: 2026 }
     caseSize: 39
@@ -193,6 +204,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/azf6psebqn
       page: https://www.citizenwatch.com/us/en/product/AR5025-08E
+      view: front
     price: { amount: 3500, currency: USD, year: 2026 }
     caseSize: 39
     gender: men
@@ -208,6 +220,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qn96zj3eh6
       page: https://www.citizenwatch.com/us/en/product/AR5000-76E
+      view: front
     price: { amount: 2600, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -222,6 +235,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9lvehnfect
       page: https://www.citizenwatch.com/us/en/product/AR5004-75H
+      view: front
     price: { amount: 2600, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -238,6 +252,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zz5k1tcbnu
       page: https://www.citizenwatch.com/us/en/product/AR5014-04E
+      view: front
     price: { amount: 6000, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -254,6 +269,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zv41qlfkfd
       page: https://www.citizenwatch.com/us/en/product/AR5044-03E
+      view: front
     price: { amount: 6400, currency: USD, year: 2026 }
     caseSize: 37
     gender: men

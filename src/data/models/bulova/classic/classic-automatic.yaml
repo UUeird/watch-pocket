@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4mddhtdstt
       page: https://www.bulova.com/us/en/product/98A139
+      view: front
     periods: [{ from: 2014 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 45

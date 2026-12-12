@@ -12,6 +12,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/g98pfrlk3s
       page: https://www.citizenwatch.com/us/en/product/EM1200-55A
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 26
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dscdomggzz
       page: https://www.citizenwatch.com/us/en/product/EM1200-55X
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 26
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/cprn9cmkjg
       page: https://www.citizenwatch.com/us/en/product/EM1202-50P
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 26
@@ -61,6 +64,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2zkjvquvyj
       page: https://www.citizenwatch.com/us/en/product/EM1203-57X
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 595, currency: USD, year: 2026 }
     caseSize: 26

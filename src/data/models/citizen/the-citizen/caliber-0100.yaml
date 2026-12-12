@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/oalvdind5k
       page: https://www.citizenwatch.com/us/en/product/AQ6010-06A
+      view: front
     price: { amount: 16800, currency: USD, year: 2026 }
     caseSize: 38
     gender: men
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xsv3marhhv
       page: https://www.citizenwatch.com/us/en/product/AQ6021-51E
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 7400, currency: USD, year: 2026 }
     caseSize: 38

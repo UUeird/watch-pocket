@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/6vceyyg8te
       page: https://www.citizenwatch.com/us/en/product/AW2085-61W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 42.5

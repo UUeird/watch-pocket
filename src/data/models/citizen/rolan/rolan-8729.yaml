@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qqnrhev6ul
       page: https://www.citizenwatch.com/us/en/product/BU2110-01A
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 425, currency: USD, year: 2026 }
     caseSize: 40
@@ -26,6 +27,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/qbbzx4c509
       page: https://www.citizenwatch.com/us/en/product/BU2112-06E
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 475, currency: USD, year: 2026 }
     caseSize: 40

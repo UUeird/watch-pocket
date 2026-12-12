@@ -20,6 +20,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/26/21/09/HKF005J1/HKF005J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/hkf005j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -37,6 +38,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/26/21/09/HKF004J1/HKF004J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/hkf004j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -53,6 +55,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/05/21/15/HKF002J1/HKF002J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/hkf002j1
+      view: front
     price: { amount: 3850, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -69,6 +72,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/05/21/15/HKF003J1/HKF003J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/hkf003j1
+      view: front
     price: { amount: 3850, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -85,6 +89,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2026/03/05/21/15/HKF001J1/HKF001J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/hkf001j1
+      view: front
     price: { amount: 3850, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -101,6 +106,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/10/23/21/05/SLA093J1/SLA093J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sla093j1
+      view: front
     price: { amount: 3200, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -117,6 +123,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/10/23/21/05/SLA095J1/SLA095J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sla095j1
+      view: front
     price: { amount: 3200, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -133,6 +140,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/02/19/21/17/SLA083J1/SLA083J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sla083j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -149,6 +157,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/02/19/21/17/SLA085J1/SLA085J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sla085j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -165,6 +174,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/02/19/21/17/SLA087J1/SLA087J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sla087j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 41
     gender: men
@@ -182,6 +192,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/us-en/-/media/Images/Product--Image/All/Seiko/2025/02/19/21/17/SLA091J1/SLA091J1.png
       page: https://www.seikowatches.com/us-en/products/kingseiko/sla091j1
+      view: front
     price: { amount: 3300, currency: USD, year: 2026 }
     caseSize: 41
     gender: men

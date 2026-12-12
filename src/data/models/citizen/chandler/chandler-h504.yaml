@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zjuvrwnvkc
       page: https://www.citizenwatch.com/us/en/product/FB1444-56D
+      view: front
     periods: [{ from: 2019 }]
     price: { amount: 350, currency: USD, year: 2026 }
     caseSize: 32
@@ -27,6 +28,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/cqkhztu5cr
       page: https://www.citizenwatch.com/us/en/product/FB1440-57L
+      view: front
     price: { amount: 295, currency: USD, year: 2026 }
     caseSize: 32
     metals: [steel]
@@ -41,6 +43,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/0ibloszb72
       page: https://www.citizenwatch.com/us/en/product/FB1230-50A
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 40
     metals: [steel]

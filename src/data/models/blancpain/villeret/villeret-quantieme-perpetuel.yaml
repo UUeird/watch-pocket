@@ -8,6 +8,7 @@ references:
   - ref: "6656 3653 55B"
     photos:
       - file: ../../../photos/blancpain/villeret/villeret-quantieme-perpetuel-6656-3653-55b.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Blancpain_Villeret_Perpetual_Calendar_ref._6656_3653_55B.jpg
           license: CC BY-SA 4.0
@@ -17,6 +18,7 @@ references:
     officialPhoto:
       src: https://prestigedam.swatchgroup.biz/transform/eba2c658-09e3-444a-9418-84c00defdfe0/6656_3653_55B_Villeret_Perpetual_Calendar_Soldier_Front_RGB?io=transform:fill,width:700
       page: https://www.blancpain.com/en/villeret/villeret-quantieme-perpetuel-6656-3653-55b
+      view: front
     caseSize: 40.3
     metals: [rose-gold]
     movementType: mechanical

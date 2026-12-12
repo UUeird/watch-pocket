@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/g4bnxuwgoa
       page: https://www.citizenwatch.com/us/en/product/CB0284-66A
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 1125, currency: USD, year: 2026 }
     caseSize: 40.6

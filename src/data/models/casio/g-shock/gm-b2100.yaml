@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2023/0221-gm-b2100gd-9a/img02.jpg
       page: https://www.casio.com/intl/news/2023/0221-gm-b2100gd/
+      view: front
     periods: [{ from: 2023 }]
     caseColors: [{ color: gold, name: "Yellow gold IP" }]
     movementType: quartz
@@ -20,6 +21,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2023/0912-g-shock/img04.jpg
       page: https://www.casio.com/intl/news/2023/0912-g-shock/
+      view: front
     name: "Multicolor"
     periods: [{ from: 2023 }]
     movementType: quartz
@@ -28,6 +30,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2023/0912-g-shock/img05.jpg
       page: https://www.casio.com/intl/news/2023/0912-g-shock/
+      view: front
     name: "Multicolor"
     periods: [{ from: 2023 }]
     caseColors: [{ color: black }]

@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70405130.png
       page: https://www.hamiltonwatch.com/en-us/h70405130-khaki-field-murph-auto.html
+      view: front
     price: { amount: 1045, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -23,6 +24,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70405140_soldier.png
       page: https://www.hamiltonwatch.com/en-us/h70405140-khaki-field-murph-auto.html
+      view: front
     price: { amount: 1045, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -31,6 +33,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70405710.png
       page: https://www.hamiltonwatch.com/en-us/h70405710-khaki-field-murph-auto.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -38,6 +41,7 @@ references:
   - ref: H70405730
     photos:
       - file: ../../../photos/hamilton/khaki-field/khaki-field-murph-h70405730.jpg
+        view: front
         credit:
           source: https://commons.wikimedia.org/wiki/File:Hamilton_Khaki_Field_Murph_38mm.jpg
           license: CC BY-SA 4.0
@@ -46,6 +50,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70405730_1.png
       page: https://www.hamiltonwatch.com/en-us/h70405730-khaki-field-murph-38mm.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 38
     metals: [steel]
@@ -61,6 +66,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70405740_soldier.png
       page: https://www.hamiltonwatch.com/en-us/h70405740-khaki-field-murph-auto.html
+      view: front
     price: { amount: 995, currency: USD, year: 2026 }
     caseSize: 38
     movementType: mechanical
@@ -69,6 +75,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/7/h70605731_new_3_1.png
       page: https://www.hamiltonwatch.com/en-us/h70605731-khaki-field-murph-auto.html
+      view: front
     price: { amount: 1095, currency: USD, year: 2026 }
     movementType: mechanical
     winding: automatic
@@ -76,6 +83,7 @@ references:
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/k/f/kf_murph_bundle_final.png
       page: https://www.hamiltonwatch.com/en-us/h70605732-khaki-field-murph-auto-bundle.html
+      view: front
     price: { amount: 1195, currency: USD, year: 2026 }
     caseSize: 42
     movementType: mechanical

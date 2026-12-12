@@ -24,6 +24,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13115292060001-38f7a1.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13115292060001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13115292060001
     price: { amount: 13100, currency: USD, year: 2026 }
     caseSize: 29
@@ -41,6 +42,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13118292060001-0c5586.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13118292060001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13118292060001
     price: { amount: 12800, currency: USD, year: 2026 }
     caseSize: 29
@@ -58,6 +60,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13125292058002-d74203.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292058002
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292058002
     price: { amount: 17600, currency: USD, year: 2026 }
     caseSize: 29
@@ -75,6 +78,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13128292058001-050faa.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13128292058001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13128292058001
     price: { amount: 15100, currency: USD, year: 2026 }
     caseSize: 29
@@ -92,6 +96,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13125292052003-7d5d43.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292052003
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292052003
     price: { amount: 17600, currency: USD, year: 2026 }
     caseSize: 29
@@ -109,6 +114,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13128292052001-f0a240.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13128292052001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13128292052001
     price: { amount: 15100, currency: USD, year: 2026 }
     caseSize: 29
@@ -126,6 +132,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13155292055003-550661.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13155292055003
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13155292055003
     price: { amount: 41200, currency: USD, year: 2026 }
     caseSize: 29
@@ -143,6 +150,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13158292055003-69d106.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13158292055003
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13158292055003
     price: { amount: 25300, currency: USD, year: 2026 }
     caseSize: 29
@@ -160,6 +168,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13155292060001-249407.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13155292060001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13155292060001
     price: { amount: 40800, currency: USD, year: 2026 }
     caseSize: 29
@@ -177,6 +186,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13158292060002-5ad7ba.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13158292060002
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13158292060002
     price: { amount: 24900, currency: USD, year: 2026 }
     caseSize: 29
@@ -194,6 +204,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13115292099001-91c64c.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13115292099001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13115292099001
     price: { amount: 14600, currency: USD, year: 2026 }
     caseSize: 29
@@ -211,6 +222,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13125292099001-0cc2bf.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292099001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292099001
     price: { amount: 18600, currency: USD, year: 2026 }
     caseSize: 29
@@ -228,6 +240,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13125292099002-55fd5c.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292099002
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13125292099002
     price: { amount: 18600, currency: USD, year: 2026 }
     caseSize: 29
@@ -245,6 +258,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13155292099006-d679ae.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13155292099006
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13155292099006
     price: { amount: 40300, currency: USD, year: 2026 }
     caseSize: 29
@@ -262,6 +276,7 @@ references:
     officialPhoto:
       src: https://www.omegawatches.com/media/catalog/product/o/m/omega-constellation-co-axial-master-chronometer-29-mm-13128292099001-f6fa14.png?w=1024
       page: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13128292099001
+      view: front
     website: https://www.omegawatches.com/en-us/watch-omega-constellation-co-axial-master-chronometer-29-mm-13128292099001
     price: { amount: 17600, currency: USD, year: 2026 }
     caseSize: 29

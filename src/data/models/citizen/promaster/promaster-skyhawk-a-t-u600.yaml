@@ -15,6 +15,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/4luqpcfmrr
       page: https://www.citizenwatch.com/us/en/product/JY0000-02E
+      view: front
     price: { amount: 625, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -30,6 +31,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/83m2dryzql
       page: https://www.citizenwatch.com/us/en/product/JY0005-50E
+      view: front
     price: { amount: 725, currency: USD, year: 2026 }
     caseSize: 46
     metals: [steel]
@@ -45,6 +47,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/u5ux5psuyh
       page: https://www.citizenwatch.com/us/en/product/JY0010-50E
+      view: front
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 46
     metals: [titanium]
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/eytuaes0gg
       page: https://www.citizenwatch.com/us/en/product/JY0040-59L
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]
@@ -75,6 +79,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zgy7tqnng9
       page: https://www.citizenwatch.com/us/en/product/JY0041-05L
+      view: front
     price: { amount: 850, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]
@@ -90,6 +95,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dntcn4i9kk
       page: https://www.citizenwatch.com/us/en/product/JY0050-55L
+      view: front
     price: { amount: 895, currency: USD, year: 2026 }
     caseSize: 48
     metals: [titanium]
@@ -105,6 +111,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/8ki5bsikxl
       page: https://www.citizenwatch.com/us/en/product/JY0064-00L
+      view: front
     price: { amount: 695, currency: USD, year: 2026 }
     caseSize: 48
     metals: [steel]

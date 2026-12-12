@@ -13,6 +13,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/xlzstqorxl
       page: https://www.citizenwatch.com/us/en/product/AT2210-01H
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/dtcsxfrxoa
       page: https://www.citizenwatch.com/us/en/product/AT2215-07E
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -44,6 +46,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wvdvhw0acm
       page: https://www.citizenwatch.com/us/en/product/AT2217-01H
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 40
     gender: men
@@ -60,6 +63,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/2hqjmt3xsm
       page: https://www.citizenwatch.com/us/en/product/AT2287-06H
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 43
     gender: men
@@ -76,6 +80,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ibypcyxstr
       page: https://www.citizenwatch.com/us/en/product/AT2288-03H
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 43
     gender: men

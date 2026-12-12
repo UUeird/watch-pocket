@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/wowdjl6g8n
       page: https://www.citizenwatch.com/us/en/product/GA1057-01W
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 30
     metals: [steel]

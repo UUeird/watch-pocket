@@ -24,6 +24,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/05/13/21/07/SBTM357/SBTM357.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm357
+      view: front
     price: { amount: 62700, currency: JPY, year: 2026 }
     caseSize: 37
     gender: men
@@ -38,6 +39,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/05/13/21/08/SBTM359/SBTM359.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm359
+      view: front
     price: { amount: 62700, currency: JPY, year: 2026 }
     caseSize: 37
     gender: men
@@ -52,6 +54,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/05/13/21/08/SBTM361/SBTM361.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm361
+      view: front
     price: { amount: 62700, currency: JPY, year: 2026 }
     caseSize: 37
     gender: men
@@ -66,6 +69,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/01/15/21/11/SBTM349/SBTM349.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm349
+      view: front
     price: { amount: 70400, currency: JPY, year: 2026 }
     caseSize: 39.8
     gender: men
@@ -80,6 +84,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2023/04/04/11/43/SBTM337/SBTM337.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm337
+      view: front
     price: { amount: 90200, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -94,6 +99,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2023/04/04/11/43/SBTM339/SBTM339.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm339
+      view: front
     price: { amount: 90200, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -108,6 +114,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2023/04/06/11/45/SBTM341/SBTM341.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm341
+      view: front
     price: { amount: 90200, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -122,6 +129,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2023/04/04/11/43/SBTM343/SBTM343.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm343
+      view: front
     price: { amount: 90200, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -137,6 +145,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/14/19/SBTM317/SBTM317.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm317
+      view: front
     price: { amount: 55000, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -151,6 +160,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/14/19/SBTM319/SBTM319.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm319
+      view: front
     price: { amount: 55000, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -165,6 +175,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/14/20/SBTM321/SBTM321.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm321
+      view: front
     price: { amount: 55000, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -179,6 +190,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/14/20/SBTM323/SBTM323.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm323
+      view: front
     price: { amount: 55000, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -193,6 +205,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/14/20/SBTM325/SBTM325.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm325
+      view: front
     price: { amount: 60500, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -208,6 +221,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/14/15/SBTM287/SBTM287.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm287
+      view: front
     price: { amount: 72600, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men
@@ -222,6 +236,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/14/15/SBTM291/SBTM291.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sbtm291
+      view: front
     price: { amount: 72600, currency: JPY, year: 2026 }
     caseSize: 39.5
     gender: men

@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/sd6giptgqe
       page: https://www.citizenwatch.com/us/en/product/EE1007-75L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 1425, currency: USD, year: 2026 }
     caseSize: 29
@@ -28,6 +29,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/eqy1ozcme0
       page: https://www.citizenwatch.com/us/en/product/EE1008-56E
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 1325, currency: USD, year: 2026 }
     caseSize: 29

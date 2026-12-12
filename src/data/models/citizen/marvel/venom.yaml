@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/w2sb1m3bfp
       page: https://www.citizenwatch.com/us/en/product/BM8477-04W
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 42
     gender: men

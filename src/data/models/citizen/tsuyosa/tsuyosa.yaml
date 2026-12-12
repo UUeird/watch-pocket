@@ -22,6 +22,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/uojupvefzh
       page: https://www.citizenwatch.com/us/en/product/NJ0150-56A
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -39,6 +40,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a6jc8c860m
       page: https://www.citizenwatch.com/us/en/product/NJ0150-56E
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -56,6 +58,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/thxpu5c2rt
       page: https://www.citizenwatch.com/us/en/product/NJ0150-56L
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -73,6 +76,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/tnprsu7bu7
       page: https://www.citizenwatch.com/us/en/product/NJ0150-56W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -90,6 +94,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/c155b5cxmk
       page: https://www.citizenwatch.com/us/en/product/NJ0150-56X
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -107,6 +112,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/poujpqmksw
       page: https://www.citizenwatch.com/us/en/product/NJ0150-56Z
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -124,6 +130,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/hziybi71ke
       page: https://www.citizenwatch.com/us/en/product/NJ0151-53M
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -141,6 +148,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9by0yquzrd
       page: https://www.citizenwatch.com/us/en/product/NJ0151-53W
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 450, currency: USD, year: 2026 }
     caseSize: 40
@@ -157,6 +165,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/otlraa3lut
       page: https://www.citizenwatch.com/us/en/product/NJ0151-53X
+      view: front
     periods: [{ from: 2023 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -174,6 +183,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zz13mn4b8u
       page: https://www.citizenwatch.com/us/en/product/NJ0151-53Z
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40
@@ -191,6 +201,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/1pkrr1jwmf
       page: https://www.citizenwatch.com/us/en/product/NJ0152-51X
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 575, currency: USD, year: 2026 }
     caseSize: 40
@@ -210,6 +221,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/zvh2ab1wjm
       page: https://www.citizenwatch.com/us/en/product/NJ0156-50L
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
@@ -228,6 +240,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/33kul1wldh
       page: https://www.citizenwatch.com/us/en/product/NJ0156-50W
+      view: front
     periods: [{ from: 2025 }]
     price: { amount: 525, currency: USD, year: 2026 }
     caseSize: 40
@@ -246,6 +259,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/i3ddv0ah4i
       page: https://www.citizenwatch.com/us/en/product/NJ0157-81L
+      view: front
     periods: [{ from: 2026 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 40

@@ -101,12 +101,14 @@ const stakeNote = (stake: Tile['stake']) =>
     {
       held.map(({ group, owned, licensed, tiles }) => (
         <section class="card" data-group={group.id} data-filter-group>
+          <span class="corner">
+            <FlagBadge country={group.data.country} />
+          </span>
           {group.data.logo && <BrandLogo record={group} width={168} height={44} area={3600} class="card-logo" />}
           <div class="card-head">
             <h2>
               <a href={href(`/ownership-groups/${group.id}/`)}>{group.data.name}</a>
             </h2>
-            <FlagBadge country={group.data.country} />
           </div>
           <p class="meta">
             {describeControl(group)} · {plural(owned.length, 'brand')}
@@ -194,6 +196,7 @@ const stakeNote = (stake: Tile['stake']) =>
   }
 
   .card {
+    position: relative;
     padding: 16px;
     background: var(--surface);
     border: 1px solid var(--line);
@@ -214,6 +217,17 @@ const stakeNote = (stake: Tile['stake']) =>
     align-items: flex-start;
     justify-content: space-between;
     gap: 8px;
+  }
+
+  /* The group's country sits in the card's top right corner, clear of its logo or name. */
+  .corner {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+  }
+
+  .card:not(:has(.card-logo)) .card-head {
+    padding-right: 64px;
   }
 
   .card h2 {

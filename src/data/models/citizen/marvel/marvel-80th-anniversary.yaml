@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/ywd0kgyozs
       page: https://www.citizenwatch.com/us/en/product/AW1548-86W
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

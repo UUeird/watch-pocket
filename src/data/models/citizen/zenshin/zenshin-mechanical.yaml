@@ -11,6 +11,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/a4ehgkpxe7
       page: https://www.citizenwatch.com/us/en/product/NJ0180-80A
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40.5
@@ -29,6 +30,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/jsbhckjhiv
       page: https://www.citizenwatch.com/us/en/product/NJ0180-80L
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40.5
@@ -47,6 +49,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/23m88hvbdq
       page: https://www.citizenwatch.com/us/en/product/NJ0180-80M
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 650, currency: USD, year: 2026 }
     caseSize: 40.5

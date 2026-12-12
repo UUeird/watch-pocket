@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/files/SYE-Start-Your-engine-Cannonball-GMT-Columbus-MGFE-CO-WH.jpg
       page: https://www.syewatches.com/products/cannonball-gmt-columbus
+      view: front
     price: { amount: 990, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [steel]
@@ -25,6 +26,7 @@ references:
     officialPhoto:
       src: https://cdn.shopify.com/s/files/1/0096/7540/7426/files/SYE-Start-Your-engine-Cannonball-GMT-Tulsa-MGFE-TU-CB.jpg
       page: https://www.syewatches.com/products/cannonball-gmt-tulsa
+      view: front
     price: { amount: 990, currency: EUR, year: 2026 }
     caseSize: 40.5
     metals: [steel]

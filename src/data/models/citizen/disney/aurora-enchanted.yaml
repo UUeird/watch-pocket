@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/acilpn3ths
       page: https://www.citizenwatch.com/us/en/product/GA1081-65N
+      view: front
     periods: [{ from: 2024 }]
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 29.5

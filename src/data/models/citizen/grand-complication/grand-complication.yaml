@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/aw3xlahith
       page: https://www.citizenwatch.com/us/en/product/BZ0016-50E
+      view: front
     price: { amount: 1395, currency: USD, year: 2026 }
     caseSize: 44
     gender: men

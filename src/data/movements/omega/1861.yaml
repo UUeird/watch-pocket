@@ -1,5 +1,6 @@
 photos:
   - file: ../../photos/movements/omega/1861.jpg
+    view: movement
     credit:
       source: https://commons.wikimedia.org/wiki/File:Omega_Cal._1861_Chronograph_Movement.jpg
       license: CC BY-SA 2.0

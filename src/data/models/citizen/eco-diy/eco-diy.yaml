@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/yasyelqhzb
       page: https://www.citizenwatch.com/us/en/product/AW1530-65E
+      view: front
     price: { amount: 495, currency: USD, year: 2026 }
     caseSize: 46
     gender: men

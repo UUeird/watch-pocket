@@ -28,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/09/01/21/07/HFH006P/HFH006P.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/hfh006p
+      view: front
     price: { amount: 34100, currency: JPY, year: 2026 }
     caseSize: 31
     gender: women
@@ -43,6 +44,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/09/01/21/08/HFH007P/HFH007P.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/hfh007p
+      view: front
     price: { amount: 34100, currency: JPY, year: 2026 }
     caseSize: 31
     gender: women
@@ -58,6 +60,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/03/02/21/11/HFH001P/HFH001P.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/hfh001p
+      view: front
     price: { amount: 33000, currency: JPY, year: 2026 }
     caseSize: 27.9
     gender: women
@@ -72,6 +75,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/03/02/21/11/HFH002P/HFH002P.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/hfh002p
+      view: front
     price: { amount: 37400, currency: JPY, year: 2026 }
     caseSize: 27.9
     gender: women
@@ -86,6 +90,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2026/03/02/21/11/HFH003P/HFH003P.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/hfh003p
+      view: front
     price: { amount: 37400, currency: JPY, year: 2026 }
     caseSize: 27.9
     gender: women
@@ -101,6 +106,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/09/16/21/11/SSEH027/SSEH027.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh027
+      view: front
     price: { amount: 31900, currency: JPY, year: 2026 }
     caseSize: 31
     gender: women
@@ -116,6 +122,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/09/16/21/11/SSEH029/SSEH029.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh029
+      view: front
     price: { amount: 31900, currency: JPY, year: 2026 }
     caseSize: 31
     gender: women
@@ -131,6 +138,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/09/16/21/11/SSEH031/SSEH031.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh031
+      view: front
     price: { amount: 31900, currency: JPY, year: 2026 }
     caseSize: 31
     gender: women
@@ -146,6 +154,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/09/16/21/11/SSEH032/SSEH032.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh032
+      view: front
     price: { amount: 34100, currency: JPY, year: 2026 }
     caseSize: 31
     gender: women
@@ -162,6 +171,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/08/20/21/05/SSEH025/SSEH025.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh025
+      view: front
     price: { amount: 33000, currency: JPY, year: 2026 }
     caseSize: 18.9
     gender: women
@@ -177,6 +187,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2025/08/20/21/05/SSEH026/SSEH026.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh026
+      view: front
     price: { amount: 33000, currency: JPY, year: 2026 }
     caseSize: 18.9
     gender: women
@@ -193,6 +204,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/07/30/21/12/SSEH015/SSEH015.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh015
+      view: front
     price: { amount: 36300, currency: JPY, year: 2026 }
     caseSize: 22.7
     gender: women
@@ -208,6 +220,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/07/30/21/12/SSEH016/SSEH016.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh016
+      view: front
     price: { amount: 39600, currency: JPY, year: 2026 }
     caseSize: 22.7
     gender: women
@@ -223,6 +236,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/09/18/21/11/SSEH017/SSEH017.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh017
+      view: front
     price: { amount: 29700, currency: JPY, year: 2026 }
     caseSize: 22.7
     gender: women
@@ -238,6 +252,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2024/07/30/21/12/SSEH018/SSEH018.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh018
+      view: front
     price: { amount: 33000, currency: JPY, year: 2026 }
     caseSize: 22.7
     gender: women
@@ -254,6 +269,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/08/26/11/47/SSEH001/SSEH001.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh001
+      view: front
     price: { amount: 28600, currency: JPY, year: 2026 }
     caseSize: 18.9
     gender: women
@@ -269,6 +285,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/08/26/11/47/SSEH002/SSEH002.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh002
+      view: front
     price: { amount: 28600, currency: JPY, year: 2026 }
     caseSize: 18.9
     gender: women
@@ -285,6 +302,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/08/26/11/48/SSEH004/SSEH004.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sseh004
+      view: front
     price: { amount: 28600, currency: JPY, year: 2026 }
     caseSize: 18.9
     gender: women
@@ -300,6 +318,7 @@ references:
     officialPhoto:
       src: https://www.seikowatches.com/jp-ja/-/media/Images/Product--Image/All/Seiko/2022/02/19/18/53/STTC005/STTC005.png
       page: https://www.seikowatches.com/jp-ja/products/seikoselection/sttc005
+      view: front
     price: { amount: 22000, currency: JPY, year: 2026 }
     caseSize: 23.9
     gender: women

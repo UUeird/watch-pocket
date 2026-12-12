@@ -2,23 +2,13 @@ name: Explorer II
 line: rolex/explorer-ii
 style: field
 theme: exploration
-photos:
-  - file: ../../../photos/rolex/explorer-ii/explorer-ii.jpg
-    credit:
-      source: https://commons.wikimedia.org/wiki/File:Rolex_Explorer_II_ref._16550_Pannone,_met%C3%A0_anni_Ottanta.jpg
-      license: CC BY-SA 4.0
-      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-      author: EMore98
-  - file: ../../../photos/rolex/explorer-ii/explorer-ii-2.jpg
-    credit:
-      source: https://commons.wikimedia.org/wiki/File:Rolex_Explorer_II_del_1972,_ref._1655,_ribattezzato_%22Freccione%22.jpg
-      license: CC BY-SA 4.0
-      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-      author: Clyde94
 sources:
   - https://en.wikipedia.org/wiki/Rolex_Explorer_II
   - https://www.uhren2000.de/en/blogs/news/rolex-is-releasing-the-new-explorer-ii-reference-226570
   - https://5dwatches.com/blog/rolex-explorer-vs-explorer-ii
+  - https://www.bobswatches.com/rolex-blog/rolex-info/vintage-rolex-16550-explorer-ii.html
+  - https://www.bobswatches.com/rolex-blog/watch-review/vintage-week-rolex-explorer-1655.html
+  - https://commons.wikimedia.org/wiki/File:Rolex_Explorer_II_del_1972,_ref._1655,_ribattezzato_%22Freccione%22.jpg
 references:
   - ref: "226570"
     periods: [{ from: 2021 }]
@@ -33,3 +23,37 @@ references:
     complications: [date, gmt]
     dials: [{ color: white }, { color: black }]
     bracelets: [{ type: bracelet, name: Oyster }]
+  - ref: "16550"
+    photos:
+      - file: ../../../photos/rolex/explorer-ii/explorer-ii.jpg
+        view: front
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_Explorer_II_ref._16550_Pannone,_met%C3%A0_anni_Ottanta.jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: EMore98
+    periods: [{ from: 1985, to: 1989 }]
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "3085"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black }, { color: white }]
+    bracelets: [{ type: bracelet, name: Oyster }]
+  - ref: "1655"
+    nicknames: ["Freccione"]
+    photos:
+      - file: ../../../photos/rolex/explorer-ii/explorer-ii-2.jpg
+        view: front
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_Explorer_II_del_1972,_ref._1655,_ribattezzato_%22Freccione%22.jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: Clyde94
+    periods: [{ from: 1971, to: 1985 }]
+    metals: [steel]
+    movement: "1575"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black }]

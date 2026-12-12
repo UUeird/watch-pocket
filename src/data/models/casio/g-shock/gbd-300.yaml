@@ -10,6 +10,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/0617-gbd300/img04.jpg
       page: https://www.casio.com/intl/news/2024/0617-gbd300/
+      view: front
     periods: [{ from: 2024 }]
     movementType: quartz
     complications: [world-time]
@@ -18,6 +19,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/0617-gbd300/img05.jpg
       page: https://www.casio.com/intl/news/2024/0617-gbd300/
+      view: front
     periods: [{ from: 2024 }]
     movementType: quartz
     complications: [world-time]
@@ -26,6 +28,7 @@ references:
     officialPhoto:
       src: https://www.casio.com/content/dam/casio/global/corporate/pressroom/certification/release/2024/0617-gbd300/img06.jpg
       page: https://www.casio.com/intl/news/2024/0617-gbd300/
+      view: front
     periods: [{ from: 2024 }]
     movementType: quartz
     complications: [world-time]

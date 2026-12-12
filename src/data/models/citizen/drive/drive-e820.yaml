@@ -9,6 +9,7 @@ references:
     officialPhoto:
       src: https://citizenwatch.widen.net/content/9x02codjlr
       page: https://www.citizenwatch.com/us/en/product/AT2180-00L
+      view: front
     price: { amount: 275, currency: USD, year: 2026 }
     caseSize: 44
     gender: men
