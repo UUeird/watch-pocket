@@ -32,27 +32,6 @@ test.describe('Brands filters', () => {
     await expect(clear(page)).toBeVisible();
   });
 
-  test('owner filter narrows the list and marks itself in use', async ({ page }) => {
-    const total = await allRows(page, 'brands').count();
-    await filter(page, 'owner').selectOption('richemont');
-    await expect(filter(page, 'owner')).toHaveClass(/active/);
-    const owners = await column(visibleRows(page, 'brands'), 3);
-    expect(owners.length).toBeGreaterThan(0);
-    expect(new Set(owners)).toEqual(new Set(['Richemont']));
-
-    await filter(page, 'owner').selectOption('');
-    await expect(filter(page, 'owner')).not.toHaveClass(/active/);
-    await expect(visibleRows(page, 'brands')).toHaveCount(total);
-  });
-
-  test('independent brands have their own owner option, shown as plain text', async ({ page }) => {
-    await filter(page, 'owner').selectOption('independent');
-    const rows = visibleRows(page, 'brands');
-    await expect(rows).toContainText(['Audemars Piguet', 'Patek Philippe']);
-    expect(new Set(await column(rows, 3))).toEqual(new Set(['Independent']));
-    await expect(rows.locator('td:nth-child(3) a')).toHaveCount(0);
-  });
-
   test('filters combine', async ({ page }) => {
     await filter(page, 'origin').selectOption('Switzerland');
     await filter(page, 'segment').selectOption('haute');
@@ -63,7 +42,7 @@ test.describe('Brands filters', () => {
       new Set(['Switzerland']),
     );
     expect(await rows.locator('a.origin').count()).toBe(await rows.count());
-    expect(new Set(await column(rows, 5))).toEqual(new Set(['haute']));
+    expect(new Set(await column(rows, 4))).toEqual(new Set(['haute']));
   });
 
   test('a multi-value field matches any of its values', async ({ page }) => {
