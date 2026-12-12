@@ -8,8 +8,9 @@ export type LogoFile = { src: string; width: number; height: number; background?
 // A logo and the parts cropped from it at its own scale, of those it has, and the color the brand sets it on, if any.
 export type LogoSet = { whole?: LogoFile; wordmark?: LogoFile; logomark?: LogoFile; background?: string };
 
-// The height in pixels a logo's name must be drawn at to read, about that of small caption text.
-export const readable = 10;
+// The height in pixels a logo's name must be drawn at to read. 8px capitals read about like 11px caption text, so an
+// all-caps wordmark such as Panerai's shows on a small brand tile.
+export const readable = 8;
 // The size in pixels a symbol must be drawn at, across its longer side, to read.
 export const readableMark = 14;
 
