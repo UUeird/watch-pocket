@@ -21,6 +21,12 @@ test.describe("A brand page's head", () => {
     await expect(page.locator('dl.facts')).not.toContainText('Makes');
   });
 
+  test('shows its segment as a badge and its status beside its name', async ({ page }) => {
+    await page.goto('brands/rolex/');
+    await expect(page.locator('.lede .segment')).toHaveText(/luxury/i);
+    await expect(page.locator('.title-row .status')).toHaveText('Active since 1905');
+  });
+
   test('has no Ownership section without an owner on record', async ({ page }) => {
     await page.goto('brands/47zero/');
     await expect(page.getByRole('heading', { name: 'Ownership' })).toHaveCount(0);

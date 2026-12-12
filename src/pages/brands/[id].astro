@@ -43,7 +43,12 @@ const showLicenseeSources = licensees.some((record) => record.sources.length > 0
 const control = brandControl(brand);
 // Today's owners, each with the companies above it, for the summary at the top; the full history is under Ownership.
 const currentOwnership = ownership.filter((record) => record.to === undefined);
-const descriptors = [segment, brandStatus(brand)];
+// Whether the brand trades today, beside its name: a colored dot and the status in words, with its years.
+const status = brandStatus(brand);
+const statusText =
+  status === 'active' && periods.length === 1
+    ? `Active since ${periods[0].from}`
+    : [status[0].toUpperCase() + status.slice(1), formatPeriods(periods)].filter(Boolean).join(' · ');
 ---
 
 <Base title={name}>
@@ -52,9 +57,10 @@ const descriptors = [segment, brandStatus(brand)];
   <div class="title-row">
     <h1>{name}</h1>
     {origin && !brand.data.logo && <CountryBadge country={origin} />}
+    <span class:list={['status', status]}>{statusText}</span>
   </div>
   <p class="lede">
-    <span class="cap">{descriptors.filter((value) => typeof value === 'string').map(label).join(' · ')}</span>
+    {segment && <span class="badge segment cap">{label(segment)}</span>}
     {website && <WebsiteBadge url={website} />}
     {
       makes.length > 0 && (
@@ -130,14 +136,6 @@ const descriptors = [segment, brandStatus(brand)];
               </>
             ))}
           </dd>
-        </>
-      )
-    }
-    {
-      periods.length > 0 && (
-        <>
-          <dt>Active</dt>
-          <dd>{formatPeriods(periods)}</dd>
         </>
       )
     }
@@ -340,6 +338,40 @@ const descriptors = [segment, brandStatus(brand)];
     flex-wrap: wrap;
     align-items: center;
     gap: 6px 12px;
+  }
+
+  /* The dot's color says the status at a glance: green trading, blue revived, amber dormant, gray defunct. */
+  .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  .status::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2e9d4f;
+  }
+
+  .status.revived::before {
+    background: #2f7fc1;
+  }
+
+  .status.dormant::before {
+    background: #d19a1f;
+  }
+
+  .status.defunct::before {
+    background: #8a8a8a;
+  }
+
+  .segment {
+    color: var(--text);
+    font-weight: 600;
   }
 
   .makes {
