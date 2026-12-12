@@ -1,17 +1,23 @@
 name: "Frogman"
 line: casio/g-shock
-photos:
-  - file: ../../../photos/casio/g-shock/frogman.jpg
-    credit:
-      source: https://commons.wikimedia.org/wiki/File:Casio_G-SHOCK_FROGMAN_GWF-1000BP-1JF_01a.JPG
-      license: CC BY-SA 3.0
-      licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-      author: Kansai explorer
 style: dive
 sources:
   - https://en.wikipedia.org/wiki/G-Shock
   - https://en.wikipedia.org/wiki/Casio_G-Shock_Frogman
+  - https://www.g-central.com/casio-g-shock-gwf-1000-and-gf-8250-frogman-all-models/
 references:
   - ref: "DW-6300"
     periods: [{ from: 1993 }]
     movementType: quartz
+  - ref: "GWF-1000BP-1JF"
+    name: "Men In Dark Purple"
+    photos:
+      - file: ../../../photos/casio/g-shock/frogman.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Casio_G-SHOCK_FROGMAN_GWF-1000BP-1JF_01a.JPG
+          license: CC BY-SA 3.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+          author: Kansai explorer
+    periods: [{ from: 2011 }]
+    movementType: quartz
+    bracelets: [{ type: rubber-strap }]

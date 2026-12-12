@@ -1,18 +1,6 @@
 name: Sea-Dweller
 line: rolex/sea-dweller
 photos:
-  - file: ../../../photos/rolex/sea-dweller/sea-dweller.jpg
-    credit:
-      source: https://commons.wikimedia.org/wiki/File:Rolex_Sea_Dweller_16600.jpg
-      license: CC BY-SA 3.0
-      licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-      author: John Torcasio
-  - file: ../../../photos/rolex/sea-dweller/sea-dweller-2.jpg
-    credit:
-      source: https://commons.wikimedia.org/wiki/File:Rolex_Sea-Dweller_ref._16600_di_fine_anni_Ottanta,_privo_della_lente_magnificatrice..jpg
-      license: CC BY-SA 4.0
-      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-      author: EMore98
   - file: ../../../photos/rolex/sea-dweller/sea-dweller-3.jpg
     credit:
       source: https://commons.wikimedia.org/wiki/File:Rolex_Comex_Sea_Dweller.jpg
@@ -31,6 +19,7 @@ sources:
   - https://www.betteridge.com/Rolex-Certified-Pre+Owned-Sea+Dweller-M126600/p/40612670
   - https://phillips.com/detail/rolex/180695
   - https://phillips.com/detail/rolex/224165
+  - https://www.bobswatches.com/rolex-blog/rolex-info/rolex-sea-dweller-16600.html
 references:
   - ref: "126600"
     periods: [{ from: 2017 }]
@@ -56,4 +45,30 @@ references:
     movementType: mechanical
     winding: automatic
     complications: [date]
+    bracelets: [{ type: bracelet, name: Oyster }]
+  - ref: "16600"
+    photos:
+      - file: ../../../photos/rolex/sea-dweller/sea-dweller.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_Sea_Dweller_16600.jpg
+          license: CC BY-SA 3.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+          author: John Torcasio
+      - file: ../../../photos/rolex/sea-dweller/sea-dweller-2.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_Sea-Dweller_ref._16600_di_fine_anni_Ottanta,_privo_della_lente_magnificatrice..jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: EMore98
+    periods: [{ from: 1988, to: 2008 }]
+    caseSize: 40
+    metals: [steel]
+    bezel: { colors: [black], style: dive }
+    crystal: sapphire
+    movement: "3135"
+    calibre: rolex/3135
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
     bracelets: [{ type: bracelet, name: Oyster }]

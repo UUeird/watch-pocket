@@ -2,13 +2,6 @@ name: Khaki Field Mechanical
 line: hamilton/khaki-field
 style: field
 website: https://www.hamiltonwatch.com/en-us/h69439931-khaki-field-mechanical.html
-photos:
-  - file: ../../../photos/hamilton/khaki-field/khaki-field-mechanical.jpg
-    credit:
-      source: https://commons.wikimedia.org/wiki/File:Hamilton_Khaki_Field_Mechanical_39.jpg
-      license: CC BY-SA 4.0
-      licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-      author: Giordano Tonelli
 sources:
   - https://www.hamiltonwatch.com/en-us/h69399930-khaki-field-mechanical-36mm.html
   - https://www.hamiltonwatch.com/en-us/h69409930-khaki-field.html
@@ -48,9 +41,20 @@ references:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h69439131.png
       page: https://www.hamiltonwatch.com/en-us/h69439131-khaki-field-mechanical.html
     price: { amount: 745, currency: USD, year: 2026 }
+    photos:
+      - file: ../../../photos/hamilton/khaki-field/khaki-field-mechanical.jpg
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Hamilton_Khaki_Field_Mechanical_39.jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: Giordano Tonelli
     caseSize: 38
+    metals: [steel]
+    crystal: sapphire
     movementType: mechanical
     winding: manual
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
   - ref: H69439363
     officialPhoto:
       src: https://www.hamiltonwatch.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/h/6/h69439363_1.png
