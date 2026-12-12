@@ -1,8 +1,11 @@
 ---
-// A search box and a row of dropdowns that filter the items in one part of the page: the rows of a table, or the
-// tiles in a set of cards. Each item carries `data-q` (lowercase search text) and one `data-<name>` per filter,
-// holding one value or several joined with "|". An item with a `data-id` is counted once however often it appears,
-// and a container marked `data-filter-group` (a card) hides while filtering leaves none of its items showing.
+// One line that filters the items in one part of the page, the rows of a table or the tiles in a set of cards: a search
+// box, a Filter button, and the count. The Filter button opens a menu of the filters; picking one shows its values, and
+// picking a value drops a pill into the search box, beside any text typed there. A pill's × takes it off again, as
+// does Backspace in an empty box. Each filter holds one value at a time, and filters combine.
+// Each item carries `data-q` (lowercase search text) and one `data-<name>` per filter, holding one value or several
+// joined with "|". An item with a `data-id` is counted once however often it appears, and a container marked
+// `data-filter-group` (a card) hides while filtering leaves none of its items showing.
 interface Filter {
   name: string;
   label: string;
@@ -19,43 +22,62 @@ interface Props {
 }
 
 const { target, noun, placeholder, filters } = Astro.props;
+const shown = filters.filter((filter) => filter.options.length > 0);
+// A filter with more values than this gets a box to narrow them.
+const findFrom = 12;
 ---
 
 <form class="filters" data-filters data-target={target} data-noun={noun}>
-  <div class="top">
-    <label class="search">
-      <span class="visually-hidden">{placeholder}</span>
-      <svg viewBox="0 0 20 20" aria-hidden="true">
-        <circle cx="8.5" cy="8.5" r="5.5"></circle>
-        <path d="m13 13 4.5 4.5"></path>
-      </svg>
-      <input type="search" name="q" placeholder={placeholder} autocomplete="off" />
-    </label>
+  <label class="search">
+    <span class="visually-hidden">{placeholder}</span>
+    <svg viewBox="0 0 20 20" aria-hidden="true">
+      <circle cx="8.5" cy="8.5" r="5.5"></circle>
+      <path d="m13 13 4.5 4.5"></path>
+    </svg>
+    <span class="pills" data-pills></span>
+    <input type="search" name="q" placeholder={placeholder} autocomplete="off" />
+  </label>
 
-    <button type="button" class="toggle" aria-controls={`${target}-fields`} aria-expanded="true" hidden>
-      Filters<span data-active-count aria-label="in use"></span>
-    </button>
-
-    <div class="summary">
-      <span data-count aria-live="polite"></span>
-      <button type="reset" data-clear hidden>Clear filters</button>
-    </div>
-  </div>
-
-  <div class="fields" id={`${target}-fields`}>
-    {
-      filters.filter((filter) => filter.options.length > 0).map((filter) => (
-        <label class="field">
-          <span>{filter.label}</span>
-          <select name={filter.name}>
-            <option value="">All</option>
-            {filter.options.map((option) => (
-              <option value={option.value}>{option.label}</option>
+  {
+    shown.length > 0 && (
+      <div class="picker">
+        <button type="button" class="filter-button" aria-haspopup="dialog" aria-expanded="false" aria-controls={`${target}-menu`}>
+          Filter
+        </button>
+        <div class="menu" id={`${target}-menu`} role="dialog" aria-label="Add a filter" hidden>
+          <div class="step" data-step="">
+            {shown.map((filter) => (
+              <button type="button" class="item" data-name={filter.name}>
+                <span>{filter.label}</span>
+                <span class="current" data-current-for={filter.name} />
+              </button>
             ))}
-          </select>
-        </label>
-      ))
-    }
+          </div>
+          {shown.map((filter) => (
+            <div class="step" data-step={filter.name} hidden>
+              <button type="button" class="back" data-back>
+                <span aria-hidden="true">‹</span> {filter.label}
+              </button>
+              {filter.options.length > findFrom && (
+                <input type="search" class="find" placeholder={`Find ${filter.label.toLowerCase()}`} aria-label={`Find ${filter.label.toLowerCase()}`} autocomplete="off" />
+              )}
+              <div class="options">
+                {filter.options.map((option) => (
+                  <button type="button" class="item value" data-value={option.value} aria-pressed="false">
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    )
+  }
+
+  <div class="summary">
+    <span data-count aria-live="polite"></span>
+    <button type="button" class="clear" data-clear aria-label="Clear filters" hidden>Clear</button>
   </div>
 </form>
 
@@ -63,10 +85,12 @@ const { target, noun, placeholder, filters } = Astro.props;
 
 <style>
   .filters {
-    display: grid;
-    gap: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
     margin-bottom: 16px;
-    padding: 16px;
+    padding: 12px;
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 8px;
@@ -80,22 +104,31 @@ const { target, noun, placeholder, filters } = Astro.props;
     clip-path: inset(50%);
   }
 
-  /* The count sits beside the search box rather than on a row of its own. */
-  .top {
+  /* The box looks like one input holding the pills and the text. */
+  .search {
     display: flex;
+    flex: 1 1 320px;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 16px;
+    gap: 4px 6px;
+    min-height: 40px;
+    padding: 4px 8px 4px 36px;
+    box-sizing: border-box;
+    position: relative;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    cursor: text;
   }
 
-  .search {
-    position: relative;
-    display: block;
-    flex: 1;
+  .search:focus-within {
+    outline: 2px solid var(--muted);
+    outline-offset: 1px;
   }
 
   .search svg {
     position: absolute;
-    top: 50%;
+    top: 20px;
     left: 12px;
     width: 16px;
     height: 16px;
@@ -107,74 +140,223 @@ const { target, noun, placeholder, filters } = Astro.props;
     pointer-events: none;
   }
 
-  input,
-  select {
-    width: 100%;
-    height: 40px;
+  .pills {
+    display: contents;
+  }
+
+  .search input {
+    flex: 1 1 8em;
+    min-width: 8em;
+    height: 30px;
+    padding: 0;
     font: inherit;
     color: var(--text);
-    background-color: var(--bg);
+    background: none;
+    border: 0;
+    outline: none;
+  }
+
+  /* Clear filters and Backspace do what the browser's own × would, so it stays out of the way. */
+  .search input::-webkit-search-cancel-button {
+    appearance: none;
+  }
+
+  .pills :global(.pill) {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    max-width: 100%;
+    height: 28px;
+    padding: 0 2px 0 10px;
+    box-sizing: border-box;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+    color: var(--text);
+    background: color-mix(in srgb, var(--accent) 12%, var(--bg));
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    cursor: default;
+  }
+
+  .pills :global(.pill-label) {
+    margin-right: 3px;
+    color: var(--muted);
+  }
+
+  .pills :global(.pill-value) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-transform: capitalize;
+  }
+
+  .pills :global(.pill button) {
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .pills :global(.pill button:hover) {
+    color: var(--text);
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
+  }
+
+  .picker {
+    position: relative;
+    flex: none;
+  }
+
+  .filter-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+    padding: 0 14px;
+    font: inherit;
+    color: var(--text);
+    background: var(--bg);
     border: 1px solid var(--line);
     border-radius: 6px;
+    cursor: pointer;
   }
 
-  input {
-    padding: 0 12px 0 36px;
+  .filter-button::after {
+    content: '';
+    width: 5px;
+    height: 5px;
+    margin-top: -3px;
+    border-right: 1.5px solid var(--muted);
+    border-bottom: 1.5px solid var(--muted);
+    rotate: 45deg;
   }
 
-  select {
-    padding: 0 32px 0 12px;
-    text-transform: capitalize;
-    text-overflow: ellipsis;
-    appearance: none;
-    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
-      linear-gradient(135deg, var(--muted) 50%, transparent 50%);
-    background-position:
-      calc(100% - 17px) 17px,
-      calc(100% - 12px) 17px;
-    background-size: 5px 5px;
-    background-repeat: no-repeat;
+  .filter-button:hover,
+  .filter-button[aria-expanded='true'] {
+    border-color: var(--muted);
   }
 
-  /* A filter that is narrowing the list stands out from the ones left on "All". */
-  select.active {
-    border-color: var(--accent);
+  .menu {
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    z-index: 10;
+    width: 260px;
+    max-height: min(60vh, 420px);
+    overflow: auto;
+    padding: 4px;
+    box-sizing: border-box;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
   }
 
-  /* The focus ring is a neutral color so it cannot be mistaken for the accent border of a filter in use. */
-  input:focus-visible,
-  select:focus-visible,
-  button:focus-visible {
-    outline: 2px solid var(--muted);
-    outline-offset: 1px;
-  }
-
-  .fields {
+  .step {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-    gap: 12px;
   }
 
-  .field span {
-    display: block;
-    margin-bottom: 4px;
+  .step[hidden] {
+    display: none;
+  }
+
+  .options {
+    display: grid;
+  }
+
+  .item,
+  .back {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 7px 10px;
+    font: inherit;
+    font-size: 0.875rem;
+    text-align: left;
+    color: var(--text);
+    background: none;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .item:hover,
+  .item:focus-visible,
+  .back:hover,
+  .back:focus-visible {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    outline: none;
+  }
+
+  .value {
+    text-transform: capitalize;
+  }
+
+  .value[aria-pressed='true'] {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .value[hidden] {
+    display: none;
+  }
+
+  .current {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--accent);
+    font-size: 0.8125rem;
+    text-transform: capitalize;
+  }
+
+  .back {
+    justify-content: flex-start;
+    margin-bottom: 2px;
     color: var(--muted);
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.06em;
   }
 
+  .find {
+    margin: 0 4px 4px;
+    height: 32px;
+    padding: 0 8px;
+    font: inherit;
+    font-size: 0.875rem;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+  }
+
+  .find:focus-visible,
+  .filter-button:focus-visible,
+  .clear:focus-visible {
+    outline: 2px solid var(--muted);
+    outline-offset: 1px;
+  }
+
   .summary {
     display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 2px;
+    align-items: baseline;
+    gap: 10px;
+    margin-left: auto;
     white-space: nowrap;
     color: var(--muted);
     font-size: 0.875rem;
   }
 
-  button {
+  .clear {
     padding: 0;
     font: inherit;
     color: var(--accent);
@@ -182,61 +364,6 @@ const { target, noun, placeholder, filters } = Astro.props;
     border: 0;
     text-decoration: underline;
     cursor: pointer;
-  }
-
-  /* On a narrow screen the dropdowns fold away behind a Filters button, so the list shows as soon as the page opens.
-     The button says how many are in use. Without the script they stay open. */
-  .toggle {
-    flex: none;
-    height: 40px;
-    padding: 0 12px;
-    color: var(--text);
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: 6px;
-    text-decoration: none;
-  }
-
-  [data-active-count]:not(:empty) {
-    margin-left: 6px;
-    padding: 0 7px;
-    font-size: 0.8125rem;
-    color: var(--surface);
-    background: var(--accent);
-    border-radius: 999px;
-  }
-
-  .toggle.active {
-    border-color: var(--accent);
-  }
-
-  @media (max-width: 700px) {
-    .toggle:not([hidden]) {
-      display: inline-flex;
-      align-items: center;
-    }
-
-    .filters[data-folded] .fields {
-      display: none;
-    }
-
-    /* The search box and the button share the first line; the count and Clear filters take the next. */
-    .top {
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .summary {
-      flex-basis: 100%;
-      flex-direction: row;
-      justify-content: space-between;
-    }
-  }
-
-  @media (min-width: 701px) {
-    .toggle {
-      display: none;
-    }
   }
 
   .empty {
@@ -253,71 +380,178 @@ const { target, noun, placeholder, filters } = Astro.props;
     // The same brand can sit in several cards; it counts once, as shown if any of its places is.
     const key = (row: HTMLElement) => row.dataset.id ?? row;
     const total = new Set(rows.map(key)).size;
-    const selects = [...form.querySelectorAll('select')];
     const search = form.querySelector<HTMLInputElement>('input[name="q"]')!;
+    const pills = form.querySelector<HTMLElement>('[data-pills]')!;
     const count = form.querySelector('[data-count]')!;
     const clear = form.querySelector<HTMLButtonElement>('[data-clear]')!;
     const empty = document.querySelector<HTMLElement>(`[data-empty-for="${target}"]`)!;
-    const toggle = form.querySelector<HTMLButtonElement>('.toggle')!;
-    const activeCount = form.querySelector('[data-active-count]')!;
-    toggle.hidden = false;
-    const fold = (folded: boolean) => {
-      form.toggleAttribute('data-folded', folded);
-      toggle.setAttribute('aria-expanded', String(!folded));
-    };
-    fold(true);
-    toggle.addEventListener('click', () => fold(!form.hasAttribute('data-folded')));
+    const button = form.querySelector<HTMLButtonElement>('.filter-button');
+    const menu = form.querySelector<HTMLElement>('.menu');
+    const steps = [...form.querySelectorAll<HTMLElement>('.step')];
 
-    // The filters fill as many rows as they need, with as even a count in each as fits: six that fit five to a row
-    // go three and three, not five and one. Without this script the grid falls back to as many as fit.
-    const fields = form.querySelector<HTMLElement>('.fields')!;
-    const fieldCount = fields.children.length;
-    new ResizeObserver(() => {
-      const gap = parseFloat(getComputedStyle(fields).columnGap) || 0;
-      const fit = Math.max(1, Math.floor((fields.clientWidth + gap) / (130 + gap)));
-      const rowsNeeded = Math.ceil(fieldCount / fit);
-      fields.style.gridTemplateColumns = `repeat(${Math.ceil(fieldCount / rowsNeeded)}, minmax(0, 1fr))`;
-    }).observe(fields);
+    // The filters in use, name to value, in the order they were added.
+    const chosen = new Map<string, string>();
+    const labelOf = (name: string) => form.querySelector(`.item[data-name="${name}"] span`)!.textContent!;
+    const valueButton = (name: string, value: string) =>
+      [...form.querySelectorAll<HTMLButtonElement>(`.step[data-step="${name}"] .value`)].find((option) => option.dataset.value === value);
 
     const apply = () => {
       const q = search.value.trim().toLowerCase();
-      const wanted = selects.filter((select) => select.value);
-      for (const select of selects) select.classList.toggle('active', select.value !== '');
-
       const matched = new Set<HTMLElement | string>();
       for (const row of rows) {
         const match =
           row.dataset.q!.includes(q) &&
-          wanted.every((select) => (row.dataset[select.name] ?? '').split('|').includes(select.value));
+          [...chosen].every(([name, value]) => (row.dataset[name] ?? '').split('|').includes(value));
         row.hidden = !match;
         if (match) matched.add(key(row));
       }
       const shown = matched.size;
-
-      const filtering = q !== '' || wanted.length > 0;
+      const filtering = q !== '' || chosen.size > 0;
       for (const group of groups) group.hidden = filtering && !group.querySelector('[data-q]:not([hidden])');
       count.textContent = filtering ? `${shown} of ${total} ${form.dataset.noun}` : `${total} ${form.dataset.noun}`;
       clear.hidden = !filtering;
-      activeCount.textContent = wanted.length > 0 ? String(wanted.length) : '';
-      toggle.classList.toggle('active', wanted.length > 0);
       empty.hidden = shown > 0;
       // Anything else drawn from the same rows, such as a chart, redraws from what is left showing.
       document.dispatchEvent(new CustomEvent('filters:applied', { detail: { target } }));
     };
 
-    // A dropdown keeps focus after a mouse pick, and its focus ring then looks like a filter still in use.
-    // Drop focus after a pointer pick; keyboard users keep it so they can carry on.
-    let byPointer = false;
-    for (const select of selects) {
-      select.addEventListener('pointerdown', () => (byPointer = true));
-      select.addEventListener('keydown', () => (byPointer = false));
-      select.addEventListener('change', () => byPointer && select.blur());
+    const drawPills = () => {
+      pills.replaceChildren(
+        ...[...chosen].map(([name, value]) => {
+          const label = labelOf(name);
+          const pill = document.createElement('span');
+          pill.className = 'pill';
+          pill.dataset.name = name;
+          pill.dataset.value = value;
+          const text = document.createElement('span');
+          text.className = 'pill-label';
+          text.textContent = `${label}:`;
+          const shownValue = document.createElement('span');
+          shownValue.className = 'pill-value';
+          shownValue.textContent = valueButton(name, value)?.textContent?.trim() ?? value;
+          const remove = document.createElement('button');
+          remove.type = 'button';
+          remove.textContent = '×';
+          remove.setAttribute('aria-label', `Remove ${label} filter`);
+          remove.addEventListener('click', (event) => {
+            event.preventDefault();
+            unset(name);
+            search.focus();
+          });
+          pill.append(text, shownValue, remove);
+          return pill;
+        }),
+      );
+      // The menu marks each filter's value in use.
+      for (const current of form.querySelectorAll<HTMLElement>('[data-current-for]')) {
+        const name = current.dataset.currentFor!;
+        const value = chosen.get(name);
+        current.textContent = value === undefined ? '' : (valueButton(name, value)?.textContent?.trim() ?? value);
+      }
+      for (const option of form.querySelectorAll<HTMLButtonElement>('.value')) {
+        const name = option.closest<HTMLElement>('.step')!.dataset.step!;
+        option.setAttribute('aria-pressed', String(chosen.get(name) === option.dataset.value));
+      }
+    };
+
+    const set = (name: string, value: string) => {
+      chosen.set(name, value);
+      drawPills();
+      apply();
+    };
+    const unset = (name: string) => {
+      chosen.delete(name);
+      drawPills();
+      apply();
+    };
+
+    // The menu: first the filters, then the values of the one picked.
+    const show = (step: string) => {
+      for (const each of steps) each.hidden = each.dataset.step !== step;
+      const current = steps.find((each) => each.dataset.step === step)!;
+      const find = current.querySelector<HTMLInputElement>('.find');
+      if (find) {
+        find.value = '';
+        for (const option of current.querySelectorAll<HTMLElement>('.value')) option.hidden = false;
+      }
+      menu!.scrollTop = 0;
+      (find ?? current.querySelector<HTMLElement>('.value[aria-pressed="true"]') ?? current.querySelector<HTMLElement>('.item, .value'))?.focus();
+    };
+    const open = () => {
+      menu!.hidden = false;
+      button!.setAttribute('aria-expanded', 'true');
+      show('');
+    };
+    const close = (refocus = true) => {
+      if (!menu || menu.hidden) return;
+      menu.hidden = true;
+      button!.setAttribute('aria-expanded', 'false');
+      if (refocus) button!.focus();
+    };
+
+    if (button && menu) {
+      button.addEventListener('click', () => (menu.hidden ? open() : close()));
+      for (const item of menu.querySelectorAll<HTMLButtonElement>('.item[data-name]')) {
+        item.addEventListener('click', () => show(item.dataset.name!));
+      }
+      for (const back of menu.querySelectorAll<HTMLButtonElement>('[data-back]')) back.addEventListener('click', () => show(''));
+      for (const option of menu.querySelectorAll<HTMLButtonElement>('.value')) {
+        option.addEventListener('click', () => {
+          const name = option.closest<HTMLElement>('.step')!.dataset.step!;
+          set(name, option.dataset.value!);
+          close(false);
+          search.focus();
+        });
+      }
+      // A long list of values narrows as you type; Enter picks the first left.
+      for (const find of menu.querySelectorAll<HTMLInputElement>('.find')) {
+        const options = [...find.closest('.step')!.querySelectorAll<HTMLButtonElement>('.value')];
+        find.addEventListener('input', (event) => {
+          event.stopPropagation();
+          const text = find.value.trim().toLowerCase();
+          for (const option of options) option.hidden = !option.textContent!.toLowerCase().includes(text);
+        });
+        find.addEventListener('keydown', (event) => {
+          if (event.key !== 'Enter') return;
+          event.preventDefault();
+          options.find((option) => !option.hidden)?.click();
+        });
+      }
+      // Up and down move through the menu's entries.
+      menu.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          close();
+          return;
+        }
+        if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+        const step = steps.find((each) => !each.hidden)!;
+        const entries = [...step.querySelectorAll<HTMLElement>('.back, .find, .item:not([hidden])')];
+        const at = entries.indexOf(document.activeElement as HTMLElement);
+        const next = entries[Math.min(entries.length - 1, Math.max(0, at + (event.key === 'ArrowDown' ? 1 : -1)))];
+        event.preventDefault();
+        next?.focus();
+      });
+      document.addEventListener('pointerdown', (event) => {
+        if (!form.querySelector('.picker')!.contains(event.target as Node)) close(false);
+      });
     }
 
-    form.addEventListener('input', apply);
+    // Backspace in an empty box takes off the last pill.
+    search.addEventListener('keydown', (event) => {
+      if (event.key === 'Backspace' && search.selectionStart === 0 && search.selectionEnd === 0 && chosen.size > 0) {
+        unset([...chosen.keys()].at(-1)!);
+      }
+    });
+    search.addEventListener('input', apply);
+    clear.addEventListener('click', () => {
+      chosen.clear();
+      search.value = '';
+      drawPills();
+      apply();
+      search.focus();
+    });
     form.addEventListener('submit', (event) => event.preventDefault());
-    // The reset event fires before the fields clear, so wait a tick.
-    form.addEventListener('reset', () => setTimeout(apply));
     apply();
   }
 </script>
