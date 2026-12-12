@@ -41,8 +41,9 @@ Research each fact, then add every URL you relied on to the brand's `sources`
    add it to `src/data/groups`. For an unowned brand, set `independent` with a
    source, and `control` (public, family, private, foundation) where known.
 5. **Makes**: everything the brand makes **or has made**: `mechanical-watches`,
-   `quartz-watches`, `smartwatches`. `movements` and `cases` only if it supplied
-   them to other brands; building your own calibres doesn't count. Check for
+   `quartz-watches`, `smartwatches`. `movements` if it makes calibres, for its
+   own watches or for other brands; any calibre filed under it needs this.
+   `cases` only if it supplied them to other brands. Check for
    past quartz lines (1970s–90s) and past smartwatches, not only the current
    catalog. Cite a page per kind (Wikipedia, the brand's collection pages, an
    authorized retailer or press).
