@@ -33,6 +33,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -48,6 +49,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -63,6 +65,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -78,6 +81,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -93,6 +97,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -108,6 +113,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -123,6 +129,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -138,6 +145,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -153,6 +161,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -168,6 +177,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -183,6 +193,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -198,6 +209,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -213,6 +225,7 @@ references:
     metals: [steel, rose-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -227,6 +240,7 @@ references:
     metals: [steel, rose-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -242,6 +256,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -257,6 +272,7 @@ references:
     metals: [steel, yellow-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -272,6 +288,7 @@ references:
     metals: [yellow-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -287,6 +304,7 @@ references:
     metals: [rose-gold]
     crystal: sapphire
     movement: "8800"
+    calibre: omega/8800
     movementType: mechanical
     winding: automatic
     complications: [date]

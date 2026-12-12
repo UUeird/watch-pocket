@@ -1,0 +1,8 @@
+name: "8310"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+powerReserve: 60
+sources:
+  - https://www.citizenwatch.com/us/en/product/NK0030-51E

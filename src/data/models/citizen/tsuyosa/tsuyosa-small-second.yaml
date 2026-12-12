@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8322"
+    calibre: citizen/8322
     movementType: mechanical
     winding: automatic
     complications: []
@@ -33,6 +34,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8322"
+    calibre: citizen/8322
     movementType: mechanical
     winding: automatic
     complications: []
@@ -49,6 +51,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8322"
+    calibre: citizen/8322
     movementType: mechanical
     winding: automatic
     complications: []

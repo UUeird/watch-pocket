@@ -25,6 +25,7 @@ references:
     metals: [rose-gold]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -40,6 +41,7 @@ references:
     metals: [yellow-gold]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -55,6 +57,7 @@ references:
     metals: [steel, rose-gold]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: silver }]
@@ -69,6 +72,7 @@ references:
     metals: [steel, rose-gold]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: silver }]
@@ -83,6 +87,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: silver }]
@@ -97,6 +102,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: silver }]
@@ -111,6 +117,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: blue }]
@@ -125,6 +132,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: blue }]
@@ -139,6 +147,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: green }]
@@ -153,6 +162,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     complications: [date]
     dials: [{ color: green }]

@@ -26,6 +26,7 @@ references:
     caseSize: 42
     metals: [steel]
     movement: "8203"
+    calibre: citizen/8203
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -37,6 +38,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "8203"
+    calibre: citizen/8203
     movementType: mechanical
     winding: automatic
     complications: [day, date]

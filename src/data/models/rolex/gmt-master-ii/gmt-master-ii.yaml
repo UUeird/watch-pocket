@@ -41,6 +41,7 @@ references:
     bezel: { material: aluminum, style: gmt }
     crystal: sapphire
     movement: "3185"
+    calibre: rolex/3185
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -53,6 +54,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: gmt }
     crystal: sapphire
     movement: "3186"
+    calibre: rolex/3186
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -71,6 +73,7 @@ references:
     bezel: { material: ceramic, colors: [blue, black], style: gmt }
     crystal: sapphire
     movement: "3186"
+    calibre: rolex/3186
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -82,6 +85,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [red, blue], style: gmt }
     movement: "3285"
+    calibre: rolex/3285
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -93,6 +97,7 @@ references:
     metals: [steel]
     bezel: { material: ceramic, colors: [blue, black], style: gmt }
     movement: "3285"
+    calibre: rolex/3285
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]

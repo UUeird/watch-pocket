@@ -1,0 +1,8 @@
+name: "9054"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+powerReserve: 50
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB6044-54L

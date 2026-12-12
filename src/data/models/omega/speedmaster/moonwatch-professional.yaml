@@ -77,6 +77,7 @@ references:
     metals: [steel]
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     movement: "1861"
+    calibre: omega/1861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -92,6 +93,7 @@ references:
     metals: [steel]
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -107,6 +109,7 @@ references:
     metals: [steel]
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -122,6 +125,7 @@ references:
     metals: [steel]
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -137,6 +141,7 @@ references:
     metals: [steel]
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -154,6 +159,7 @@ references:
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -170,6 +176,7 @@ references:
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -186,6 +193,7 @@ references:
     bezel: { material: aluminum, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -202,6 +210,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -218,6 +227,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -234,6 +244,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -250,6 +261,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -266,6 +278,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -282,6 +295,7 @@ references:
     bezel: { material: aluminum, style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -298,6 +312,7 @@ references:
     bezel: { material: aluminum, style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -314,6 +329,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -330,6 +346,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -346,6 +363,7 @@ references:
     bezel: { material: ceramic, colors: [green], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -362,6 +380,7 @@ references:
     bezel: { material: ceramic, colors: [green], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -378,6 +397,7 @@ references:
     bezel: { material: ceramic, colors: [green], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -394,6 +414,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -410,6 +431,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -426,6 +448,7 @@ references:
     bezel: { material: aluminum, style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -442,6 +465,7 @@ references:
     bezel: { material: aluminum, style: tachymeter }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]
@@ -458,6 +482,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "3861"
+    calibre: omega/3861
     movementType: mechanical
     winding: manual
     complications: [chronograph]

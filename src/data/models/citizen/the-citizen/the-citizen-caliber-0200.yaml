@@ -17,6 +17,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "0200"
+    calibre: citizen/0200
     movementType: mechanical
     winding: automatic
     dials: [{ color: silver }]
@@ -33,6 +34,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "0200"
+    calibre: citizen/0200
     movementType: mechanical
     winding: automatic
     dials: [{ color: white }]

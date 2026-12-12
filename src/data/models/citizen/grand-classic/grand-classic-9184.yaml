@@ -16,6 +16,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9184"
+    calibre: citizen/9184
     movementType: mechanical
     winding: automatic
     complications: [date, power-reserve]

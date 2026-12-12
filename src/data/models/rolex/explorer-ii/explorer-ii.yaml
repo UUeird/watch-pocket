@@ -27,6 +27,7 @@ references:
     bezel: { material: steel, style: gmt }
     crystal: sapphire
     movement: "3285"
+    calibre: rolex/3285
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]

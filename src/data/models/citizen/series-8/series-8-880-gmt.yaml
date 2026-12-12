@@ -22,6 +22,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -38,6 +39,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -56,6 +58,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -73,6 +76,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -89,6 +93,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -107,6 +112,7 @@ references:
     caseColors: [{ color: gray, name: "Gray" }]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -125,6 +131,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]
@@ -143,6 +150,7 @@ references:
     caseColors: [{ color: gold, name: "Gold-tone" }]
     crystal: sapphire
     movement: "9054"
+    calibre: citizen/9054
     movementType: mechanical
     winding: automatic
     complications: [date, gmt]

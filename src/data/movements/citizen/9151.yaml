@@ -1,0 +1,8 @@
+name: "9151"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+powerReserve: 40
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB5006-59H

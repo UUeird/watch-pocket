@@ -16,6 +16,7 @@ references:
     metals: [steel, white-gold]
     bezel: { material: white-gold, style: fluted }
     movement: "3235"
+    calibre: rolex/3235
     movementType: mechanical
     winding: automatic
     complications: [date]

@@ -1,0 +1,8 @@
+name: "9040"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+powerReserve: 42
+sources:
+  - https://www.citizenwatch.com/us/en/product/NB4000-51A

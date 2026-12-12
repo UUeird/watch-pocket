@@ -26,6 +26,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -42,6 +43,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -59,6 +61,7 @@ references:
     caseColors: [{ color: black, name: "Black" }]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -75,6 +78,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -91,6 +95,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -108,6 +113,7 @@ references:
     caseColors: [{ color: gold, name: "Two-tone" }]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -125,6 +131,7 @@ references:
     caseColors: [{ color: black, name: "Black" }]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -142,6 +149,7 @@ references:
     caseColors: [{ color: black, name: "Black" }]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -158,6 +166,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -175,6 +184,7 @@ references:
     caseColors: [{ color: black, name: "Black" }]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -191,6 +201,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -208,6 +219,7 @@ references:
     metals: [steel]
     crystal: mineral
     movement: "8204"
+    calibre: citizen/8204
     movementType: mechanical
     winding: automatic
     complications: [day, date]

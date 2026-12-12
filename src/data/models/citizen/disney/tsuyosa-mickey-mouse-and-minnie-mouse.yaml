@@ -16,6 +16,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8210"
+    calibre: citizen/8210
     movementType: mechanical
     winding: automatic
     complications: [date]

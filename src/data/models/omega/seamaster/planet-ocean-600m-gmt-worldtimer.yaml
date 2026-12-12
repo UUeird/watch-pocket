@@ -18,6 +18,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8938"
+    calibre: omega/8938
     movementType: mechanical
     complications: [date, gmt, world-time]
     dials: [{ color: black }]
@@ -33,6 +34,7 @@ references:
     bezel: { material: ceramic, colors: [black] }
     crystal: sapphire
     movement: "8938"
+    calibre: omega/8938
     movementType: mechanical
     complications: [date, gmt, world-time]
     dials: [{ color: black }]

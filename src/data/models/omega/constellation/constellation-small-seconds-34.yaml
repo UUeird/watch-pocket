@@ -20,6 +20,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -35,6 +36,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -50,6 +52,7 @@ references:
     metals: [steel, rose-gold]
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -66,6 +69,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8802"
+    calibre: omega/8802
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -82,6 +86,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8803"
+    calibre: omega/8803
     movementType: mechanical
     winding: automatic
     complications: [date]

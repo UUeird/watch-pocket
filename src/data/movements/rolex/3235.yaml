@@ -1,0 +1,8 @@
+name: "3235"
+brand: rolex
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+powerReserve: 70
+sources:
+  - https://en.wikipedia.org/wiki/Rolex_Submariner

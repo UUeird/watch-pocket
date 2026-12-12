@@ -1,0 +1,8 @@
+name: "8200"
+brand: citizen
+movementType: mechanical
+winding: automatic
+designedFor: wrist
+powerReserve: 42
+sources:
+  - https://www.citizenwatch.com/us/en/product/NH7530-52L

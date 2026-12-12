@@ -18,6 +18,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8200"
+    calibre: citizen/8200
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -35,6 +36,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8200"
+    calibre: citizen/8200
     movementType: mechanical
     winding: automatic
     complications: [day, date]
@@ -52,6 +54,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "8200"
+    calibre: citizen/8200
     movementType: mechanical
     winding: automatic
     complications: [day, date]

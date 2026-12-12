@@ -31,6 +31,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -47,6 +48,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -63,6 +65,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -79,6 +82,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -95,6 +99,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -111,6 +116,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -127,6 +133,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8701"
+    calibre: omega/8701
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -143,6 +150,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8701"
+    calibre: omega/8701
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -159,6 +167,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8701"
+    calibre: omega/8701
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -175,6 +184,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8701"
+    calibre: omega/8701
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -191,6 +201,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -207,6 +218,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -223,6 +235,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -239,6 +252,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8701"
+    calibre: omega/8701
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -255,6 +269,7 @@ references:
     bezel: { style: gem-set }
     crystal: sapphire
     movement: "8700"
+    calibre: omega/8700
     movementType: mechanical
     winding: automatic
     complications: [date]

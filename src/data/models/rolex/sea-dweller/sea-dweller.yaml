@@ -39,6 +39,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: dive }
     crystal: sapphire
     movement: "3235"
+    calibre: rolex/3235
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -51,6 +52,7 @@ references:
     bezel: { material: ceramic, colors: [black], style: dive }
     crystal: sapphire
     movement: "3235"
+    calibre: rolex/3235
     movementType: mechanical
     winding: automatic
     complications: [date]

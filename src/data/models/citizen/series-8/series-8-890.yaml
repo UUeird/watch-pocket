@@ -21,6 +21,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -38,6 +39,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -54,6 +56,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -70,6 +73,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -88,6 +92,7 @@ references:
     caseColors: [{ color: gold, name: "Gold-tone" }]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -105,6 +110,7 @@ references:
     metals: [steel]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]
@@ -122,6 +128,7 @@ references:
     caseColors: [{ color: rose-gold, name: "Rose gold-tone" }]
     crystal: sapphire
     movement: "9051"
+    calibre: citizen/9051
     movementType: mechanical
     winding: automatic
     complications: [date]

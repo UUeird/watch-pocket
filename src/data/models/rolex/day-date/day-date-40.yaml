@@ -14,6 +14,7 @@ references:
     bezel: { material: yellow-gold, style: fluted }
     crystal: sapphire
     movement: "3255"
+    calibre: rolex/3255
     movementType: mechanical
     winding: automatic
     complications: [date, day]
@@ -25,6 +26,7 @@ references:
     bezel: { material: rose-gold, style: fluted }
     crystal: sapphire
     movement: "3255"
+    calibre: rolex/3255
     movementType: mechanical
     winding: automatic
     complications: [date, day]
