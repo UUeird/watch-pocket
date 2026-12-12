@@ -9,6 +9,11 @@ catches the contradictions it can see (`checkModelsAgreeWithBrands` in
 the brand disagree, find out which is wrong before changing either. Don't edit
 the brand just to make the build pass.
 
+Send page reading (spec pages, calibre specs, press, retailers) to the
+`researcher` agent, which runs on a cheaper model and reports each value with
+its URL. Decide here what to record from its report. Bulk imports from a
+maker's product data stay scripted.
+
 1. **The brand exists and is complete.** If it doesn't exist yet, add it first
    with the `add-brand` skill.
 2. **Files sit where their parents say.** Lines live at
