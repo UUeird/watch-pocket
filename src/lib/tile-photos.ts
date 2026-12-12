@@ -1,6 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import officialPhotos from '../data/official-photos.json';
-import { sourceHost, type Model, type Reference } from './catalog';
+import { sourceHost, type Model, type Movement, type Reference } from './catalog';
 
 type Credit = Model['data']['photos'][number]['credit'];
 
@@ -74,3 +74,8 @@ export const creditOf = (photo: TilePhoto, brandName: string) =>
   'file' in photo
     ? { by: photo.credit.author, license: photo.credit.license, licenseUrl: photo.credit.licenseUrl, source: photo.credit.source }
     : { by: undefined, license: `© ${brandName}`, licenseUrl: undefined, source: photo.page, host: sourceHost(photo.page) };
+
+// A movement's own photos. A movement with none shows the plain watch rather than a watch that uses it, which
+// would show a dial, not the movement.
+export const movementPhotos = (movement: Movement, makerName: string): TilePhoto[] =>
+  movement.data.photos.map(({ file, credit }) => ({ file, credit, alt: `${makerName} ${movement.data.name} movement` }));

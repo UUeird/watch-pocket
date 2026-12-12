@@ -8,7 +8,7 @@ import SourceLinks from '../../components/SourceLinks.astro';
 import Tiles from '../../components/Tiles.astro';
 import Timeline from '../../components/Timeline.astro';
 import { heldBy, ownerSection } from '../../lib/timeline';
-import { linePhotos } from '../../lib/tile-photos';
+import { linePhotos, movementPhotos } from '../../lib/tile-photos';
 import Sources from '../../components/Sources.astro';
 import { brandStatus, controlNames, formatPeriods, formatStake, href, label, lineHref, loadCatalog, movementHref, ownerHref, plural, type Brand } from '../../lib/catalog';
 
@@ -194,17 +194,20 @@ const descriptors = [segment, ...tags, copycat && 'copycat', brandStatus(brand)]
     movements.length > 0 && (
       <>
         <h2>Movements</h2>
-        <ul>
-          {movements.map((movement) => {
+        <Tiles
+          label="Movements"
+          brandName={name}
+          placeholder="movement"
+          tiles={movements.map((movement) => {
             const users = usersOf(movement.id).length;
-            return (
-              <li>
-                <a href={movementHref(movement)}>{movement.data.name}</a>
-                {users > 0 && ` (${plural(users, 'reference')})`}
-              </li>
-            );
+            return {
+              href: movementHref(movement),
+              title: movement.data.name,
+              detail: users > 0 ? plural(users, 'reference') : undefined,
+              photos: movementPhotos(movement, name),
+            };
           })}
-        </ul>
+        />
       </>
     )
   }
