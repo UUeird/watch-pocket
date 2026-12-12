@@ -148,7 +148,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                       </>
                     ))}
                 </td>
-                <td class="cap">{brand.data.segment && label(brand.data.segment)}</td>
+                <td class="cap nowrap">{brand.data.segment && label(brand.data.segment)}</td>
                 <td class="measure">
                   {(() => {
                     const value = measures.get(brand.id)!.values[column.id];
@@ -299,20 +299,35 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     padding-bottom: 16px;
   }
 
-  /* Where the table scrolls sideways, the letters stay within the window rather than spanning the whole table. */
+  /* Where the table scrolls sideways, the letters stay within the window rather than spanning the whole table.
+     They stay on one line: the gaps between them close up as the window narrows, and on a window too narrow even
+     for that (a phone) the bar scrolls sideways on its own. */
   .az {
     position: sticky;
     left: 8px;
     max-width: calc(100vw - 80px);
     display: flex;
+    flex-wrap: nowrap;
+    gap: 0;
     justify-content: space-between;
+    overflow-x: auto;
+    scrollbar-width: none;
     font-size: 0.875rem;
     font-weight: 400;
     font-variant-numeric: tabular-nums;
   }
 
+  /* Where the bar scrolls, its right edge fades to show there is more, with room after Z to scroll it clear. */
+  @media (max-width: 700px) {
+    .az {
+      padding-right: 24px;
+      mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    }
+  }
+
   .az a,
   .az span {
+    flex: 0 0 auto;
     min-width: 1.6em;
     padding: 2px 0;
     text-align: center;
