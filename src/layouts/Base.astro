@@ -27,6 +27,7 @@ const here = Astro.url.pathname.replace(/\/?$/, '/');
 const underBrands = ['/brands/', '/lines/', '/models/', '/references/'];
 const depth = here.startsWith(href('/brands/')) ? here.slice(href('/brands/').length).split('/').filter(Boolean).length : 0;
 const section = depth > 0 ? underBrands[Math.min(depth, underBrands.length) - 1] : undefined;
+const home = here === href('/');
 const current = (path: string) => {
   const target = href(path);
   if (here === target) return 'page';
@@ -44,12 +45,13 @@ const current = (path: string) => {
     <title>{pageTitle}</title>
   </head>
   <body>
-    <header>
+    <header class:list={{ home }}>
       <span class="brandline">
-        <a class="wordmark" href={href('/')}>WatchPocket</a>
+        <a class="wordmark" href={href('/')}><span class="emblem" aria-hidden="true">⌚</span><span class="name">WatchPocket</span></a>
         <span class="note">Sample data only. Not yet verified.</span>
         <Info text="Sample data only. Not yet verified." label="About this data" mobileOnly />
       </span>
+      <slot name="title" />
       <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
         <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
       </button>
@@ -182,7 +184,13 @@ const current = (path: string) => {
     text-decoration: none;
   }
 
+  /* The ⌚ stands in for a logo on phones, away from the home page (see the narrow-screen rules). */
+  .wordmark .emblem {
+    display: none;
+  }
+
   nav {
+    order: 2;
     display: flex;
     flex-wrap: wrap;
     gap: 4px 16px;
@@ -226,6 +234,28 @@ const current = (path: string) => {
 
     .brandline .note {
       display: none;
+    }
+
+    header:not(.home) .wordmark .emblem {
+      display: inline;
+    }
+
+    header:not(.home) .wordmark .name {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    /* A page's own "i", beside its title, carries the data notice too. */
+    header:has(.page-title) .brandline .info {
+      display: none;
+    }
+
+    .menu-toggle {
+      order: 1;
     }
 
     .brandline {

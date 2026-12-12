@@ -8,7 +8,7 @@ const { brands } = await loadCatalog(Astro.request);
 ---
 
 <Base title="Charts">
-  <PageTitle title="Charts" lede="The catalog as a whole, drawn across every brand." />
+  <PageTitle slot="title" title="Charts" lede="The catalog as a whole, drawn across every brand." />
 
   <FoundingChart brands={brands.map((brand) => ({ id: brand.id, name: brand.data.name, founded: brand.data.periods[0]?.from }))} />
 </Base>
