@@ -13,6 +13,14 @@ sources:
   - https://en.wikipedia.org/wiki/Rolex_Datejust
 references:
   - ref: "126234"
+    photos:
+      - file: ../../../photos/rolex/datejust/datejust-36-126234.jpg
+        view: front
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_Datejust_126234.jpg
+          license: CC BY 2.0
+          licenseUrl: https://creativecommons.org/licenses/by/2.0
+          author: ajay_suresh
     caseSize: 36
     metals: [steel, white-gold]
     bezel: { material: white-gold, style: fluted }
