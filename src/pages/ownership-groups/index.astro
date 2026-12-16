@@ -145,6 +145,23 @@ const stakeNote = (stake: Tile['stake']) =>
   </div>
 </Base>
 
+<script>
+  // The cards pack like masonry: each spans as many short rows as its height needs, so a short card sits under the one
+  // above it instead of leaving a gap to the end of a tall neighbor's row. They still read left to right, largest
+  // first. Heights change as filters hide brands or cards, and as the window resizes, so each card is watched.
+  const cards = document.getElementById('group-cards')!;
+  const row = 4;
+  const gap = 16;
+  const fit = (card: HTMLElement) => {
+    card.style.gridRowEnd = `span ${Math.ceil((card.getBoundingClientRect().height + gap) / row)}`;
+  };
+  const watcher = new ResizeObserver((entries) => {
+    for (const { target } of entries) fit(target as HTMLElement);
+  });
+  for (const card of cards.querySelectorAll<HTMLElement>('.card')) watcher.observe(card);
+  cards.classList.add('masonry');
+</script>
+
 <style>
   .order-note {
     margin: -8px 0 16px;
@@ -193,6 +210,12 @@ const stakeNote = (stake: Tile['stake']) =>
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
     align-items: start;
     gap: 16px;
+  }
+
+  /* Packed by the script above: short rows, with the gap under each card counted in its span. */
+  .cards.masonry {
+    grid-auto-rows: 4px;
+    row-gap: 0;
   }
 
   .card {

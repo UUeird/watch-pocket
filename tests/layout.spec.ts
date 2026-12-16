@@ -44,3 +44,21 @@ test.describe('Search on a phone', () => {
     await expect(page.getByRole('searchbox').first()).not.toBeFocused();
   });
 });
+
+// Group cards pack like masonry: each sits one gap under the card above it, however tall that card's row neighbors are.
+test.describe('Ownership group cards', () => {
+  test.use({ viewport: { width: 1400, height: 900 } });
+
+  test('sit one gap under the card above them, not at the end of a row', async ({ page }) => {
+    await page.goto('ownership-groups/');
+    const boxes = await page.locator('#group-cards > .card:visible').evaluateAll((cards) =>
+      cards.slice(0, 16).map((card) => card.getBoundingClientRect().toJSON() as DOMRect),
+    );
+    const stacked = boxes.flatMap((box) => {
+      const above = boxes.filter((other) => Math.abs(other.x - box.x) < 1 && other.bottom <= box.top).sort((a, b) => b.bottom - a.bottom)[0];
+      return above ? [box.top - above.bottom] : [];
+    });
+    expect(stacked.length).toBeGreaterThan(4);
+    for (const gap of stacked) expect(gap).toBeGreaterThanOrEqual(14), expect(gap).toBeLessThan(22);
+  });
+});
