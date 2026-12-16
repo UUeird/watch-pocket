@@ -45,6 +45,31 @@ test.describe('Search on a phone', () => {
   });
 });
 
+// A list page's "i" sits beside the data notice, not after the nav links, where it would fall to a line of its own
+// whenever they wrap; and its note doesn't repeat the notice it sits beside.
+test.describe("A page's note on a mid-width screen", () => {
+  test.use({ viewport: { width: 700, height: 800 } });
+
+  test('stays on the line with the wordmark and leaves out the data notice', async ({ page }) => {
+    await page.goto('brands/');
+    const info = page.getByRole('button', { name: 'About this page' });
+    const wordmark = await page.getByRole('link', { name: 'WatchPocket' }).boundingBox();
+    const button = await info.boundingBox();
+    expect(button!.y).toBeLessThan(wordmark!.y + wordmark!.height);
+    await info.click();
+    await expect(page.getByRole('note')).toBeVisible();
+    // As shown: the notice is in the page, hidden at this width.
+    expect(await page.getByRole('note').innerText()).not.toContain('Sample data');
+  });
+});
+
+test.describe("A page's note on a phone", () => {
+  test.use({ viewport: { width: 390, height: 800 } });
+
+  test('carries the data notice, which the header leaves out there', async ({ page }) => {
+    await page.goto('brands/');
+    await page.getByRole('button', { name: 'About this page' }).click();
+    expect(await page.getByRole('note').innerText()).toContain('Sample data only');
 // Group cards pack like masonry: each sits one gap under the card above it, however tall that card's row neighbors are.
 test.describe('Ownership group cards', () => {
   test.use({ viewport: { width: 1400, height: 900 } });

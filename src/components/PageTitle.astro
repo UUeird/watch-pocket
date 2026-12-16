@@ -16,7 +16,7 @@ const { title, lede, count } = Astro.props;
 
 <div class="page-title">
   <h1>{title}{count && <span class="count" data-count-for={count}></span>}</h1>
-  {lede && <Info text={`${lede} Sample data only; not yet verified.`} label="About this page" />}
+  {lede && <Info text={lede} narrowText="Sample data only; not yet verified." label="About this page" />}
 </div>
 
 <style>
@@ -41,10 +41,11 @@ const { title, lede, count } = Astro.props;
     font-variant-numeric: tabular-nums;
   }
 
-  /* Wide: only the "i" shows, just after the nav links. */
+  /* Wide: only the "i" shows, just after the data notice beside the wordmark, so it stays on that line however the
+     nav links wrap. Its note leaves out the notice it sits beside. */
   @media (min-width: 641px) {
     .page-title {
-      order: 3;
+      order: 1;
       align-self: center;
       margin: -4px auto -4px -16px;
     }
