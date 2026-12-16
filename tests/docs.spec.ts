@@ -30,3 +30,18 @@ for (const path of pages) {
     }
   });
 }
+
+// The site menu's rules are its own: the Docs list beside a page once took them, and fell in after the page's text.
+test.describe('Docs on a desktop', () => {
+  test.use({ viewport: { width: 1600, height: 900 } });
+
+  test('lists the pages in a column on the left, with the text beside it', async ({ page }) => {
+    await page.goto('docs/');
+    const list = page.getByRole('navigation', { name: 'Docs' });
+    const links = list.getByRole('link');
+    const text = await page.getByRole('article').boundingBox();
+    expect((await list.boundingBox())!.x).toBeLessThan(text!.x);
+    expect((await links.nth(1).boundingBox())!.y).toBeGreaterThan((await links.nth(0).boundingBox())!.y);
+    expect(text!.width).toBeGreaterThan(600);
+  });
+});
