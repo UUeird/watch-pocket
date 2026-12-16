@@ -8,6 +8,7 @@ periods: [{ from: 2015 }]
 segment: mid-range
 website: https://www.brew-watches.com
 makes: [mechanical-watches, quartz-watches]
+unnumberedReferences: true
 sources:
   - https://www.europastar.com/the-watch-files/watchmaking-in-the-usa/1004113568-brew-watch-co-a-unicorn-in-the-making.html
   - https://www.brew-watches.com/products/metric-lite-retro
