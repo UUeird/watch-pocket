@@ -1,0 +1,23 @@
+name: "Metric Automatic"
+line: brew/metric
+style: everyday
+sources:
+  - https://www.brew-watches.com/products/metric-automatic-10th-anniversary
+references:
+  - ref: "Metric Automatic 10th Anniversary"
+    website: https://www.brew-watches.com/products/metric-automatic-10th-anniversary
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Auto_10_year_metric_front-sd.jpg
+      page: https://www.brew-watches.com/products/metric-automatic-10th-anniversary
+      view: front
+    price: { amount: 525, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Miyota 8215"
+    calibre: miyota/8215
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: teal, name: "Sunray teal" }]
+    bracelets: [{ type: bracelet }]

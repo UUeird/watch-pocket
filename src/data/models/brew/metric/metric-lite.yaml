@@ -1,0 +1,108 @@
+name: "Metric Lite"
+line: brew/metric
+style: everyday
+sources:
+  - https://www.brew-watches.com/products/metric-lite-retro
+  - https://www.brew-watches.com/products/metric-lite-silver-and-black
+  - https://www.brew-watches.com/products/metric-lite-gold-and-black
+  - https://www.brew-watches.com/products/metric-lite-mother-of-pearl
+  - https://www.brew-watches.com/products/metric-lite-tahitianpearl
+  - https://www.brew-watches.com/products/metric-lite-tiger-eye
+references:
+  - ref: "Metric Lite Retro"
+    website: https://www.brew-watches.com/products/metric-lite-retro
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Metric-Lite-Retro-Front-HD.jpg
+      page: https://www.brew-watches.com/products/metric-lite-retro
+      view: front
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 18
+    metals: [steel]
+    crystal: sapphire
+    movement: "6T27"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black, name: "Retro" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Lite Silver and Black"
+    website: https://www.brew-watches.com/products/metric-lite-silver-and-black
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Metric-Lite-SS-Black-Dial-Front-SD.jpg
+      page: https://www.brew-watches.com/products/metric-lite-silver-and-black
+      view: front
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 18
+    metals: [steel]
+    crystal: sapphire
+    movement: "6T27"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Lite Gold and Black"
+    website: https://www.brew-watches.com/products/metric-lite-gold-and-black
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Metric-Lite-Gold-Black-Front-SD-002.jpg
+      page: https://www.brew-watches.com/products/metric-lite-gold-and-black
+      view: front
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 18
+    metals: [steel]
+    crystal: sapphire
+    caseColors: [{ color: gold, name: "Gold PVD" }]
+    movement: "6T27"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Lite Mother of Pearl"
+    website: https://www.brew-watches.com/products/metric-lite-mother-of-pearl
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Metric-Lite-MOP-Front-SD_c4a02026-755d-47e2-99a4-93aefe76e8b2.jpg
+      page: https://www.brew-watches.com/products/metric-lite-mother-of-pearl
+      view: front
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 18
+    metals: [steel]
+    crystal: sapphire
+    movement: "6T27"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: white, name: "Mother-of-pearl" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Lite Tahitian Pearl"
+    website: https://www.brew-watches.com/products/metric-lite-tahitianpearl
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Tahitian_Pearl_Front_SD.jpg
+      page: https://www.brew-watches.com/products/metric-lite-tahitianpearl
+      view: front
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 18
+    metals: [steel]
+    crystal: sapphire
+    movement: "6T27"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: gray, name: "Tahitian pearl" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Lite Tiger Eye"
+    website: https://www.brew-watches.com/products/metric-lite-tiger-eye
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Metric-Lite-Tiger-Eye-Front-SD-B.jpg
+      page: https://www.brew-watches.com/products/metric-lite-tiger-eye
+      view: front
+    price: { amount: 375, currency: USD, year: 2026 }
+    caseSize: 30
+    lugWidth: 18
+    metals: [steel]
+    crystal: sapphire
+    movement: "6T27"
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: brown, name: "Tiger's eye" }]
+    bracelets: [{ type: bracelet }]
