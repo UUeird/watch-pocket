@@ -11,20 +11,6 @@ references:
   # The 16710 was sold with black, red/blue or red/black aluminum inserts, so no bezel colors are given.
   - ref: "16710"
     photos:
-      - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii.jpg
-        view: front
-        credit:
-          source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_Pepsi.jpg
-          license: CC BY-SA 4.0
-          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-          author: OpaleHorse
-      - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-3.jpg
-        view: three-quarter-right
-        credit:
-          source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg
-          license: CC BY-SA 4.0
-          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
-          author: Peter WILSON
       - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-4.jpg
         view: front
         credit:
@@ -32,6 +18,13 @@ references:
           license: CC BY-SA 4.0
           licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
           author: "File:Rolex GMT Master II - 16710 in it sitting on top of the box.jpg: Peter WILSON derivative work: Pittigrilli"
+      - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-3.jpg
+        view: three-quarter-right
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_-_16710_in_it_sitting_on_top_of_the_box.jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: Peter WILSON
       - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii-5.jpg
         view: front
         credit:
@@ -39,6 +32,13 @@ references:
           license: CC BY-SA 4.0
           licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
           author: "File:Rolex GMT Master II - 16710 in it sitting on top of the box.jpg: Peter WILSON derivative work: Pittigrilli"
+      - file: ../../../photos/rolex/gmt-master-ii/gmt-master-ii.jpg
+        view: front
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_GMT_Master_II_Pepsi.jpg
+          license: CC BY-SA 4.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
+          author: OpaleHorse
     periods: [{ from: 1989, to: 2007 }]
     caseSize: 40
     metals: [steel]

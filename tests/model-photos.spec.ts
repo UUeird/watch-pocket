@@ -38,6 +38,13 @@ test.describe('Model photos', () => {
     expect(views.map((text) => text.replace(' · ', '').trim())).toEqual(['Front', 'Front', 'Front', 'Dial', 'Caseback', 'Dial', 'Detail']);
   });
 
+  test("a line's tile leads with a whole watch, not the newest reference's close-up", async ({ page }) => {
+    // Submariner's newest reference with a photo of our own (16613) has only a dial close-up; the model has a whole watch.
+    await page.goto('brands/rolex/');
+    const tile = page.locator('a[href$="/brands/rolex/submariner/"]').first();
+    await expect(tile.locator('img').first()).toHaveAttribute('alt', 'Rolex Submariner Date');
+  });
+
   test("a reference with no photo of its own doesn't borrow the model's", async ({ page }) => {
     await page.goto('brands/rolex/submariner/submariner-date/126610ln/');
     await expect(page.locator('.model-photo figure')).toHaveCount(0);

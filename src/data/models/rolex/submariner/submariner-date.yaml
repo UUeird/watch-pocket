@@ -68,14 +68,6 @@ references:
     dials: [{ color: blue }, { color: black }]
     bracelets: [{ type: bracelet, name: Oyster }]
   - ref: 116610LN
-    photos:
-      - file: ../../../photos/rolex/submariner/submariner-date-4.jpg
-        view: front
-        credit:
-          source: https://commons.wikimedia.org/wiki/File:Rolex_Submariner_diving_watch.jpg
-          license: CC BY 2.0
-          licenseUrl: https://creativecommons.org/licenses/by/2.0
-          author: foeoc kannilc
     periods: [{ from: 2010, to: 2020 }]
     caseSize: 40
     metals: [steel]

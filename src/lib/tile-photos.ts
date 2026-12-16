@@ -54,7 +54,8 @@ export function linePhotos(models: Model[], brandName: string, limit = 5): TileP
       wholeFirst(photos).slice(0, 1).map(({ file, credit, view }) => ({ file, credit, view, alt: `${name} ${ref}` })),
     );
     const own = wholeFirst(model.data.photos).slice(0, 1).map(({ file, credit, view }) => ({ file, credit, view, alt: name }));
-    const found = [...officialOfReferences(model, name), ...ofReferences, ...own];
+    // A close-up never leads: the whole watch comes first, whichever reference or the model it shows.
+    const found = wholeFirst([...officialOfReferences(model, name), ...ofReferences, ...own]);
     if (found.length > 0) return found;
     const shared = official[model.id];
     return shared ? [{ ...shared, alt: name }] : [];
@@ -63,7 +64,7 @@ export function linePhotos(models: Model[], brandName: string, limit = 5): TileP
   for (let round = 0; photos.length < limit && perModel.some((list) => list.length > round); round++) {
     for (const list of perModel) if (list[round] && photos.length < limit) photos.push(list[round]);
   }
-  return photos;
+  return wholeFirst(photos);
 }
 
 // How a photo is credited under a grid, e.g. "Photo by Matt C · CC BY 2.0", with links to the license and source.

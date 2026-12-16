@@ -2,7 +2,7 @@ name: Sea-Dweller
 line: rolex/sea-dweller
 photos:
   - file: ../../../photos/rolex/sea-dweller/sea-dweller-3.jpg
-    view: front
+    view: three-quarter-right
     credit:
       source: https://commons.wikimedia.org/wiki/File:Rolex_Comex_Sea_Dweller.jpg
       license: CC BY-SA 4.0
@@ -50,13 +50,6 @@ references:
     bracelets: [{ type: bracelet, name: Oyster }]
   - ref: "16600"
     photos:
-      - file: ../../../photos/rolex/sea-dweller/sea-dweller.jpg
-        view: front
-        credit:
-          source: https://commons.wikimedia.org/wiki/File:Rolex_Sea_Dweller_16600.jpg
-          license: CC BY-SA 3.0
-          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
-          author: John Torcasio
       - file: ../../../photos/rolex/sea-dweller/sea-dweller-2.jpg
         view: front
         credit:
@@ -64,6 +57,13 @@ references:
           license: CC BY-SA 4.0
           licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
           author: EMore98
+      - file: ../../../photos/rolex/sea-dweller/sea-dweller.jpg
+        view: front
+        credit:
+          source: https://commons.wikimedia.org/wiki/File:Rolex_Sea_Dweller_16600.jpg
+          license: CC BY-SA 3.0
+          licenseUrl: https://creativecommons.org/licenses/by-sa/3.0
+          author: John Torcasio
     periods: [{ from: 1988, to: 2008 }]
     caseSize: 40
     metals: [steel]
