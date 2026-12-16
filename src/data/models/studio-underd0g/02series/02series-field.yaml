@@ -1,0 +1,67 @@
+name: "02Series Field"
+line: studio-underd0g/02series
+style: field
+sources:
+  - https://underd0g.com/products/02nibu
+  - https://underd0g.com/products/02rlb
+  - https://underd0g.com/products/02sbmi
+  - https://underd0g.com/products/02plcb
+references:
+  - ref: "Nightshade (Gen2)"
+    website: https://underd0g.com/products/02nibu
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/02NIBU_FRONT.png
+      page: https://underd0g.com/products/02nibu
+      view: front
+    price: { amount: 875, currency: GBP, year: 2026 }
+    caseSize: 37.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 M Power+"
+    movementType: mechanical
+    winding: manual
+    dials: [{ color: purple, name: "Aged purple-blue" }]
+  - ref: "Red L0lly (Gen2)"
+    website: https://underd0g.com/products/02rlb
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/02RLB_FRONT.png
+      page: https://underd0g.com/products/02rlb
+      view: front
+    price: { amount: 875, currency: GBP, year: 2026 }
+    caseSize: 37.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 M Power+"
+    movementType: mechanical
+    winding: manual
+    dials: [{ color: red, name: "Red tinted sapphire" }]
+  - ref: "Steffany Blue (Gen2)"
+    website: https://underd0g.com/products/02sbmi
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/02SBMI_FRONT.png
+      page: https://underd0g.com/products/02sbmi
+      view: front
+    price: { amount: 875, currency: GBP, year: 2026 }
+    caseSize: 37.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 M Power+"
+    movementType: mechanical
+    winding: manual
+    complications: []
+    dials: [{ color: teal, name: "Turquoise" }]
+  - ref: "Pink Lem0nade (Gen2)"
+    website: https://underd0g.com/products/02plcb
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/02PLCB_FRONT.png
+      page: https://underd0g.com/products/02plcb
+      view: front
+    price: { amount: 875, currency: GBP, year: 2026 }
+    caseSize: 37.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 M Power+"
+    movementType: mechanical
+    winding: manual
+    complications: []
+    dials: [{ color: pink, name: "Pastel pink and yellow" }]

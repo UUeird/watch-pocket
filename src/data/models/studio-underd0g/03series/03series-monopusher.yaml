@@ -1,0 +1,21 @@
+name: "03Series Monopusher"
+line: studio-underd0g/03series
+style: chronograph
+sources:
+  - https://underd0g.com/products/03sab
+references:
+  - ref: "Salm0n"
+    website: https://underd0g.com/products/03sab
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/03SAB_Product_Page.png
+      page: https://underd0g.com/products/03sab
+      view: front
+    price: { amount: 1750, currency: GBP, year: 2026 }
+    caseSize: 38.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW510 M"
+    movementType: mechanical
+    winding: manual
+    complications: [chronograph]
+    dials: [{ color: pink, name: "Salmon skin" }]
