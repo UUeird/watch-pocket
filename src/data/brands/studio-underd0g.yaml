@@ -1,4 +1,17 @@
 name: Studio Underd0g
 origin: United Kingdom
-status: active
+periods: [{ from: 2021 }]
 segment: mid-range
+website: https://underd0g.com
+makes: [mechanical-watches]
+unnumberedReferences: true
+control: private
+independent:
+  sources:
+    - https://revolutionwatch.com/cool-britannia-studio-underd0g/
+    - https://www.watchgecko.com/blogs/magazine/is-studio-underd0g-the-best-british-microbrand
+sources:
+  - https://revolutionwatch.com/cool-britannia-studio-underd0g/
+  - https://www.watchgecko.com/blogs/magazine/is-studio-underd0g-the-best-british-microbrand
+  - https://underd0g.com/pages/about-us
+  - https://underd0g.com/products/01wmb

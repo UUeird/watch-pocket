@@ -12,6 +12,7 @@ logomarkCredit:
 origin: Switzerland
 periods: [{ from: 1832 }]
 segment: mid-range
+website: https://www.longines.com
 makes: [mechanical-watches, quartz-watches]
 ownership:
   - owner: swatch-group

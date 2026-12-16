@@ -1,0 +1,67 @@
+name: "01Series Chronograph"
+line: studio-underd0g/01series
+style: chronograph
+sources:
+  - https://underd0g.com/products/01mcbr
+  - https://underd0g.com/products/01gpb
+  - https://underd0g.com/products/01dst
+  - https://underd0g.com/products/01wmb
+references:
+  - ref: "Mint Ch0c Chip (Gen3)"
+    website: https://underd0g.com/products/01mcbr
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/01MCBR_Product_Card_52168231-a0b0-4495-9049-ce5e2e103119.png
+      page: https://underd0g.com/products/01mcbr
+      view: front
+    price: { amount: 600, currency: GBP, year: 2026 }
+    caseSize: 38.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seagull ST-1901B"
+    movementType: mechanical
+    winding: manual
+    complications: [chronograph]
+    dials: [{ color: green, name: "Pastel green" }]
+  - ref: "Go0fy Panda (Gen3)"
+    website: https://underd0g.com/products/01gpb
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/01GPB_Product_Card.png
+      page: https://underd0g.com/products/01gpb
+      view: front
+    price: { amount: 600, currency: GBP, year: 2026 }
+    caseSize: 38.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seagull ST-1901B"
+    movementType: mechanical
+    winding: manual
+    complications: [chronograph]
+    dials: [{ color: white, name: "Panda" }]
+  - ref: "Desert Sky (Gen3)"
+    website: https://underd0g.com/products/01dst
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/01DST_Product_Card_c649bb0e-9fe2-47ab-8c79-55e7cd6ce295.png
+      page: https://underd0g.com/products/01dst
+      view: front
+    price: { amount: 600, currency: GBP, year: 2026 }
+    caseSize: 38.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seagull ST-1901B"
+    movementType: mechanical
+    winding: manual
+    complications: [chronograph]
+  - ref: "Watermel0n (Gen3)"
+    website: https://underd0g.com/products/01wmb
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0564/6784/9378/files/01WMB_Product_Card_30492dce-8e73-4dc8-a5af-5fc46d6f72a9.png
+      page: https://underd0g.com/products/01wmb
+      view: front
+    price: { amount: 600, currency: GBP, year: 2026 }
+    caseSize: 38.5
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seagull ST-1901B"
+    movementType: mechanical
+    winding: manual
+    complications: [chronograph]

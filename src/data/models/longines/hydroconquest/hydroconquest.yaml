@@ -1,0 +1,165 @@
+name: "HydroConquest"
+line: longines/hydroconquest
+style: dive
+sources:
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-96-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-06-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-98-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-56-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-70-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-96-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-06-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-90-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-70-6
+  - https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-99-6
+references:
+  - ref: L3.779.4.96.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-96-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-779-4-96-6-67bd2f-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-96-6
+      view: front
+    price: { amount: 2200, currency: USD, year: 2026 }
+    caseSize: 39
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Blue lacquered" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.779.4.06.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-06-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-779-4-06-6-7881db-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-06-6
+      view: front
+    price: { amount: 2200, currency: USD, year: 2026 }
+    caseSize: 39
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green, name: "Green lacquered" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.779.4.98.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-98-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-exclusive-edition-l3-779-4-98-6-46de69-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-98-6
+      view: front
+    price: { amount: 2200, currency: USD, year: 2026 }
+    caseSize: 39
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Frosted blue sunray" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.779.4.56.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-56-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-779-4-56-6-732cb2-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-56-6
+      view: front
+    price: { amount: 2200, currency: USD, year: 2026 }
+    caseSize: 39
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.779.4.70.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-70-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-779-4-70-6-360a7a-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-779-4-70-6
+      view: front
+    price: { amount: 2400, currency: USD, year: 2026 }
+    caseSize: 39
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: bracelet, name: "Mesh" }]
+  - ref: L3.788.4.96.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-96-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-788-4-96-6-225bb5-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-96-6
+      view: front
+    price: { amount: 2200, currency: USD, year: 2026 }
+    caseSize: 42
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Blue lacquered" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.788.4.06.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-06-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-788-4-06-6-38bf6d-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-06-6
+      view: front
+    price: { amount: 2200, currency: USD, year: 2026 }
+    caseSize: 42
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green, name: "Green lacquered" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.788.4.90.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-90-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-788-4-90-6-dc2bf5-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-90-6
+      view: front
+    price: { amount: 2400, currency: USD, year: 2026 }
+    caseSize: 42
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: bracelet, name: "Mesh" }]
+  - ref: L3.788.4.70.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-70-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-788-4-70-6-f23056-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-70-6
+      view: front
+    price: { amount: 2400, currency: USD, year: 2026 }
+    caseSize: 42
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: bracelet, name: "Mesh" }]
+  - ref: L3.788.4.99.6
+    website: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-99-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-788-4-99-6-3da69f-hero.png
+      page: https://www.longines.com/en-us/p/watch-hydroconquest-l3-788-4-99-6
+      view: front
+    price: { amount: 2400, currency: USD, year: 2026 }
+    caseSize: 42
+    bezel: { material: ceramic, style: dive }
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Frosted blue sunray" }]
+    bracelets: [{ type: bracelet, name: "Mesh" }]

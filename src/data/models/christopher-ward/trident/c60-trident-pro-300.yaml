@@ -1,0 +1,245 @@
+name: "C60 Trident Pro 300"
+line: christopher-ward/trident
+style: dive
+sources:
+  - https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0BB1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0KK1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0KW1-B0.html
+  - https://www.christopherward.com/ocean-lovers/c60-trident-pro-300/C60-40ADA31S0BB1-B0.html
+  - https://www.christopherward.com/trident-pro-300-watches/c60-trident-pro-300/C60-40ADA31S0KK1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-40ADA31S0KW1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0BB1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0KK1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0KW1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0BB1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0KK1-B0.html
+  - https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0KW1-B0.html
+references:
+  - ref: C60-38ADA31S0BB1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0BB1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw15e07f85/images/WATCHES/C60-38ADA31S0BB1-B0/C60-38ADA31S0BB1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0BB1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 38
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [blue], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: rubber-strap }, { type: bracelet }]
+  - ref: C60-38ADA31S0KK1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0KK1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw2ffa267b/images/WATCHES/C60-38ADA31S0KK1-B0/C60-38ADA31S0KK1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0KK1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 38
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-38ADA31S0KW1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0KW1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwcadb9501/images/WATCHES/C60-38ADA31S0KW1-B0/C60-38ADA31S0KW1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-38ADA31S0KW1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 38
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-40ADA31S0BB1
+    website: https://www.christopherward.com/ocean-lovers/c60-trident-pro-300/C60-40ADA31S0BB1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwe71bd306/images/WATCHES/C60-40ADA31S0BB1-B0/C60-40ADA31S0BB1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/ocean-lovers/c60-trident-pro-300/C60-40ADA31S0BB1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [blue], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-40ADA31S0KK1
+    website: https://www.christopherward.com/trident-pro-300-watches/c60-trident-pro-300/C60-40ADA31S0KK1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw46cb1bbb/images/WATCHES/C60-40ADA31S0KK1-B0/C60-40ADA31S0KK1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/trident-pro-300-watches/c60-trident-pro-300/C60-40ADA31S0KK1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-40ADA31S0KW1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-40ADA31S0KW1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw693735f5/images/WATCHES/C60-40ADA31S0KW1-B0/C60-40ADA31S0KW1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-40ADA31S0KW1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 40
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-42ADA31S0BB1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0BB1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw0539a9b4/images/WATCHES/C60-42ADA31S0BB1-B0/C60-42ADA31S0BB1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0BB1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 42
+    lugWidth: 22
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [blue], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-42ADA31S0KK1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0KK1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw4dfbe821/images/WATCHES/C60-42ADA31S0KK1-B0/C60-42ADA31S0KK1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0KK1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 42
+    lugWidth: 22
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-42ADA31S0KW1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0KW1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw118de87a/images/WATCHES/C60-42ADA31S0KW1-B0/C60-42ADA31S0KW1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-42ADA31S0KW1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 42
+    lugWidth: 22
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-44ADA31S0BB1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0BB1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw49c1340c/images/WATCHES/C60-44ADA31S0BB1-B0/C60-44ADA31S0BB1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0BB1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [blue], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-44ADA31S0KK1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0KK1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw4dffc819/images/WATCHES/C60-44ADA31S0KK1-B0/C60-44ADA31S0KK1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0KK1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C60-44ADA31S0KW1
+    website: https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0KW1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw46a4723d/images/WATCHES/C60-44ADA31S0KW1-B0/C60-44ADA31S0KW1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c60-trident-pro-300/C60-44ADA31S0KW1-B0.html
+      view: front
+    price: { amount: 960, currency: GBP, year: 2026 }
+    caseSize: 44
+    lugWidth: 22
+    metals: [steel]
+    crystal: sapphire
+    bezel: { material: ceramic, colors: [black], style: dive }
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]

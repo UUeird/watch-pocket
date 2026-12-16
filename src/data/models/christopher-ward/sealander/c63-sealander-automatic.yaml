@@ -1,0 +1,149 @@
+name: "C63 Sealander Automatic"
+line: christopher-ward/sealander
+style: everyday
+sources:
+  - https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00B0-B0.html
+  - https://www.christopherward.com/sealander/c63-sealander-automatic/C63-36ADA4-S00K0-B0.html
+  - https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00P0-B0.html
+  - https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00W0-B0.html
+  - https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00B0-B0.html
+  - https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00K0-B0.html
+  - https://www.christopherward.com/most-popular-watches/c63-sealander-automatic/C63-39ADA4-S00V0-B0.html
+  - https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00W0-B0.html
+references:
+  - ref: C63-36ADA4-S00B0
+    website: https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00B0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw6af352c2/images/WATCHES/C63-36ADA4-S00B0-B0/C63-36ADA4-S00B0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00B0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 36
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Sky Blue" }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }, { type: leather-strap }]
+  - ref: C63-36ADA4-S00K0
+    website: https://www.christopherward.com/sealander/c63-sealander-automatic/C63-36ADA4-S00K0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw803e1272/images/WATCHES/C63-36ADA4-S00K0-B0/C63-36ADA4-S00K0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/sealander/c63-sealander-automatic/C63-36ADA4-S00K0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 36
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: rubber-strap }, { type: leather-strap }, { type: bracelet }]
+  - ref: C63-36ADA4-S00P0
+    website: https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00P0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwf4764855/images/WATCHES/C63-36ADA4-S00P0-B0/C63-36ADA4-S00P0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00P0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 36
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: pink }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }, { type: leather-strap }]
+  - ref: C63-36ADA4-S00W0
+    website: https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00W0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw48f514d0/images/WATCHES/C63-36ADA4-S00W0-B0/C63-36ADA4-S00W0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c63-sealander-automatic/C63-36ADA4-S00W0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 36
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: rubber-strap }, { type: leather-strap }, { type: bracelet }]
+  - ref: C63-39ADA4-S00B0
+    website: https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00B0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwb9241332/images/WATCHES/C63-39ADA4-S00B0-B0/C63-39ADA4-S00B0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00B0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Sky Blue" }]
+    bracelets: [{ type: rubber-strap }, { type: leather-strap }, { type: bracelet }]
+  - ref: C63-39ADA4-S00K0
+    website: https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00K0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwe3e615b0/images/WATCHES/C63-39ADA4-S00K0-B0/C63-39ADA4-S00K0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00K0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }, { type: leather-strap }]
+  - ref: C63-39ADA4-S00V0
+    website: https://www.christopherward.com/most-popular-watches/c63-sealander-automatic/C63-39ADA4-S00V0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwdefe451d/images/WATCHES/C63-39ADA4-S00V0-B0/C63-39ADA4-S00V0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/most-popular-watches/c63-sealander-automatic/C63-39ADA4-S00V0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green, name: "Pistachio" }]
+    bracelets: [{ type: rubber-strap }, { type: leather-strap }, { type: bracelet }]
+  - ref: C63-39ADA4-S00W0
+    website: https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00W0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw08cbeabb/images/WATCHES/C63-39ADA4-S00W0-B0/C63-39ADA4-S00W0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/c63-sealander-automatic/C63-39ADA4-S00W0-B0.html
+      view: front
+    price: { amount: 1015, currency: GBP, year: 2026 }
+    caseSize: 39
+    lugWidth: 20
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-2 Power+"
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }, { type: leather-strap }]

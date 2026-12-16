@@ -1,0 +1,194 @@
+name: "Metric Chronograph"
+line: brew/metric
+style: chronograph
+sources:
+  - https://www.brew-watches.com/products/brew-metric-retro-black
+  - https://www.brew-watches.com/products/brew-metric-silver
+  - https://www.brew-watches.com/products/brew-metric-gold-black
+  - https://www.brew-watches.com/products/brew-metric-gold
+  - https://www.brew-watches.com/products/metric-star
+  - https://www.brew-watches.com/products/metric-teal-yellow
+  - https://www.brew-watches.com/products/metric-chromatik
+  - https://www.brew-watches.com/products/metric-bloom
+  - https://www.brew-watches.com/products/metric-chrono-taxi
+  - https://www.brew-watches.com/products/super-metric-burnt-orange
+  - https://www.brew-watches.com/products/super-metric-royal-blue
+references:
+  - ref: "Metric Retro Dial"
+    website: https://www.brew-watches.com/products/brew-metric-retro-black
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/BREWMETRICFRONTRETRODIAL-SD.jpg
+      page: https://www.brew-watches.com/products/brew-metric-retro-black
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: black, name: "Retro" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Steel Dial"
+    website: https://www.brew-watches.com/products/brew-metric-silver
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/BREWMETRICFRONTSTEELDIAL-SD.jpg
+      page: https://www.brew-watches.com/products/brew-metric-silver
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: silver, name: "Vertical brushed steel" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Gold & Black"
+    website: https://www.brew-watches.com/products/brew-metric-gold-black
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Metric-Gold-Black-A.jpg
+      page: https://www.brew-watches.com/products/brew-metric-gold-black
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    caseColors: [{ color: gold, name: "Gold PVD" }]
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: black }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Max Gold"
+    website: https://www.brew-watches.com/products/brew-metric-gold
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/BREWMETRICFRONTMAXGOLDPVDDIAL-SD.jpg
+      page: https://www.brew-watches.com/products/brew-metric-gold
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    caseColors: [{ color: gold, name: "Gold PVD" }]
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: gold, name: "Brushed gold" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Star"
+    website: https://www.brew-watches.com/products/metric-star
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Metric-Star-Website-SD-A.jpg
+      page: https://www.brew-watches.com/products/metric-star
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: gold, name: "Gold brushed sunray" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Teal & Yellow"
+    website: https://www.brew-watches.com/products/metric-teal-yellow
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/METRICFRONTTEAL-SS_SD.jpg
+      page: https://www.brew-watches.com/products/metric-teal-yellow
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: teal, name: "Black and teal" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Chromatik"
+    website: https://www.brew-watches.com/products/metric-chromatik
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/PVD-Black-Red-Teal-Front_SD.jpg
+      page: https://www.brew-watches.com/products/metric-chromatik
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: black, name: "Black and teal" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Bloom"
+    website: https://www.brew-watches.com/products/metric-bloom
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/BREWMETRICTEXTURECOPPERFRONT-SD-A.jpg
+      page: https://www.brew-watches.com/products/metric-bloom
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: brown, name: "Copper 3D texture" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Metric Chrono Taxi"
+    website: https://www.brew-watches.com/products/metric-chrono-taxi
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Taxi-Front-Website-A.jpg
+      page: https://www.brew-watches.com/products/metric-chrono-taxi
+      view: front
+    price: { amount: 495, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: yellow, name: "Taxi checker" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Super Metric Burnt Orange"
+    website: https://www.brew-watches.com/products/super-metric-burnt-orange
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Burnt-Orange-Super-Metric-Website-A.jpg
+      page: https://www.brew-watches.com/products/super-metric-burnt-orange
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: orange, name: "Burnt orange" }]
+    bracelets: [{ type: bracelet }]
+  - ref: "Super Metric Royal Blue"
+    website: https://www.brew-watches.com/products/super-metric-royal-blue
+    officialPhoto:
+      src: https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Royal-Blue-Super-Metric-Website-A.jpg
+      page: https://www.brew-watches.com/products/super-metric-royal-blue
+      view: front
+    price: { amount: 475, currency: USD, year: 2026 }
+    caseSize: 36
+    lugWidth: 19.85
+    metals: [steel]
+    crystal: sapphire
+    movement: "Seiko VK68"
+    movementType: quartz
+    complications: [chronograph]
+    dials: [{ color: blue, name: "Royal blue" }]
+    bracelets: [{ type: bracelet }]
