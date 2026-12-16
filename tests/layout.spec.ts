@@ -70,6 +70,9 @@ test.describe("A page's note on a phone", () => {
     await page.goto('brands/');
     await page.getByRole('button', { name: 'About this page' }).click();
     expect(await page.getByRole('note').innerText()).toContain('Sample data only');
+  });
+});
+
 // Group cards pack like masonry: each sits one gap under the card above it, however tall that card's row neighbors are.
 test.describe('Ownership group cards', () => {
   test.use({ viewport: { width: 1400, height: 900 } });
