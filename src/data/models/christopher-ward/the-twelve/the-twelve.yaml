@@ -1,0 +1,167 @@
+name: "The Twelve"
+line: christopher-ward/the-twelve
+style: sport
+sources:
+  - https://www.christopherward.com/the-twelve/C12-36A3H1-S00B0-B0.html
+  - https://www.christopherward.com/the-twelve/C12-36A3H1-S00B1-B0.html
+  - https://www.christopherward.com/the-twelve/C12-36A3H1-S00W0-B0.html
+  - https://www.christopherward.com/the-twelve/C12-38ADA1-S00B0-B0.html
+  - https://www.christopherward.com/the-twelve/C12-38ADA1-S00B1-B0.html
+  - https://www.christopherward.com/the-twelve/C12-38ADA1-S00W0-B0.html
+  - https://www.christopherward.com/the-twelve/C12-40ADA1-S00B0-B0.html
+  - https://www.christopherward.com/the-twelve/C12-40ADA1-S00B1-B0.html
+  - https://www.christopherward.com/the-twelve/C12-40ADA1-S00W0-B0.html
+references:
+  - ref: C12-36A3H1-S00B0
+    website: https://www.christopherward.com/the-twelve/C12-36A3H1-S00B0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dweb27f24f/images/WATCHES/C12-36A3H1-S00B0-B0/C12-36A3H1-S00B0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-36A3H1-S00B0-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue, name: "Nordic Blue" }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C12-36A3H1-S00B1
+    website: https://www.christopherward.com/the-twelve/C12-36A3H1-S00B1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwa228d6de/images/WATCHES/C12-36A3H1-S00B1-B0/C12-36A3H1-S00B1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-36A3H1-S00B1-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: blue, name: "Glacier Blue" }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C12-36A3H1-S00W0
+    website: https://www.christopherward.com/the-twelve/C12-36A3H1-S00W0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwd3815f5f/images/WATCHES/C12-36A3H1-S00W0-B0/C12-36A3H1-S00W0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-36A3H1-S00W0-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 36
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: []
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C12-38ADA1-S00B0
+    website: https://www.christopherward.com/the-twelve/C12-38ADA1-S00B0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw2d4e21be/images/WATCHES/C12-38ADA1-S00B0-B0/C12-38ADA1-S00B0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-38ADA1-S00B0-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Nordic Blue" }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C12-38ADA1-S00B1
+    website: https://www.christopherward.com/the-twelve/C12-38ADA1-S00B1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw0240b328/images/WATCHES/C12-38ADA1-S00B1-B0/C12-38ADA1-S00B1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-38ADA1-S00B1-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Glacier Blue" }]
+    bracelets: [{ type: rubber-strap }, { type: bracelet }]
+  - ref: C12-38ADA1-S00W0
+    website: https://www.christopherward.com/the-twelve/C12-38ADA1-S00W0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw5cebe09e/images/WATCHES/C12-38ADA1-S00W0-B0/C12-38ADA1-S00W0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-38ADA1-S00W0-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 38
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
+  - ref: C12-40ADA1-S00B0
+    website: https://www.christopherward.com/the-twelve/C12-40ADA1-S00B0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dwc5fca73c/images/WATCHES/C12-40ADA1-S00B0-B0/C12-40ADA1-S00B0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-40ADA1-S00B0-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Nordic Blue" }]
+    bracelets: [{ type: bracelet }]
+  - ref: C12-40ADA1-S00B1
+    website: https://www.christopherward.com/the-twelve/C12-40ADA1-S00B1-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw456780a5/images/WATCHES/C12-40ADA1-S00B1-B0/C12-40ADA1-S00B1-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-40ADA1-S00B1-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Glacier Blue" }]
+    bracelets: [{ type: rubber-strap }, { type: bracelet }]
+  - ref: C12-40ADA1-S00W0
+    website: https://www.christopherward.com/the-twelve/C12-40ADA1-S00W0-B0.html
+    officialPhoto:
+      src: https://www.christopherward.com/on/demandware.static/-/Sites-cw-master-catalog/default/dw611666b0/images/WATCHES/C12-40ADA1-S00W0-B0/C12-40ADA1-S00W0-B0_Picture_1.jpg
+      page: https://www.christopherward.com/the-twelve/C12-40ADA1-S00W0-B0.html
+      view: front
+    price: { amount: 1095, currency: GBP, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movement: "Sellita SW200-1"
+    calibre: sellita/sw200-1
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white }]
+    bracelets: [{ type: bracelet }, { type: rubber-strap }]
