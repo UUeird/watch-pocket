@@ -1,0 +1,191 @@
+name: "Spirit"
+line: longines/spirit
+style: pilot
+sources:
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-410-4-53-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-410-4-93-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-53-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-93-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-03-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-73-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-1-53-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-93-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-03-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-53-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-73-6
+  - https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-1-53-6
+references:
+  - ref: L3.410.4.53.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-410-4-53-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-410-4-53-6-43622c-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-410-4-53-6
+      view: front
+    price: { amount: 2850, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black matt" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.410.4.93.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-410-4-93-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-410-4-93-6-d2146a-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-410-4-93-6
+      view: front
+    price: { amount: 2850, currency: USD, year: 2026 }
+    caseSize: 37
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Blue sunray" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.810.4.53.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-53-6
+    price: { amount: 2550, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black matt" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.810.4.93.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-93-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-810-4-93-6-b8dfae-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-93-6
+      view: front
+    price: { amount: 2550, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Blue sunray" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.810.4.03.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-03-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-810-4-03-6-926b7e-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-03-6
+      view: front
+    price: { amount: 2850, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green, name: "Green matt" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.810.4.73.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-73-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-810-4-73-6-e210ae-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-4-73-6
+      view: front
+    price: { amount: 2550, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white, name: "Opaline ivory" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.810.1.53.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-1-53-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-810-1-53-6-f85099-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-810-1-53-6
+      view: front
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 40
+    metals: [titanium]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: gray, name: "Anthracite" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.811.4.93.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-93-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-811-4-93-6-664d88-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-93-6
+      view: front
+    price: { amount: 2650, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue, name: "Blue sunray" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.811.4.03.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-03-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-811-4-03-6-529b7b-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-03-6
+      view: front
+    price: { amount: 3000, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: green, name: "Green matt" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.811.4.53.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-53-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-811-4-53-6-2b99e5-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-53-6
+      view: front
+    price: { amount: 2650, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black matt" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.811.4.73.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-73-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-811-4-73-6-7a23cb-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-4-73-6
+      view: front
+    price: { amount: 2650, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: white, name: "Opaline ivory" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.811.1.53.6
+    website: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-1-53-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-l3-811-1-53-6-82a195-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-spirit-l3-811-1-53-6
+      view: front
+    price: { amount: 3700, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [titanium]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: gray, name: "Anthracite" }]
+    bracelets: [{ type: bracelet }]

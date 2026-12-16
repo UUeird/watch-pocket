@@ -1,0 +1,236 @@
+name: "Legend Diver"
+line: longines/legend-diver
+style: dive
+sources:
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-90-9
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-06-9
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-9
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-0
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-16-6
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-99-6
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-96-6
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-06-6
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-7
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-90-2
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-30-2
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-60-2
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-70-2
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-2-50-9
+  - https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-1-50-2
+references:
+  - ref: L3.764.4.90.9
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-90-9
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-90-9-ae5d02-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-90-9
+      view: front
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: blue, name: "Blue lacquered" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: L3.764.4.06.9
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-06-9
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-06-9-75c789-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-06-9
+      view: front
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: green, name: "Green lacquered" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: L3.764.4.50.9
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-9
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-50-9-138bcc-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-9
+      view: front
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: L3.764.4.50.0
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-0
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-50-0-08fe2d-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-0
+      view: front
+    price: { amount: 3500, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: leather-strap }]
+  - ref: L3.764.4.16.6
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-16-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-16-6-892f85-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-16-6
+      view: front
+    price: { amount: 3850, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: white, name: "White matt" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.764.4.99.6
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-99-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-99-6-c23fc4-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-99-6
+      view: front
+    price: { amount: 3850, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: gray, name: "Grey" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.764.4.96.6
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-96-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-96-6-5f0ac1-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-96-6
+      view: front
+    price: { amount: 3850, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: orange, name: "Terracotta" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.764.4.06.6
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-06-6
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-06-6-2c19d8-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-06-6
+      view: front
+    price: { amount: 3850, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: green, name: "Green lacquered" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.764.4.50.7
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-7
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-764-4-50-7-e543e2-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-764-4-50-7
+      view: front
+    price: { amount: 3850, currency: USD, year: 2026 }
+    caseSize: 39
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: bracelet }]
+  - ref: L3.774.4.90.2
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-90-2
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-774-4-90-2-444f4b-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-90-2
+      view: front
+    price: { amount: 2850, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: blue }]
+    bracelets: [{ type: leather-strap }]
+  - ref: L3.774.4.30.2
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-30-2
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-774-4-30-2-ffdcdd-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-30-2
+      view: front
+    price: { amount: 2850, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: champagne, name: "Beige" }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: L3.774.4.60.2
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-60-2
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-774-4-60-2-8a010c-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-60-2
+      view: front
+    price: { amount: 2850, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: brown }]
+    bracelets: [{ type: leather-strap }]
+  - ref: L3.774.4.70.2
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-70-2
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-774-4-70-2-80d0fd-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-4-70-2
+      view: front
+    price: { amount: 2850, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [steel]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: gray, name: "Grey" }]
+    bracelets: [{ type: fabric-strap }]
+  - ref: L3.774.2.50.9
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-2-50-9
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-l3-774-2-50-9-6fbaea-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-2-50-9
+      view: front
+    price: { amount: 3200, currency: USD, year: 2026 }
+    caseSize: 42
+    caseColors: [{ color: black, name: "Black PVD" }]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    complications: [date]
+    dials: [{ color: black, name: "Black lacquered" }]
+    bracelets: [{ type: rubber-strap }]
+  - ref: L3.774.1.50.2
+    name: "Bronze"
+    website: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-1-50-2
+    officialPhoto:
+      src: https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-legend-diver-bronze-l3-774-1-50-2-f9c8f6-hero.png
+      page: https://www.longines.com/en-us/p/watch-longines-legend-diver-l3-774-1-50-2
+      view: front
+    price: { amount: 3550, currency: USD, year: 2026 }
+    caseSize: 42
+    metals: [bronze]
+    crystal: sapphire
+    movementType: mechanical
+    winding: automatic
+    dials: [{ color: green }]
+    bracelets: [{ type: leather-strap }, { type: fabric-strap }]
