@@ -1,4 +1,9 @@
 name: Orient
+logo: ../logos/orient.svg
+logomark: ../logos/orient-logomark.svg
+logoCredit:
+  source: https://orient-watch.com/en/
+  license: © Orient
 origin: Japan
 periods: [{ from: 1950 }]
 segment: budget
