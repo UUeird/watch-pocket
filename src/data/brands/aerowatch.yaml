@@ -3,6 +3,10 @@ logo: ../logos/aerowatch.svg
 logoCredit:
   source: https://www.aerowatch.com/en/
   license: © Aerowatch
+logomark: ../logos/aerowatch-logomark.svg
+logomarkCredit:
+  source: https://www.aerowatch.com/en/
+  license: © Aerowatch
 origin: Switzerland
 periods: [{ from: 1910 }]
 segment: mid-range

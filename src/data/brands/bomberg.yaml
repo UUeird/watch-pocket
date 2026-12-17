@@ -3,6 +3,10 @@ logo: ../logos/bomberg.png
 logoCredit:
   source: https://bombergwatches.com/
   license: © Bomberg
+logomark: ../logos/bomberg-logomark.png
+logomarkCredit:
+  source: https://bombergwatches.com/
+  license: © Bomberg
 origin: Switzerland
 status: active
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/accendo.png
 logoCredit:
   source: https://www.accendo.com.hk/
   license: © Accendo
+logomark: ../logos/accendo-logomark.png
+logomarkCredit:
+  source: https://www.accendo.com.hk/
+  license: © Accendo
 origin: Hong Kong
 periods: [{ from: 1987 }]
 website: https://www.accendo.com.hk

@@ -3,6 +3,10 @@ logo: ../logos/appella.jpg
 logoCredit:
   source: https://appellawatches.ch/en/
   license: © Appella
+logomark: ../logos/appella-logomark.png
+logomarkCredit:
+  source: https://appellawatches.ch/en/
+  license: © Appella
 origin: Switzerland
 periods: [{ from: 1943 }]
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/aerotec.png
 logoCredit:
   source: https://aerotecwatches.com/
   license: © Aerotec
+logomark: ../logos/aerotec-logomark.png
+logomarkCredit:
+  source: https://aerotecwatches.com/
+  license: © Aerotec
 status: active
 segment: mid-range
 makes: [mechanical-watches]

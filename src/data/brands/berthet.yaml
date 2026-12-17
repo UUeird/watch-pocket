@@ -3,6 +3,10 @@ logo: ../logos/berthet.webp
 logoCredit:
   source: https://www.berthet.com/
   license: © Berthet
+logomark: ../logos/berthet-logomark.png
+logomarkCredit:
+  source: https://www.berthet.com/
+  license: © Berthet
 origin: France
 periods: [{ from: 1888 }]
 website: https://www.berthet.com

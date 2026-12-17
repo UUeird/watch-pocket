@@ -3,6 +3,10 @@ logo: ../logos/bohen.png
 logoCredit:
   source: https://www.bohen-watches.com/en
   license: © Bohen
+logomark: ../logos/bohen-logomark.png
+logomarkCredit:
+  source: https://www.bohen-watches.com/en
+  license: © Bohen
 periods: [{ from: 2021 }]
 website: https://www.bohen-watches.com
 sources:

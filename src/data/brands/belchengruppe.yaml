@@ -3,6 +3,10 @@ logo: ../logos/belchengruppe.svg
 logoCredit:
   source: https://www.belchengruppe.ch/
   license: © Belchengruppe
+logomark: ../logos/belchengruppe-logomark.svg
+logomarkCredit:
+  source: https://www.belchengruppe.ch/
+  license: © Belchengruppe
 origin: Switzerland
 periods: [{ from: 2020 }]
 segment: luxury

@@ -3,6 +3,10 @@ logo: ../logos/aevig.png
 logoCredit:
   source: https://aevig.com/
   license: © Aevig
+logomark: ../logos/aevig-logomark.png
+logomarkCredit:
+  source: https://aevig.com/
+  license: © Aevig
 origin: Netherlands
 periods: [{ from: 2013 }]
 segment: mid-range

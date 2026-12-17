@@ -3,6 +3,10 @@ logo: ../logos/aventi.png
 logoCredit:
   source: https://www.aventi.com/
   license: © Aventi
+logomark: ../logos/aventi-logomark.png
+logomarkCredit:
+  source: https://www.aventi.com/
+  license: © Aventi
 status: active
 website: https://www.aventi.com
 sources:

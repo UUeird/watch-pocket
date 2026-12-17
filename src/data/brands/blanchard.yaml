@@ -3,6 +3,10 @@ logo: ../logos/blanchard.png
 logoCredit:
   source: https://blanchardwatchco.com/
   license: © Blanchard
+logomark: ../logos/blanchard-logomark.png
+logomarkCredit:
+  source: https://blanchardwatchco.com/
+  license: © Blanchard
 origin: United States
 status: active
 segment: mid-range

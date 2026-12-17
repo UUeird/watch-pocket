@@ -3,6 +3,10 @@ logo: ../logos/alcadus.png
 logoCredit:
   source: https://alcadus.com/
   license: © Alcadus
+logomark: ../logos/alcadus-logomark.png
+logomarkCredit:
+  source: https://alcadus.com/
+  license: © Alcadus
 periods: [{ from: 2018 }]
 segment: mid-range
 makes: [mechanical-watches]

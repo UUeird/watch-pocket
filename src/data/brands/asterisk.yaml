@@ -3,6 +3,10 @@ logo: ../logos/asterisk.svg
 logoCredit:
   source: https://asteriskwatches.com/
   license: © Asterisk
+logomark: ../logos/asterisk-logomark.svg
+logomarkCredit:
+  source: https://asteriskwatches.com/
+  license: © Asterisk
 status: active
 segment: mid-range
 makes: [mechanical-watches]
