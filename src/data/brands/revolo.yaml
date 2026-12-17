@@ -1,4 +1,8 @@
 name: Revolo
+logo: ../logos/revolo.png
+logoCredit:
+  source: http://www.revolo-watches.com/en
+  license: © Revolo
 periods: [{ from: 2016 }]
 website: http://www.revolo-watches.com
 sources:

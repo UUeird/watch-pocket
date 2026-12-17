@@ -1,4 +1,8 @@
 name: Schaffen
+logo: ../logos/schaffen.jpg
+logoCredit:
+  source: https://www.schaffenwatches.com/
+  license: © Schaffen
 status: active
 makes: [mechanical-watches]
 website: https://www.schaffenwatches.com

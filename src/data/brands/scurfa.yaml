@@ -1,4 +1,8 @@
 name: Scurfa
+logo: ../logos/scurfa.svg
+logoCredit:
+  source: https://www.scurfawatches.com/
+  license: © Scurfa
 origin: United Kingdom
 periods: [{ from: 2013 }]
 segment: mid-range

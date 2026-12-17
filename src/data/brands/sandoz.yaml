@@ -1,4 +1,8 @@
 name: Sandoz
+logo: ../logos/sandoz.png
+logoCredit:
+  source: https://www.sandoz.es/
+  license: © Sandoz
 periods: [{ from: 1870 }]
 makes: [quartz-watches]
 website: https://www.sandoz.es

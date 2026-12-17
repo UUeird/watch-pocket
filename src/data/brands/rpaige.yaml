@@ -1,4 +1,8 @@
 name: Rpaige
+logo: ../logos/rpaige.png
+logoCredit:
+  source: https://www.rpaigewatch.com/
+  license: © Rpaige
 origin: United States
 status: active
 segment: mid-range

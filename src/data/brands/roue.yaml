@@ -1,4 +1,8 @@
 name: Roue
+logo: ../logos/roue.svg
+logoCredit:
+  source: https://rouewatch.com/
+  license: © Roue
 origin: United States
 periods: [{ from: 2017 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Riskers
+logo: ../logos/riskers.png
+logoCredit:
+  source: https://riskers-watches.com/
+  license: © Riskers
 origin: France
 status: active
 makes: [mechanical-watches, quartz-watches]

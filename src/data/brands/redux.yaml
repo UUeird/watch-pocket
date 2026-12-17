@@ -1,4 +1,8 @@
 name: Redux
+logo: ../logos/redux.png
+logoCredit:
+  source: https://reduxwatch.com/
+  license: © Redux
 origin: United States
 periods: [{ from: 2012 }]
 segment: mid-range

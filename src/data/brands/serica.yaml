@@ -1,4 +1,8 @@
 name: Serica
+logo: ../logos/serica.png
+logoCredit:
+  source: https://serica-watches.com/
+  license: © Serica
 origin: France
 periods: [{ from: 2019 }]
 segment: mid-range

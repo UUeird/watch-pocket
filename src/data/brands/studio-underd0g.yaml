@@ -1,4 +1,8 @@
 name: Studio Underd0g
+logo: ../logos/studio-underd0g.svg
+logoCredit:
+  source: https://underd0g.com/
+  license: © Studio Underd0g
 origin: United Kingdom
 periods: [{ from: 2021 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: RZE
+logo: ../logos/rze.png
+logoCredit:
+  source: https://rzewatches.com/
+  license: © RZE
 origin: Singapore
 periods: [{ from: 2020 }]
 segment: mid-range

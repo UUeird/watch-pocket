@@ -1,4 +1,8 @@
 name: Solios
+logo: ../logos/solios.svg
+logoCredit:
+  source: https://www.solioswatches.com/password
+  license: © Solios
 origin: Canada
 periods: [{ from: 2019 }]
 segment: mid-range

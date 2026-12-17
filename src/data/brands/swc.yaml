@@ -1,4 +1,8 @@
 name: SWC
+logo: ../logos/swc.jpg
+logoCredit:
+  source: https://swcusa.com/
+  license: © SWC
 origin: Switzerland
 periods: [{ from: 1996 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Raconteur
+logo: ../logos/raconteur.png
+logoCredit:
+  source: https://raconteurwatches.com/
+  license: © Raconteur
 origin: Sweden
 status: active
 segment: mid-range

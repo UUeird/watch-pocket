@@ -1,4 +1,8 @@
 name: Sila
+logo: ../logos/sila.png
+logoCredit:
+  source: https://sila-paris.com/
+  license: © Sila
 origin: France
 periods: [{ from: 2016 }]
 website: https://sila-paris.com

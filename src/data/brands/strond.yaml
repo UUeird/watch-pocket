@@ -1,4 +1,8 @@
 name: Strond
+logo: ../logos/strond.png
+logoCredit:
+  source: https://www.stronduk.com/?currency=USD
+  license: © Strond
 origin: United Kingdom
 periods: [{ from: 2020 }]
 segment: mid-range

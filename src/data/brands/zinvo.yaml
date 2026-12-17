@@ -1,4 +1,8 @@
 name: Zinvo
+logo: ../logos/zinvo.svg
+logoCredit:
+  source: https://zinvo.us/
+  license: © Zinvo
 periods: [{ from: 2014 }]
 segment: mid-range
 makes: [mechanical-watches]

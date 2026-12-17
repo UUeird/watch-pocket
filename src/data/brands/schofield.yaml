@@ -1,4 +1,8 @@
 name: Schofield
+logo: ../logos/schofield.svg
+logoCredit:
+  source: https://schofieldwatchcompany.com/
+  license: © Schofield
 origin: United Kingdom
 periods: [{ from: 2011 }]
 makes: [mechanical-watches]

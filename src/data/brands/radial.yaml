@@ -1,4 +1,8 @@
 name: Radial
+logo: ../logos/radial.png
+logoCredit:
+  source: https://radial-watch.com/en
+  license: © Radial
 status: active
 segment: mid-range
 makes: [mechanical-watches]

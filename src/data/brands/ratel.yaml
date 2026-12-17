@@ -1,4 +1,8 @@
 name: Ratel
+logo: ../logos/ratel.png
+logoCredit:
+  source: https://ratelgeneve.com/
+  license: © Ratel
 origin: Switzerland
 status: active
 makes: [mechanical-watches]

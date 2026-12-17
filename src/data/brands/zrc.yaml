@@ -1,4 +1,8 @@
 name: ZRC
+logo: ../logos/zrc.svg
+logoCredit:
+  source: https://zrc1904.com/
+  license: © ZRC
 origin: Switzerland
 periods: [{ from: 1904 }]
 segment: luxury

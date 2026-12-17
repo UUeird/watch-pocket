@@ -1,4 +1,8 @@
 name: RSW
+logo: ../logos/rsw.png
+logoCredit:
+  source: https://rswswiss.com/?v=dff7aa0c1b16
+  license: © RSW
 origin: Switzerland
 status: active
 website: https://rswswiss.com

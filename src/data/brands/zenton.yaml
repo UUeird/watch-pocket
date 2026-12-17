@@ -1,4 +1,8 @@
 name: Zenton
+logo: ../logos/zenton.jpg
+logoCredit:
+  source: https://www.zentonwatches.com/
+  license: © Zenton
 origin: Hong Kong
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Svalbard
+logo: ../logos/svalbard.png
+logoCredit:
+  source: https://svalbard.watch/
+  license: © Svalbard
 status: active
 makes: [mechanical-watches]
 website: https://svalbard.watch

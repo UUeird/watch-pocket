@@ -1,4 +1,8 @@
 name: Reiser
+logo: ../logos/reiser.png
+logoCredit:
+  source: https://www.reiserwatches.com/
+  license: © Reiser
 origin: Germany
 periods: [{ from: 2019 }]
 segment: mid-range
