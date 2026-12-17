@@ -1,4 +1,8 @@
 name: Doplr
+logo: ../logos/doplr.png
+logoCredit:
+  source: https://doplr-watch.fr/
+  license: © Doplr
 periods: [{ from: 2016 }]
 website: https://doplr-watch.fr
 sources:

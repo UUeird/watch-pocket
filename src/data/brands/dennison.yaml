@@ -1,4 +1,8 @@
 name: Dennison
+logo: ../logos/dennison.svg
+logoCredit:
+  source: https://dennisonwatch.com/
+  license: © Dennison
 origin: United Kingdom
 segment: mid-range
 makes: [quartz-watches]

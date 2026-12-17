@@ -1,4 +1,8 @@
 name: Dietrich
+logo: ../logos/dietrich.png
+logoCredit:
+  source: https://dietrich.com/
+  license: © Dietrich
 status: active
 segment: mid-range
 website: https://dietrich.com

@@ -1,4 +1,8 @@
 name: Dryden
+logo: ../logos/dryden.png
+logoCredit:
+  source: https://drydenwatchco.com/
+  license: © Dryden
 origin: United States
 status: active
 segment: mid-range

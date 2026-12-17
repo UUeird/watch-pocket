@@ -1,4 +1,8 @@
 name: DuFa
+logo: ../logos/dufa.png
+logoCredit:
+  source: https://www.deutsche-uhrenfabrik.de/
+  license: © DuFa
 origin: Germany
 status: active
 segment: budget

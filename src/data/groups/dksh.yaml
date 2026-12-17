@@ -1,4 +1,8 @@
 name: DKSH
+logo: ../logos/dksh.png
+logoCredit:
+  source: https://www.dksh.com/us-en/home
+  license: © DKSH
 country: Switzerland
 control: public
 website: https://www.dksh.com

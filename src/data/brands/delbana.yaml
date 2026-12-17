@@ -1,4 +1,8 @@
 name: Delbana
+logo: ../logos/delbana.png
+logoCredit:
+  source: https://delbana.ch/
+  license: © Delbana
 origin: Switzerland
 periods: [{ from: 1931 }]
 segment: mid-range

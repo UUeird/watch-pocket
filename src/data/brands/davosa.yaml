@@ -1,4 +1,8 @@
 name: Davosa
+logo: ../logos/davosa.jpg
+logoCredit:
+  source: https://www.davosa-france.com/
+  license: © Davosa
 origin: Switzerland
 status: active
 segment: mid-range

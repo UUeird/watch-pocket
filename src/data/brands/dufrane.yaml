@@ -1,4 +1,8 @@
 name: DuFrane
+logo: ../logos/dufrane.png
+logoCredit:
+  source: https://www.dufranewatches.com/
+  license: © DuFrane
 origin: United States
 periods: [{ from: 2016 }]
 segment: mid-range

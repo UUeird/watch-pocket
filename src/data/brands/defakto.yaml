@@ -1,4 +1,8 @@
 name: Defakto
+logo: ../logos/defakto.svg
+logoCredit:
+  source: https://www.defakto-watches.com/
+  license: © Defakto
 origin: Germany
 periods: [{ from: 2009 }]
 makes: [mechanical-watches, quartz-watches]
