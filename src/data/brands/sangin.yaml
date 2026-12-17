@@ -1,4 +1,8 @@
 name: Sangin
+logo: ../logos/sangin.svg
+logoCredit:
+  source: https://sangininstruments.com/
+  license: © Sangin
 origin: United States
 status: active
 segment: mid-range

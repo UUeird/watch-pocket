@@ -1,4 +1,8 @@
 name: Wilbur
+logo: ../logos/wilbur.webp
+logoCredit:
+  source: https://www.wilburco.com/
+  license: © Wilbur
 origin: United States
 periods: [{ from: 2020 }]
 segment: luxury

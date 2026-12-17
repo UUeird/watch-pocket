@@ -1,4 +1,8 @@
 name: Laine
+logo: ../logos/laine.jpg
+logoCredit:
+  source: https://www.lainewatches.com/
+  license: © Laine
 origin: Switzerland
 periods: [{ from: 2016 }]
 segment: luxury

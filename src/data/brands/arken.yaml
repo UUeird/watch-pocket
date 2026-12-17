@@ -1,4 +1,8 @@
 name: Arken
+logo: ../logos/arken.webp
+logoCredit:
+  source: https://arken.uk/
+  license: © Arken
 status: active
 website: https://arken.uk
 sources:

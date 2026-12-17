@@ -1,4 +1,8 @@
 name: OLTO-8
+logo: ../logos/olto-8.png
+logoCredit:
+  source: https://olto-8.com/
+  license: © OLTO-8
 periods: [{ from: 2018 }]
 segment: mid-range
 makes: [mechanical-watches]

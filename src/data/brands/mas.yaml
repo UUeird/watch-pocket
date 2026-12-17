@@ -1,4 +1,8 @@
 name: MAS
+logo: ../logos/mas.jpg
+logoCredit:
+  source: https://www.maswatch.com/
+  license: © MAS
 origin: Australia
 periods: [{ from: 2019 }]
 website: https://www.maswatch.com

@@ -1,4 +1,8 @@
 name: Haldimann
+logo: ../logos/haldimann.svg
+logoCredit:
+  source: https://www.haldimann.swiss/en/
+  license: © Haldimann
 origin: Switzerland
 periods: [{ from: 1991 }]
 segment: haute

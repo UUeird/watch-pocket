@@ -1,4 +1,8 @@
 name: Cadola
+logo: ../logos/cadola.png
+logoCredit:
+  source: https://cadola1946.com/
+  license: © Cadola
 status: active
 segment: budget
 makes: [mechanical-watches, quartz-watches]

@@ -1,4 +1,8 @@
 name: Alsta
+logo: ../logos/alsta.png
+logoCredit:
+  source: https://alstawatch.com/en-us
+  license: © Alsta
 status: active
 segment: mid-range
 website: https://alstawatch.com

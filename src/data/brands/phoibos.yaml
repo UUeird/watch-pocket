@@ -1,4 +1,8 @@
 name: Phoibos
+logo: ../logos/phoibos.jpg
+logoCredit:
+  source: https://phoiboswatch.com/
+  license: © Phoibos
 origin: Hong Kong
 periods: [{ from: 2014 }]
 segment: mid-range

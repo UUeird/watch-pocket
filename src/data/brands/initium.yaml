@@ -1,4 +1,8 @@
 name: Initium
+logo: ../logos/initium.svg
+logoCredit:
+  source: https://initium.swiss/
+  license: © Initium
 origin: Switzerland
 periods: [{ from: 2015 }]
 segment: mid-range

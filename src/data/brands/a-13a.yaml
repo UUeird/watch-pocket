@@ -1,4 +1,8 @@
 name: A-13A
+logo: ../logos/a-13a.png
+logoCredit:
+  source: https://www.a-13a.com/shop/en/
+  license: © A-13A
 origin: Italy
 status: active
 makes: [mechanical-watches]

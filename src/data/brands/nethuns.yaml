@@ -1,4 +1,8 @@
 name: Nethuns
+logo: ../logos/nethuns.png
+logoCredit:
+  source: http://www.nethunswatch.com/
+  license: © Nethuns
 status: active
 website: http://www.nethunswatch.com
 sources:

@@ -1,4 +1,8 @@
 name: Zeroo
+logo: ../logos/zeroo.png
+logoCredit:
+  source: https://zerootime.com/en-global
+  license: © Zeroo
 origin: Japan
 periods: [{ from: 2017 }]
 segment: mid-range

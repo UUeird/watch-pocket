@@ -1,4 +1,8 @@
 name: Bruvik
+logo: ../logos/bruvik.png
+logoCredit:
+  source: https://bruviktime.com/
+  license: © Bruvik
 origin: Norway
 periods: [{ from: 2009 }]
 segment: mid-range

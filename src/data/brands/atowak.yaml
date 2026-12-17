@@ -1,4 +1,8 @@
 name: Atowak
+logo: ../logos/atowak.png
+logoCredit:
+  source: https://atowak.com/
+  license: © Atowak
 status: active
 segment: mid-range
 makes: [mechanical-watches]

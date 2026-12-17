@@ -1,4 +1,8 @@
 name: Orion
+logo: ../logos/orion.webp
+logoCredit:
+  source: https://orionwatch.com/
+  license: © Orion
 origin: United States
 status: active
 website: https://orionwatch.com

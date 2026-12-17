@@ -1,4 +1,8 @@
 name: Abingdon
+logo: ../logos/abingdon.png
+logoCredit:
+  source: https://abingdonco.com/
+  license: © Abingdon
 origin: United States
 status: active
 website: https://abingdonco.com

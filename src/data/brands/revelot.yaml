@@ -1,4 +1,8 @@
 name: Revelot
+logo: ../logos/revelot.png
+logoCredit:
+  source: https://www.revelot.com/
+  license: © Revelot
 origin: United States
 periods: [{ from: 2017 }]
 segment: mid-range

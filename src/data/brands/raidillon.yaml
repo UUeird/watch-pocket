@@ -1,4 +1,8 @@
 name: Raidillon
+logo: ../logos/raidillon.webp
+logoCredit:
+  source: https://www.raidillon-watches.com/
+  license: © Raidillon
 origin: Belgium
 periods: [{ from: 2001 }]
 website: https://www.raidillon-watches.com

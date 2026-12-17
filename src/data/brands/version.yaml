@@ -1,4 +1,8 @@
 name: Version
+logo: ../logos/version.svg
+logoCredit:
+  source: https://versionwatches.com/?shpxid=b6ad2a7c-b4f0-49c8-aa90-58011dbc9928
+  license: © Version
 periods: [{ from: 2024 }]
 segment: mid-range
 makes: [mechanical-watches]

@@ -1,4 +1,8 @@
 name: Omnis
+logo: ../logos/omnis.png
+logoCredit:
+  source: https://omnis-watches.com/en
+  license: © Omnis
 origin: France
 periods: [{ from: 2023 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Maxima
+logo: ../logos/maxima.webp
+logoCredit:
+  source: https://www.maximawatches.com/
+  license: © Maxima
 origin: India
 periods: [{ from: 1996 }]
 segment: budget

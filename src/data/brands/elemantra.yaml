@@ -1,4 +1,8 @@
 name: Elemantra
+logo: ../logos/elemantra.png
+logoCredit:
+  source: https://elemantra.ch/en/
+  license: © Elemantra
 status: active
 website: https://elemantra.ch
 sources:

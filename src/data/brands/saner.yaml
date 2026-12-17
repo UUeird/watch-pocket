@@ -1,4 +1,8 @@
 name: Saner
+logo: ../logos/saner.png
+logoCredit:
+  source: https://saner-watches.ch/
+  license: © Saner
 periods: [{ from: 1970 }]
 segment: mid-range
 website: https://saner-watches.ch

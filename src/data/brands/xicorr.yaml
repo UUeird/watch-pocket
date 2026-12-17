@@ -1,4 +1,8 @@
 name: Xicorr
+logo: ../logos/xicorr.png
+logoCredit:
+  source: https://shop.xicorr.com/
+  license: © Xicorr
 origin: Poland
 status: active
 segment: mid-range

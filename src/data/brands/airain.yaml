@@ -1,4 +1,8 @@
 name: Airain
+logo: ../logos/airain.png
+logoCredit:
+  source: https://www.airain.com/
+  license: © Airain
 periods: [{ from: 1934 }]
 segment: luxury
 makes: [mechanical-watches]

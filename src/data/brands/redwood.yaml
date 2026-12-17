@@ -1,4 +1,8 @@
 name: Redwood
+logo: ../logos/redwood.png
+logoCredit:
+  source: https://www.redwoodwatches.com/
+  license: © Redwood
 origin: Canada
 periods: [{ from: 2014 }]
 segment: mid-range

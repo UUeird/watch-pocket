@@ -1,4 +1,8 @@
 name: Cvstos
+logo: ../logos/cvstos.svg
+logoCredit:
+  source: http://www.cvstos.com/
+  license: © Cvstos
 origin: Switzerland
 periods: [{ from: 2005 }]
 segment: luxury

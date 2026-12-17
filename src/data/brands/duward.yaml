@@ -1,4 +1,8 @@
 name: Duward
+logo: ../logos/duward.png
+logoCredit:
+  source: https://duward.com/
+  license: © Duward
 origin: Spain
 status: active
 segment: budget

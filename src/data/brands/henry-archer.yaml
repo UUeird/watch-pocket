@@ -1,4 +1,8 @@
 name: Henry Archer
+logo: ../logos/henry-archer.png
+logoCredit:
+  source: https://henryarcher.com/en-us
+  license: © Henry Archer
 status: active
 segment: mid-range
 makes: [mechanical-watches]

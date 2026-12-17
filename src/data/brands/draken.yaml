@@ -1,4 +1,8 @@
 name: Draken
+logo: ../logos/draken.png
+logoCredit:
+  source: https://www.drakenwatches.com/
+  license: © Draken
 origin: New Zealand
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Kronos
+logo: ../logos/kronos.svg
+logoCredit:
+  source: https://www.kronos.es/
+  license: © Kronos
 status: active
 website: https://www.kronos.es
 sources:

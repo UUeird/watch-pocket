@@ -1,4 +1,8 @@
 name: Cincinnati
+logo: ../logos/cincinnati.png
+logoCredit:
+  source: https://cincinnatiwatch.com/
+  license: © Cincinnati
 origin: United States
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Dewitt
+logo: ../logos/dewitt.jpg
+logoCredit:
+  source: https://dewitt.ch/
+  license: © Dewitt
 origin: Switzerland
 periods: [{ from: 2003 }]
 segment: luxury

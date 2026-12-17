@@ -1,4 +1,8 @@
 name: Cyrus
+logo: ../logos/cyrus.svg
+logoCredit:
+  source: https://cyrus-watches.ch/
+  license: © Cyrus
 origin: Switzerland
 periods: [{ from: 2010 }]
 makes: [mechanical-watches]

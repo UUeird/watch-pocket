@@ -1,4 +1,8 @@
 name: Farquhar
+logo: ../logos/farquhar.png
+logoCredit:
+  source: https://www.farquharwatchco.com/
+  license: © Farquhar
 status: active
 segment: mid-range
 makes: [mechanical-watches]

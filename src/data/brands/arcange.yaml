@@ -1,4 +1,8 @@
 name: Arcange
+logo: ../logos/arcange.png
+logoCredit:
+  source: https://arcange-watches.com/
+  license: © Arcange
 origin: France
 status: active
 segment: mid-range

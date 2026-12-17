@@ -1,4 +1,8 @@
 name: Hoffman
+logo: ../logos/hoffman.png
+logoCredit:
+  source: https://hoffmanwatches.com/
+  license: © Hoffman
 origin: United States
 periods: [{ from: 2016 }]
 segment: mid-range

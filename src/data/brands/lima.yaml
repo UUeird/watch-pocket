@@ -1,4 +1,8 @@
 name: Lima
+logo: ../logos/lima.svg
+logoCredit:
+  source: https://us.limawatch.com/
+  license: © Lima
 origin: Indonesia
 periods: [{ from: 2014 }]
 segment: mid-range

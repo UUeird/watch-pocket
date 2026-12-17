@@ -1,4 +1,8 @@
 name: Sternglas
+logo: ../logos/sternglas.svg
+logoCredit:
+  source: https://www.sternglas.com/
+  license: © Sternglas
 origin: Germany
 periods: [{ from: 2016 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Bexei
+logo: ../logos/bexei.svg
+logoCredit:
+  source: https://www.bexei.hu/
+  license: © Bexei
 origin: Hungary
 status: active
 makes: [mechanical-watches]

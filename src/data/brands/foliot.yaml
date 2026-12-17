@@ -1,4 +1,8 @@
 name: Foliot
+logo: ../logos/foliot.png
+logoCredit:
+  source: https://www.foliotwatches.com/
+  license: © Foliot
 origin: United States
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Typsim
+logo: ../logos/typsim.webp
+logoCredit:
+  source: https://www.typsim.com/
+  license: © Typsim
 origin: United States
 periods: [{ from: 2019 }]
 website: https://www.typsim.com

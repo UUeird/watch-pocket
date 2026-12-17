@@ -1,4 +1,8 @@
 name: Masterblock
+logo: ../logos/masterblock.png
+logoCredit:
+  source: https://www.masterblock.ch/
+  license: © Masterblock
 origin: Switzerland
 periods: [{ from: 2018 }]
 makes: [mechanical-watches]

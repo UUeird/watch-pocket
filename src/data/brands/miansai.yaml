@@ -1,4 +1,8 @@
 name: Miansai
+logo: ../logos/miansai.png
+logoCredit:
+  source: https://www.miansai.com/
+  license: © Miansai
 origin: United States
 periods: [{ from: 2008 }]
 website: https://www.miansai.com

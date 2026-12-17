@@ -1,4 +1,8 @@
 name: Tzoumy
+logo: ../logos/tzoumy.png
+logoCredit:
+  source: https://tzoumy.ch/
+  license: © Tzoumy
 status: active
 segment: mid-range
 makes: [mechanical-watches]

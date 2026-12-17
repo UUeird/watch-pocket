@@ -1,4 +1,8 @@
 name: Ligure
+logo: ../logos/ligure.png
+logoCredit:
+  source: https://www.ligurewatches.com/
+  license: © Ligure
 origin: Switzerland
 status: active
 segment: mid-range

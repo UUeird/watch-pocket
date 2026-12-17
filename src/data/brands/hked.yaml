@@ -1,4 +1,8 @@
 name: HKED
+logo: ../logos/hked.jpg
+logoCredit:
+  source: https://www.hkedwatches.com/
+  license: © HKED
 status: active
 segment: mid-range
 makes: [mechanical-watches]

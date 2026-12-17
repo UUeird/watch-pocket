@@ -1,4 +1,8 @@
 name: Kollokium
+logo: ../logos/kollokium.png
+logoCredit:
+  source: https://kollokium.com/
+  license: © Kollokium
 origin: Switzerland
 periods: [{ from: 2020 }]
 segment: luxury

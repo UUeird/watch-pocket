@@ -1,4 +1,8 @@
 name: Augarde
+logo: ../logos/augarde.png
+logoCredit:
+  source: https://augarde.com/password
+  license: © Augarde
 website: https://augarde.com
 sources:
   - https://www.dialicious.com/en/augarde

@@ -1,4 +1,8 @@
 name: Shoreham
+logo: ../logos/shoreham.png
+logoCredit:
+  source: https://www.shorehamwatches.com/
+  license: © Shoreham
 status: active
 makes: [mechanical-watches]
 website: https://www.shorehamwatches.com

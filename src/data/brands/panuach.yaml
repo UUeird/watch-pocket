@@ -1,4 +1,8 @@
 name: Panuach
+logo: ../logos/panuach.png
+logoCredit:
+  source: https://panuach.com/
+  license: © Panuach
 status: active
 segment: budget
 website: https://panuach.com

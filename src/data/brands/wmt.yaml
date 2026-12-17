@@ -1,4 +1,8 @@
 name: WMT
+logo: ../logos/wmt.png
+logoCredit:
+  source: https://wmtwatches.com/
+  license: © WMT
 status: active
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

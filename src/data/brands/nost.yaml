@@ -1,4 +1,8 @@
 name: Nost
+logo: ../logos/nost.webp
+logoCredit:
+  source: https://nost-store.com/
+  license: © Nost
 status: active
 website: https://nost-store.com
 sources:

@@ -1,4 +1,8 @@
 name: Vaucanson
+logo: ../logos/vaucanson.png
+logoCredit:
+  source: https://vaucanson.com/
+  license: © Vaucanson
 status: active
 segment: mid-range
 website: https://vaucanson.com

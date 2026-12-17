@@ -1,4 +1,8 @@
 name: Puredial
+logo: ../logos/puredial.webp
+logoCredit:
+  source: http://www.puredial.com/
+  license: © Puredial
 status: active
 website: http://www.puredial.com
 sources:

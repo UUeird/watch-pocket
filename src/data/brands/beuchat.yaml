@@ -1,4 +1,8 @@
 name: Beuchat
+logo: ../logos/beuchat.webp
+logoCredit:
+  source: https://beuchat.com/
+  license: © Beuchat
 periods: [{ from: 1904 }]
 segment: budget
 makes: [mechanical-watches, quartz-watches]

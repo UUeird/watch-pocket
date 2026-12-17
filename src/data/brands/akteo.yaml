@@ -1,4 +1,8 @@
 name: Akteo
+logo: ../logos/akteo.png
+logoCredit:
+  source: https://akteo.site/en/
+  license: © Akteo
 status: active
 website: https://akteo.site
 sources:

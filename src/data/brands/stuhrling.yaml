@@ -1,4 +1,8 @@
 name: Stuhrling
+logo: ../logos/stuhrling.png
+logoCredit:
+  source: https://stuhrling.com/
+  license: © Stuhrling
 origin: United States
 status: active
 segment: budget

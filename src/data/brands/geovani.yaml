@@ -1,4 +1,8 @@
 name: Geovani
+logo: ../logos/geovani.png
+logoCredit:
+  source: https://geovaniwatch.com/
+  license: © Geovani
 origin: Switzerland
 periods: [{ from: 2003 }]
 segment: mid-range

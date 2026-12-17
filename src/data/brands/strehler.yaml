@@ -1,4 +1,8 @@
 name: Strehler
+logo: ../logos/strehler.png
+logoCredit:
+  source: https://strehler.watch/
+  license: © Strehler
 origin: Switzerland
 periods: [{ from: 2023 }]
 website: https://strehler.watch

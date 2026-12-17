@@ -1,4 +1,8 @@
 name: Sequent
+logo: ../logos/sequent.png
+logoCredit:
+  source: https://sequentworld.com/en-us
+  license: © Sequent
 origin: Switzerland
 status: active
 website: https://sequentworld.com

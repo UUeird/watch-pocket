@@ -1,4 +1,8 @@
 name: DeLaCour
+logo: ../logos/delacour.png
+logoCredit:
+  source: https://www.delacour.ch/
+  license: © DeLaCour
 status: active
 makes: [mechanical-watches]
 website: https://www.delacour.ch

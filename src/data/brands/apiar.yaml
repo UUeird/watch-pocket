@@ -1,4 +1,8 @@
 name: Apiar
+logo: ../logos/apiar.svg
+logoCredit:
+  source: https://apiar.co.uk/
+  license: © Apiar
 origin: United Kingdom
 status: active
 website: https://apiar.co.uk

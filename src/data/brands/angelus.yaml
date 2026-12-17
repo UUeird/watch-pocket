@@ -1,4 +1,8 @@
 name: Angelus
+logo: ../logos/angelus.svg
+logoCredit:
+  source: https://angelus-watches.com/
+  license: © Angelus
 origin: Switzerland
 periods: [{ from: 1891 }]
 segment: luxury

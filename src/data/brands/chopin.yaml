@@ -1,4 +1,8 @@
 name: Chopin
+logo: ../logos/chopin.svg
+logoCredit:
+  source: https://chopinwatches.com/
+  license: © Chopin
 origin: Switzerland
 periods: [{ from: 1902 }]
 website: https://chopinwatches.com

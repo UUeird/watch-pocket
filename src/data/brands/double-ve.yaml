@@ -1,4 +1,8 @@
 name: Double-Vé
+logo: ../logos/double-ve.png
+logoCredit:
+  source: https://double-ve.ch/
+  license: © Double-Vé
 origin: Switzerland
 periods: [{ from: 2018 }]
 website: https://double-ve.ch

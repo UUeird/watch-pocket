@@ -1,4 +1,8 @@
 name: Hvilina
+logo: ../logos/hvilina.png
+logoCredit:
+  source: https://hvilina.com/
+  license: © Hvilina
 status: active
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

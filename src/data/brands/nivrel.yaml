@@ -1,4 +1,8 @@
 name: Nivrel
+logo: ../logos/nivrel.png
+logoCredit:
+  source: https://www.nivrel.com/
+  license: © Nivrel
 status: active
 website: https://www.nivrel.com
 sources:

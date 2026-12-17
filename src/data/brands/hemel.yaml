@@ -1,4 +1,8 @@
 name: Hemel
+logo: ../logos/hemel.png
+logoCredit:
+  source: https://www.hemelwatches.com/
+  license: © Hemel
 origin: United States
 status: active
 segment: mid-range

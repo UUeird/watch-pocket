@@ -1,4 +1,8 @@
 name: Fathers
+logo: ../logos/fathers.png
+logoCredit:
+  source: https://fatherswatches.com/en
+  license: © Fathers
 origin: Italy
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Maen
+logo: ../logos/maen.png
+logoCredit:
+  source: https://www.maenwatches.com/
+  license: © Maen
 origin: Sweden
 periods: [{ from: 2017 }]
 segment: mid-range

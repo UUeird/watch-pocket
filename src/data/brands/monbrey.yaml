@@ -1,4 +1,8 @@
 name: Monbrey
+logo: ../logos/monbrey.png
+logoCredit:
+  source: https://monbrey.com/
+  license: © Monbrey
 origin: Hong Kong
 periods: [{ from: 2022 }]
 segment: mid-range

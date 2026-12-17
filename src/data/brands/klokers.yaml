@@ -1,4 +1,8 @@
 name: Klokers
+logo: ../logos/klokers.svg
+logoCredit:
+  source: https://www.klokers.com/
+  license: © Klokers
 status: active
 website: https://www.klokers.com
 sources:

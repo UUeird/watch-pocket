@@ -1,4 +1,8 @@
 name: Braun
+logo: ../logos/braun.png
+logoCredit:
+  source: https://us.braun-clocks.com/
+  license: © Braun
 periods: [{ from: 1921 }]
 segment: budget
 makes: [mechanical-watches, quartz-watches]

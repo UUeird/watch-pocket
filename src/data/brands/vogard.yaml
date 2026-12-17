@@ -1,4 +1,8 @@
 name: Vogard
+logo: ../logos/vogard.png
+logoCredit:
+  source: https://vogard.com/
+  license: © Vogard
 origin: Switzerland
 periods: [{ from: 2001 }]
 website: https://vogard.com

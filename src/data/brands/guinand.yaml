@@ -1,4 +1,8 @@
 name: Guinand
+logo: ../logos/guinand.png
+logoCredit:
+  source: https://www.guinand-uhren.de/home-en.html
+  license: © Guinand
 origin: Switzerland
 periods: [{ from: 1865 }]
 segment: mid-range

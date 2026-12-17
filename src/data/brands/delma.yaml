@@ -1,4 +1,8 @@
 name: Delma
+logo: ../logos/delma.png
+logoCredit:
+  source: https://www.delmawatches.com/
+  license: © Delma
 origin: Switzerland
 periods: [{ from: 1924 }]
 segment: mid-range

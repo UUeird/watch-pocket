@@ -1,4 +1,8 @@
 name: Fleux
+logo: ../logos/fleux.png
+logoCredit:
+  source: https://www.fleuxwatches.com/
+  license: © Fleux
 periods: [{ from: 2021 }]
 segment: mid-range
 website: https://www.fleuxwatches.com

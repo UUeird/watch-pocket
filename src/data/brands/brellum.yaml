@@ -1,4 +1,8 @@
 name: Brellum
+logo: ../logos/brellum.svg
+logoCredit:
+  source: https://www.brellum.swiss/en/
+  license: © Brellum
 origin: Switzerland
 status: active
 website: https://www.brellum.swiss

@@ -1,4 +1,8 @@
 name: Berny
+logo: ../logos/berny.png
+logoCredit:
+  source: https://www.bernywatch.com/
+  license: © Berny
 origin: China
 periods: [{ from: 1995 }]
 segment: budget

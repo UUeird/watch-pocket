@@ -1,4 +1,8 @@
 name: Darwil
+logo: ../logos/darwil.svg
+logoCredit:
+  source: https://www.darwil.ch/
+  license: © Darwil
 origin: Switzerland
 status: active
 segment: mid-range

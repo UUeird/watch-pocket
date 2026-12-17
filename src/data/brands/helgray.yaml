@@ -1,4 +1,8 @@
 name: Helgray
+logo: ../logos/helgray.png
+logoCredit:
+  source: https://www.helgray.com/
+  license: © Helgray
 status: active
 segment: budget
 makes: [mechanical-watches, quartz-watches]

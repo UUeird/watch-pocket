@@ -1,4 +1,8 @@
 name: Nautage
+logo: ../logos/nautage.png
+logoCredit:
+  source: https://nautage.com/
+  license: © Nautage
 origin: Denmark
 periods: [{ from: 2020 }]
 segment: mid-range

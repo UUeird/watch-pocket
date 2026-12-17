@@ -1,4 +1,8 @@
 name: Slow
+logo: ../logos/slow.svg
+logoCredit:
+  source: https://www.slow-watches.com/
+  license: © Slow
 origin: Germany
 periods: [{ from: 2012 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Straton
+logo: ../logos/straton.png
+logoCredit:
+  source: https://www.stratonwc.com/
+  license: © Straton
 periods: [{ from: 2015 }]
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

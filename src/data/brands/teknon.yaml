@@ -1,4 +1,8 @@
 name: Teknon
+logo: ../logos/teknon.png
+logoCredit:
+  source: https://teknonwatchco.com/
+  license: © Teknon
 origin: France
 status: active
 segment: mid-range

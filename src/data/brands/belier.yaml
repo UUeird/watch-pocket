@@ -1,4 +1,8 @@
 name: Belier
+logo: ../logos/belier.png
+logoCredit:
+  source: https://www.belier-watches.com/
+  license: © Belier
 origin: Germany
 status: active
 website: https://www.belier-watches.com

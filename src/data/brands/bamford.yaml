@@ -1,4 +1,8 @@
 name: Bamford
+logo: ../logos/bamford.png
+logoCredit:
+  source: https://www.bamfordwatchdepartment.com/
+  license: © Bamford
 origin: Switzerland
 status: active
 segment: mid-range

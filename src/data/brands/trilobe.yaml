@@ -1,4 +1,8 @@
 name: Trilobe
+logo: ../logos/trilobe.svg
+logoCredit:
+  source: https://trilobe.com/en-us
+  license: © Trilobe
 origin: France
 periods: [{ from: 2018 }]
 segment: luxury

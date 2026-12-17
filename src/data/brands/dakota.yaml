@@ -1,4 +1,8 @@
 name: Dakota
+logo: ../logos/dakota.png
+logoCredit:
+  source: https://dakotawatch.com/
+  license: © Dakota
 origin: United States
 status: active
 segment: budget

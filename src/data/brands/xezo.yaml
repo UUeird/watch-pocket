@@ -1,4 +1,8 @@
 name: Xezo
+logo: ../logos/xezo.png
+logoCredit:
+  source: https://xezo.com/
+  license: © Xezo
 origin: United States
 periods: [{ from: 2001 }]
 segment: budget

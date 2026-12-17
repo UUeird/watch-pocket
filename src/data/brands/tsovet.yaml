@@ -1,4 +1,8 @@
 name: Tsovet
+logo: ../logos/tsovet.jpg
+logoCredit:
+  source: https://www.tsovet.com/
+  license: © Tsovet
 origin: United States
 periods: [{ from: 2008 }]
 segment: mid-range

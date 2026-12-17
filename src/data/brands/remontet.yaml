@@ -1,4 +1,8 @@
 name: Remontet
+logo: ../logos/remontet.webp
+logoCredit:
+  source: https://www.remontet-watchmaking.com/
+  license: © Remontet
 status: active
 website: https://www.remontet-watchmaking.com
 sources:

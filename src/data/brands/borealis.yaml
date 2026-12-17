@@ -1,4 +1,8 @@
 name: Borealis
+logo: ../logos/borealis.jpg
+logoCredit:
+  source: https://www.borealiswatch.com/
+  license: © Borealis
 origin: Portugal
 status: active
 segment: mid-range

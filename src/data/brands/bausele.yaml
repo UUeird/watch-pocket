@@ -1,4 +1,8 @@
 name: Bausele
+logo: ../logos/bausele.png
+logoCredit:
+  source: https://www.bausele.com/
+  license: © Bausele
 origin: Australia
 periods: [{ from: 2011 }]
 segment: mid-range

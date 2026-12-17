@@ -1,4 +1,8 @@
 name: Ventura
+logo: ../logos/ventura.png
+logoCredit:
+  source: https://www.ventura.ch/
+  license: © Ventura
 status: active
 website: https://www.ventura.ch
 sources:

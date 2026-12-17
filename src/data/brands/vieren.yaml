@@ -1,4 +1,8 @@
 name: Vieren
+logo: ../logos/vieren.svg
+logoCredit:
+  source: https://vieren.co/
+  license: © Vieren
 origin: Canada
 periods: [{ from: 2020 }]
 segment: luxury

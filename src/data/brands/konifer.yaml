@@ -1,4 +1,8 @@
 name: Konifer
+logo: ../logos/konifer.png
+logoCredit:
+  source: https://en.koniferwatch.com/
+  license: © Konifer
 origin: Canada
 periods: [{ from: 2012 }]
 segment: budget

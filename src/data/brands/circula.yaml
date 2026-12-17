@@ -1,4 +1,8 @@
 name: Circula
+logo: ../logos/circula.svg
+logoCredit:
+  source: https://circulawatches.com/de/
+  license: © Circula
 origin: Germany
 periods: [{ from: 1955 }]
 segment: mid-range

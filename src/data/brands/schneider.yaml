@@ -1,4 +1,8 @@
 name: Schneider
+logo: ../logos/schneider.png
+logoCredit:
+  source: https://www.schneiderandco.ch/
+  license: © Schneider
 origin: Switzerland
 status: active
 segment: mid-range

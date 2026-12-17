@@ -1,4 +1,8 @@
 name: Normal
+logo: ../logos/normal.png
+logoCredit:
+  source: https://normaltimepieces.com/en
+  license: © Normal
 status: active
 segment: budget
 website: https://normaltimepieces.com

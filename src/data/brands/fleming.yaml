@@ -1,4 +1,8 @@
 name: Fleming
+logo: ../logos/fleming.svg
+logoCredit:
+  source: https://www.fleming.watch/
+  license: © Fleming
 status: active
 website: https://www.fleming.watch
 sources:

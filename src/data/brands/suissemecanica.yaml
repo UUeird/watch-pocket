@@ -1,4 +1,8 @@
 name: Suissemecanica
+logo: ../logos/suissemecanica.png
+logoCredit:
+  source: https://www.suissemecanica.ch/
+  license: © Suissemecanica
 status: active
 website: https://www.suissemecanica.ch
 sources:

@@ -1,4 +1,8 @@
 name: Aventi
+logo: ../logos/aventi.png
+logoCredit:
+  source: https://www.aventi.com/
+  license: © Aventi
 status: active
 website: https://www.aventi.com
 sources:

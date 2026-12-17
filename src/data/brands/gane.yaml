@@ -1,4 +1,8 @@
 name: Gane
+logo: ../logos/gane.png
+logoCredit:
+  source: https://www.ganewatches.com/
+  license: © Gane
 status: active
 makes: [mechanical-watches]
 website: https://www.ganewatches.com

@@ -1,4 +1,8 @@
 name: Julémont
+logo: ../logos/julemont.svg
+logoCredit:
+  source: https://julemont-watches.com/
+  license: © Julémont
 origin: Belgium
 status: active
 segment: mid-range

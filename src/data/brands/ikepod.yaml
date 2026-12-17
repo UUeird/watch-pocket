@@ -1,4 +1,8 @@
 name: Ikepod
+logo: ../logos/ikepod.svg
+logoCredit:
+  source: https://ikepod.com/en-us
+  license: © Ikepod
 origin: Switzerland
 periods: [{ from: 1994 }]
 segment: mid-range

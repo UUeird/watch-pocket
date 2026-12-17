@@ -1,4 +1,8 @@
 name: Collins
+logo: ../logos/collins.webp
+logoCredit:
+  source: https://collinswatch.com/
+  license: © Collins
 periods: [{ from: 2016 }]
 makes: [mechanical-watches]
 website: https://collinswatch.com

@@ -1,4 +1,8 @@
 name: Epoch
+logo: ../logos/epoch.png
+logoCredit:
+  source: https://www.epoch.se/
+  license: © Epoch
 status: active
 segment: mid-range
 makes: [mechanical-watches]

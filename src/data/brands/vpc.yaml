@@ -1,4 +1,8 @@
 name: VPC
+logo: ../logos/vpc.svg
+logoCredit:
+  source: https://vpcwatch.co/
+  license: © VPC
 periods: [{ from: 2023 }]
 website: https://vpcwatch.co
 sources:

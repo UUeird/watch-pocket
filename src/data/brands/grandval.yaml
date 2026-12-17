@@ -1,4 +1,8 @@
 name: Grandval
+logo: ../logos/grandval.jpg
+logoCredit:
+  source: https://grandval.paris/password
+  license: © Grandval
 website: https://grandval.paris
 sources:
   - https://www.dialicious.com/en/grandval

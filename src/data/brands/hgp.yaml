@@ -1,4 +1,8 @@
 name: HGP
+logo: ../logos/hgp.jpg
+logoCredit:
+  source: https://www.hgp-watches.com/
+  license: © HGP
 origin: France
 status: active
 segment: mid-range

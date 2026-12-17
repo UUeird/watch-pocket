@@ -1,4 +1,8 @@
 name: Robot
+logo: ../logos/robot.svg
+logoCredit:
+  source: https://www.robot-watch.com/en/
+  license: © Robot
 origin: Czech Republic
 status: active
 website: https://www.robot-watch.com

@@ -1,4 +1,8 @@
 name: Holthinrichs
+logo: ../logos/holthinrichs.svg
+logoCredit:
+  source: https://holthinrichs.com/
+  license: © Holthinrichs
 origin: Netherlands
 periods: [{ from: 2016 }]
 segment: luxury

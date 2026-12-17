@@ -1,4 +1,8 @@
 name: Elysee
+logo: ../logos/elysee.png
+logoCredit:
+  source: https://www.elysee-watches.com/en
+  license: © Elysee
 origin: Germany
 periods: [{ from: 1960 }]
 segment: mid-range

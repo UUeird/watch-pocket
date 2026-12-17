@@ -1,4 +1,8 @@
 name: Benzinger
+logo: ../logos/benzinger.gif
+logoCredit:
+  source: https://www.jochenbenzinger.de/
+  license: © Benzinger
 origin: Germany
 status: active
 segment: luxury

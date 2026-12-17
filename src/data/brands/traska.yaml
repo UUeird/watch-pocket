@@ -1,4 +1,8 @@
 name: Traska
+logo: ../logos/traska.png
+logoCredit:
+  source: https://www.traskawatch.com/
+  license: © Traska
 origin: United States
 periods: [{ from: 2018 }]
 segment: mid-range

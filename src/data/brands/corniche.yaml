@@ -1,4 +1,8 @@
 name: Corniche
+logo: ../logos/corniche.png
+logoCredit:
+  source: https://cornichewatches.com/
+  license: © Corniche
 periods: [{ from: 2013 }]
 segment: mid-range
 website: https://cornichewatches.com

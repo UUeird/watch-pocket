@@ -1,4 +1,8 @@
 name: Bahrami
+logo: ../logos/bahrami.png
+logoCredit:
+  source: https://bahramiwatches.com/
+  license: © Bahrami
 status: active
 segment: mid-range
 makes: [mechanical-watches]

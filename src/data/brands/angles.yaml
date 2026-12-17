@@ -1,4 +1,8 @@
 name: Angles
+logo: ../logos/angles.png
+logoCredit:
+  source: https://angleswatches.com/
+  license: © Angles
 origin: Hong Kong
 status: active
 segment: mid-range

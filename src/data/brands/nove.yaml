@@ -1,4 +1,8 @@
 name: Nove
+logo: ../logos/nove.png
+logoCredit:
+  source: https://nove.com/
+  license: © Nove
 origin: Switzerland
 status: active
 segment: mid-range

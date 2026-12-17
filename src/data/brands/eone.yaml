@@ -1,4 +1,8 @@
 name: Eone
+logo: ../logos/eone.png
+logoCredit:
+  source: https://www.eone-time.com/
+  license: © Eone
 origin: United States
 status: active
 segment: mid-range

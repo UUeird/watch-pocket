@@ -1,4 +1,8 @@
 name: Takano
+logo: ../logos/takano.svg
+logoCredit:
+  source: https://takanowatch.jp/
+  license: © Takano
 origin: Japan
 status: active
 segment: luxury

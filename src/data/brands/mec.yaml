@@ -1,4 +1,8 @@
 name: MEC
+logo: ../logos/mec.webp
+logoCredit:
+  source: https://www.mecwatches.com/
+  license: © MEC
 origin: United States
 status: active
 website: https://www.mecwatches.com

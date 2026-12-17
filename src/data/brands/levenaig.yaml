@@ -1,4 +1,8 @@
 name: Levenaig
+logo: ../logos/levenaig.png
+logoCredit:
+  source: https://levenaig.com/
+  license: © Levenaig
 origin: Sweden
 status: active
 website: https://levenaig.com

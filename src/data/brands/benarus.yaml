@@ -1,4 +1,8 @@
 name: Benarus
+logo: ../logos/benarus.svg
+logoCredit:
+  source: https://www.benaruswatch.com/
+  license: © Benarus
 periods: [{ from: 2008 }]
 segment: mid-range
 website: https://www.benaruswatch.com

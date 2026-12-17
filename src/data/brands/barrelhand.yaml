@@ -1,4 +1,8 @@
 name: Barrelhand
+logo: ../logos/barrelhand.svg
+logoCredit:
+  source: https://www.barrelhand.com/
+  license: © Barrelhand
 origin: United States
 status: active
 website: https://www.barrelhand.com

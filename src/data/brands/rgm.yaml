@@ -1,4 +1,8 @@
 name: RGM
+logo: ../logos/rgm.webp
+logoCredit:
+  source: https://www.rgmwatches.com/
+  license: © RGM
 periods: [{ from: 1992 }]
 segment: luxury
 website: https://www.rgmwatches.com

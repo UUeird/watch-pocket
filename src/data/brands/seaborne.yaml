@@ -1,4 +1,8 @@
 name: Seaborne
+logo: ../logos/seaborne.png
+logoCredit:
+  source: https://seabornewatch.com/
+  license: © Seaborne
 status: active
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

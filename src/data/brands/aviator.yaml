@@ -1,4 +1,8 @@
 name: Aviator
+logo: ../logos/aviator.svg
+logoCredit:
+  source: https://aviatorwatch.swiss/en/us
+  license: © Aviator
 origin: Switzerland
 periods: [{ from: 2000 }]
 segment: mid-range

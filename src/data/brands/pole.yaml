@@ -1,4 +1,8 @@
 name: Pole
+logo: ../logos/pole.png
+logoCredit:
+  source: https://polewatches.com/
+  license: © Pole
 status: active
 segment: budget
 website: https://polewatches.com

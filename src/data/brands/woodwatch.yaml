@@ -1,4 +1,8 @@
 name: WoodWatch
+logo: ../logos/woodwatch.svg
+logoCredit:
+  source: https://www.woodwatch.com/en/
+  license: © WoodWatch
 origin: Netherlands
 periods: [{ from: 2013 }]
 segment: budget

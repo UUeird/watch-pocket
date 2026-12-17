@@ -1,4 +1,8 @@
 name: Tockr
+logo: ../logos/tockr.png
+logoCredit:
+  source: https://tockr.com/
+  license: © Tockr
 origin: United States
 periods: [{ from: 2017 }]
 segment: mid-range

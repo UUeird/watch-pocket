@@ -1,4 +1,8 @@
 name: Tsao
+logo: ../logos/tsao.webp
+logoCredit:
+  source: https://tsaobaltimore.com/
+  license: © Tsao
 origin: United States
 periods: [{ from: 2017 }]
 segment: mid-range

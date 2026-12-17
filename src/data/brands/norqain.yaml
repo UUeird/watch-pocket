@@ -1,4 +1,8 @@
 name: Norqain
+logo: ../logos/norqain.svg
+logoCredit:
+  source: https://norqain.com/
+  license: © Norqain
 origin: Switzerland
 control: family
 periods: [{ from: 2018 }]

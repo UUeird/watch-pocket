@@ -1,4 +1,8 @@
 name: Beaufort
+logo: ../logos/beaufort.png
+logoCredit:
+  source: https://www.beaufort-watches.com/
+  license: © Beaufort
 origin: New Zealand
 periods: [{ from: 2019 }]
 segment: mid-range

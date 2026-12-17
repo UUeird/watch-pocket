@@ -1,4 +1,8 @@
 name: Audaz
+logo: ../logos/audaz.png
+logoCredit:
+  source: https://www.audazwatches.com/
+  license: © Audaz
 origin: Hong Kong
 periods: [{ from: 2016 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Villemont
+logo: ../logos/villemont.png
+logoCredit:
+  source: https://www.villemont.ch/
+  license: © Villemont
 origin: Switzerland
 status: active
 makes: [mechanical-watches]

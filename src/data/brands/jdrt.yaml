@@ -1,4 +1,8 @@
 name: JDRT
+logo: ../logos/jdrt.png
+logoCredit:
+  source: https://www.jdrt.com/
+  license: © JDRT
 origin: Australia
 periods: [{ from: 2012 }]
 segment: budget

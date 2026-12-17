@@ -1,4 +1,8 @@
 name: Dekla
+logo: ../logos/dekla.png
+logoCredit:
+  source: https://deklawatches.com/
+  license: © Dekla
 origin: Germany
 status: active
 segment: mid-range

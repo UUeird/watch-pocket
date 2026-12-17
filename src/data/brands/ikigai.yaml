@@ -1,4 +1,8 @@
 name: Ikigai
+logo: ../logos/ikigai.png
+logoCredit:
+  source: https://ikigaiwatches.com/
+  license: © Ikigai
 origin: Singapore
 status: active
 segment: mid-range

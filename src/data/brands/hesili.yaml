@@ -1,4 +1,8 @@
 name: Hesili
+logo: ../logos/hesili.png
+logoCredit:
+  source: https://hesiliny.com/
+  license: © Hesili
 origin: United States
 status: active
 makes: [mechanical-watches]

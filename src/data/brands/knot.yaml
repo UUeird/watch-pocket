@@ -1,4 +1,8 @@
 name: Knot
+logo: ../logos/knot.jpg
+logoCredit:
+  source: https://knot-designs.com/
+  license: © Knot
 origin: Japan
 status: active
 segment: budget

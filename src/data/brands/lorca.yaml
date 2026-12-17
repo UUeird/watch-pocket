@@ -1,4 +1,8 @@
 name: Lorca
+logo: ../logos/lorca.png
+logoCredit:
+  source: https://lorcawatches.com/
+  license: © Lorca
 origin: United States
 periods: [{ from: 2022 }]
 segment: mid-range

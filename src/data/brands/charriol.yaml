@@ -1,4 +1,8 @@
 name: Charriol
+logo: ../logos/charriol.png
+logoCredit:
+  source: https://www.charriol.com/
+  license: © Charriol
 origin: Switzerland
 periods: [{ from: 1983 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Clockwheels
+logo: ../logos/clockwheels.png
+logoCredit:
+  source: https://www.clockwheels.com/
+  license: © Clockwheels
 status: active
 website: https://www.clockwheels.com
 sources:

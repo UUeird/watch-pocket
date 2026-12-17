@@ -1,4 +1,8 @@
 name: Helson
+logo: ../logos/helson.webp
+logoCredit:
+  source: https://helsonwatches.com/
+  license: © Helson
 origin: Hong Kong
 status: active
 segment: mid-range

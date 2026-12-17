@@ -1,4 +1,8 @@
 name: Octon
+logo: ../logos/octon.svg
+logoCredit:
+  source: https://octonwatches.com/?v=0b3b97fa6688
+  license: © Octon
 origin: Sweden
 status: active
 makes: [mechanical-watches]

@@ -1,4 +1,8 @@
 name: Carpenter
+logo: ../logos/carpenter.png
+logoCredit:
+  source: https://carpenterwatches.com/
+  license: © Carpenter
 origin: United States
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Cornehl
+logo: ../logos/cornehl.png
+logoCredit:
+  source: https://cornehl-watches.com/en/home-en/
+  license: © Cornehl
 origin: Germany
 status: active
 website: https://cornehl-watches.com

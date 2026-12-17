@@ -1,4 +1,8 @@
 name: Aevig
+logo: ../logos/aevig.png
+logoCredit:
+  source: https://aevig.com/
+  license: © Aevig
 origin: Netherlands
 periods: [{ from: 2013 }]
 segment: mid-range

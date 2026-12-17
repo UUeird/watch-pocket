@@ -1,4 +1,8 @@
 name: Auffret
+logo: ../logos/auffret.jpg
+logoCredit:
+  source: https://www.auffret-paris.com/
+  license: © Auffret
 origin: France
 status: active
 website: https://www.auffret-paris.com

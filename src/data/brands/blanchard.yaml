@@ -1,4 +1,8 @@
 name: Blanchard
+logo: ../logos/blanchard.png
+logoCredit:
+  source: https://blanchardwatchco.com/
+  license: © Blanchard
 origin: United States
 status: active
 segment: mid-range

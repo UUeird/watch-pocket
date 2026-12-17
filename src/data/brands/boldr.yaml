@@ -1,4 +1,8 @@
 name: Boldr
+logo: ../logos/boldr.png
+logoCredit:
+  source: https://www.boldrsupply.co/
+  license: © Boldr
 status: active
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

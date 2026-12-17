@@ -1,4 +1,8 @@
 name: 96Zero
+logo: ../logos/96zero.jpg
+logoCredit:
+  source: https://96zero.co.uk/
+  license: © 96Zero
 status: active
 segment: mid-range
 website: https://96zero.co.uk

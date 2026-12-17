@@ -1,4 +1,8 @@
 name: Szanto
+logo: ../logos/szanto.png
+logoCredit:
+  source: https://szantotime.com/
+  license: © Szanto
 origin: United States
 periods: [{ from: 2013 }]
 makes: [mechanical-watches]

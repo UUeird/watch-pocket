@@ -1,4 +1,8 @@
 name: Sphaera
+logo: ../logos/sphaera.png
+logoCredit:
+  source: https://www.sphaerawatchco.com/
+  license: © Sphaera
 origin: Austria
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: H992
+logo: ../logos/h992.png
+logoCredit:
+  source: https://h992.swiss/
+  license: © H992
 origin: Switzerland
 periods: [{ from: 2022 }]
 segment: mid-range

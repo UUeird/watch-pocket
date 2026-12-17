@@ -1,4 +1,8 @@
 name: Radiant
+logo: ../logos/radiant.jpg
+logoCredit:
+  source: https://www.radiant.es/
+  license: © Radiant
 status: active
 segment: budget
 makes: [smartwatches]

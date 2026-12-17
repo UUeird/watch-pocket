@@ -1,4 +1,8 @@
 name: Wolbrook
+logo: ../logos/wolbrook.jpg
+logoCredit:
+  source: https://wolbrook.com/
+  license: © Wolbrook
 origin: France
 periods: [{ from: 1949 }]
 segment: mid-range

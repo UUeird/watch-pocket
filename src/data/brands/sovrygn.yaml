@@ -1,4 +1,8 @@
 name: Sovrygn
+logo: ../logos/sovrygn.png
+logoCredit:
+  source: https://sovrygnwatches.com/
+  license: © Sovrygn
 origin: Canada
 status: active
 segment: mid-range

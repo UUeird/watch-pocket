@@ -1,4 +1,8 @@
 name: BND
+logo: ../logos/bnd.png
+logoCredit:
+  source: https://bnd-watches.com/
+  license: © BND
 origin: France
 periods: [{ from: 2021 }]
 segment: mid-range

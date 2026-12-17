@@ -1,4 +1,8 @@
 name: Muse
+logo: ../logos/muse.jpg
+logoCredit:
+  source: http://www.muse-watches.com/
+  license: © Muse
 origin: Switzerland
 status: active
 website: http://www.muse-watches.com

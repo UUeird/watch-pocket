@@ -1,4 +1,8 @@
 name: Manime
+logo: ../logos/manime.png
+logoCredit:
+  source: https://www.manime-watches.com/
+  license: © Manime
 origin: France
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Cauny
+logo: ../logos/cauny.png
+logoCredit:
+  source: https://www.cauny.com/
+  license: © Cauny
 status: active
 segment: mid-range
 makes: [mechanical-watches]

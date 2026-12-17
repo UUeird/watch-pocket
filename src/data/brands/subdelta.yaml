@@ -1,4 +1,8 @@
 name: Subdelta
+logo: ../logos/subdelta.jpg
+logoCredit:
+  source: https://subdelta.com/password
+  license: © Subdelta
 website: https://subdelta.com
 sources:
   - https://www.dialicious.com/en/subdelta

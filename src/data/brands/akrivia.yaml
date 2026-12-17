@@ -1,4 +1,8 @@
 name: Akrivia
+logo: ../logos/akrivia.svg
+logoCredit:
+  source: https://www.rexheprexhepi.com/
+  license: © Akrivia
 periods: [{ from: 2012 }]
 makes: [mechanical-watches]
 website: https://www.rexheprexhepi.com

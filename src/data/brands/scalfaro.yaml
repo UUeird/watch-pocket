@@ -1,4 +1,8 @@
 name: Scalfaro
+logo: ../logos/scalfaro.jpg
+logoCredit:
+  source: https://www.scalfaro.com/
+  license: © Scalfaro
 origin: Switzerland
 periods: [{ from: 2001 }]
 website: https://www.scalfaro.com

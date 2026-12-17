@@ -1,4 +1,8 @@
 name: AS-Watches
+logo: ../logos/as-watches.webp
+logoCredit:
+  source: https://www.as-watches.com/
+  license: © AS-Watches
 status: active
 website: https://www.as-watches.com
 sources:

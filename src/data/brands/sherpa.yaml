@@ -1,4 +1,8 @@
 name: Sherpa
+logo: ../logos/sherpa.png
+logoCredit:
+  source: https://sherpawatches.com/
+  license: © Sherpa
 origin: Germany
 periods: [{ from: 2019 }]
 segment: luxury

@@ -1,4 +1,8 @@
 name: Done
+logo: ../logos/done.png
+logoCredit:
+  source: https://www.donewatches.ch/en
+  license: © Done
 origin: Switzerland
 periods: [{ from: 2016 }]
 segment: mid-range

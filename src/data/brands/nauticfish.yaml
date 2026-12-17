@@ -1,4 +1,8 @@
 name: Nauticfish
+logo: ../logos/nauticfish.png
+logoCredit:
+  source: https://www.nauticfish.com/
+  license: © Nauticfish
 periods: [{ from: 1998 }]
 website: https://www.nauticfish.com
 sources:

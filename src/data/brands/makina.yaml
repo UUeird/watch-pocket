@@ -1,4 +1,8 @@
 name: Makina
+logo: ../logos/makina.png
+logoCredit:
+  source: https://www.makinawatches.com/
+  license: © Makina
 origin: Philippines
 periods: [{ from: 2017 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Lesablier
+logo: ../logos/lesablier.png
+logoCredit:
+  source: https://www.lesablierwatches.com/
+  license: © Lesablier
 periods: [{ from: 2017 }]
 website: https://www.lesablierwatches.com
 sources:

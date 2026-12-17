@@ -1,4 +1,8 @@
 name: Houtman
+logo: ../logos/houtman.png
+logoCredit:
+  source: https://houtmanwatch.com/
+  license: © Houtman
 origin: Australia
 periods: [{ from: 2019 }]
 segment: mid-range

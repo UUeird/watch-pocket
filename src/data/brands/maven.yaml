@@ -1,4 +1,8 @@
 name: Maven
+logo: ../logos/maven.png
+logoCredit:
+  source: https://mavenwatches.com/
+  license: © Maven
 status: active
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

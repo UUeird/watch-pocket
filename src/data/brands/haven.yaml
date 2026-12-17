@@ -1,4 +1,8 @@
 name: Haven
+logo: ../logos/haven.png
+logoCredit:
+  source: https://havenwatchco.com/
+  license: © Haven
 origin: United States
 status: active
 segment: mid-range

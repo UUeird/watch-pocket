@@ -1,4 +1,8 @@
 name: Gorilla
+logo: ../logos/gorilla.jpg
+logoCredit:
+  source: https://gorilla-watches.com/en-us
+  license: © Gorilla
 origin: Switzerland
 periods: [{ from: 2016 }]
 segment: mid-range

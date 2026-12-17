@@ -1,4 +1,8 @@
 name: SpaceOne
+logo: ../logos/spaceone.jpg
+logoCredit:
+  source: https://spaceonewatches.com/
+  license: © SpaceOne
 origin: France
 status: active
 segment: mid-range

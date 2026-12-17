@@ -1,4 +1,8 @@
 name: Ares
+logo: ../logos/ares.png
+logoCredit:
+  source: https://www.areswatches.com/
+  license: © Ares
 origin: United States
 status: active
 segment: mid-range

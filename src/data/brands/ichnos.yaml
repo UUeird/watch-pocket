@@ -1,4 +1,8 @@
 name: Ichnos
+logo: ../logos/ichnos.png
+logoCredit:
+  source: https://www.ichnoswatches.com/en
+  license: © Ichnos
 origin: Italy
 status: active
 segment: mid-range

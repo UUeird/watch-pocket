@@ -1,4 +1,8 @@
 name: Selhor
+logo: ../logos/selhor.png
+logoCredit:
+  source: http://www.selhorwatches.com/
+  license: © Selhor
 origin: France
 status: active
 website: http://www.selhorwatches.com

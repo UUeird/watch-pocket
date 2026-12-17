@@ -1,4 +1,8 @@
 name: Audric
+logo: ../logos/audric.png
+logoCredit:
+  source: https://audricwatches.com/
+  license: © Audric
 origin: Switzerland
 status: active
 segment: mid-range

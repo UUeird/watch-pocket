@@ -1,4 +1,8 @@
 name: VDB
+logo: ../logos/vdb.png
+logoCredit:
+  source: https://vintage-vdb.com/
+  license: © VDB
 periods: [{ from: 2008 }]
 website: https://vintage-vdb.com
 sources:

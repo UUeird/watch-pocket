@@ -1,4 +1,8 @@
 name: BWG
+logo: ../logos/bwg.jpg
+logoCredit:
+  source: https://www.bavarian-watch.com/password
+  license: © BWG
 website: https://www.bavarian-watch.com
 sources:
   - https://www.dialicious.com/en/bwg

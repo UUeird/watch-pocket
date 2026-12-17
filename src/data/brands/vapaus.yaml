@@ -1,4 +1,8 @@
 name: Vapaus
+logo: ../logos/vapaus.png
+logoCredit:
+  source: https://vapaus.co/
+  license: © Vapaus
 origin: United Kingdom
 status: active
 segment: mid-range

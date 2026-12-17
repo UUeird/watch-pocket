@@ -1,4 +1,8 @@
 name: BGF (Business Growth Fund)
+logo: ../logos/bgf.svg
+logoCredit:
+  source: https://www.bgf.co.uk/
+  license: © BGF (Business Growth Fund)
 country: United Kingdom
 control: private
 founded: 2011

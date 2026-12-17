@@ -1,4 +1,8 @@
 name: Zeitwinkel
+logo: ../logos/zeitwinkel.png
+logoCredit:
+  source: https://www.zeitwinkel.ch/zeitwinkel-home.html
+  license: © Zeitwinkel
 origin: Switzerland
 periods: [{ from: 2006 }]
 makes: [mechanical-watches]

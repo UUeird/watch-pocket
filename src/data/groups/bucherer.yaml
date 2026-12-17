@@ -1,4 +1,8 @@
 name: Bucherer
+logo: ../logos/bucherer.svg
+logoCredit:
+  source: https://www.bucherer.com/us/en
+  license: © Bucherer
 country: Switzerland
 founded: 1888
 website: https://www.bucherer.com

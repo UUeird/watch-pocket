@@ -1,4 +1,8 @@
 name: Margi
+logo: ../logos/margi.png
+logoCredit:
+  source: https://www.margi.it/
+  license: © Margi
 periods: [{ from: 1964 }]
 segment: budget
 makes: [mechanical-watches, quartz-watches]

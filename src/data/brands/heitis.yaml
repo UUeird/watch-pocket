@@ -1,4 +1,8 @@
 name: Heitis
+logo: ../logos/heitis.png
+logoCredit:
+  source: https://www.heitiswatch.com/
+  license: © Heitis
 origin: United States
 status: active
 segment: mid-range

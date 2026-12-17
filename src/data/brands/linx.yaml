@@ -1,4 +1,8 @@
 name: Linx
+logo: ../logos/linx.png
+logoCredit:
+  source: https://linxwatchco.com/
+  license: © Linx
 status: active
 makes: [quartz-watches]
 website: https://linxwatchco.com

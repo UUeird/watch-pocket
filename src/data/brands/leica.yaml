@@ -1,4 +1,8 @@
 name: Leica
+logo: ../logos/leica.svg
+logoCredit:
+  source: https://leica-camera.com/en-US
+  license: © Leica
 origin: Germany
 periods: [{ from: 1869 }]
 segment: luxury

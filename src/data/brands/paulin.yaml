@@ -1,4 +1,8 @@
 name: Paulin
+logo: ../logos/paulin.svg
+logoCredit:
+  source: https://www.paulinwatches.com/
+  license: © Paulin
 periods: [{ from: 2013 }]
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

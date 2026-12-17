@@ -1,4 +1,8 @@
 name: Storm
+logo: ../logos/storm.jpg
+logoCredit:
+  source: https://stormwatches.com/
+  license: © Storm
 periods: [{ from: 1989 }]
 segment: budget
 makes: [mechanical-watches, quartz-watches, smartwatches]

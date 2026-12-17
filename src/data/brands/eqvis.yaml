@@ -1,4 +1,8 @@
 name: Eqvis
+logo: ../logos/eqvis.svg
+logoCredit:
+  source: http://eqvis.net/
+  license: © Eqvis
 origin: Germany
 periods: [{ from: 2011 }]
 segment: luxury

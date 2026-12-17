@@ -1,4 +1,8 @@
 name: Rosenbusch
+logo: ../logos/rosenbusch.png
+logoCredit:
+  source: https://rosenbusch-watches.com/
+  license: © Rosenbusch
 origin: Germany
 status: active
 segment: mid-range

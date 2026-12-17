@@ -1,4 +1,8 @@
 name: Prim
+logo: ../logos/prim.svg
+logoCredit:
+  source: https://prim.cz/
+  license: © Prim
 status: active
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

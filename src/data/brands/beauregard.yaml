@@ -1,4 +1,8 @@
 name: Beauregard
+logo: ../logos/beauregard.svg
+logoCredit:
+  source: https://beauregard.ch/en
+  license: © Beauregard
 periods: [{ from: 2018 }]
 makes: [mechanical-watches, quartz-watches]
 website: https://www.beauregard.ch

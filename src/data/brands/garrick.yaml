@@ -1,4 +1,8 @@
 name: Garrick
+logo: ../logos/garrick.png
+logoCredit:
+  source: https://garrick.co.uk/
+  license: © Garrick
 origin: United Kingdom
 periods: [{ from: 2014 }]
 segment: luxury

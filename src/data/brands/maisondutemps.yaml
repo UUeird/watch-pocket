@@ -1,4 +1,8 @@
 name: MaisonDuTemps
+logo: ../logos/maisondutemps.png
+logoCredit:
+  source: https://maisondutemps-eu.com/
+  license: © MaisonDuTemps
 origin: France
 status: active
 segment: mid-range
