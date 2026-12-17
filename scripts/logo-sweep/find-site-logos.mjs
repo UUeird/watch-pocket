@@ -17,7 +17,14 @@ import { join } from 'node:path';
 import { chromium } from '@playwright/test';
 import { load } from '../lib/data.mjs';
 
-const only = process.argv.slice(2);
+// Brand ids to visit (all without a logo when none), and options for a retry of sites that failed:
+//   --out <file>  write the results there instead of scripts/out/site-logos.json
+//   --http1       connect over HTTP/1.1, for servers whose HTTP/2 breaks off
+//   --any-cert    read pages whose certificate has expired or uses an outdated cipher
+const args = process.argv.slice(2);
+const option = (name) => args.includes(name);
+const outFile = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'scripts/out/site-logos.json';
+const only = args.filter((arg, index) => !arg.startsWith('--') && args[index - 1] !== '--out');
 const outDir = 'scripts/out/site-logos';
 const targets = [...load('brands'), ...load('groups')]
   .filter(({ data }) => data.website && !data.logo)
@@ -152,8 +159,9 @@ const extensionOf = (type, url) => {
 
 const results = [];
 const refused = [];
-const browser = await chromium.launch();
+const browser = await chromium.launch({ args: option('--http1') ? ['--disable-http2'] : [] });
 const context = await browser.newContext({
+  ignoreHTTPSErrors: option('--any-cert'),
   viewport: { width: 1280, height: 900 },
   userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
   locale: 'en-US',
@@ -234,7 +242,7 @@ await browser.close();
 
 results.sort((a, b) => a.id.localeCompare(b.id));
 refused.sort((a, b) => a.id.localeCompare(b.id));
-writeFileSync('scripts/out/site-logos.json', JSON.stringify({ found: results, refused }, null, 2) + '\n');
+writeFileSync(outFile, JSON.stringify({ found: results, refused }, null, 2) + '\n');
 const withLogo = results.filter((r) => r.candidates.some((c) => c.kind !== 'og:image')).length;
 const ogOnly = results.filter((r) => r.candidates.length > 0 && r.candidates.every((c) => c.kind === 'og:image')).length;
 console.log(`${targets.length} sites: ${withLogo} with a header logo, ${ogOnly} with only an og:image, ${results.length - withLogo - ogOnly} with nothing, ${refused.length} refused.`);
