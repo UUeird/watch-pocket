@@ -3,6 +3,10 @@ logo: ../logos/cooper.jpg
 logoCredit:
   source: https://www.cooperwatches.co.uk/?currency=USD
   license: © Cooper
+logomark: ../logos/cooper-logomark.png
+logomarkCredit:
+  source: https://www.cooperwatches.co.uk/?currency=USD
+  license: © Cooper
 status: active
 segment: mid-range
 makes: [mechanical-watches]

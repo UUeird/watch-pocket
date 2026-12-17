@@ -3,6 +3,10 @@ logo: ../logos/ginault.webp
 logoCredit:
   source: http://ginault.com/
   license: © Ginault
+logomark: ../logos/ginault-logomark.png
+logomarkCredit:
+  source: http://ginault.com/
+  license: © Ginault
 origin: United States
 periods: [{ from: 2011 }]
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/davis.png
 logoCredit:
   source: https://maisondavis.ch/?shpxid=f30d6e72-ba7d-44c1-98c0-f2da16744b66
   license: © Davis
+logomark: ../logos/davis-logomark.png
+logomarkCredit:
+  source: https://maisondavis.ch/?shpxid=f30d6e72-ba7d-44c1-98c0-f2da16744b66
+  license: © Davis
 origin: France
 periods: [{ from: 1987 }]
 makes: [mechanical-watches, quartz-watches]

@@ -3,6 +3,10 @@ logo: ../logos/darwil.svg
 logoCredit:
   source: https://www.darwil.ch/
   license: © Darwil
+logomark: ../logos/darwil-logomark.svg
+logomarkCredit:
+  source: https://www.darwil.ch/
+  license: © Darwil
 origin: Switzerland
 status: active
 segment: mid-range

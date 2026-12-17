@@ -3,6 +3,10 @@ logo: ../logos/dietrich.png
 logoCredit:
   source: https://dietrich.com/
   license: © Dietrich
+logomark: ../logos/dietrich-logomark.png
+logomarkCredit:
+  source: https://dietrich.com/
+  license: © Dietrich
 status: active
 segment: mid-range
 website: https://dietrich.com

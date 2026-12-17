@@ -3,6 +3,10 @@ logo: ../logos/cimier.svg
 logoCredit:
   source: https://www.cimier.com/
   license: © Cimier
+logomark: ../logos/cimier-logomark.svg
+logomarkCredit:
+  source: https://www.cimier.com/
+  license: © Cimier
 origin: Switzerland
 periods: [{ from: 1924 }]
 segment: mid-range

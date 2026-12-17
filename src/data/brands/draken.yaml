@@ -3,6 +3,10 @@ logo: ../logos/draken.png
 logoCredit:
   source: https://www.drakenwatches.com/
   license: © Draken
+logomark: ../logos/draken-logomark.png
+logomarkCredit:
+  source: https://www.drakenwatches.com/
+  license: © Draken
 origin: New Zealand
 status: active
 segment: mid-range

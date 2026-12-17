@@ -3,6 +3,10 @@ logo: ../logos/bwg.jpg
 logoCredit:
   source: https://www.bavarian-watch.com/password
   license: © BWG
+logomark: ../logos/bwg-logomark.png
+logomarkCredit:
+  source: https://www.bavarian-watch.com/password
+  license: © BWG
 website: https://www.bavarian-watch.com
 sources:
   - https://www.dialicious.com/en/bwg

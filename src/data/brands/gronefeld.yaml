@@ -3,6 +3,10 @@ logo: ../logos/gronefeld.svg
 logoCredit:
   source: https://www.gronefeld.com/
   license: © Grönefeld
+logomark: ../logos/gronefeld-logomark.svg
+logomarkCredit:
+  source: https://www.gronefeld.com/
+  license: © Grönefeld
 origin: Netherlands
 periods: [{ from: 2008 }]
 segment: haute

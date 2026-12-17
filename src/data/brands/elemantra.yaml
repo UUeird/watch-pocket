@@ -3,6 +3,10 @@ logo: ../logos/elemantra.png
 logoCredit:
   source: https://elemantra.ch/en/
   license: © Elemantra
+logomark: ../logos/elemantra-logomark.png
+logomarkCredit:
+  source: https://elemantra.ch/en/
+  license: © Elemantra
 status: active
 website: https://elemantra.ch
 sources:
