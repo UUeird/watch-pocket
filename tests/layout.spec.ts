@@ -66,10 +66,10 @@ test.describe("A page's note on a mid-width screen", () => {
 test.describe("A page's note on a phone", () => {
   test.use({ viewport: { width: 390, height: 800 } });
 
-  test('carries the data notice, which the header leaves out there', async ({ page }) => {
+  test('says only what the page is about, without the data notice', async ({ page }) => {
     await page.goto('brands/');
     await page.getByRole('button', { name: 'About this page' }).click();
-    expect(await page.getByRole('note').innerText()).toContain('Sample data only');
+    expect(await page.getByRole('note').innerText()).not.toContain('Sample data');
   });
 });
 

@@ -6,11 +6,9 @@ interface Props {
   // What the button is for, read out by screen readers: "About this page".
   label: string;
   mobileOnly?: boolean;
-  // Said only on narrow screens, after `text`: where the page shows it as a row of its own on wider ones.
-  narrowText?: string;
 }
 
-const { text, label, mobileOnly, narrowText } = Astro.props;
+const { text, label, mobileOnly } = Astro.props;
 const id = `info-${Math.random().toString(36).slice(2, 9)}`;
 ---
 
@@ -22,7 +20,7 @@ const id = `info-${Math.random().toString(36).slice(2, 9)}`;
       <circle class="dot" cx="10" cy="6.25" r="0.6"></circle>
     </svg>
   </button>
-  <span class="tip" id={id} role="note" hidden>{text}{narrowText && <span class="narrow-only"> {narrowText}</span>}</span>
+  <span class="tip" id={id} role="note" hidden>{text}</span>
 </span>
 
 <style>
@@ -36,8 +34,7 @@ const id = `info-${Math.random().toString(36).slice(2, 9)}`;
   }
 
   @media (min-width: 641px) {
-    .info.mobile-only,
-    .narrow-only {
+    .info.mobile-only {
       display: none;
     }
   }

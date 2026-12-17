@@ -16,7 +16,7 @@ const { title, lede, count } = Astro.props;
 
 <div class="page-title">
   <h1>{title}{count && <span class="count" data-count-for={count}></span>}</h1>
-  {lede && <Info text={lede} narrowText="Sample data only; not yet verified." label="About this page" />}
+  {lede && <Info text={lede} label="About this page" />}
 </div>
 
 <style>
