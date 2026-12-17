@@ -1,4 +1,8 @@
 name: Gavox
+logo: ../logos/gavox.png
+logoCredit:
+  source: https://www.gavox.com/
+  license: © Gavox
 origin: Belgium
 periods: [{ from: 2011 }]
 segment: mid-range

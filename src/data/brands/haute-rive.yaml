@@ -1,4 +1,8 @@
 name: Haute-Rive
+logo: ../logos/haute-rive.png
+logoCredit:
+  source: http://www.haute-rive-watches.ch/
+  license: © Haute-Rive
 status: active
 website: http://www.haute-rive-watches.ch
 sources:

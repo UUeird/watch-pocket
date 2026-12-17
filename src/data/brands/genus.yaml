@@ -1,4 +1,8 @@
 name: Genus
+logo: ../logos/genus.png
+logoCredit:
+  source: https://genuswatches.swiss/
+  license: © Genus
 origin: Switzerland
 periods: [{ from: 2019 }]
 website: https://genuswatches.swiss

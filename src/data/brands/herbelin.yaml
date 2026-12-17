@@ -1,4 +1,8 @@
 name: Herbelin
+logo: ../logos/herbelin.svg
+logoCredit:
+  source: https://herbelin.com/en-us
+  license: © Herbelin
 origin: France
 periods: [{ from: 1947 }]
 segment: mid-range

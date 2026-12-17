@@ -1,4 +1,8 @@
 name: GoS
+logo: ../logos/gos.png
+logoCredit:
+  source: https://www.goswatches.com/
+  license: © GoS
 origin: Sweden
 status: active
 website: https://www.goswatches.com

@@ -1,4 +1,8 @@
 name: Isotope
+logo: ../logos/isotope.png
+logoCredit:
+  source: https://isotopewatches.com/
+  license: © Isotope
 origin: United Kingdom
 periods: [{ from: 2016 }]
 segment: mid-range

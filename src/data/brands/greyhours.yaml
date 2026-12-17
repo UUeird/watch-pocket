@@ -1,4 +1,8 @@
 name: Greyhours
+logo: ../logos/greyhours.png
+logoCredit:
+  source: https://www.greyhours.com/en/
+  license: © Greyhours
 periods: [{ from: 2013 }]
 website: https://www.greyhours.com
 sources:

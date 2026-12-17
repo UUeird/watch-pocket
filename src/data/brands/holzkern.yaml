@@ -1,4 +1,8 @@
 name: Holzkern
+logo: ../logos/holzkern.svg
+logoCredit:
+  source: https://holzkern.com/en-us
+  license: © Holzkern
 origin: Austria
 periods: [{ from: 2016 }]
 segment: mid-range

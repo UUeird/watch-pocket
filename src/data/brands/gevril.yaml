@@ -1,4 +1,8 @@
 name: Gevril
+logo: ../logos/gevril.png
+logoCredit:
+  source: https://www.gevril.com/
+  license: © Gevril
 origin: Switzerland
 status: active
 segment: mid-range

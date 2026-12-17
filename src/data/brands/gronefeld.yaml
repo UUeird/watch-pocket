@@ -1,4 +1,8 @@
 name: Grönefeld
+logo: ../logos/gronefeld.svg
+logoCredit:
+  source: https://www.gronefeld.com/
+  license: © Grönefeld
 origin: Netherlands
 periods: [{ from: 2008 }]
 segment: haute

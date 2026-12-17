@@ -1,4 +1,8 @@
 name: Jurmo
+logo: ../logos/jurmo.jpg
+logoCredit:
+  source: https://jurmowatches.com/
+  license: © Jurmo
 origin: Finland
 periods: [{ from: 2017 }]
 segment: luxury

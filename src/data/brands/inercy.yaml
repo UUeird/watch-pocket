@@ -1,4 +1,8 @@
 name: Inercy
+logo: ../logos/inercy.png
+logoCredit:
+  source: https://www.inercy.fr/en
+  license: © Inercy
 origin: France
 periods: [{ from: 2020 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Ginault
+logo: ../logos/ginault.webp
+logoCredit:
+  source: http://ginault.com/
+  license: © Ginault
 origin: United States
 periods: [{ from: 2011 }]
 segment: mid-range

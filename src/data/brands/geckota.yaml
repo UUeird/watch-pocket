@@ -1,4 +1,8 @@
 name: Geckota
+logo: ../logos/geckota.png
+logoCredit:
+  source: https://www.geckota.com/
+  license: © Geckota
 origin: United Kingdom
 status: active
 segment: mid-range

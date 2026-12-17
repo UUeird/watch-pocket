@@ -1,4 +1,8 @@
 name: Hager
+logo: ../logos/hager.webp
+logoCredit:
+  source: https://www.hagerwatches.com/
+  license: © Hager
 periods: [{ from: 2009 }]
 makes: [mechanical-watches]
 website: https://www.hagerwatches.com

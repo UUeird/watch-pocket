@@ -1,4 +1,8 @@
 name: Helvetia
+logo: ../logos/helvetia.png
+logoCredit:
+  source: https://www.helvetiahistory.co.uk/
+  license: © Helvetia
 status: active
 website: https://www.helvetiahistory.co.uk
 sources:

@@ -1,4 +1,8 @@
 name: Hawchester
+logo: ../logos/hawchester.png
+logoCredit:
+  source: https://hawchester.com/
+  license: © Hawchester
 origin: United Kingdom
 status: active
 segment: mid-range

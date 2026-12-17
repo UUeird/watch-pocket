@@ -1,4 +1,8 @@
 name: Halda
+logo: ../logos/halda.png
+logoCredit:
+  source: https://www.haldawatches.com/
+  license: © Halda
 origin: Sweden
 periods: [{ from: 1887 }]
 segment: luxury

@@ -1,4 +1,8 @@
 name: Graham
+logo: ../logos/graham.png
+logoCredit:
+  source: https://graham1695.com/
+  license: © Graham
 origin: United Kingdom
 periods: [{ from: 1995 }]
 segment: luxury

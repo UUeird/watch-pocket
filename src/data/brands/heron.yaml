@@ -1,4 +1,8 @@
 name: Héron
+logo: ../logos/heron.png
+logoCredit:
+  source: https://www.heronwatches.com/
+  license: © Héron
 origin: Canada
 periods: [{ from: 2021 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Haim
+logo: ../logos/haim.png
+logoCredit:
+  source: https://haimwatchco.com/
+  license: © Haim
 origin: United States
 periods: [{ from: 2020 }]
 segment: mid-range

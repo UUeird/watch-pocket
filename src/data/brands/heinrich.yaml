@@ -1,4 +1,8 @@
 name: Heinrich
+logo: ../logos/heinrich.svg
+logoCredit:
+  source: https://heinrich.watch/en
+  license: © Heinrich
 origin: Germany
 periods: [{ from: 2021 }]
 segment: mid-range

@@ -1,4 +1,12 @@
 name: Gigandet
+logo: ../logos/gigandet.svg
+logoCredit:
+  source: https://gigandet.com/
+  license: © Gigandet
+logomark: ../logos/gigandet-logomark.png
+logomarkCredit:
+  source: https://gigandet.com/
+  license: © Gigandet
 status: active
 segment: mid-range
 makes: [mechanical-watches]

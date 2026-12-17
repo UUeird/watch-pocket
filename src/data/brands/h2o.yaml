@@ -1,4 +1,8 @@
 name: H2O
+logo: ../logos/h2o.png
+logoCredit:
+  source: https://www.h2o-watch.com/
+  license: © H2O
 origin: Germany
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Hentschel
+logo: ../logos/hentschel.png
+logoCredit:
+  source: https://hentschel-hamburg.com/
+  license: © Hentschel
 origin: Germany
 periods: [{ from: 1987 }]
 website: https://hentschel-hamburg.com
