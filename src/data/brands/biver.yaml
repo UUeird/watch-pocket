@@ -1,4 +1,8 @@
 name: Biver
+logo: ../logos/biver.svg
+logoCredit:
+  source: https://jcbiver.com/
+  license: © Biver
 origin: Switzerland
 periods: [{ from: 2022 }]
 segment: haute

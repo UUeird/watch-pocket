@@ -1,4 +1,8 @@
 name: Celegin
+logo: ../logos/celegin.png
+logoCredit:
+  source: http://www.celegin.se/
+  license: © Celegin
 origin: Sweden
 periods: [{ from: 2021 }]
 segment: mid-range

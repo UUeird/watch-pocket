@@ -1,4 +1,8 @@
 name: Carlingue
+logo: ../logos/carlingue.svg
+logoCredit:
+  source: https://carlingue-watches.com/
+  license: © Carlingue
 origin: France
 periods: [{ from: 2024 }]
 segment: mid-range

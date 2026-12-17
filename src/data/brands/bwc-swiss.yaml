@@ -1,4 +1,8 @@
 name: BWC-Swiss
+logo: ../logos/bwc-swiss.png
+logoCredit:
+  source: http://bwc-swiss.de/
+  license: © BWC-Swiss
 origin: Switzerland
 periods: [{ from: 1924 }]
 segment: mid-range

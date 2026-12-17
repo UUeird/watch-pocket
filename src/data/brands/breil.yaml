@@ -1,4 +1,8 @@
 name: Breil
+logo: ../logos/breil.png
+logoCredit:
+  source: https://www.breil.com/en/
+  license: © Breil
 origin: Italy
 periods: [{ from: 1935 }]
 segment: budget

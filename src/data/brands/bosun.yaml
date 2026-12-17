@@ -1,4 +1,8 @@
 name: Bosun
+logo: ../logos/bosun.png
+logoCredit:
+  source: https://www.bosunwatch.com/
+  license: © Bosun
 origin: United Kingdom
 periods: [{ from: 2017 }]
 segment: budget

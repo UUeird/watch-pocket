@@ -1,4 +1,8 @@
 name: Blacklist
+logo: ../logos/blacklist.png
+logoCredit:
+  source: https://www.blacklistwatches.com/
+  license: © Blacklist
 periods: [{ from: 2013 }]
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

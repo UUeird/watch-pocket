@@ -1,4 +1,8 @@
 name: Bomberg
+logo: ../logos/bomberg.png
+logoCredit:
+  source: https://bombergwatches.com/
+  license: © Bomberg
 origin: Switzerland
 status: active
 segment: mid-range

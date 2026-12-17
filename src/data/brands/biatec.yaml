@@ -1,4 +1,8 @@
 name: Biatec
+logo: ../logos/biatec.png
+logoCredit:
+  source: https://www.biatecwatches.com/
+  license: © Biatec
 status: active
 website: https://www.biatecwatches.com
 sources:

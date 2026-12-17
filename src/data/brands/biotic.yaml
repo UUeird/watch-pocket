@@ -1,4 +1,8 @@
 name: Biotic
+logo: ../logos/biotic.webp
+logoCredit:
+  source: https://bioticwatches.com/
+  license: © Biotic
 origin: United States
 status: active
 makes: [mechanical-watches]

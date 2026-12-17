@@ -1,4 +1,8 @@
 name: CODE41
+logo: ../logos/code41.jpg
+logoCredit:
+  source: https://www.code41.com/en/home
+  license: © CODE41
 status: active
 segment: mid-range
 website: https://www.code41.com:443

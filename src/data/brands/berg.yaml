@@ -1,4 +1,8 @@
 name: Berg
+logo: ../logos/berg.png
+logoCredit:
+  source: https://bergwatches.com/
+  license: © Berg
 origin: Norway
 status: active
 segment: mid-range

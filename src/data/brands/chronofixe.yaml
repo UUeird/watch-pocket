@@ -1,4 +1,8 @@
 name: Chronofixe
+logo: ../logos/chronofixe.png
+logoCredit:
+  source: https://chronofixewatches.com/
+  license: © Chronofixe
 origin: France
 status: active
 segment: mid-range

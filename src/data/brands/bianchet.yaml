@@ -1,4 +1,8 @@
 name: Bianchet
+logo: ../logos/bianchet.svg
+logoCredit:
+  source: https://www.bianchet.com/
+  license: © Bianchet
 origin: Switzerland
 periods: [{ from: 2017 }]
 makes: [mechanical-watches]

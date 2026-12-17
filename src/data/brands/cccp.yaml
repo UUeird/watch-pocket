@@ -1,4 +1,8 @@
 name: CCCP
+logo: ../logos/cccp.png
+logoCredit:
+  source: https://www.cccptime.com/
+  license: © CCCP
 status: active
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

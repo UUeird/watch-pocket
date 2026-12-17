@@ -1,4 +1,8 @@
 name: Blaken
+logo: ../logos/blaken.png
+logoCredit:
+  source: https://www.blaken.com/
+  license: © Blaken
 status: active
 website: https://www.blaken.com
 sources:

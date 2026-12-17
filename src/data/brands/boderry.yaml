@@ -1,4 +1,8 @@
 name: Boderry
+logo: ../logos/boderry.png
+logoCredit:
+  source: https://www.boderry.com/
+  license: © Boderry
 origin: China
 periods: [{ from: 2019 }]
 segment: budget

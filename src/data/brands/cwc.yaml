@@ -1,4 +1,8 @@
 name: CWC
+logo: ../logos/cwc.png
+logoCredit:
+  source: https://www.cwcwatch.com/
+  license: © CWC
 origin: United Kingdom
 periods: [{ from: 1972 }]
 segment: mid-range

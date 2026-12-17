@@ -1,4 +1,8 @@
 name: Blancarré
+logo: ../logos/blancarre.png
+logoCredit:
+  source: http://www.blancarre.com/index-en.php
+  license: © Blancarré
 status: active
 segment: luxury
 website: http://www.blancarre.com

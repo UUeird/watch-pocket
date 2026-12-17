@@ -1,4 +1,8 @@
 name: Condor
+logo: ../logos/condor.svg
+logoCredit:
+  source: https://condorgrp.com/
+  license: © Condor
 origin: United Kingdom
 periods: [{ from: 1939 }]
 website: https://condorgrp.com

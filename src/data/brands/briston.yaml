@@ -1,4 +1,8 @@
 name: Briston
+logo: ../logos/briston.png
+logoCredit:
+  source: https://briston-watches.com/
+  license: © Briston
 origin: France
 periods: [{ from: 2012 }]
 segment: mid-range

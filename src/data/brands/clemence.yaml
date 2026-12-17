@@ -1,4 +1,8 @@
 name: Clemence
+logo: ../logos/clemence.svg
+logoCredit:
+  source: https://www.clemencewatches.com/
+  license: © Clemence
 origin: United Kingdom
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Croizé
+logo: ../logos/croize.webp
+logoCredit:
+  source: https://www.croize-watches.com/
+  license: © Croizé
 status: active
 website: https://www.croize-watches.com
 sources:
