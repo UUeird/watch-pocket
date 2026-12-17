@@ -1,4 +1,8 @@
 name: Fullgear
+logo: ../logos/fullgear.png
+logoCredit:
+  source: https://www.fullgear.watch/en/
+  license: © Fullgear
 status: active
 segment: mid-range
 makes: [mechanical-watches]

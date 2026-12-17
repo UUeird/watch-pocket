@@ -1,4 +1,8 @@
 name: Fludo
+logo: ../logos/fludo.svg
+logoCredit:
+  source: https://fludowatch.com/
+  license: © Fludo
 periods: [{ from: 1934 }]
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

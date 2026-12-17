@@ -1,4 +1,8 @@
 name: Fears
+logo: ../logos/fears.png
+logoCredit:
+  source: https://www.fearswatches.com/en-us
+  license: © Fears
 origin: United Kingdom
 status: active
 segment: mid-range

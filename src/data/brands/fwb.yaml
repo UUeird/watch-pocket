@@ -1,4 +1,8 @@
 name: FWB
+logo: ../logos/fwb.png
+logoCredit:
+  source: https://www.finewatches.berlin/
+  license: © FWB
 origin: Germany
 status: active
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Feynman
+logo: ../logos/feynman.png
+logoCredit:
+  source: https://feynman.watch/
+  license: © Feynman
 origin: Singapore
 status: active
 segment: mid-range

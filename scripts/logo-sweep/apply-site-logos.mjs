@@ -6,7 +6,8 @@
 // groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to src/data/logos/<id>.<ext>
 // and set as the record's `logo`, credited `© <name>` with `source` the page it was on. It never overwrites a logo
 // file or a `logo` already set, and lists the ones it skipped. An SVG without a width and height gets them from its
-// viewBox, which the build needs to size it. `cropMark` decisions are listed for doing by hand.
+// viewBox, which the build needs to size it, and a DOCTYPE declaring entities has them expanded and is dropped.
+// `cropMark` decisions are listed for doing by hand.
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { extname, join } from 'node:path';
 
@@ -41,6 +42,9 @@ for (const [docId, decision] of Object.entries(decisions)) {
   }
   if (ext === '.svg') {
     let svg = readFileSync(from, 'utf8');
+    // An Illustrator export's DOCTYPE declares entities the build's image reader can't follow: expand them and drop it.
+    const entities = new Map([...svg.matchAll(/<!ENTITY\s+(\S+)\s+"([^"]*)"\s*>/g)].map(([, name, value]) => [name, value]));
+    svg = svg.replace(/<!DOCTYPE[^[>]*(\[[\s\S]*?\])?\s*>/, '').replace(/&([\w.-]+);/g, (whole, name) => entities.get(name) ?? whole);
     const open = /<svg\b[^>]*>/.exec(svg)?.[0] ?? '';
     const viewBox = /viewBox="([^"]+)"/.exec(open)?.[1]?.trim().split(/[\s,]+/).map(Number);
     if (viewBox?.length === 4 && !/\swidth="/.test(open) && !/\sheight="/.test(open)) {
