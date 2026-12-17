@@ -45,28 +45,39 @@ test.describe('Search on a phone', () => {
   });
 });
 
-// A list page's "i" sits beside the data notice, not after the nav links, where it would fall to a line of its own
-// whenever they wrap; and its note doesn't repeat the notice it sits beside.
+// A list page's "i" sits beside the wordmark, not after the nav links, where it would fall to a line of its own
+// whenever they wrap. The data notice shows nowhere in the header: it is in the "i"'s note.
 test.describe("A page's note on a mid-width screen", () => {
   test.use({ viewport: { width: 700, height: 800 } });
 
-  test('stays on the line with the wordmark and leaves out the data notice', async ({ page }) => {
+  test('stays on the line with the wordmark and carries the data notice', async ({ page }) => {
     await page.goto('brands/');
     const info = page.getByRole('button', { name: 'About this page' });
     const wordmark = await page.getByRole('link', { name: 'WatchPocket' }).boundingBox();
     const button = await info.boundingBox();
     expect(button!.y).toBeLessThan(wordmark!.y + wordmark!.height);
+    expect(await page.locator('header').innerText()).not.toContain('Sample data');
     await info.click();
     await expect(page.getByRole('note')).toBeVisible();
-    // As shown: the notice is in the page, hidden at this width.
-    expect(await page.getByRole('note').innerText()).not.toContain('Sample data');
+    expect(await page.getByRole('note').innerText()).toContain('Sample data only');
+  });
+});
+
+test.describe('The data notice on a wide screen', () => {
+  test.use({ viewport: { width: 1400, height: 900 } });
+
+  test("sits behind the header's \"i\" on a page without its own", async ({ page }) => {
+    await page.goto('');
+    expect(await page.locator('header').innerText()).not.toContain('Sample data');
+    await page.getByRole('button', { name: 'About this data' }).click();
+    await expect(page.getByRole('note')).toHaveText('Sample data only. Not yet verified.');
   });
 });
 
 test.describe("A page's note on a phone", () => {
   test.use({ viewport: { width: 390, height: 800 } });
 
-  test('carries the data notice, which the header leaves out there', async ({ page }) => {
+  test('carries the data notice', async ({ page }) => {
     await page.goto('brands/');
     await page.getByRole('button', { name: 'About this page' }).click();
     expect(await page.getByRole('note').innerText()).toContain('Sample data only');
