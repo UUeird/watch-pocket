@@ -1,4 +1,8 @@
 name: Elka
+logo: ../logos/elka.png
+logoCredit:
+  source: https://www.elkawatch.ch/
+  license: © Elka
 origin: Switzerland
 periods: [{ from: 2022 }]
 heritage:

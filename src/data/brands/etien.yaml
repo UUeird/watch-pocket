@@ -1,4 +1,8 @@
 name: Etien
+logo: ../logos/etien.svg
+logoCredit:
+  source: https://etien.watch/
+  license: © Etien
 origin: Singapore
 status: active
 segment: mid-range

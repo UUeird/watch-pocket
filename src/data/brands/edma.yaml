@@ -1,4 +1,8 @@
 name: Edma
+logo: ../logos/edma.png
+logoCredit:
+  source: https://edma-watches.com/
+  license: © Edma
 origin: Switzerland
 periods: [{ from: 1944 }]
 segment: mid-range

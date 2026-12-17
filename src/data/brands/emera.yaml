@@ -1,4 +1,8 @@
 name: Emera
+logo: ../logos/emera.webp
+logoCredit:
+  source: https://emerawatches.com/
+  license: © Emera
 origin: Switzerland
 periods: [{ from: 2023 }]
 website: https://emerawatches.com

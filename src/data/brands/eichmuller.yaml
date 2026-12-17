@@ -1,4 +1,8 @@
 name: Eichmüller
+logo: ../logos/eichmuller.jpg
+logoCredit:
+  source: https://www.eichmueller.de/
+  license: © Eichmüller
 periods: [{ from: 1950 }]
 website: https://www.eichmueller.de
 sources:

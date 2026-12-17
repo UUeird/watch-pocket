@@ -1,4 +1,8 @@
 name: Enera
+logo: ../logos/enera.jpg
+logoCredit:
+  source: https://enerawatch.com/
+  license: © Enera
 status: active
 segment: mid-range
 website: https://enerawatch.com

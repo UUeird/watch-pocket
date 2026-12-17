@@ -1,4 +1,8 @@
 name: Ennebi
+logo: ../logos/ennebi.png
+logoCredit:
+  source: https://www.ennebi.eu/en/a-message-from-ennebi-time-stands-still-to-restart-with-greater-force/
+  license: © Ennebi
 origin: Italy
 status: active
 website: https://www.ennebi.eu

@@ -1,4 +1,8 @@
 name: Erroyl
+logo: ../logos/erroyl.png
+logoCredit:
+  source: https://www.erroyl.com/
+  license: © Erroyl
 origin: Australia
 periods: [{ from: 2014 }]
 segment: mid-range
