@@ -1,4 +1,8 @@
 name: Montjuïc
+logo: ../logos/montjuic.png
+logoCredit:
+  source: https://montjuicwatches.com/en/we-are-racing/
+  license: © Montjuïc
 status: active
 segment: mid-range
 makes: [mechanical-watches]

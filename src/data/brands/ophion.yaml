@@ -1,4 +1,8 @@
 name: Ophion
+logo: ../logos/ophion.png
+logoCredit:
+  source: https://www.ophion-watches.com/
+  license: © Ophion
 status: active
 website: https://www.ophion-watches.com:443
 sources:

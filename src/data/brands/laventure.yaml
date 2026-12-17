@@ -1,4 +1,8 @@
 name: Laventure
+logo: ../logos/laventure.svg
+logoCredit:
+  source: https://laventure.swiss/en
+  license: © Laventure
 origin: Switzerland
 periods: [{ from: 2017 }]
 website: https://laventure.swiss

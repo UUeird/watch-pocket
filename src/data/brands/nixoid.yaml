@@ -1,4 +1,8 @@
 name: Nixoid
+logo: ../logos/nixoid.png
+logoCredit:
+  source: https://nixoid.store/
+  license: © Nixoid
 origin: Ukraine
 status: active
 segment: mid-range

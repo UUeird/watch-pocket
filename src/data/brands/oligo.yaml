@@ -1,4 +1,8 @@
 name: Oligo
+logo: ../logos/oligo.gif
+logoCredit:
+  source: https://oligowatches.com/
+  license: © Oligo
 periods: [{ from: 2022 }]
 segment: luxury
 website: https://oligowatches.com

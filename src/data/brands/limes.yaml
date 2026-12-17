@@ -1,4 +1,8 @@
 name: Limes
+logo: ../logos/limes.png
+logoCredit:
+  source: https://www.limes-watches.com/
+  license: © Limes
 origin: Germany
 periods: [{ from: 1924 }]
 makes: [mechanical-watches]

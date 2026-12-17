@@ -1,4 +1,8 @@
 name: Lornet
+logo: ../logos/lornet.svg
+logoCredit:
+  source: https://www.lornet.fr/
+  license: © Lornet
 status: active
 website: http://www.lornet-watches.com
 sources:

@@ -1,4 +1,8 @@
 name: Marchand
+logo: ../logos/marchand.png
+logoCredit:
+  source: https://marchandwatches.com/
+  license: © Marchand
 origin: Switzerland
 periods: [{ from: 2015 }]
 segment: budget

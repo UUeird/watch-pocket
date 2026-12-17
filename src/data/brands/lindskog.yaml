@@ -1,4 +1,8 @@
 name: Lindskog
+logo: ../logos/lindskog.png
+logoCredit:
+  source: https://www.lindskogsweden.com/
+  license: © Lindskog
 origin: Sweden
 periods: [{ from: 2015 }]
 makes: [mechanical-watches]

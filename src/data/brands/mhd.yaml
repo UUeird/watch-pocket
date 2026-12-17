@@ -1,4 +1,8 @@
 name: MHD
+logo: ../logos/mhd.png
+logoCredit:
+  source: https://www.mhdwatches.com/
+  license: © MHD
 origin: United Kingdom
 periods: [{ from: 2014 }]
 segment: mid-range

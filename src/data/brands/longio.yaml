@@ -1,4 +1,8 @@
 name: Longio
+logo: ../logos/longio.png
+logoCredit:
+  source: https://www.longiowatch.com/
+  license: © Longio
 periods: [{ from: 1996 }]
 segment: luxury
 makes: [mechanical-watches]

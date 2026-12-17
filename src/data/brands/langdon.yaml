@@ -1,4 +1,8 @@
 name: Langdon
+logo: ../logos/langdon.png
+logoCredit:
+  source: https://langdonwatch.com/
+  license: © Langdon
 status: active
 segment: budget
 makes: [mechanical-watches]

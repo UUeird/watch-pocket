@@ -1,4 +1,8 @@
 name: Marea
+logo: ../logos/marea.webp
+logoCredit:
+  source: https://www.marea.es/
+  license: © Marea
 periods: [{ from: 1995 }]
 segment: budget
 makes: [smartwatches]

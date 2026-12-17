@@ -1,4 +1,8 @@
 name: Pro-Hunter
+logo: ../logos/pro-hunter.svg
+logoCredit:
+  source: https://discoverprohunter.com/
+  license: © Pro-Hunter
 status: active
 segment: luxury
 website: https://discoverprohunter.com

@@ -1,4 +1,8 @@
 name: Opex
+logo: ../logos/opex.png
+logoCredit:
+  source: https://www.opex-paris.com/
+  license: © Opex
 status: active
 segment: budget
 website: https://www.opex-paris.com

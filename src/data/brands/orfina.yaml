@@ -1,4 +1,8 @@
 name: Orfina
+logo: ../logos/orfina.png
+logoCredit:
+  source: https://orfina.com/
+  license: © Orfina
 origin: Switzerland
 status: active
 segment: mid-range

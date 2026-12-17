@@ -1,4 +1,8 @@
 name: Phantoms
+logo: ../logos/phantoms.png
+logoCredit:
+  source: https://phantomslab.com/
+  license: © Phantoms
 status: active
 makes: [mechanical-watches]
 website: https://phantomslab.com

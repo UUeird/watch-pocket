@@ -1,4 +1,8 @@
 name: Optima
+logo: ../logos/optima.png
+logoCredit:
+  source: https://optimawatch.com/
+  license: © Optima
 origin: Switzerland
 periods: [{ from: 1923 }]
 website: https://optimawatch.com

@@ -1,4 +1,8 @@
 name: Mercury
+logo: ../logos/mercury.png
+logoCredit:
+  source: https://mercurytime.ch/
+  license: © Mercury
 origin: Switzerland
 periods: [{ from: 2003 }]
 website: https://mercurytime.ch

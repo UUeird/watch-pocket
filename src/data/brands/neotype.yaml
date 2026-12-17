@@ -1,4 +1,8 @@
 name: Neotype
+logo: ../logos/neotype.png
+logoCredit:
+  source: https://neotypewatches.com/en
+  license: © Neotype
 origin: France
 status: active
 segment: mid-range

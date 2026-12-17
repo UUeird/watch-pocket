@@ -1,4 +1,8 @@
 name: Möels
+logo: ../logos/moels.webp
+logoCredit:
+  source: https://moelsandco.com/
+  license: © Möels
 origin: United Kingdom
 status: active
 makes: [mechanical-watches]

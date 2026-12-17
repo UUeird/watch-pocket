@@ -1,4 +1,8 @@
 name: Monchard
+logo: ../logos/monchard.png
+logoCredit:
+  source: https://monchardwatches.com/
+  license: © Monchard
 origin: Sweden
 status: active
 segment: mid-range

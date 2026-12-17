@@ -1,4 +1,8 @@
 name: Perseo
+logo: ../logos/perseo.png
+logoCredit:
+  source: http://www.perseo-watches.it/
+  license: © Perseo
 origin: Italy
 periods: [{ from: 1927 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Lyrique
+logo: ../logos/lyrique.png
+logoCredit:
+  source: https://lyrique.ch/
+  license: © Lyrique
 origin: Switzerland
 status: active
 makes: [mechanical-watches]

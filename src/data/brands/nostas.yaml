@@ -1,4 +1,8 @@
 name: Nostas
+logo: ../logos/nostas.svg
+logoCredit:
+  source: https://nostasrome.com/
+  license: © Nostas
 origin: Italy
 status: active
 segment: mid-range

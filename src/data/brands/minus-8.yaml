@@ -1,4 +1,8 @@
 name: Minus-8
+logo: ../logos/minus-8.png
+logoCredit:
+  source: https://www.minus8watch.com/
+  license: © Minus-8
 origin: United States
 periods: [{ from: 2013 }]
 segment: mid-range

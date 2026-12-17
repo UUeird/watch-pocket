@@ -1,4 +1,8 @@
 name: Prevail
+logo: ../logos/prevail.png
+logoCredit:
+  source: https://prevailwatches.com/
+  license: © Prevail
 origin: United States
 status: active
 segment: mid-range

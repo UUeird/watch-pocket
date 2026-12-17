@@ -1,4 +1,8 @@
 name: Loresum
+logo: ../logos/loresum.png
+logoCredit:
+  source: https://loresum.watch/
+  license: © Loresum
 status: active
 segment: mid-range
 makes: [mechanical-watches]

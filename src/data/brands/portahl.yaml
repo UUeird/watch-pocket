@@ -1,4 +1,8 @@
 name: POrtahl
+logo: ../logos/portahl.svg
+logoCredit:
+  source: https://portahl.com/en-us
+  license: © POrtahl
 periods: [{ from: 2020 }]
 makes: [mechanical-watches]
 website: https://portahl.com

@@ -1,4 +1,8 @@
 name: Maéstro
+logo: ../logos/maestro.png
+logoCredit:
+  source: https://www.maestrowatches.com/
+  license: © Maéstro
 origin: Canada
 periods: [{ from: 2015 }]
 segment: budget

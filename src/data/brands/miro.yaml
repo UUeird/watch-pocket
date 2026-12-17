@@ -1,4 +1,8 @@
 name: Miró
+logo: ../logos/miro.png
+logoCredit:
+  source: https://www.mirowatches.com/
+  license: © Miró
 status: active
 website: https://www.mirowatches.com
 sources:

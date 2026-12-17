@@ -1,4 +1,8 @@
 name: Pagès
+logo: ../logos/pages.png
+logoCredit:
+  source: https://pageswatches.com/
+  license: © Pagès
 origin: Switzerland
 status: active
 website: https://pageswatches.com

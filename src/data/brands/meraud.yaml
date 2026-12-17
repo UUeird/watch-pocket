@@ -1,4 +1,8 @@
 name: Méraud
+logo: ../logos/meraud.png
+logoCredit:
+  source: https://meraud-watches.com/en-us
+  license: © Méraud
 origin: Belgium
 status: active
 segment: mid-range

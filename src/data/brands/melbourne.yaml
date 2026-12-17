@@ -1,4 +1,8 @@
 name: Melbourne
+logo: ../logos/melbourne.png
+logoCredit:
+  source: https://www.melbournewatch.com.au/
+  license: © Melbourne
 origin: Australia
 periods: [{ from: 2013 }]
 segment: mid-range

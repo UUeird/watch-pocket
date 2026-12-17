@@ -1,4 +1,8 @@
 name: Panamers
+logo: ../logos/panamers.png
+logoCredit:
+  source: http://panamers.com/en/home/
+  license: © Panamers
 origin: France
 status: active
 segment: mid-range

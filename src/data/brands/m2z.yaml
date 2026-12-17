@@ -1,4 +1,8 @@
 name: M2Z
+logo: ../logos/m2z.png
+logoCredit:
+  source: https://m2zwatches.com/en
+  license: © M2Z
 origin: Italy
 status: active
 segment: mid-range

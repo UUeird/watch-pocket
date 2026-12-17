@@ -1,4 +1,8 @@
 name: Lorige
+logo: ../logos/lorige.svg
+logoCredit:
+  source: https://lorige.com/home?skip=true
+  license: © Lorige
 periods: [{ from: 2018 }]
 segment: luxury
 website: https://lorige.com

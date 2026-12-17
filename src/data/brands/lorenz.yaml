@@ -1,4 +1,8 @@
 name: Lorenz
+logo: ../logos/lorenz.png
+logoCredit:
+  source: https://lorenz.it/
+  license: © Lorenz
 periods: [{ from: 1934 }]
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

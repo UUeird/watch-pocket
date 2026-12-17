@@ -1,4 +1,8 @@
 name: Pitzmann
+logo: ../logos/pitzmann.png
+logoCredit:
+  source: https://www.pitzmann.com/
+  license: © Pitzmann
 periods: [{ from: 2021 }]
 segment: mid-range
 website: https://www.pitzmann.com

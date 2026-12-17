@@ -1,4 +1,8 @@
 name: Panzera
+logo: ../logos/panzera.svg
+logoCredit:
+  source: https://panzerawatches.com/
+  license: © Panzera
 origin: Australia
 periods: [{ from: 2009 }]
 segment: mid-range

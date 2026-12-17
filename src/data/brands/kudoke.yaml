@@ -1,4 +1,8 @@
 name: Kudoke
+logo: ../logos/kudoke.png
+logoCredit:
+  source: https://www.kudoke.eu/en/startpage/
+  license: © Kudoke
 origin: Germany
 periods: [{ from: 2008 }]
 segment: luxury

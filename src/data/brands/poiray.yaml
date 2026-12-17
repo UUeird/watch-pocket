@@ -1,4 +1,8 @@
 name: Poiray
+logo: ../logos/poiray.png
+logoCredit:
+  source: https://poiray.com/en-int
+  license: © Poiray
 origin: France
 periods: [{ from: 1975 }]
 segment: mid-range

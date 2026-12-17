@@ -1,4 +1,8 @@
 name: MWC
+logo: ../logos/mwc.png
+logoCredit:
+  source: https://mwc-usa.com/
+  license: © MWC
 origin: Switzerland
 periods: [{ from: 1974 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Nomadic
+logo: ../logos/nomadic.svg
+logoCredit:
+  source: https://nomadicwatches.com/en-us
+  license: © Nomadic
 origin: Ireland
 status: active
 segment: mid-range

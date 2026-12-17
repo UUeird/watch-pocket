@@ -1,4 +1,8 @@
 name: Marnaut
+logo: ../logos/marnaut.webp
+logoCredit:
+  source: https://www.marnaut.com/
+  license: © Marnaut
 origin: Croatia
 status: active
 segment: mid-range

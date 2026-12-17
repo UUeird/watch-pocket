@@ -1,4 +1,8 @@
 name: Minuteman
+logo: ../logos/minuteman.jpg
+logoCredit:
+  source: https://minutemanwatches.com/
+  license: © Minuteman
 origin: United States
 periods: [{ from: 2012 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Koppo
+logo: ../logos/koppo.png
+logoCredit:
+  source: https://www.koppowatches.com/
+  license: © Koppo
 origin: France
 status: active
 segment: mid-range
