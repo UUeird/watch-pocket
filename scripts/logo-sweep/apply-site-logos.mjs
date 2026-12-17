@@ -2,9 +2,10 @@
 //
 //   node scripts/logo-sweep/apply-site-logos.mjs <decisions.json>
 //
-// <decisions.json> is an object of the page's `siteDecisions` documents by id ({ "<id>": { "logo": "<id>/<file>" } },
-// groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to src/data/logos/<id>.<ext>
-// and set as the record's `logo`, credited `© <name>` with `source` the page it was on. It never overwrites a logo
+// <decisions.json> is an object of the page's `siteDecisions` documents by id ({ "<id>": { "logo": "<id>/<file>",
+// "logomark": "<id>/<file>" } }, groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to
+// src/data/logos/<id>.<ext> (a logomark to <id>-logomark.<ext>) and set as the record's `logo` or `logomark`, credited
+// `© <name>` with `source` the page it was on. It never overwrites a logo
 // file or a `logo` already set, and lists the ones it skipped. An SVG without a width and height gets them from its
 // viewBox, which the build needs to size it, and a DOCTYPE declaring entities has them expanded and is dropped.
 // `cropMark` decisions are listed for doing by hand.
@@ -19,44 +20,62 @@ const pageOf = new Map(found.map((site) => [`${site.collection === 'groups' ? 'g
 const added = [];
 const skipped = [];
 const crops = [];
+// Copies a candidate file to src/data/logos/<name><ext>, readying an SVG for the build.
+function copyLogo(from, to) {
+  if (extname(from).toLowerCase() !== '.svg') {
+    copyFileSync(from, to);
+    return;
+  }
+  let svg = readFileSync(from, 'utf8');
+  // An Illustrator export's DOCTYPE declares entities the build's image reader can't follow: expand them and drop it.
+  const entities = new Map([...svg.matchAll(/<!ENTITY\s+(\S+)\s+"([^"]*)"\s*>/g)].map(([, name, value]) => [name, value]));
+  svg = svg.replace(/<!DOCTYPE[^[>]*(\[[\s\S]*?\])?\s*>/, '').replace(/&([\w.-]+);/g, (whole, name) => entities.get(name) ?? whole);
+  const open = /<svg\b[^>]*>/.exec(svg)?.[0] ?? '';
+  const viewBox = /viewBox="([^"]+)"/.exec(open)?.[1]?.trim().split(/[\s,]+/).map(Number);
+  if (viewBox?.length === 4 && !/\swidth="/.test(open) && !/\sheight="/.test(open)) {
+    svg = svg.replace(open, open.replace(/^<svg\b/, `<svg width="${viewBox[2]}" height="${viewBox[3]}"`));
+  }
+  writeFileSync(to, svg);
+}
+
+// The roles a decision can give files: the whole logo, and the symbol alone from a file of its own.
+const roles = [
+  { key: 'logo', field: 'logo', suffix: '' },
+  { key: 'logomark', field: 'logomark', suffix: '-logomark' },
+];
+
 for (const [docId, decision] of Object.entries(decisions)) {
-  if (!decision.logo) continue;
+  if (!decision.logo && !decision.logomark) continue;
   const site = pageOf.get(docId);
   const id = docId.replace(/^group:/, '');
   const yamlFile = join('src/data', site?.collection ?? (docId.startsWith('group:') ? 'groups' : 'brands'), `${id}.yaml`);
-  const from = join('scripts/out/site-logos', decision.logo);
-  const ext = extname(from).toLowerCase();
-  const to = join('src/data/logos', `${id}${ext}`);
-  if (!site || !existsSync(from)) {
-    skipped.push(`${docId}: candidate file ${from} not found`);
+  if (!site) {
+    skipped.push(`${docId}: not in the sweep's results`);
     continue;
   }
   let yaml = readFileSync(yamlFile, 'utf8');
-  if (/^logo:/m.test(yaml)) {
-    skipped.push(`${docId}: already has a logo`);
-    continue;
-  }
-  if (existsSync(to)) {
-    skipped.push(`${docId}: ${to} already exists`);
-    continue;
-  }
-  if (ext === '.svg') {
-    let svg = readFileSync(from, 'utf8');
-    // An Illustrator export's DOCTYPE declares entities the build's image reader can't follow: expand them and drop it.
-    const entities = new Map([...svg.matchAll(/<!ENTITY\s+(\S+)\s+"([^"]*)"\s*>/g)].map(([, name, value]) => [name, value]));
-    svg = svg.replace(/<!DOCTYPE[^[>]*(\[[\s\S]*?\])?\s*>/, '').replace(/&([\w.-]+);/g, (whole, name) => entities.get(name) ?? whole);
-    const open = /<svg\b[^>]*>/.exec(svg)?.[0] ?? '';
-    const viewBox = /viewBox="([^"]+)"/.exec(open)?.[1]?.trim().split(/[\s,]+/).map(Number);
-    if (viewBox?.length === 4 && !/\swidth="/.test(open) && !/\sheight="/.test(open)) {
-      svg = svg.replace(open, open.replace(/^<svg\b/, `<svg width="${viewBox[2]}" height="${viewBox[3]}"`));
+  const name = site.name.includes(':') || site.name.startsWith('&') ? JSON.stringify(site.name) : site.name;
+  const lines = [];
+  for (const { key, field, suffix } of roles) {
+    if (!decision[key]) continue;
+    const from = join('scripts/out/site-logos', decision[key]);
+    const ext = extname(from).toLowerCase();
+    const to = join('src/data/logos', `${id}${suffix}${ext}`);
+    if (!existsSync(from)) skipped.push(`${docId}: candidate file ${from} not found`);
+    else if (new RegExp(`^${field}:`, 'm').test(yaml)) skipped.push(`${docId}: already has a ${field}`);
+    else if (existsSync(to)) skipped.push(`${docId}: ${to} already exists`);
+    else {
+      copyLogo(from, to);
+      lines.push(`${field}: ../logos/${id}${suffix}${ext}\n${field}Credit:\n  source: ${site.page}\n  license: © ${name}\n`);
     }
-    writeFileSync(to, svg);
-  } else copyFileSync(from, to);
-  const credit = `logo: ../logos/${id}${ext}\nlogoCredit:\n  source: ${site.page}\n  license: © ${site.name.includes(':') || site.name.startsWith('&') ? JSON.stringify(site.name) : site.name}\n`;
-  yaml = yaml.replace(/^(name: .*\n)/, `$1${credit}`);
+  }
+  if (lines.length === 0) continue;
+  // After `name`, or after the logo's own lines where it already has one.
+  const after = /^logoCredit:\n(  .*\n)+/m.exec(yaml) ?? /^name: .*\n/m.exec(yaml);
+  yaml = yaml.slice(0, after.index + after[0].length) + lines.join('') + yaml.slice(after.index + after[0].length);
   writeFileSync(yamlFile, yaml);
   added.push(docId);
-  if (decision.cropMark) crops.push(docId);
+  if (decision.cropMark && !decision.logomark) crops.push(docId);
 }
 console.log(`Added ${added.length}: ${added.join(', ')}`);
 if (skipped.length) console.log(`Skipped ${skipped.length}:\n  ${skipped.join('\n  ')}`);
