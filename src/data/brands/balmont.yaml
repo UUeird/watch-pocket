@@ -1,4 +1,8 @@
 name: Balmont
+logo: ../logos/balmont.png
+logoCredit:
+  source: https://balmont-watch.com/
+  license: © Balmont
 status: active
 segment: mid-range
 website: https://balmont-watch.com

@@ -1,4 +1,8 @@
 name: Atom
+logo: ../logos/atom.webp
+logoCredit:
+  source: https://atom-watch.com/
+  license: © Atom
 origin: United Kingdom
 status: active
 makes: [mechanical-watches, quartz-watches]

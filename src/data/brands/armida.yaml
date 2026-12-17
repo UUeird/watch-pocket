@@ -1,4 +1,8 @@
 name: Armida
+logo: ../logos/armida.webp
+logoCredit:
+  source: https://armidawatches.com/
+  license: © Armida
 origin: Hong Kong
 status: active
 segment: mid-range

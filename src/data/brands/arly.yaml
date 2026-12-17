@@ -1,4 +1,8 @@
 name: Arly
+logo: ../logos/arly.png
+logoCredit:
+  source: https://www.arlywatch.de/
+  license: © Arly
 periods: [{ from: 1947 }]
 segment: mid-range
 website: https://www.arlywatch.de

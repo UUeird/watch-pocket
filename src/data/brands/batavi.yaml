@@ -1,4 +1,8 @@
 name: Batavi
+logo: ../logos/batavi.png
+logoCredit:
+  source: https://www.batavi-watches.com/?currency=USD
+  license: © Batavi
 periods: [{ from: 2017 }]
 segment: mid-range
 makes: [mechanical-watches]

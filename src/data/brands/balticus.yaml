@@ -1,4 +1,8 @@
 name: Balticus
+logo: ../logos/balticus.png
+logoCredit:
+  source: https://balticus-watches.com/en
+  license: © Balticus
 origin: Poland
 status: active
 segment: mid-range

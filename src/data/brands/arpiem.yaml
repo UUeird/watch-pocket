@@ -1,4 +1,8 @@
 name: Arpiem
+logo: ../logos/arpiem.png
+logoCredit:
+  source: https://arpiem.fr/en
+  license: © Arpiem
 origin: France
 periods: [{ from: 2018 }]
 segment: mid-range

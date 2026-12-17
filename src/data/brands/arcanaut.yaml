@@ -1,4 +1,8 @@
 name: Arcanaut
+logo: ../logos/arcanaut.png
+logoCredit:
+  source: https://arcanaut.watch/
+  license: © Arcanaut
 origin: Denmark
 status: active
 segment: luxury

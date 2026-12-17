@@ -1,4 +1,8 @@
 name: Azimuth
+logo: ../logos/azimuth.png
+logoCredit:
+  source: https://www.azimuthwatch.com/
+  license: © Azimuth
 status: active
 website: https://www.azimuthwatch.com
 sources:

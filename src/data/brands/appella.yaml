@@ -1,4 +1,8 @@
 name: Appella
+logo: ../logos/appella.jpg
+logoCredit:
+  source: https://appellawatches.ch/en/
+  license: © Appella
 origin: Switzerland
 periods: [{ from: 1943 }]
 segment: mid-range

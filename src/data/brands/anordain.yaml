@@ -1,4 +1,8 @@
 name: anOrdain
+logo: ../logos/anordain.svg
+logoCredit:
+  source: https://anordain.com/
+  license: © anOrdain
 origin: United Kingdom
 status: active
 segment: mid-range

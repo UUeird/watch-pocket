@@ -1,4 +1,8 @@
 name: Arilus
+logo: ../logos/arilus.png
+logoCredit:
+  source: https://arilusmontres.com/
+  license: © Arilus
 origin: France
 status: active
 segment: luxury

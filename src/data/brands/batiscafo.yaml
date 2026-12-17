@@ -1,4 +1,8 @@
 name: Batiscafo
+logo: ../logos/batiscafo.png
+logoCredit:
+  source: https://www.batiscafo.store/
+  license: © Batiscafo
 periods: [{ from: 2021 }]
 segment: mid-range
 makes: [mechanical-watches]

@@ -1,4 +1,8 @@
 name: Artya
+logo: ../logos/artya.png
+logoCredit:
+  source: https://www.artya.com/
+  license: © Artya
 origin: Switzerland
 periods: [{ from: 2009 }]
 makes: [mechanical-watches]

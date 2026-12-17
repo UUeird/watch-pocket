@@ -1,4 +1,8 @@
 name: Barbier-Mueller
+logo: ../logos/barbier-mueller.webp
+logoCredit:
+  source: https://www.montresbarbiermueller.com/
+  license: © Barbier-Mueller
 status: active
 website: https://www.montresbarbiermueller.com
 sources:
