@@ -1,4 +1,8 @@
 name: AKOR
+logo: ../logos/akor.webp
+logoCredit:
+  source: https://akor.ch/
+  license: © AKOR
 origin: Switzerland
 status: active
 website: https://akor.ch

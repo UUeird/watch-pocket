@@ -1,4 +1,8 @@
 name: Alkin
+logo: ../logos/alkin.jpg
+logoCredit:
+  source: https://alkinwatches.com/
+  license: © Alkin
 origin: United Kingdom
 status: active
 segment: mid-range

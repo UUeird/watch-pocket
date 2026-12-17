@@ -1,4 +1,8 @@
 name: Alcadus
+logo: ../logos/alcadus.png
+logoCredit:
+  source: https://alcadus.com/
+  license: © Alcadus
 periods: [{ from: 2018 }]
 segment: mid-range
 makes: [mechanical-watches]

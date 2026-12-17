@@ -1,4 +1,8 @@
 name: AndoAndoAndo
+logo: ../logos/andoandoando.jpg
+logoCredit:
+  source: https://andoandoando.com/en-us
+  license: © AndoAndoAndo
 origin: Finland
 periods: [{ from: 2020 }]
 segment: mid-range

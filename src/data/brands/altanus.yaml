@@ -1,4 +1,8 @@
 name: Altanus
+logo: ../logos/altanus.png
+logoCredit:
+  source: https://altanus.com/en/
+  license: © Altanus
 origin: Switzerland
 periods: [{ from: 1914 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Accendo
+logo: ../logos/accendo.png
+logoCredit:
+  source: https://www.accendo.com.hk/
+  license: © Accendo
 origin: Hong Kong
 periods: [{ from: 1987 }]
 website: https://www.accendo.com.hk

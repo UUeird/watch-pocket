@@ -1,4 +1,8 @@
 name: ALF
+logo: ../logos/alf.png
+logoCredit:
+  source: https://alfwatchcompany.com/
+  license: © ALF
 status: active
 segment: budget
 makes: [mechanical-watches]

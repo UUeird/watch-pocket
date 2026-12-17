@@ -1,4 +1,8 @@
 name: Aevum
+logo: ../logos/aevum.png
+logoCredit:
+  source: https://www.aevumtime.com/
+  license: © Aevum
 status: active
 makes: [mechanical-watches]
 website: https://www.aevumtime.com

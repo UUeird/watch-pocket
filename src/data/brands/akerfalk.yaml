@@ -1,4 +1,8 @@
 name: Akerfalk
+logo: ../logos/akerfalk.png
+logoCredit:
+  source: https://akerfalk.se/
+  license: © Akerfalk
 origin: Sweden
 status: active
 segment: mid-range
