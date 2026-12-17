@@ -1,4 +1,8 @@
 name: Visconti
+logo: ../logos/visconti.png
+logoCredit:
+  source: https://www.visconti.it/en/
+  license: © Visconti
 origin: Italy
 periods: [{ from: 1988 }]
 website: https://www.visconti.it

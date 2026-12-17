@@ -1,4 +1,8 @@
 name: Vigilo
+logo: ../logos/vigilo.png
+logoCredit:
+  source: https://www.vigilo-watches.com/
+  license: © Vigilo
 status: active
 segment: mid-range
 makes: [quartz-watches]

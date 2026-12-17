@@ -1,4 +1,8 @@
 name: Timor
+logo: ../logos/timor.png
+logoCredit:
+  source: https://timorwatch.com/
+  license: © Timor
 origin: United Kingdom
 status: active
 segment: mid-range

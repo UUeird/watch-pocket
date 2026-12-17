@@ -1,4 +1,8 @@
 name: Trafford
+logo: ../logos/trafford.svg
+logoCredit:
+  source: https://www.traffordwatchco.com/
+  license: © Trafford
 status: active
 segment: mid-range
 makes: [mechanical-watches]

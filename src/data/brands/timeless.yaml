@@ -1,4 +1,8 @@
 name: Timeless
+logo: ../logos/timeless.png
+logoCredit:
+  source: https://timeless-watch.ch/
+  license: © Timeless
 origin: Switzerland
 status: active
 segment: mid-range

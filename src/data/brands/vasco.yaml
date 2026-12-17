@@ -1,4 +1,8 @@
 name: Vasco
+logo: ../logos/vasco.png
+logoCredit:
+  source: https://vasco.watch/en
+  license: © Vasco
 origin: France
 periods: [{ from: 2016 }]
 segment: mid-range

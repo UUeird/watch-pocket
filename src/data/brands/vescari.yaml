@@ -1,4 +1,8 @@
 name: Vescari
+logo: ../logos/vescari.jpg
+logoCredit:
+  source: https://vescari.com/
+  license: © Vescari
 origin: Netherlands
 periods: [{ from: 2016 }]
 segment: mid-range

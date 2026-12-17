@@ -1,4 +1,8 @@
 name: Unimatic
+logo: ../logos/unimatic.png
+logoCredit:
+  source: https://www.unimaticwatches.com/
+  license: © Unimatic
 origin: Italy
 periods: [{ from: 2015 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: UniDesignWatch
+logo: ../logos/unidesignwatch.png
+logoCredit:
+  source: https://unidesignwatch.com/
+  license: © UniDesignWatch
 status: active
 segment: mid-range
 website: https://unidesignwatch.com

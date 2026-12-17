@@ -1,4 +1,8 @@
 name: Vario
+logo: ../logos/vario.jpg
+logoCredit:
+  source: https://vario.sg/
+  license: © Vario
 origin: Singapore
 periods: [{ from: 2016 }]
 segment: mid-range

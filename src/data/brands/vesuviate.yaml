@@ -1,4 +1,8 @@
 name: Vesuviate
+logo: ../logos/vesuviate.jpg
+logoCredit:
+  source: https://vesuviate.com/
+  license: © Vesuviate
 status: active
 segment: mid-range
 makes: [mechanical-watches]

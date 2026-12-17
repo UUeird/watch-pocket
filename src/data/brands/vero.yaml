@@ -1,4 +1,8 @@
 name: Vero
+logo: ../logos/vero.svg
+logoCredit:
+  source: https://vero-watch.com/
+  license: © Vero
 origin: United States
 periods: [{ from: 2015 }]
 segment: mid-range

@@ -1,4 +1,8 @@
 name: Vagary
+logo: ../logos/vagary.svg
+logoCredit:
+  source: https://www.vagary.it/
+  license: © Vagary
 origin: Italy
 status: active
 segment: budget

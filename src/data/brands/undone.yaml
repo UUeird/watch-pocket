@@ -1,4 +1,8 @@
 name: Undone
+logo: ../logos/undone.png
+logoCredit:
+  source: https://undone.com/
+  license: © Undone
 periods: [{ from: 2014 }]
 segment: mid-range
 makes: [mechanical-watches, quartz-watches]

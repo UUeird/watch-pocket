@@ -1,4 +1,8 @@
 name: Vandaag
+logo: ../logos/vandaag.svg
+logoCredit:
+  source: http://www.vandaag.de/
+  license: © Vandaag
 origin: Germany
 status: active
 website: http://www.vandaag.de

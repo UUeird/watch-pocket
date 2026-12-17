@@ -1,4 +1,8 @@
 name: TFP
+logo: ../logos/tfp.png
+logoCredit:
+  source: https://tfpwatch.com/
+  license: © TFP
 status: active
 segment: mid-range
 makes: [mechanical-watches]

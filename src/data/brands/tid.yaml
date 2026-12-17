@@ -1,4 +1,8 @@
 name: TID
+logo: ../logos/tid.png
+logoCredit:
+  source: https://tidwatches.com/
+  license: © TID
 origin: Sweden
 periods: [{ from: 2012 }]
 website: https://tidwatches.com

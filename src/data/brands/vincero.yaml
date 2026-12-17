@@ -1,4 +1,8 @@
 name: Vincero
+logo: ../logos/vincero.svg
+logoCredit:
+  source: https://vincerocollective.com/
+  license: © Vincero
 origin: United States
 status: active
 segment: budget

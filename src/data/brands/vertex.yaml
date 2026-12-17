@@ -1,4 +1,8 @@
 name: Vertex
+logo: ../logos/vertex.png
+logoCredit:
+  source: https://vertex-watches.com/en-us
+  license: © Vertex
 origin: Switzerland
 status: active
 segment: mid-range

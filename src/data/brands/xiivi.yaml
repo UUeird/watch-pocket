@@ -1,4 +1,8 @@
 name: XIIVI
+logo: ../logos/xiivi.png
+logoCredit:
+  source: http://www.xiivi.com/
+  license: © XIIVI
 status: active
 website: http://www.xiivi.com
 sources:

@@ -1,4 +1,8 @@
 name: Ublast
+logo: ../logos/ublast.png
+logoCredit:
+  source: https://ublastwatch.com/
+  license: © Ublast
 origin: Italy
 status: active
 segment: mid-range

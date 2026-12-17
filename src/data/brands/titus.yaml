@@ -1,4 +1,8 @@
 name: Titus
+logo: ../logos/titus.png
+logoCredit:
+  source: https://www.solvil-et-titus.my/
+  license: © Titus
 origin: Switzerland
 periods: [{ from: 1887 }]
 segment: mid-range

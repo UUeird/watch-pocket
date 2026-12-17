@@ -1,4 +1,8 @@
 name: Wicked
+logo: ../logos/wicked.svg
+logoCredit:
+  source: https://www.wickedwatch.ch/
+  license: © Wicked
 origin: Switzerland
 periods: [{ from: 2019 }]
 makes: [mechanical-watches]

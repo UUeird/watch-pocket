@@ -1,4 +1,8 @@
 name: U-Boat
+logo: ../logos/u-boat.png
+logoCredit:
+  source: https://www.uboatwatch.com/
+  license: © U-Boat
 origin: Italy
 periods: [{ from: 2000 }]
 segment: mid-range

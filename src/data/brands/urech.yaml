@@ -1,4 +1,8 @@
 name: Urech
+logo: ../logos/urech.svg
+logoCredit:
+  source: https://www.urech.com/
+  license: © Urech
 origin: Switzerland
 periods: [{ from: 1943 }]
 website: https://www.urech.com

@@ -1,4 +1,8 @@
 name: Wise
+logo: ../logos/wise.png
+logoCredit:
+  source: https://wisetimepiece.com/
+  license: © Wise
 origin: Thailand
 periods: [{ from: 2008 }]
 segment: mid-range

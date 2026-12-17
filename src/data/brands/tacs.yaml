@@ -1,4 +1,8 @@
 name: Tacs
+logo: ../logos/tacs.jpg
+logoCredit:
+  source: https://www.tacs-watch.com/en/
+  license: © Tacs
 status: active
 segment: mid-range
 makes: [mechanical-watches]
