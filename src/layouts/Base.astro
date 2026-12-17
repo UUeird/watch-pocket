@@ -48,8 +48,7 @@ const current = (path: string) => {
     <header class:list={{ home }}>
       <span class="brandline">
         <a class="wordmark" href={href('/')}><span class="emblem" aria-hidden="true">⌚</span><span class="name">WatchPocket</span></a>
-        <span class="note">Sample data only. Not yet verified.</span>
-        <Info text="Sample data only. Not yet verified." label="About this data" mobileOnly />
+        <Info text="Sample data only. Not yet verified." label="About this data" />
       </span>
       <slot name="title" />
       <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
@@ -232,10 +231,6 @@ const current = (path: string) => {
       padding-top: 16px;
     }
 
-    .brandline .note {
-      display: none;
-    }
-
     header:not(.home) .wordmark .emblem {
       display: inline;
     }
@@ -247,11 +242,6 @@ const current = (path: string) => {
       overflow: hidden;
       clip-path: inset(50%);
       white-space: nowrap;
-    }
-
-    /* A page's own "i", beside its title, carries the data notice too. */
-    header:has(.page-title) .brandline .info {
-      display: none;
     }
 
     .menu-toggle {
@@ -317,17 +307,17 @@ const current = (path: string) => {
     }
   }
 
-  /* The data notice sits beside the wordmark, so pages need no footer row for it. */
+  /* The data notice sits behind an "i" beside the wordmark, so pages need no footer row for it. A page's own "i",
+     beside its title, carries the notice too, so the header's gives way to it. */
+  header:has(.page-title) .brandline .info {
+    display: none;
+  }
+
   .brandline {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     gap: 4px 12px;
-  }
-
-  .note {
-    color: var(--muted);
-    font-size: 0.8125rem;
   }
 
   a {

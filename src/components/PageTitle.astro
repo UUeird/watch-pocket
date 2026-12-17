@@ -1,8 +1,8 @@
 ---
 // A list page's title, placed in the site header (Base.astro's `title` slot). On wide screens the title itself is
 // left to screen readers, since the nav already marks the page, and the line describing the page sits behind an "i"
-// button. On narrow screens the title shows beside the ⌚ in the header, with the count of items where the page has
-// filters (`count` naming their target), and the same "i" button.
+// button, with the site's data notice after it. On narrow screens the title shows beside the ⌚ in the header, with the
+// count of items where the page has filters (`count` naming their target), and the same "i" button.
 import Info from './Info.astro';
 
 interface Props {
@@ -16,7 +16,7 @@ const { title, lede, count } = Astro.props;
 
 <div class="page-title">
   <h1>{title}{count && <span class="count" data-count-for={count}></span>}</h1>
-  {lede && <Info text={lede} label="About this page" />}
+  {lede && <Info text={`${lede} Sample data only. Not yet verified.`} label="About this page" />}
 </div>
 
 <style>
