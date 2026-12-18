@@ -3,14 +3,15 @@
 //   node scripts/logo-sweep/apply-site-logos.mjs <decisions.json>
 //
 // <decisions.json> is an object of the page's `siteDecisions` documents by id ({ "<id>": { "logo": "<id>/<file>",
-// "logomark": "<id>/<file>" } }, groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to
-// src/data/logos/<id>.<ext> (a logomark to <id>-logomark.<ext>) and set as the record's `logo` or `logomark`, credited
+// "logomark": "<id>/<file>", "logoOnDark": "<id>/<file>" } }, groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to
+// src/data/logos/<id>.<ext> (a logomark to <id>-logomark.<ext>, a white version to <id>-on-dark.<ext>) and set as the record's `logo` or `logomark`, credited
 // `© <name>` with `source` the page it was on. It never overwrites a logo
 // file or a `logo` already set, and lists the ones it skipped. An SVG without a width and height gets them from its
 // viewBox, which the build needs to size it, and a DOCTYPE declaring entities has them expanded and is dropped.
 // `cropMark` decisions are listed for doing by hand.
-import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { extname, join } from 'node:path';
+import { copyLogo } from './site-page.mjs';
 
 const [decisionsFile] = process.argv.slice(2);
 const decisions = JSON.parse(readFileSync(decisionsFile, 'utf8'));
@@ -20,32 +21,16 @@ const pageOf = new Map(found.map((site) => [`${site.collection === 'groups' ? 'g
 const added = [];
 const skipped = [];
 const crops = [];
-// Copies a candidate file to src/data/logos/<name><ext>, readying an SVG for the build.
-function copyLogo(from, to) {
-  if (extname(from).toLowerCase() !== '.svg') {
-    copyFileSync(from, to);
-    return;
-  }
-  let svg = readFileSync(from, 'utf8');
-  // An Illustrator export's DOCTYPE declares entities the build's image reader can't follow: expand them and drop it.
-  const entities = new Map([...svg.matchAll(/<!ENTITY\s+(\S+)\s+"([^"]*)"\s*>/g)].map(([, name, value]) => [name, value]));
-  svg = svg.replace(/<!DOCTYPE[^[>]*(\[[\s\S]*?\])?\s*>/, '').replace(/&([\w.-]+);/g, (whole, name) => entities.get(name) ?? whole);
-  const open = /<svg\b[^>]*>/.exec(svg)?.[0] ?? '';
-  const viewBox = /viewBox="([^"]+)"/.exec(open)?.[1]?.trim().split(/[\s,]+/).map(Number);
-  if (viewBox?.length === 4 && !/\swidth="/.test(open) && !/\sheight="/.test(open)) {
-    svg = svg.replace(open, open.replace(/^<svg\b/, `<svg width="${viewBox[2]}" height="${viewBox[3]}"`));
-  }
-  writeFileSync(to, svg);
-}
-
-// The roles a decision can give files: the whole logo, and the symbol alone from a file of its own.
+// The roles a decision can give files: the whole logo, the symbol alone from a file of its own, and the brand's own
+// version for a dark background.
 const roles = [
   { key: 'logo', field: 'logo', suffix: '' },
   { key: 'logomark', field: 'logomark', suffix: '-logomark' },
+  { key: 'logoOnDark', field: 'logoOnDark', suffix: '-on-dark' },
 ];
 
 for (const [docId, decision] of Object.entries(decisions)) {
-  if (!decision.logo && !decision.logomark) continue;
+  if (!roles.some(({ key }) => decision[key])) continue;
   const site = pageOf.get(docId);
   const id = docId.replace(/^group:/, '');
   const yamlFile = join('src/data', site?.collection ?? (docId.startsWith('group:') ? 'groups' : 'brands'), `${id}.yaml`);

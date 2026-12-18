@@ -7,6 +7,14 @@ logomark: ../logos/depancel-logomark.png
 logomarkCredit:
   source: https://depancel.com/
   license: © Depancel
+logoOnDark: ../logos/depancel-on-dark.png
+logoOnDarkCredit:
+  source: https://depancel.com/
+  license: © Depancel
+logomarkOnDark: ../logos/depancel-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://depancel.com/
+  license: © Depancel
 origin: France
 periods: [{ from: 2018 }]
 segment: mid-range

@@ -1,6 +1,10 @@
 name: Namica
-logo: ../logos/namica.png
+logo: ../logos/namica.svg
 logoCredit:
+  source: https://www.namicawatches.com/
+  license: © Namica
+logoOnDark: ../logos/namica-on-dark.png
+logoOnDarkCredit:
   source: https://www.namicawatches.com/
   license: © Namica
 origin: Japan

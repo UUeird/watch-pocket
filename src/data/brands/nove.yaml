@@ -7,6 +7,14 @@ logomark: ../logos/nove-logomark.png
 logomarkCredit:
   source: https://nove.com/
   license: © Nove
+logoOnDark: ../logos/nove-on-dark.png
+logoOnDarkCredit:
+  source: https://nove.com/
+  license: © Nove
+logomarkOnDark: ../logos/nove-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://nove.com/
+  license: © Nove
 origin: Switzerland
 status: active
 segment: mid-range

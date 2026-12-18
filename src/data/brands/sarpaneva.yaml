@@ -3,6 +3,10 @@ logo: ../logos/sarpaneva.png
 logoCredit:
   source: https://studiosarpaneva.com/
   license: © Sarpaneva
+logoOnDark: ../logos/sarpaneva-on-dark.png
+logoOnDarkCredit:
+  source: https://studiosarpaneva.com/
+  license: © Sarpaneva
 periods: [{ from: 2003 }]
 segment: haute
 makes: [mechanical-watches]

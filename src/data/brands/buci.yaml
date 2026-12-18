@@ -3,6 +3,10 @@ logo: ../logos/buci.png
 logoCredit:
   source: https://www.buci-paris.com/
   license: © Buci
+logoOnDark: ../logos/buci-on-dark.png
+logoOnDarkCredit:
+  source: https://www.buci-paris.com/
+  license: © Buci
 origin: France
 periods: [{ from: 2022 }]
 segment: mid-range

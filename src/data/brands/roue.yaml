@@ -1,6 +1,10 @@
 name: Roue
-logo: ../logos/roue.svg
+logo: ../logos/roue.png
 logoCredit:
+  source: https://rouewatch.com/
+  license: © Roue
+logoOnDark: ../logos/roue-on-dark.svg
+logoOnDarkCredit:
   source: https://rouewatch.com/
   license: © Roue
 origin: United States

@@ -3,6 +3,10 @@ logo: ../logos/wewood.png
 logoCredit:
   source: https://wewoodswiss.ch/
   license: © WeWood
+logoOnDark: ../logos/wewood-on-dark.png
+logoOnDarkCredit:
+  source: https://wewoodswiss.ch/
+  license: © WeWood
 periods: [{ from: 2009 }]
 segment: budget
 makes: [quartz-watches]

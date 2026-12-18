@@ -1,10 +1,18 @@
 name: Audric
-logo: ../logos/audric.png
+logo: ../logos/audric.webp
 logoCredit:
   source: https://audricwatches.com/
   license: © Audric
 logomark: ../logos/audric-logomark.png
 logomarkCredit:
+  source: https://audricwatches.com/
+  license: © Audric
+logoOnDark: ../logos/audric-on-dark.png
+logoOnDarkCredit:
+  source: https://audricwatches.com/
+  license: © Audric
+logomarkOnDark: ../logos/audric-logomark-on-dark.png
+logomarkOnDarkCredit:
   source: https://audricwatches.com/
   license: © Audric
 origin: Switzerland

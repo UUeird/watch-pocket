@@ -7,6 +7,14 @@ logomark: ../logos/done-logomark.png
 logomarkCredit:
   source: https://www.donewatches.ch/en
   license: © Done
+logoOnDark: ../logos/done-on-dark.png
+logoOnDarkCredit:
+  source: https://www.donewatches.ch/en
+  license: © Done
+logomarkOnDark: ../logos/done-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://www.donewatches.ch/en
+  license: © Done
 origin: Switzerland
 periods: [{ from: 2016 }]
 segment: mid-range

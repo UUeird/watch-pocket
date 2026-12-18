@@ -3,6 +3,10 @@ logo: ../logos/aera.png
 logoCredit:
   source: https://aera.co/
   license: © Aera
+logoOnDark: ../logos/aera-on-dark.png
+logoOnDarkCredit:
+  source: https://aera.co/
+  license: © Aera
 origin: Switzerland
 periods: [{ from: 2018 }]
 segment: mid-range

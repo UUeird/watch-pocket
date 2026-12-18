@@ -7,6 +7,14 @@ logomark: ../logos/vieren-logomark.svg
 logomarkCredit:
   source: https://vieren.co/
   license: © Vieren
+logoOnDark: ../logos/vieren-on-dark.svg
+logoOnDarkCredit:
+  source: https://vieren.co/
+  license: © Vieren
+logomarkOnDark: ../logos/vieren-logomark-on-dark.svg
+logomarkOnDarkCredit:
+  source: https://vieren.co/
+  license: © Vieren
 origin: Canada
 periods: [{ from: 2020 }]
 segment: luxury

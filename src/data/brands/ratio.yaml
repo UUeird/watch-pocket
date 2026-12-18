@@ -7,6 +7,14 @@ logomark: ../logos/ratio-logomark.png
 logomarkCredit:
   source: https://www.ratiowatches.com/
   license: © Ratio
+logoOnDark: ../logos/ratio-on-dark.png
+logoOnDarkCredit:
+  source: https://www.ratiowatches.com/
+  license: © Ratio
+logomarkOnDark: ../logos/ratio-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://www.ratiowatches.com/
+  license: © Ratio
 periods: [{ from: 2017 }]
 makes: [mechanical-watches, quartz-watches]
 website: https://www.ratiowatches.com

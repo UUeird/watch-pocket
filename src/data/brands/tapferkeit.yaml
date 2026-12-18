@@ -7,6 +7,14 @@ logomark: ../logos/tapferkeit-logomark.png
 logomarkCredit:
   source: https://tapferkeit.com/
   license: © Tapferkeit
+logoOnDark: ../logos/tapferkeit-on-dark.png
+logoOnDarkCredit:
+  source: https://tapferkeit.com/
+  license: © Tapferkeit
+logomarkOnDark: ../logos/tapferkeit-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://tapferkeit.com/
+  license: © Tapferkeit
 origin: Germany
 status: active
 segment: budget

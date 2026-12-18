@@ -7,6 +7,14 @@ logomark: ../logos/trafford-logomark.svg
 logomarkCredit:
   source: https://www.traffordwatchco.com/
   license: © Trafford
+logoOnDark: ../logos/trafford-on-dark.svg
+logoOnDarkCredit:
+  source: https://www.traffordwatchco.com/
+  license: © Trafford
+logomarkOnDark: ../logos/trafford-logomark-on-dark.svg
+logomarkOnDarkCredit:
+  source: https://www.traffordwatchco.com/
+  license: © Trafford
 status: active
 segment: mid-range
 makes: [mechanical-watches]

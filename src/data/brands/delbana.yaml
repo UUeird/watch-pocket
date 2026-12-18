@@ -7,6 +7,14 @@ logomark: ../logos/delbana-logomark.png
 logomarkCredit:
   source: https://delbana.ch/
   license: © Delbana
+logoOnDark: ../logos/delbana-on-dark.png
+logoOnDarkCredit:
+  source: https://delbana.ch/
+  license: © Delbana
+logomarkOnDark: ../logos/delbana-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://delbana.ch/
+  license: © Delbana
 origin: Switzerland
 periods: [{ from: 1931 }]
 segment: mid-range

@@ -1,6 +1,10 @@
 name: Cadola
-logo: ../logos/cadola.png
+logo: ../logos/cadola.svg
 logoCredit:
+  source: https://cadola1946.com/
+  license: © Cadola
+logoOnDark: ../logos/cadola-on-dark.png
+logoOnDarkCredit:
   source: https://cadola1946.com/
   license: © Cadola
 status: active

@@ -7,6 +7,14 @@ logomark: ../logos/henry-archer-logomark.png
 logomarkCredit:
   source: https://henryarcher.com/en-us
   license: © Henry Archer
+logoOnDark: ../logos/henry-archer-on-dark.png
+logoOnDarkCredit:
+  source: https://henryarcher.com/en-us
+  license: © Henry Archer
+logomarkOnDark: ../logos/henry-archer-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://henryarcher.com/en-us
+  license: © Henry Archer
 status: active
 segment: mid-range
 makes: [mechanical-watches]

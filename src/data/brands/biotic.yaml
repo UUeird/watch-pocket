@@ -3,6 +3,10 @@ logo: ../logos/biotic.webp
 logoCredit:
   source: https://bioticwatches.com/
   license: © Biotic
+logoOnDark: ../logos/biotic-on-dark.webp
+logoOnDarkCredit:
+  source: https://bioticwatches.com/
+  license: © Biotic
 origin: United States
 status: active
 makes: [mechanical-watches]

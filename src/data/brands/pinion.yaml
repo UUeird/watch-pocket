@@ -3,6 +3,10 @@ logo: ../logos/pinion.webp
 logoCredit:
   source: https://www.pinionwatches.com/
   license: © Pinion
+logoOnDark: ../logos/pinion-on-dark.webp
+logoOnDarkCredit:
+  source: https://www.pinionwatches.com/
+  license: © Pinion
 logomark: ../logos/pinion-logomark.png
 logomarkCredit:
   source: https://www.pinionwatches.com/

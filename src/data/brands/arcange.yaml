@@ -7,6 +7,14 @@ logomark: ../logos/arcange-logomark.png
 logomarkCredit:
   source: https://arcange-watches.com/
   license: © Arcange
+logoOnDark: ../logos/arcange-on-dark.png
+logoOnDarkCredit:
+  source: https://arcange-watches.com/
+  license: © Arcange
+logomarkOnDark: ../logos/arcange-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://arcange-watches.com/
+  license: © Arcange
 origin: France
 status: active
 segment: mid-range
