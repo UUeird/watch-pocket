@@ -1,0 +1,140 @@
+---
+// A group's own details: its logo, country, parent, what it has held and sold, and its sources. The brands it holds
+// fill the grid beside this (src/components/Frames.astro).
+import Footnote from './Footnote.astro';
+import Holdings from './Holdings.astro';
+import Logo from './Logo.astro';
+import Sources from './Sources.astro';
+import { describeControl, href, loadCatalog, type Group } from '../lib/catalog';
+import { countries } from '../lib/countries';
+
+interface Props {
+  group: Group;
+  // Whether the page is about the group itself; its name is then the page's heading.
+  subject?: boolean;
+}
+
+const { group, subject = true } = Astro.props;
+const Heading = subject ? 'h1' : 'h2';
+const { groups, groupsById, holdingsOf, licensesOf } = await loadCatalog(Astro.request);
+const subsidiaries = groups.filter((other) => other.data.parent?.id === group.id);
+const { name, country, founded, dissolved, website, parent, sources } = group.data;
+const { flag } = countries[country];
+const owner = { collection: 'groups' as const, id: group.id };
+const holdings = holdingsOf(owner);
+const current = holdings.filter((record) => record.to === undefined);
+const former = holdings.filter((record) => record.to !== undefined);
+const licenses = licensesOf(group.id);
+---
+
+<Logo name={name} record={group} />
+<Heading>{name}</Heading>
+<p class="lede">{describeControl(group)}</p>
+
+<dl class="facts">
+  <dt>Country</dt>
+  <dd>{flag && <span aria-hidden="true">{flag} </span>}{country}</dd>
+  {
+    founded && (
+      <>
+        <dt>Founded</dt>
+        <dd>{founded}</dd>
+      </>
+    )
+  }
+  {
+    dissolved && (
+      <>
+        <dt>Dissolved</dt>
+        <dd>{dissolved}</dd>
+      </>
+    )
+  }
+  {
+    parent && (
+      <>
+        <dt>Parent</dt>
+        <dd>
+          <a href={href(`/ownership-groups/${parent.id}/`)}>{groupsById.get(parent.id)?.data.name}</a>
+        </dd>
+      </>
+    )
+  }
+  {
+    website && (
+      <>
+        <dt>Website</dt>
+        <dd>
+          <a href={website}>{website}</a>
+        </dd>
+      </>
+    )
+  }
+</dl>
+
+{
+  subsidiaries.length > 0 && (
+    <>
+      <h2>Companies owned</h2>
+      <ul>
+        {subsidiaries.map((subsidiary) => (
+          <li>
+            <a href={href(`/ownership-groups/${subsidiary.id}/`)}>{subsidiary.data.name}</a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}
+
+{holdings.length === 0 && (
+  <>
+    <h2>Brands</h2>
+    <p>No brands on record.</p>
+  </>
+)}
+{
+  current.length > 0 && (
+    <Footnote label="When each brand was bought" class="bought">
+      <Holdings owner={owner} only="current" />
+    </Footnote>
+  )
+}
+{
+  former.length > 0 && (
+    <>
+      <h2>Formerly held</h2>
+      <p class="section-note">
+        {dissolved !== undefined
+          ? `Brands ${name} held before it was dissolved in ${dissolved}, and the years it held each.`
+          : `Brands ${name} once held and has since sold, closed or lost, and the years it held each.`}
+      </p>
+      <Holdings owner={owner} only="former" />
+    </>
+  )
+}
+
+{
+  licenses.length > 0 && (
+    <>
+      <h2>Brands made under license</h2>
+      <ul>
+        {licenses.map((brand) => (
+          <li>
+            <a href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )
+}
+
+<Sources sources={sources} />
+
+<style>
+  .section-note {
+    margin: -4px 0 12px;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+</style>

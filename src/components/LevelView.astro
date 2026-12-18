@@ -1,0 +1,293 @@
+---
+// What an open tab shows: a level of an item's contents as a grid of tiles with its filters, or its chart or comparison.
+// The same lists serve the whole catalog and any group, brand, line or model in it.
+import {
+  describeNicknames,
+  formatPeriods,
+  genderLabel,
+  genderMatches,
+  href,
+  label,
+  loadCatalog,
+  movementHref,
+  plural,
+  referenceName,
+  refHref,
+  type Brand,
+} from '../lib/catalog';
+import { contentsOf, openLine, viewNames, type Place, type View } from '../lib/frames';
+import { linePhotos, modelPhotos, movementPhotos, referencePhotos } from '../lib/tile-photos';
+import { heldBy, ownerSection } from '../lib/timeline';
+import BrandGrid from './BrandGrid.astro';
+import CompareTable from './CompareTable.astro';
+import CountryList from './CountryList.astro';
+import Filters from './Filters.astro';
+import FoundingChart from './FoundingChart.astro';
+import GroupCards from './GroupCards.astro';
+import Scroller from './Scroller.astro';
+import Tiles, { type Tile } from './Tiles.astro';
+import Timeline from './Timeline.astro';
+
+interface Props {
+  place?: Place;
+  view: View;
+}
+
+const { place, view } = Astro.props;
+const catalog = await loadCatalog(Astro.request);
+const { brands, holdingsOf, ownerName, usersOf } = catalog;
+const contents = contentsOf(catalog, place);
+const brandsById = new Map(brands.map((brand) => [brand.id, brand]));
+const brandOf = (id: string) => brandsById.get(id.split('/')[0])!;
+// Lists across brands name each item's brand; within one, the frames already do.
+const acrossBrands = !place || place.level === 'groups';
+const onBrand = (brand: Brand, text: string) => (acrossBrands ? `${brand.data.name} ${text}` : text);
+const join = (parts: (string | false | undefined)[]) => parts.filter(Boolean).join(' · ');
+const byName = (a: string, b: string) => a.localeCompare(b, 'en', { numeric: true });
+const distinct = (values: (string | undefined)[]) => [...new Set(values.filter((value) => value !== undefined))].sort();
+const options = (values: (string | undefined)[]) => distinct(values).map((value) => ({ value, label: label(value) }));
+const named = (values: string[]) => distinct(values).map((value) => ({ value, label: value }));
+const genderOptions = (genders: string[]) =>
+  (['men', 'women', 'unisex'] as const).filter((gender) => genders.includes(gender)).map((gender) => ({ value: gender, label: genderLabel(gender) }));
+// A list across brands keeps the brands together, A to Z; within a brand the catalog's own order stands.
+const sorted = <T,>(items: T[], brand: (item: T) => Brand, name: (item: T) => string) =>
+  acrossBrands ? [...items].sort((a, b) => brand(a).data.name.localeCompare(brand(b).data.name) || byName(name(a), name(b))) : items;
+
+type List = { noun: string; placeholder: string; tiles: Tile[]; filters: { name: string; label: string; options: { value: string; label: string }[] }[] };
+
+const lines = (): List => {
+  const status = (periods: { to?: number }[]) => (periods.length === 0 ? undefined : periods.at(-1)!.to === undefined ? 'current' : 'discontinued');
+  const items = sorted(contents.lines, (line) => brandOf(line.id), (line) => line.data.name);
+  const modelsIn = new Map(items.map((line) => [line.id, contents.models.filter((model) => model.data.line.id === line.id)]));
+  return {
+    noun: 'lines',
+    placeholder: 'Search lines',
+    tiles: items.map((line) => {
+      const brand = brandOf(line.id);
+      const models = modelsIn.get(line.id)!;
+      return {
+        href: openLine(catalog, line),
+        title: line.data.name,
+        detail: join([acrossBrands && brand.data.name, plural(models.length, 'model'), formatPeriods(line.data.periods)]),
+        photos: linePhotos(models, brand.data.name),
+        brandName: brand.data.name,
+        data: {
+          'data-q': `${line.data.name} ${brand.data.name}`.toLowerCase(),
+          'data-origin': brand.data.origin,
+          'data-brand': brand.data.name,
+          'data-status': status(line.data.periods),
+        },
+      };
+    }),
+    filters: [
+      { name: 'brand', label: 'Brand', options: named(items.map((line) => brandOf(line.id).data.name)) },
+      {
+        name: 'status',
+        label: 'Status',
+        options: [
+          { value: 'current', label: 'On sale' },
+          { value: 'discontinued', label: 'Discontinued' },
+        ].filter(({ value }) => items.some((line) => status(line.data.periods) === value)),
+      },
+    ],
+  };
+};
+
+// The years a model was on sale, from its first reference's release to its last one's end.
+const years = (periods: { from: number; to?: number }[]) =>
+  periods.length === 0
+    ? undefined
+    : `${Math.min(...periods.map(({ from }) => from))}–${periods.some(({ to }) => to === undefined) ? 'present' : Math.max(...periods.map(({ to }) => to!))}`;
+
+const models = (): List => {
+  const items = sorted(contents.models, (model) => brandOf(model.id), (model) => `${model.data.line.id} ${model.data.name}`);
+  const gendersOf = (model: (typeof items)[number]) => distinct(model.data.references.flatMap((reference) => genderMatches(reference.gender)));
+  return {
+    noun: 'models',
+    placeholder: 'Search models',
+    tiles: items.map((model) => {
+      const brand = brandOf(model.id);
+      const { references, style, theme } = model.data;
+      const line = catalog.lines.find((candidate) => candidate.id === model.data.line.id)!;
+      return {
+        href: href(`/brands/${model.id}/`),
+        title: model.data.name,
+        detail: join([acrossBrands && brand.data.name, plural(references.length, 'reference'), years(references.flatMap((reference) => reference.periods))]),
+        photos: modelPhotos(model, brand.data.name),
+        brandName: brand.data.name,
+        data: {
+          'data-q': `${model.data.name} ${line.data.name} ${brand.data.name}`.toLowerCase(),
+          'data-origin': brand.data.origin,
+          'data-brand': brand.data.name,
+          'data-line': line.data.name,
+          'data-gender': gendersOf(model).join('|'),
+          'data-style': style,
+          'data-theme': theme,
+        },
+      };
+    }),
+    filters: [
+      acrossBrands
+        ? { name: 'brand', label: 'Brand', options: named(items.map((model) => brandOf(model.id).data.name)) }
+        : { name: 'line', label: 'Line', options: named(items.map((model) => catalog.lines.find((line) => line.id === model.data.line.id)!.data.name)) },
+      { name: 'gender', label: 'Gender', options: genderOptions(items.flatMap(gendersOf)) },
+      { name: 'style', label: 'Style', options: options(items.map((model) => model.data.style)) },
+      { name: 'theme', label: 'Theme', options: options(items.map((model) => model.data.theme)) },
+    ],
+  };
+};
+
+const references = (): List => {
+  const items = contents.references;
+  const ofOneModel = place?.level === 'models';
+  return {
+    noun: 'references',
+    placeholder: 'Search references, nicknames and model numbers',
+    tiles: items.map(({ reference, model, brand }) => {
+      const unnumbered = brand.data.unnumberedReferences;
+      return {
+        href: refHref(model, reference),
+        title: reference.ref,
+        // Within a model, what sets each apart; in a longer list, the model it belongs to. A brand without reference
+        // numbers names its references, so their model numbers (Apple's A2986) take the number's place under the name.
+        detail: ofOneModel
+          ? join([
+              unnumbered && reference.modelNumbers.map(({ number }) => number).join(', '),
+              describeNicknames(reference),
+              !unnumbered && referenceName(reference, model.data.references, { withSize: false }),
+              formatPeriods(reference.periods),
+            ])
+          : join([onBrand(brand, model.data.name), describeNicknames(reference), formatPeriods(reference.periods)]),
+        badge: reference.caseSize ? `${reference.caseSize}mm` : undefined,
+        photos: referencePhotos(model, reference, brand.data.name),
+        brandName: brand.data.name,
+        data: {
+          'data-q': [reference.ref, reference.name ?? '', ...reference.nicknames, ...reference.modelNumbers.map(({ number }) => number), ofOneModel ? '' : `${brand.data.name} ${model.data.name}`]
+            .join(' ')
+            .toLowerCase(),
+          'data-origin': brand.data.origin,
+          'data-brand': brand.data.name,
+          'data-model': model.data.name,
+          'data-gender': genderMatches(reference.gender).join('|'),
+          'data-metal': reference.metals.join('|'),
+          'data-case': reference.caseColors.map((finish) => finish.color).join('|'),
+          'data-dial': reference.dials.map((dial) => dial.color).join('|'),
+          'data-bracelet': reference.bracelets.map((bracelet) => bracelet.type).join('|'),
+          'data-crystal': reference.crystal,
+        },
+      };
+    }),
+    filters: [
+      acrossBrands
+        ? { name: 'brand', label: 'Brand', options: named(items.map(({ brand }) => brand.data.name)) }
+        : { name: 'model', label: 'Model', options: named(items.map(({ model }) => model.data.name)) },
+      { name: 'gender', label: 'Gender', options: genderOptions(items.flatMap(({ reference }) => genderMatches(reference.gender))) },
+      { name: 'metal', label: 'Metal', options: options(items.flatMap(({ reference }) => reference.metals)) },
+      { name: 'case', label: 'Case color', options: options(items.flatMap(({ reference }) => reference.caseColors.map((finish) => finish.color))) },
+      { name: 'dial', label: 'Dial color', options: options(items.flatMap(({ reference }) => reference.dials.map((dial) => dial.color))) },
+      { name: 'bracelet', label: 'Bracelet or strap', options: options(items.flatMap(({ reference }) => reference.bracelets.map((bracelet) => bracelet.type))) },
+      { name: 'crystal', label: 'Crystal', options: options(items.map(({ reference }) => reference.crystal)) },
+    ],
+  };
+};
+
+const movements = (): List => {
+  const items = sorted(contents.movements, (movement) => brandOf(movement.id), (movement) => movement.data.name);
+  const kindOf = ({ data: { movementType, winding } }: (typeof items)[number]) =>
+    winding === 'automatic' ? 'Automatic' : winding === 'manual' ? 'Hand-wound' : label(movementType).replace(/^./, (first) => first.toUpperCase());
+  return {
+    noun: 'movements',
+    placeholder: 'Search movements',
+    tiles: items.map((movement) => {
+      const maker = brandOf(movement.id);
+      const { name, designedFor, periods } = movement.data;
+      const used = usersOf(movement.id).length;
+      return {
+        href: movementHref(movement),
+        title: name,
+        detail: join([
+          acrossBrands && maker.data.name,
+          kindOf(movement),
+          designedFor && designedFor !== 'wrist' && `for ${label(designedFor)} watches`,
+          formatPeriods(periods),
+          used > 0 && `in ${plural(used, 'reference')}`,
+        ]),
+        photos: movementPhotos(movement, maker.data.name),
+        brandName: maker.data.name,
+        data: {
+          'data-q': `${name} ${maker.data.name}`.toLowerCase(),
+          'data-origin': maker.data.origin,
+          'data-brand': maker.data.name,
+          'data-kind': kindOf(movement),
+          'data-for': designedFor,
+        },
+      };
+    }),
+    filters: [
+      { name: 'brand', label: 'Maker', options: named(items.map((movement) => brandOf(movement.id).data.name)) },
+      { name: 'kind', label: 'Kind', options: named(items.map(kindOf)) },
+      { name: 'for', label: 'Designed for', options: options(items.map((movement) => movement.data.designedFor)) },
+    ],
+  };
+};
+
+const lists = { lines, models, references, movements };
+const list = view in lists ? lists[view as keyof typeof lists]() : undefined;
+// A short list within one brand is all in view at once, so it needs no search.
+const searchable = list && (acrossBrands || list.tiles.length > 12);
+
+// An owner's timeline: every brand it has held, now or before, and those held through its brands, with a row marking
+// each dated purchase it made itself.
+const owner = place?.level === 'groups' ? { collection: 'groups' as const, id: place.group.id } : place?.level === 'brands' ? { collection: 'brands' as const, id: place.brand.id } : undefined;
+const timeline = view === 'charts' && owner && ownerSection(ownerName(owner)!, heldBy(owner, brands), ownerName);
+const purchases = timeline && owner ? holdingsOf(owner).filter((record) => record.from !== undefined).map(({ brand, from, to }) => ({ brand, from: from!, to })) : [];
+---
+
+{view === 'groups' && <GroupCards />}
+{view === 'brands' && <BrandGrid brands={contents.brands} owner={place?.level === 'groups' ? place.group.id : undefined} />}
+{
+  list && (
+    <>
+      {searchable && <Filters target={view} noun={list.noun} placeholder={list.placeholder} filters={list.filters} />}
+      <Scroller>
+        <Tiles
+          id={view}
+          label={viewNames[view]}
+          brandName=""
+          tiles={list.tiles}
+          placeholder={view === 'movements' ? 'movement' : 'watch'}
+        />
+      </Scroller>
+    </>
+  )
+}
+{view === 'compare' && place?.level === 'models' && <CompareTable model={place.model} brand={place.brand} />}
+{view === 'countries' && <CountryList />}
+{
+  view === 'charts' && (
+    <Scroller>
+      {timeline ? (
+        <>
+          <h2 class="chart-title">Timeline</h2>
+          <p class="note">Each brand's life from its founding to today. A band runs for as long as each owner held it; hover a band for its owner and years.</p>
+          <Timeline section={timeline} purchases={purchases} />
+        </>
+      ) : (
+        <FoundingChart brands={brands.map((brand) => ({ id: brand.id, name: brand.data.name, founded: brand.data.periods[0]?.from, origin: brand.data.origin }))} />
+      )}
+    </Scroller>
+  )
+}
+
+<style>
+  .chart-title {
+    margin: 4px 0 8px;
+    font-size: 1.25rem;
+  }
+
+  .note {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+</style>

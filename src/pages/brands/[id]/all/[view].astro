@@ -1,0 +1,19 @@
+---
+import Catalog from '../../../../layouts/Catalog.astro';
+import { loadCatalog, type Brand } from '../../../../lib/catalog';
+import { otherViews, type View } from '../../../../lib/frames';
+
+export async function getStaticPaths() {
+  const catalog = await loadCatalog(null);
+  return catalog.brands.flatMap((brand) => otherViews(catalog, { level: 'brands', brand }).map((view) => ({ params: { id: brand.id, view }, props: { brand, view } })));
+}
+
+interface Props {
+  brand: Brand;
+  view: View;
+}
+
+const { brand, view } = Astro.props;
+---
+
+<Catalog title={brand.data.name} place={{ level: 'brands', brand }} open={view} />

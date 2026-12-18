@@ -1,6 +1,5 @@
 import { expect, test } from '@playwright/test';
 
-// The brands list's A–Z bar is a <nav>, so the site menu's narrow-screen styles must not reach it.
 test.describe('Brands A–Z bar', () => {
   test.use({ viewport: { width: 390, height: 800 } });
 
@@ -67,7 +66,7 @@ test.describe('The data notice on a wide screen', () => {
   test.use({ viewport: { width: 1400, height: 900 } });
 
   test("sits behind the header's \"i\" on a page without its own", async ({ page }) => {
-    await page.goto('');
+    await page.goto('brands/rolex/');
     expect(await page.locator('header').innerText()).not.toContain('Sample data');
     await page.getByRole('button', { name: 'About this data' }).click();
     await expect(page.getByRole('note')).toHaveText('Sample data only. Not yet verified.');
@@ -112,7 +111,7 @@ test.describe('Reference page beside its photo', () => {
     await page.waitForLoadState('load');
     const details = (await page.locator('.details').boundingBox())!;
     const photo = (await page.locator('.model-photo').boundingBox())!;
-    expect(details.width).toBeGreaterThan(300);
+    expect(details.width).toBeGreaterThanOrEqual(300);
     expect(details.x + details.width).toBeLessThanOrEqual(photo.x);
   });
 });

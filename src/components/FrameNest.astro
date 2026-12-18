@@ -1,0 +1,209 @@
+---
+// One frame and, inside it, the next, down to the panel that holds the page's content (the slot). Frames.astro lays
+// these out; a frame draws its item's details beside or under what it holds.
+import type { Head, Level, Place } from '../lib/frames';
+import BrandInfo from './BrandInfo.astro';
+import GroupInfo from './GroupInfo.astro';
+import LevelFacts from './LevelFacts.astro';
+import Scroller from './Scroller.astro';
+
+interface Props {
+  // The frames still to draw, outermost first.
+  levels: (Head['level'] | Level)[];
+  // The color of the panel inside them: the open tab's. None when the innermost frame holds the item itself.
+  panel?: string;
+  // The group or brand whose details stand beside the grid, and how many frames from here its own is.
+  sidebar?: { place: Place; at: number; subject: boolean };
+  // The line or model whose facts run along the foot of its own frame.
+  facts?: { place: Extract<Place, { level: 'lines' | 'models' }>; at: number };
+}
+
+const { levels, panel, sidebar, facts } = Astro.props;
+const [level, ...rest] = levels;
+const deeper = <T extends { at: number }>(item: T | undefined) => item && item.at > 0 ? { ...item, at: item.at - 1 } : undefined;
+const beside = sidebar?.at === 0 ? sidebar.place : undefined;
+const under = facts?.at === 0 ? facts.place : undefined;
+const name = beside && (beside.level === 'groups' ? beside.group.data.name : beside.level === 'brands' ? beside.brand.data.name : '');
+---
+
+{
+  level === undefined ? (
+    panel ? (
+      <div class="panel" data-level={panel}>
+        <slot />
+      </div>
+    ) : (
+      <Scroller class="own">
+        <slot />
+      </Scroller>
+    )
+  ) : (
+    <div class:list={['nest', { 'has-info': beside }]} data-level={level}>
+      <div class="inner">
+        <Astro.self levels={rest} panel={panel} sidebar={deeper(sidebar)} facts={deeper(facts)}>
+          <slot />
+        </Astro.self>
+        {under && <LevelFacts place={under} />}
+      </div>
+      {beside && (
+        <aside class="info" data-info-panel aria-label={`About ${name}`}>
+          <button type="button" class="info-toggle" aria-expanded="false">
+            About {name}
+          </button>
+          <Scroller class="info-body">
+            {beside.level === 'groups' && <GroupInfo group={beside.group} subject={sidebar!.subject} />}
+            {beside.level === 'brands' && <BrandInfo brand={beside.brand} subject={sidebar!.subject} />}
+          </Scroller>
+        </aside>
+      )}
+    </div>
+  )
+}
+
+<style>
+  .nest,
+  .panel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    border: var(--ring) solid var(--c);
+  }
+
+  .nest {
+    padding: var(--g);
+    background: color-mix(in oklch, var(--c) 22%, var(--bg));
+    border-radius: 12px;
+    --fade-color: color-mix(in oklch, var(--c) 22%, var(--bg));
+  }
+
+  /* Boxes inside take the frame's tint: the filters, tiles and tables keep their own rules and just read these. */
+  .panel {
+    gap: 8px;
+    padding: 10px;
+    background: color-mix(in oklch, var(--c) 26%, var(--bg));
+    border-radius: 10px;
+    --fade-color: color-mix(in oklch, var(--c) 26%, var(--bg));
+    --surface: color-mix(in oklch, var(--c) 10%, var(--bg));
+    --line: color-mix(in oklch, var(--c) 36%, var(--bg));
+  }
+
+  .inner {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .has-info {
+    flex-direction: row;
+    gap: var(--g);
+  }
+
+  .info {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    width: var(--info-w);
+    min-height: 0;
+  }
+
+  .info-toggle {
+    display: none;
+  }
+
+  .info :global([data-scroller]) {
+    padding: 10px 8px 16px 12px;
+    font-size: 0.875rem;
+  }
+
+  .info :global(h1),
+  .info :global(h2:first-of-type.name) {
+    margin: 8px 0 4px;
+    font-size: 1.5rem;
+  }
+
+  .info :global(h2) {
+    margin: 20px 0 6px;
+    font-size: 1rem;
+  }
+
+  .info :global(dl.facts) {
+    gap: 4px 16px;
+  }
+
+  .info :global(.table-wrap table) {
+    font-size: 0.8125rem;
+  }
+
+  .info :global(.table-wrap :is(th, td)) {
+    padding: 5px 8px;
+  }
+
+  /* An item with nothing under it: its own page fills its frame. */
+  :global(.own) > :global([data-scroller]) {
+    padding: 12px 20px 24px;
+  }
+
+  @media (max-width: 900px) {
+    .nest {
+      border-radius: 10px;
+    }
+
+    .panel {
+      padding: 8px 6px;
+    }
+
+    .has-info {
+      flex-direction: column;
+    }
+
+    .info {
+      width: auto;
+    }
+
+    .info-toggle {
+      display: block;
+      padding: 6px 8px;
+      font: inherit;
+      font-size: 0.875rem;
+      text-align: left;
+      color: var(--text);
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .info-toggle::after {
+      content: ' ▾';
+      color: var(--muted);
+    }
+
+    .info-toggle[aria-expanded='true']::after {
+      content: ' ▴';
+    }
+
+    .info :global(.info-body) {
+      display: none;
+      height: 45vh;
+      flex: none;
+    }
+
+    .info-toggle[aria-expanded='true'] + :global(.info-body) {
+      display: block;
+    }
+
+    :global(.own) > :global([data-scroller]) {
+      padding: 8px 10px 16px;
+    }
+  }
+</style>
+
+<script>
+  // On a phone the details fold into a bar under the grid.
+  for (const toggle of document.querySelectorAll<HTMLButtonElement>('[data-info-panel] .info-toggle')) {
+    toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true')));
+  }
+</script>

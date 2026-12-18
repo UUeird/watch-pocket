@@ -12,9 +12,14 @@ const pills = (page: Page) => page.locator('.search .pill');
 const count = (page: Page) => page.locator('[data-count]');
 const clear = (page: Page) => page.getByRole('button', { name: 'Clear filters' });
 
-// Every visible row's cell in the given column, as text.
-const column = async (rows: Locator, index: number) =>
-  (await rows.locator(`td:nth-child(${index})`).allTextContents()).map((text) => text.trim());
+// Every visible tile's value of one of the fields the filters match.
+const field = (tiles: Locator, name: string) => tiles.evaluateAll((all, key) => all.map((tile) => (tile as HTMLElement).dataset[key] ?? ''), name);
+// Picks a country in the chip at the end of the tabs.
+const country = async (page: Page, name: string) => {
+  await page.locator('[data-country-chip] .face').click();
+  await page.getByPlaceholder('Find a country').fill(name);
+  await page.locator(`[data-country-chip] .option[data-country="${name}"]`).click();
+};
 
 test.describe('Brands filters', () => {
   test.beforeEach(async ({ page }) => {
@@ -41,7 +46,7 @@ test.describe('Brands filters', () => {
   });
 
   test('filters combine', async ({ page }) => {
-    await filter(page, 'origin', 'Switzerland');
+    await country(page, 'Switzerland');
     await filter(page, 'segment', 'haute');
     const rows = visibleRows(page, 'brands');
     expect(await rows.count()).toBeGreaterThan(0);
@@ -89,7 +94,7 @@ test.describe('Brands filters', () => {
 
   test('Backspace in an empty search box takes off the last pill', async ({ page }) => {
     await filter(page, 'segment', 'haute');
-    await filter(page, 'origin', 'Switzerland');
+    await filter(page, 'makes', 'mechanical-watches');
     await expect(pills(page)).toHaveCount(2);
     await page.getByPlaceholder('Search brands and product lines').press('Backspace');
     await expect(pills(page)).toHaveCount(1);
@@ -98,9 +103,9 @@ test.describe('Brands filters', () => {
 
   test('Escape closes the Filter menu', async ({ page }) => {
     await page.locator('.filter-button').click();
-    await expect(page.locator('.menu')).toBeVisible();
+    await expect(page.locator('.picker .menu')).toBeVisible();
     await page.keyboard.press('Escape');
-    await expect(page.locator('.menu')).toBeHidden();
+    await expect(page.locator('.picker .menu')).toBeHidden();
     await expect(page.locator('.filter-button')).toBeFocused();
   });
 
@@ -143,14 +148,14 @@ test.describe('References filters', () => {
     await page.getByPlaceholder('Search references, nicknames and model numbers').fill('A2999');
     const rows = visibleRows(page, 'references');
     expect(await rows.count()).toBeGreaterThan(0);
-    for (const reference of await column(rows, 2)) expect(reference).toContain('Series 10, 46 mm');
+    for (const reference of await rows.locator('strong').allTextContents()) expect(reference).toContain('Series 10, 46 mm');
   });
 
   test('brand filter matches a whole brand name', async ({ page }) => {
     await filter(page, 'brand', 'Rolex');
     const rows = visibleRows(page, 'references');
     expect(await rows.count()).toBeGreaterThan(0);
-    expect(new Set(await column(rows, 3))).toEqual(new Set(['Rolex']));
+    expect(new Set(await field(rows, 'brand'))).toEqual(new Set(['Rolex']));
   });
 
   test('a long list of values narrows as you type, and Enter picks the first left', async ({ page }) => {
@@ -159,16 +164,16 @@ test.describe('References filters', () => {
     await page.getByPlaceholder('Find brand').fill('rolex');
     await page.getByPlaceholder('Find brand').press('Enter');
     await expect(pills(page)).toContainText('Rolex');
-    expect(new Set(await column(visibleRows(page, 'references'), 3))).toEqual(new Set(['Rolex']));
+    expect(new Set(await field(visibleRows(page, 'references'), 'brand'))).toEqual(new Set(['Rolex']));
   });
 
   test('metal filter matches a reference made of several metals', async ({ page }) => {
     await filter(page, 'metal', 'yellow-gold');
-    const metals = await column(visibleRows(page, 'references'), 7);
+    const metals = await field(visibleRows(page, 'references'), 'metal');
     expect(metals.length).toBeGreaterThan(0);
-    for (const metal of metals) expect(metal).toContain('yellow gold');
+    for (const metal of metals) expect(metal.split('|')).toContain('yellow-gold');
     // The two-tone Submariner is steel and yellow gold, so it must be among them.
-    expect(metals).toContain('steel, yellow gold');
+    expect(metals).toContain('steel|yellow-gold');
   });
 });
 
@@ -199,7 +204,7 @@ test.describe('Ownership groups filters', () => {
 });
 
 test.describe('Gender filter', () => {
-  const row = (page: Page, ref: string) => page.locator('#references tr:not([hidden])', { hasText: ref });
+  const row = (page: Page, ref: string) => page.locator('#references li:not([hidden])', { hasText: ref });
 
   test("women's shows women's and unisex references, not men's", async ({ page }) => {
     await page.goto('references/');
@@ -218,7 +223,7 @@ test.describe('Gender filter', () => {
   });
 
   test('a model shows its references\' gender', async ({ page }) => {
-    await page.goto('brands/tissot/lovely/lovely-round/');
+    await page.goto('brands/tissot/lovely/lovely-round/compare/');
     await expect(page.locator('table').first()).toContainText("Women's");
   });
 });

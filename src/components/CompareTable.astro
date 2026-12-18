@@ -1,0 +1,148 @@
+---
+// A model's references side by side, one to a row, under the facts any of them records. It scrolls both ways in its own
+// box, with the column labels and each reference's number staying in view.
+import { Image } from 'astro:assets';
+import {
+  describeBezel,
+  describeBracelet,
+  describeComplications,
+  describeDial,
+  describeMovement,
+  describeNicknames,
+  formatPeriods,
+  genderLabel,
+  label,
+  referenceName,
+  refHref,
+  type Brand,
+  type Model,
+  type Reference,
+} from '../lib/catalog';
+import { referencePhotos } from '../lib/tile-photos';
+import Scroller from './Scroller.astro';
+
+interface Props {
+  model: Model;
+  brand: Brand;
+}
+
+const { model, brand } = Astro.props;
+const { references } = model.data;
+// The compare table's columns after the reference itself. `num` cells keep figures whole; `cap` capitalizes a fixed
+// vocabulary (`rose-gold`). A column no reference here has a value for is left out.
+// Metal, Complication, Dial and Bracelet read plural only where some reference here offers more than one. A watch
+// with no complications leaves its cell empty.
+const plainOrMany = (one: string, many: string, count: (reference: Reference) => number) =>
+  references.some((reference) => count(reference) > 1) ? many : one;
+const columns = (
+  [
+    { name: 'Name', kind: '', value: (reference: Reference) => referenceName(reference, references) ?? '' },
+    { name: 'On sale', kind: 'num', value: (reference: Reference) => formatPeriods(reference.periods) },
+    { name: 'Case', kind: 'num', value: (reference: Reference) => (reference.caseSize ? `${reference.caseSize} mm` : '') },
+    { name: 'Lugs', kind: 'num', value: (reference: Reference) => (reference.lugWidth ? `${reference.lugWidth} mm` : '') },
+    { name: 'Gender', kind: '', value: (reference: Reference) => (reference.gender ? genderLabel(reference.gender) : '') },
+    { name: plainOrMany('Metal', 'Metals', (reference) => reference.metals.length), kind: 'cap', value: (reference: Reference) => reference.metals.map(label).join(', ') },
+    { name: 'Case colors', kind: 'cap', value: (reference: Reference) => reference.caseColors.map(describeDial).join(', ') },
+    { name: 'Bezel', kind: 'cap', value: (reference: Reference) => describeBezel(reference.bezel) },
+    { name: 'Crystal', kind: 'cap', value: (reference: Reference) => reference.crystal },
+    { name: 'Movement', kind: 'num', value: (reference: Reference) => describeMovement(reference) },
+    { name: plainOrMany('Complication', 'Complications', (reference) => reference.complications?.length ?? 0), kind: 'cap', value: (reference: Reference) => describeComplications(reference.complications) ?? '' },
+    { name: plainOrMany('Dial', 'Dials', (reference) => reference.dials.length), kind: 'cap', value: (reference: Reference) => reference.dials.map(describeDial).join(', ') },
+    { name: plainOrMany('Bracelet', 'Bracelets', (reference) => reference.bracelets.length), kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
+  ] as const
+).filter(({ value }) => references.some((reference) => value(reference)));
+// Each reference's first photo of its own, small.
+const thumbOf = (reference: Reference) => referencePhotos(model, reference, brand.data.name)[0];
+const showThumbs = references.some((reference) => thumbOf(reference));
+---
+
+<Scroller class="compare">
+  <table>
+    <thead>
+      <tr>
+        {showThumbs && <th><span class="visually-hidden">Photo</span></th>}
+        <th class="ref">Reference</th>
+        {columns.map(({ name }) => <th>{name}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {
+        references.map((reference) => (
+          <tr>
+            {showThumbs && (
+              <td class="thumb">
+                {(() => {
+                  const photo = thumbOf(reference);
+                  if (!photo) return null;
+                  return 'file' in photo ? (
+                    <Image class="fill" src={photo.file} alt="" width={96} />
+                  ) : (
+                    <img src={photo.src} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />
+                  );
+                })()}
+              </td>
+            )}
+            <td class:list={['ref', { num: !brand.data.unnumberedReferences }]}>
+              <a href={refHref(model, reference)}>{reference.ref}</a>
+              {reference.nicknames.length > 0 && <span class="nickname">{describeNicknames(reference)}</span>}
+            </td>
+            {columns.map(({ value, kind }) => <td class={kind}>{value(reference)}</td>)}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</Scroller>
+
+<style>
+  table {
+    /* Separate borders, since collapsed ones don't travel with the pinned cells. */
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 0;
+  }
+
+  /* Room for a name to read in a line or two. */
+  td:not(.num, .cap, .thumb, .ref) {
+    min-width: 150px;
+  }
+
+  thead th {
+    top: 0;
+    z-index: 2;
+  }
+
+  .ref {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--surface);
+    box-shadow: inset -1px 0 0 var(--line);
+  }
+
+  thead .ref {
+    z-index: 3;
+    box-shadow: inset -1px -1px 0 var(--line);
+  }
+
+  /* A small photo of each reference at the start of its row, on white like the tiles. */
+  .thumb {
+    width: 48px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+  }
+
+  .thumb :global(img) {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+  }
+
+  .thumb :global(img.fill) {
+    object-fit: cover;
+  }
+</style>
