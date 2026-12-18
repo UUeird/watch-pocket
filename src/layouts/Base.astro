@@ -43,11 +43,13 @@ const current = (path: string) => {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="The names and corporations behind the world's watch brands." />
     <title>{pageTitle}</title>
+    <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={href('/apple-touch-icon.png')} />
   </head>
   <body>
     <header class:list={{ home }}>
       <span class="brandline">
-        <a class="wordmark" href={href('/')}><span class="emblem" aria-hidden="true">⌚</span><span class="name">WatchPocket</span></a>
+        <a class="wordmark" href={href('/')}><svg class="emblem" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4l4.5 16L12 14l4.5 6L21 4" /><circle cx="12" cy="8" r="3.25" /><path d="M12 4.75V3.5M10.5 2.5h3" /></g></svg><span class="name">WatchPocket</span></a>
         <Info text="Sample data only. Not yet verified." label="About this data" />
       </span>
       <slot name="title" />
@@ -176,16 +178,22 @@ const current = (path: string) => {
     border-bottom: 1px solid var(--line);
   }
 
+  /* The logo: the symbol (a watch resting in a W, drawn in .claude/design/house-style.md) beside the name in live
+     Georgia text. On phones, away from the home page, the symbol stands alone (see the narrow-screen rules). */
   .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
     font-family: Georgia, serif;
     font-size: 1.5rem;
     color: var(--text);
     text-decoration: none;
   }
 
-  /* The ⌚ stands in for a logo on phones, away from the home page (see the narrow-screen rules). */
   .wordmark .emblem {
-    display: none;
+    flex: none;
+    width: 1.1em;
+    height: 1.1em;
   }
 
   #site-nav {
@@ -229,10 +237,6 @@ const current = (path: string) => {
 
     main {
       padding-top: 16px;
-    }
-
-    header:not(.home) .wordmark .emblem {
-      display: inline;
     }
 
     header:not(.home) .wordmark .name {
