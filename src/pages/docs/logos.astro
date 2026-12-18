@@ -60,7 +60,7 @@ const passes = (value?: number) => value === undefined || value >= enough;
   <h2 id="white">Logos sit on white</h2>
   <p>
     Nearly every logo file is made to sit on a light background: dark lettering, colored symbols, sometimes fine detail. So in the
-    charts each brand's box is white, in light and dark mode alike, and each logo appears exactly as drawn.
+    charts each brand's box is white, on the site's dark page, and each logo appears exactly as drawn.
   </p>
   <p>
     The charts used to offer a second measure, <strong>Shade by</strong>, which filled each box with one of seven blues. It showed two
@@ -347,7 +347,7 @@ pairings:
   }
 
   .contrast .weak {
-    color: #b4261a;
+    color: #ff8a7a;
     font-weight: 600;
   }
 
@@ -369,11 +369,5 @@ pairings:
   .swatch-row {
     display: flex;
     gap: 6px;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    .contrast .weak {
-      color: #ff8a7a;
-    }
   }
 </style>

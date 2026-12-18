@@ -18,7 +18,7 @@ The wordmark is that symbol beside "WatchPocket" in live Georgia text, not outli
   or a box, so a row of icons doesn't read as a row of logos.
 - **Watch cue:** a watch is a circle with a short pendant and crown bar on top, as in the logo. A smartwatch is a
   rounded rectangle (2-unit radius) with the same crown bar at its right edge.
-- **Color:** `currentColor` only, so art takes the text color in light and dark. The accent (`var(--accent)`) is for
+- **Color:** `currentColor` only, so art takes the text color (the site is dark only since 2026-12-18). The accent (`var(--accent)`) is for
   at most one small element, and only when it carries meaning.
 - **Size:** design at 16 px first; it must read at 16 and 24 px. Check with
   `node scripts/design/render-svg.mjs <out.png> <files…>`.
