@@ -36,7 +36,7 @@ const bare = wantBare && !set.background && !logo?.background;
 const glow = logo?.onWhite === false ? 'dark' : 'light';
 ---
 
-<span class:list={['brand-logo-plate', className, { bare }]} style={bare ? `--plate:${fill}` : `background:${fill}`} data-glow={bare ? glow : undefined}>
+<span class:list={['brand-logo-plate', className, { bare }]} style={bare ? undefined : `background:${fill}`} data-glow={bare ? glow : undefined}>
   {
     logo ? (
       <img
@@ -69,29 +69,13 @@ const glow = logo?.onWhite === false ? 'dark' : 'light';
   }
 
   /* A thin outline traced around the logo's own shapes, from four sharp shadows, one to each side: white around dark
-     ink. A logo drawn mostly in white keeps its plate on the light scheme, where an outline would leave it hollow, and
-     goes bare with a black outline on the dark one. */
+     ink, black around a logo drawn mostly in white. */
   .bare img {
     --edge: #fff;
     filter: drop-shadow(1px 0 0 var(--edge)) drop-shadow(-1px 0 0 var(--edge)) drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 -1px 0 var(--edge));
   }
 
-  .bare[data-glow='dark'] {
-    background: var(--plate);
-  }
-
   .bare[data-glow='dark'] img {
-    filter: none;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    .bare[data-glow='dark'] {
-      background: none;
-    }
-
-    .bare[data-glow='dark'] img {
-      --edge: #000;
-      filter: drop-shadow(1px 0 0 var(--edge)) drop-shadow(-1px 0 0 var(--edge)) drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 -1px 0 var(--edge));
-    }
+    --edge: #000;
   }
 </style>
