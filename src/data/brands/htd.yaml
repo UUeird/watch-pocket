@@ -3,6 +3,10 @@ logo: ../logos/htd.png
 logoCredit:
   source: https://htdwatches.com/en
   license: © HTD
+logoOnDark: ../logos/htd-on-dark.png
+logoOnDarkCredit:
+  source: https://htdwatches.com/en
+  license: © HTD
 logomark: ../logos/htd-logomark.png
 logomarkCredit:
   source: https://htdwatches.com/en

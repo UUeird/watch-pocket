@@ -3,6 +3,10 @@ logo: ../logos/liv.svg
 logoCredit:
   source: https://www.livwatches.com/
   license: © LIV
+logoOnDark: ../logos/liv-on-dark.webp
+logoOnDarkCredit:
+  source: https://www.livwatches.com/
+  license: © LIV
 logomark: ../logos/liv-logomark.svg
 logomarkCredit:
   source: https://www.livwatches.com/

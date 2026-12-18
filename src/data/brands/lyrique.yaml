@@ -3,6 +3,10 @@ logo: ../logos/lyrique.png
 logoCredit:
   source: https://lyrique.ch/
   license: © Lyrique
+logoOnDark: ../logos/lyrique-on-dark.png
+logoOnDarkCredit:
+  source: https://lyrique.ch/
+  license: © Lyrique
 origin: Switzerland
 status: active
 makes: [mechanical-watches]

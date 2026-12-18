@@ -3,8 +3,8 @@
 //   node scripts/logo-sweep/apply-site-logos.mjs <decisions.json>
 //
 // <decisions.json> is an object of the page's `siteDecisions` documents by id ({ "<id>": { "logo": "<id>/<file>",
-// "logomark": "<id>/<file>" } }, groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to
-// src/data/logos/<id>.<ext> (a logomark to <id>-logomark.<ext>) and set as the record's `logo` or `logomark`, credited
+// "logomark": "<id>/<file>", "logoOnDark": "<id>/<file>" } }, groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to
+// src/data/logos/<id>.<ext> (a logomark to <id>-logomark.<ext>, a white version to <id>-on-dark.<ext>) and set as the record's `logo` or `logomark`, credited
 // `© <name>` with `source` the page it was on. It never overwrites a logo
 // file or a `logo` already set, and lists the ones it skipped. An SVG without a width and height gets them from its
 // viewBox, which the build needs to size it, and a DOCTYPE declaring entities has them expanded and is dropped.
@@ -38,14 +38,16 @@ function copyLogo(from, to) {
   writeFileSync(to, svg);
 }
 
-// The roles a decision can give files: the whole logo, and the symbol alone from a file of its own.
+// The roles a decision can give files: the whole logo, the symbol alone from a file of its own, and the brand's own
+// version for a dark background.
 const roles = [
   { key: 'logo', field: 'logo', suffix: '' },
   { key: 'logomark', field: 'logomark', suffix: '-logomark' },
+  { key: 'logoOnDark', field: 'logoOnDark', suffix: '-on-dark' },
 ];
 
 for (const [docId, decision] of Object.entries(decisions)) {
-  if (!decision.logo && !decision.logomark) continue;
+  if (!roles.some(({ key }) => decision[key])) continue;
   const site = pageOf.get(docId);
   const id = docId.replace(/^group:/, '');
   const yamlFile = join('src/data', site?.collection ?? (docId.startsWith('group:') ? 'groups' : 'brands'), `${id}.yaml`);

@@ -3,6 +3,10 @@ logo: ../logos/timor.png
 logoCredit:
   source: https://timorwatch.com/
   license: © Timor
+logoOnDark: ../logos/timor-on-dark.png
+logoOnDarkCredit:
+  source: https://timorwatch.com/
+  license: © Timor
 origin: United Kingdom
 status: active
 segment: mid-range
