@@ -4,7 +4,7 @@ import BrandLogo from '../../components/BrandLogo.astro';
 import FlagBadge from '../../components/FlagBadge.astro';
 import Filters from '../../components/Filters.astro';
 import Base from '../../layouts/Base.astro';
-import { brandStatus, brandYears, controlNames, href, initials, label, loadCatalog } from '../../lib/catalog';
+import { brandStatus, controlNames, href, initials, label, loadCatalog } from '../../lib/catalog';
 import { measuresOf, metrics } from '../../lib/metrics';
 import { segmentEmoji } from '../../lib/segments';
 
@@ -90,7 +90,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
         brands.map((brand) => {
           const { makes, segment, origin } = brand.data;
           const lineNames = linesOf(brand.id).map((line) => line.data.name);
-          const years = brandYears(brand);
           return (
             <li
               id={`brand-${brand.id}`}
@@ -123,7 +122,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                 )}
                 <div class="text">
                   <a class="name" href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
-                  {years && <span class="years">{years}</span>}
                 </div>
               </div>
               <span class="figure" />
@@ -342,7 +340,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     }
   }
 
-  /* A tile: the logo across the top, then the brand's flag and segment stacked at the left of its name and years.
+  /* A tile: the logo across the top, then the brand's flag and segment stacked at the left of its name.
      The name's link covers the whole tile; the flag is a button of its own, so it sits above that link. */
   .grid li {
     position: relative;
@@ -439,12 +437,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     line-height: 1.25;
     text-decoration: none;
     overflow-wrap: anywhere;
-  }
-
-  .years {
-    color: var(--muted);
-    font-size: 0.75rem;
-    font-variant-numeric: tabular-nums;
   }
 
   /* The figure sorted by, at the tile's foot, with a bar behind it scaled to the largest in the whole list. */
