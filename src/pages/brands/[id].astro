@@ -5,6 +5,7 @@ import CountryBadge from '../../components/CountryBadge.astro';
 import CountryLink from '../../components/CountryLink.astro';
 import Holdings from '../../components/Holdings.astro';
 import Logo from '../../components/Logo.astro';
+import MakesBadge from '../../components/MakesBadge.astro';
 import SourceLinks from '../../components/SourceLinks.astro';
 import Tiles from '../../components/Tiles.astro';
 import Timeline from '../../components/Timeline.astro';
@@ -87,7 +88,7 @@ const statusText =
         <span class="group makes">
           Makes:
           {makes.map((made) => (
-            <span class="badge">{label(made).replace(/^./, (first) => first.toUpperCase())}</span>
+            <MakesBadge value={made} />
           ))}
         </span>
       )

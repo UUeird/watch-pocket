@@ -1,0 +1,30 @@
+---
+// One value of a brand's `makes` as a badge: its icon (src/icons/makes/<value>.svg, drawn to the house style in
+// .claude/design/house-style.md) before the label. A value with no icon shows the label alone.
+import { label } from '../lib/catalog';
+
+interface Props {
+  value: string;
+}
+
+const { value } = Astro.props;
+const icons = import.meta.glob<string>('../icons/makes/*.svg', { query: '?raw', import: 'default', eager: true });
+const svg = icons[`../icons/makes/${value}.svg`]?.replace('<svg', '<svg class="makes-icon" aria-hidden="true"');
+const text = label(value).replace(/^./, (first) => first.toUpperCase());
+---
+
+<span class="badge makes-badge">{svg && <Fragment set:html={svg} />}{text}</span>
+
+<style>
+  .makes-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+  }
+
+  .makes-badge :global(.makes-icon) {
+    width: 1.15em;
+    height: 1.15em;
+    flex: none;
+  }
+</style>
