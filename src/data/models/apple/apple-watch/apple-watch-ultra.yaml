@@ -9,6 +9,16 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-Orange-Alpine-Loop-Wayfinder-face-220907_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-Orange-Alpine-Loop-Side-Button-Digital-Crown-220907_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/
+        view: side
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-Orange-Alpine-Loop-Action-button-220907_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/
+        view: side
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-Ultra-bands-hero-220907_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2022/09/introducing-apple-watch-ultra/
+        view: caseback
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 49
     metals: [titanium]
