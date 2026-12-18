@@ -267,7 +267,16 @@ const data = {
     chain.forEach(([level], index) => {
       if (level === 'groups' || level === 'brands') infoAt = index;
     });
+    // Only while that group or brand is what's being looked at: picked itself, or passed through to its one line.
+    // Once a line or model is picked among several, the grid takes the width back.
+    const onlyChild = (index: number) => {
+      const [level, item] = chain[index];
+      const [upLevel, up] = chain[index - 1];
+      return data[level].filter((other) => under(level, other, [upLevel, up.id])).length === 1 && item.id !== independent.id;
+    };
+    for (let index = infoAt + 1; infoAt >= 0 && index < chain.length; index++) if (!onlyChild(index)) infoAt = -1;
     if (leaf) infoAt = chain.length - 1;
+    proto.classList.toggle('with-info', infoAt >= 0 && !leaf);
     chartsOf = infoAt >= 0 ? chain[infoAt][1] : undefined;
     chain.forEach(([level, item], index) => {
       const name = el('a', { href: '#', className: 'name', textContent: item.name, title: `Show everything in ${item.name}` });
@@ -715,6 +724,17 @@ const data = {
 
   .proto .charts-box > h2:first-child {
     margin-top: 4px;
+  }
+
+  /* With a sidebar, the tabs keep to the width over the grid; long names shorten. */
+  .proto.with-info .row {
+    padding-right: calc(320px + var(--g) + var(--step) * var(--depth) + 16px);
+  }
+
+  @media (max-width: 640px) {
+    .proto.with-info .row {
+      padding-right: 0;
+    }
   }
 
   /* After the tabs' own rules, so the drop wins. */
