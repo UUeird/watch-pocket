@@ -70,9 +70,10 @@ const data = {
 
 <Base title="Browse (prototype)">
   <div class="proto" id="proto">
-    <div class="inner" id="inner">
+    <div class="row" id="row">
       <div class="levels" role="tablist" aria-label="Show" id="levels"></div>
-      <div class="panel">
+    </div>
+      <div class="panel" id="panel">
     <div class="tools">
       <label class="find">
         <span class="visually-hidden">Find in this list</span>
@@ -86,7 +87,6 @@ const data = {
       </div>
     </div>
       </div>
-    </div>
   </div>
 </Base>
 
@@ -152,51 +152,60 @@ const data = {
   };
 
   const proto = document.getElementById('proto')!;
-  const inner = document.getElementById('inner')!;
+  const row = document.getElementById('row')!;
+  const panel = document.getElementById('panel')!;
   const tabs = document.getElementById('levels')!;
   const grid = document.getElementById('grid')!;
   const find = document.getElementById('find') as HTMLInputElement;
   const counter = document.getElementById('count')!;
   const scroller = document.getElementById('scroller')!;
 
-  // The blades: one colored frame for each level picked, each holding the next, with the grid inside the innermost.
-  // A frame's head names it and, clicked, steps back out to it. A level skipped (an independent brand's group) leaves
-  // no frame. The script moves the one grid panel into the innermost frame, so its scroll state and listeners stay.
+  // The blades: one colored frame for each level picked, each holding the next, with the grid's panel inside the
+  // innermost. Their heads are folder tabs side by side in one row above the frames, each dropping down through the
+  // outer frames' edges into its own frame, so a frame and its tab read as one shape. The level tabs for the grid
+  // follow in the same row, the open one dropping into the panel. A level skipped (an independent brand's group)
+  // leaves no frame. The panel and the level tabs are moved, not redrawn, so the grid keeps its scroll and listeners.
   let depth = 0;
   function drawPath() {
     const chain = (scope ? chainOf(...scope) : []).filter(([, item]) => item.id !== independent.id);
-    let holder: HTMLElement = proto;
-    const top: Node[] = [];
+    const before = depth;
+    depth = chain.length;
+    proto.style.setProperty('--depth', String(depth));
+    const heads: Node[] = [];
     if (chain.length) {
-      const all = el('a', { href: '#', className: 'all', textContent: '‹ All watches' });
+      const all = el('a', { href: '#', className: 'all', textContent: '‹ All', title: 'All watches' });
       all.addEventListener('click', (event) => {
         event.preventDefault();
         go(undefined);
       });
-      top.push(all);
+      heads.push(all);
     }
+    let holder: HTMLElement = proto;
+    let outer: HTMLElement | undefined;
     chain.forEach(([level, item], index) => {
       const name = el('a', { href: '#', className: 'name', textContent: item.name, title: `Show everything in ${item.name}` });
       name.addEventListener('click', (event) => {
         event.preventDefault();
         go([level, item.id]);
       });
-      const head = el('div', { className: 'head' }, [
+      const head = el('div', { className: `btab${index >= before ? ' enter' : ''}` }, [
         el('span', { className: 'level', textContent: names[level][0] }),
         name,
-        item.href ? el('a', { href: item.href, className: 'open', title: `Open ${item.name}'s page`, textContent: 'page ↗' }) : null,
+        item.href ? el('a', { href: item.href, className: 'open', title: `Open ${item.name}'s page`, textContent: '↗' }) : null,
       ]);
-      const body = el('div', { className: 'body' });
-      const blade = el('section', { className: `blade${index >= depth ? ' enter' : ''}` }, [head, body]);
-      blade.dataset.level = level;
-      if (index === 0) top.push(blade);
-      else holder.append(blade);
-      holder = body;
+      head.dataset.level = level;
+      head.style.setProperty('--i', String(index));
+      heads.push(head);
+      const frame = el('section', { className: `frame${index >= before ? ' enter' : ''}` });
+      frame.dataset.level = level;
+      if (outer) holder.append(frame);
+      else outer = frame;
+      holder = frame;
     });
-    depth = chain.length;
-    proto.replaceChildren(...top);
-    holder.append(inner);
-    inner.dataset.level = shown;
+    row.replaceChildren(...heads, tabs);
+    holder.append(panel);
+    proto.replaceChildren(row, outer ?? panel);
+    panel.dataset.level = shown;
     grid.dataset.level = shown;
   }
 
@@ -207,6 +216,7 @@ const data = {
         const n = count(level);
         const tab = el('button', { type: 'button', role: 'tab', className: 'tab', disabled: n === 0 }, [names[level][1], el('span', { className: 'n', textContent: n.toLocaleString('en-US') })]);
         tab.dataset.level = level;
+        tab.style.setProperty('--i', String(depth));
         tab.setAttribute('aria-selected', String(level === shown));
         tab.addEventListener('click', () => go(scope, level));
         return tab;
@@ -301,141 +311,129 @@ const data = {
   .proto {
     display: flex;
     flex-direction: column;
-    gap: 8px;
   }
 
   main:has(.proto) {
     padding-bottom: 16px;
   }
 
-  /* One color per level. A frame wears its level's color as a 2px ring (as Tada's lanes do), with a faint wash inside
-     that deepens with each frame it sits in, and a stronger band as its head. The tabs and the tiles take the color of
-     the level they show, so a tab says which frame it would open. */
+  /* One color per level. Each frame wears its color as a 2px ring (as Tada's lanes do) and a tint over its whole
+     inside; frames sit 4px apart, so every outer level shows as a thin band around the inner ones. */
   .proto [data-level='groups'] { --c: oklch(0.7 0.12 300); }
   .proto [data-level='brands'] { --c: oklch(0.72 0.1 235); }
   .proto [data-level='lines'] { --c: oklch(0.75 0.11 160); }
   .proto [data-level='models'] { --c: oklch(0.79 0.11 80); }
   .proto [data-level='references'] { --c: oklch(0.72 0.12 30); }
 
-  .proto .all {
-    align-self: flex-start;
-    color: var(--muted);
-    font-size: 0.8125rem;
-    text-decoration: none;
+  .proto {
+    --ring: 2px;
+    --g: 4px;
+    --step: calc(var(--ring) + var(--g));
   }
 
-  .proto .blade {
-    --ring: 2px;
-    --r: 14px;
+  .proto .frame {
     display: flex;
     flex: 1;
     flex-direction: column;
     min-height: 0;
+    padding: var(--g);
+    background: color-mix(in oklch, var(--c) 22%, var(--bg));
     border: var(--ring) solid var(--c);
-    border-radius: var(--r);
-    background: color-mix(in oklch, var(--c) 20%, var(--bg));
+    border-radius: 12px;
   }
 
-  .proto .blade .blade {
-    --r: 11px;
+  .proto .panel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 0;
+    padding: 10px;
+    background: color-mix(in oklch, var(--c) 26%, var(--bg));
+    border: var(--ring) solid var(--c);
+    border-radius: 10px;
   }
 
-  .proto .blade .blade .blade {
-    --r: 8px;
-  }
-
-  .proto .blade.enter {
+  .proto .enter {
     animation: blade-in 0.28s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }
 
   @keyframes blade-in {
     from {
       opacity: 0;
-      transform: translateY(10px) scale(0.985);
+      transform: translateY(6px);
     }
   }
 
-  .proto .head {
+  /* The row of tabs. A tab that belongs to a frame reaches down past the edges of the frames outside it (--drop) and
+     takes its frame's fill, so it joins its frame with no seam. */
+  .proto .row {
+    position: relative;
+    z-index: 1;
     display: flex;
-    align-items: baseline;
-    gap: 10px;
-    padding: 6px 12px 7px;
-    border-radius: calc(var(--r) - var(--ring)) calc(var(--r) - var(--ring)) 0 0;
-    background: color-mix(in oklch, var(--c) 38%, var(--bg));
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+    padding: 0 16px;
   }
 
-  .proto .head .level {
+  .proto .btab {
+    display: flex;
+    flex: 0 1 auto;
+    align-items: baseline;
+    gap: 8px;
+    min-width: 0;
+    padding: 6px 12px;
+    background: color-mix(in oklch, var(--c) 22%, var(--bg));
+    border-radius: 10px 10px 0 0;
+  }
+
+  .proto .btab .level {
+    flex: none;
     color: var(--c);
     font-size: 0.6875rem;
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
 
-  .proto .head .name {
+  .proto .btab .name {
+    overflow: hidden;
     color: var(--text);
     font-weight: 600;
     text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
-  .proto .head .open {
-    margin-left: auto;
+  .proto .btab .open {
+    flex: none;
     color: var(--muted);
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
     text-decoration: none;
   }
 
-  .proto .body {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    min-height: 0;
-    padding: 12px;
+  .proto .all {
+    flex: none;
+    padding: 7px 6px;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    text-decoration: none;
   }
 
   @media (hover: hover) {
-    .proto .head .name:hover,
-    .proto .head .open:hover,
+    .proto .btab .name:hover,
+    .proto .btab .open:hover,
     .proto .all:hover {
       color: var(--c, var(--accent));
     }
   }
 
-  /* Phones: the nesting runs down the page. Frames drop their side rings and padding so the tiles keep the width;
-     each still shows as its colored head, stacked over the next, and a top edge. */
-  @media (max-width: 640px) {
-    .proto .blade {
-      border-width: var(--ring) 0 0;
-      border-radius: var(--r) var(--r) 0 0;
-    }
-
-    .proto .body {
-      padding: 6px 4px 4px;
-    }
-
-    .proto .head {
-      padding: 5px 10px 6px;
-    }
-  }
-
-  /* The level shown is a frame too: its own color fills the panel that holds the grid, and the levels under the
-     scope are folder tabs on that panel's top edge, each in its color. The open tab joins the panel. */
-  .proto .inner {
-    --panel: color-mix(in oklch, var(--c) 24%, var(--bg));
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    min-height: 0;
-  }
-
   .proto .levels {
-    position: relative;
-    z-index: 1;
     display: flex;
+    flex: none;
+    align-items: flex-start;
     gap: 4px;
-    margin-bottom: calc(-1 * 2px);
-    padding: 0 10px;
-    overflow-x: auto;
-    scrollbar-width: none;
+    margin-left: 6px;
   }
 
   .proto .tab {
@@ -443,14 +441,13 @@ const data = {
     flex: none;
     align-items: baseline;
     gap: 6px;
-    padding: 6px 14px 7px;
+    padding: 6px 12px 6px;
     font: inherit;
     font-size: 0.875rem;
     color: color-mix(in oklch, var(--c) 70%, var(--text));
     background: color-mix(in oklch, var(--c) 9%, var(--bg));
-    border: 2px solid color-mix(in oklch, var(--c) 35%, var(--bg));
-    border-bottom: 0;
-    border-radius: 10px 10px 0 0;
+    border: var(--ring) solid color-mix(in oklch, var(--c) 35%, var(--bg));
+    border-radius: 10px;
     cursor: pointer;
   }
 
@@ -463,9 +460,8 @@ const data = {
   .proto .tab[aria-selected='true'] {
     color: var(--text);
     font-weight: 600;
-    background: color-mix(in oklch, var(--c) 24%, var(--bg));
-    border-color: var(--c);
-    padding-bottom: 9px;
+    background: color-mix(in oklch, var(--c) 26%, var(--bg));
+    border-radius: 10px 10px 0 0;
   }
 
   .proto .tab:disabled {
@@ -473,19 +469,60 @@ const data = {
     cursor: default;
   }
 
-  .proto .panel {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    gap: 8px;
-    min-height: 0;
-    padding: 10px;
-    background: var(--panel);
-    border: 2px solid var(--c);
-    border-radius: 12px;
+  /* After the tabs' own rules, so the drop wins. */
+  .proto .btab,
+  .proto .tab[aria-selected='true'] {
+    --drop: calc(var(--i, 0) * var(--step) + var(--ring));
+    margin-bottom: calc(-1 * var(--drop));
+    padding-bottom: calc(6px + var(--drop));
+    border: var(--ring) solid var(--c);
+    border-bottom: 0;
   }
 
+  /* Phones: the nesting runs down the page. The frames' tabs stack as bands, each as wide as its frame, then the level
+     tabs, the open one dropping into the panel; the frames keep only a 2px band at each side. */
   @media (max-width: 640px) {
+    .proto {
+      --g: 2px;
+    }
+
+    .proto .row {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 3px;
+      padding: 0;
+    }
+
+    .proto .btab {
+      margin: 0 calc(var(--i) * var(--step)) 0;
+      padding-bottom: 6px;
+      border-radius: 8px;
+      border-bottom: var(--ring) solid var(--c);
+    }
+
+    .proto .all {
+      padding: 0 0 4px;
+    }
+
+    .proto .levels {
+      gap: 3px;
+      margin: 3px 0 0 calc(var(--depth) * var(--step) + 4px);
+    }
+
+    .proto .tab {
+      gap: 4px;
+      padding-inline: 7px;
+      font-size: 0.75rem;
+    }
+
+    .proto .tab:not([aria-selected='true']) .n {
+      display: none;
+    }
+
+    .proto .frame {
+      border-radius: 10px;
+    }
+
     .proto .panel {
       padding: 8px 6px;
     }
