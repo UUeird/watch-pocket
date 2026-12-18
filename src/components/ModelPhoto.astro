@@ -5,7 +5,7 @@
 //    first is the primary, shown large; the rest sit under it as thumbnails that swap in when picked. A model shows
 //    its own, then its references' (each labeled with its reference); a reference shows only its own, since a photo
 //    of the model may show another reference. A reference's own product shot from its maker (`officialPhoto`) leads its gallery, ahead of
-//    our copies, so it looks like the references around it;
+//    our copies, so it looks like the references around it, and the maker's other angles of it (`officialAngles`) follow;
 // 2. otherwise the brand's own image from its page (see scripts/refresh-official-photos.mjs), loaded from their site
 //    and credited to them. If it fails to load, the figure removes itself and the link stands alone.
 import { Image, getImage } from 'astro:assets';
@@ -28,15 +28,19 @@ const website = reference ? (reference.website ?? (model.data.references.some((o
 const ofModel = model.data.photos.map((photo) => ({ ...photo, ref: undefined as string | undefined }));
 const ofReferences = model.data.references.flatMap(({ ref, photos }) => photos.map((photo) => ({ ...photo, ref })));
 const own = reference ? reference.photos.map((photo) => ({ ...photo, ref: undefined })) : [];
-// The maker's image of this reference, which leads: before our copies of it, and before any photo of the model.
-const refOfficial = reference?.officialPhoto;
+type MakerImage = { src: string; page: string; view?: Reference['photos'][number]['view'] };
 const photos = wholeFirst(reference ? own : [...ofModel, ...ofReferences]);
+// The maker's images of this reference, which lead: before our copies of it, and before any photo of the model. Its
+// product shot comes first, then its other angles, close-ups after the whole watch.
 // The maker's image of the model stands in only on the model's own page, for the same reason.
-const official = refOfficial ?? (photos.length > 0 || reference ? undefined : (officialPhotos as Record<string, { src: string; page: string; view?: undefined }>)[model.id]);
-// Where the maker's image leads a gallery of our copies, it is its first photo and has a thumbnail of its own; the
-// figures and thumbnails of our copies are numbered after it.
-const leads = official !== undefined && photos.length > 0;
-const offset = leads ? 1 : 0;
+const modelOfficial = photos.length > 0 || reference ? undefined : (officialPhotos as Record<string, MakerImage>)[model.id];
+const makers: MakerImage[] = reference
+  ? wholeFirst([...(reference.officialPhoto ? [reference.officialPhoto] : []), ...reference.officialAngles])
+  : modelOfficial
+    ? [modelOfficial]
+    : [];
+// In a gallery of several, each photo has a number and a thumbnail: the maker's images first, then our copies.
+const offset = makers.length;
 const count = photos.length + offset;
 const alt = `${brandName} ${name}${reference ? ` ${reference.ref}` : ''}`;
 const altOf = (ref: string | undefined) => (ref ? `${brandName} ${name} ${ref}` : alt);
@@ -48,12 +52,12 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
 ---
 
 {
-  (photos.length > 0 || official || website) && (
+  (photos.length > 0 || makers.length > 0 || website) && (
     <aside class="model-photo" data-gallery>
-      {official && (
-        <figure data-official-photo data-photo={leads ? 0 : undefined}>
+      {makers.map((official, index) => (
+        <figure data-official-photo data-photo={count > 1 ? index : undefined} hidden={index > 0}>
           <button type="button" class="zoom" data-zoom={official.src} data-alt={alt} aria-label={`Enlarge photo: ${alt}`}>
-            <img src={official.src} alt={leads ? `${alt}, photo 1 of ${count}` : alt} loading={leads ? undefined : 'lazy'} referrerpolicy="no-referrer" onerror="const figure = this.closest('figure'); figure.dataset.failed = ''; figure.dispatchEvent(new Event('photo-failed', { bubbles: true }))" />
+            <img src={official.src} alt={count > 1 ? `${alt}, photo ${index + 1} of ${count}` : alt} loading={count > 1 && index === 0 ? undefined : 'lazy'} referrerpolicy="no-referrer" onerror="const figure = this.closest('figure'); figure.dataset.failed = ''; figure.dispatchEvent(new Event('photo-failed', { bubbles: true }))" />
             <span class="zoom-icon" aria-hidden="true"><Fragment set:html={zoomIcon} /></span>
           </button>
           <figcaption>
@@ -61,7 +65,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
             Image © {brandName}, shown from <a href={official.page}>{sourceHost(official.page)}</a>
           </figcaption>
         </figure>
-      )}
+      ))}
       {photos.map(({ file, credit, ref, view }, index) => (
         <figure data-photo={index + offset} hidden={index + offset > 0}>
           <button type="button" class="zoom" data-zoom={enlarged[index].src} data-alt={altOf(ref)} aria-label={`Enlarge photo: ${altOf(ref)}`}>
@@ -78,11 +82,11 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
       ))}
       {count > 1 && (
         <div class="thumbs" role="group" aria-label="Photos">
-          {leads && (
-            <button type="button" data-show="0" data-official-thumb aria-pressed="true" aria-label="Show photo 1">
-              <img src={official.src} alt="" width="96" referrerpolicy="no-referrer" />
+          {makers.map((official, index) => (
+            <button type="button" data-show={index} data-official-thumb aria-pressed={index === 0 ? 'true' : 'false'} aria-label={`Show photo ${index + 1}`}>
+              <img src={official.src} alt="" width="96" referrerpolicy="no-referrer" onerror="const figure = this.closest('[data-gallery]').querySelector(`figure[data-photo='${this.closest('button').dataset.show}']`); if (figure) { figure.dataset.failed = ''; figure.dispatchEvent(new Event('photo-failed', { bubbles: true })) }" />
             </button>
-          )}
+          ))}
           {photos.map(({ file }, index) => (
             <button type="button" data-show={index + offset} aria-pressed={index + offset === 0 ? 'true' : 'false'} aria-label={`Show photo ${index + offset + 1}`}>
               <Image src={file} alt="" width={96} />
@@ -139,12 +143,12 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     if (!lightbox || !large || !caption) continue;
     let zooms = [...gallery.querySelectorAll<HTMLButtonElement>('[data-zoom]')];
     let current = 0;
-    // If the maker's image fails to load, it goes, with its thumbnail; where it led our copies, the next one shows.
-    // One that failed before this script ran is marked, and dropped here.
+    // If one of the maker's images fails to load, it goes, with its thumbnail; where it was showing, the first that
+    // remains shows. One that failed before this script ran is marked, and dropped here.
     const drop = (figure: HTMLElement) => {
-      const led = figure.dataset.photo === '0';
+      const led = !figure.hidden;
       figure.remove();
-      gallery.querySelector('[data-official-thumb]')?.remove();
+      if (figure.dataset.photo !== undefined) gallery.querySelector(`[data-official-thumb][data-show="${figure.dataset.photo}"]`)?.remove();
       buttons = [...gallery.querySelectorAll<HTMLButtonElement>('[data-show]')];
       figures = [...gallery.querySelectorAll<HTMLElement>('[data-photo]')];
       zooms = [...gallery.querySelectorAll<HTMLButtonElement>('[data-zoom]')];
