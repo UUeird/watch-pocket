@@ -19,7 +19,7 @@ interface Props {
   alt?: string;
   loading?: 'lazy' | 'eager';
   // Where the space has a background of its own (the brands grid's flags): a logo with a transparent background
-  // goes without its plate, with a glow behind it to stand out; one whose file brings a solid background, or that
+  // goes without its plate, with a thin outline around its shapes to stand out; one whose file brings a solid background, or that
   // the brand sets on a color, keeps its plate.
   bare?: boolean;
 }
@@ -32,7 +32,7 @@ const logo = picked && logoReads(set, picked, width, height) ? picked : undefine
 const heightFor = ({ width: w, height: h }: LogoFile, cover: number) => Math.round(Math.min(height, Math.max(10, Math.sqrt(cover / (w / h)))));
 const fill = logoFill(set, logo);
 const bare = wantBare && !set.background && !logo?.background;
-// The glow is white behind dark ink, and black behind a logo drawn mostly in white.
+// The outline is white around dark ink, and black around a logo drawn mostly in white.
 const glow = logo?.onWhite === false ? 'dark' : 'light';
 ---
 
@@ -68,11 +68,17 @@ const glow = logo?.onWhite === false ? 'dark' : 'light';
     object-fit: contain;
   }
 
+  /* A thin outline traced around the logo's own shapes, from four sharp shadows, one to each side: white around dark
+     ink, black around a logo drawn mostly in white. */
   .bare[data-glow='light'] img {
-    filter: drop-shadow(0 0 1px rgb(255 255 255 / 0.9)) drop-shadow(0 0 4px rgb(255 255 255 / 0.55));
+    --edge: #fff;
   }
 
   .bare[data-glow='dark'] img {
-    filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.9)) drop-shadow(0 0 4px rgb(0 0 0 / 0.55));
+    --edge: #000;
+  }
+
+  .bare img {
+    filter: drop-shadow(1px 0 0 var(--edge)) drop-shadow(-1px 0 0 var(--edge)) drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 -1px 0 var(--edge));
   }
 </style>
