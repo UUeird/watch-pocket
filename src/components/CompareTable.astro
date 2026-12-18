@@ -102,6 +102,11 @@ const showThumbs = references.some((reference) => thumbOf(reference));
     border: 0;
   }
 
+  /* Room for a name to read in a line or two. */
+  td:not(.num, .cap, .thumb, .ref) {
+    min-width: 150px;
+  }
+
   thead th {
     top: 0;
     z-index: 2;

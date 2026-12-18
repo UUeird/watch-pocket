@@ -99,6 +99,7 @@ const shown = facts.filter(([, value]) => (Array.isArray(value) ? value.length >
      between the two. */
   .head {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas: 'title' 'photo' 'details';
     gap: 16px;
   }

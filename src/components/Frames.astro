@@ -101,18 +101,6 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     padding-top: 10px;
     padding-bottom: 12px;
   }
-
-  /* Moving between levels fades from one set of frames to the next rather than blinking. */
-  @media (prefers-reduced-motion: no-preference) {
-    @view-transition {
-      navigation: auto;
-    }
-
-    ::view-transition-old(root),
-    ::view-transition-new(root) {
-      animation-duration: 0.14s;
-    }
-  }
 </style>
 
 <style>
@@ -289,7 +277,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 
     .all {
       height: auto;
-      padding: 0 0 4px;
+      padding: 0 0 6px;
     }
 
     /* Up by the open tab's step, which phones don't need: the bands above already show the levels. The row scrolls

@@ -153,6 +153,7 @@ const list = (Object.entries(Astro.props.countries) as [CountryName, number][]).
     position: absolute;
     top: calc(100% + 6px);
     right: 0;
+    z-index: 2;
     display: flex;
     flex-direction: column;
     width: min(270px, calc(100vw - 32px));
@@ -236,10 +237,25 @@ const list = (Object.entries(Astro.props.countries) as [CountryName, number][]).
     border-top: 1px solid var(--line);
   }
 
+  /* Beside a sidebar the tabs keep to the grid's width, so the chip stands over the sidebar. */
+  :global(.with-info) .chip {
+    position: absolute;
+    top: 0;
+    right: 16px;
+  }
+
+  /* On a phone it shares the line with the way back out, or has one of its own where there's none. */
   @media (max-width: 640px) {
     .chip {
       align-self: flex-end;
       margin-bottom: 4px;
+    }
+
+    :global(.all) ~ .chip {
+      position: absolute;
+      top: -4px;
+      right: 0;
+      height: 26px;
     }
   }
 </style>

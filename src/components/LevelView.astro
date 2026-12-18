@@ -208,7 +208,7 @@ const movements = (): List => {
         detail: join([
           acrossBrands && maker.data.name,
           kindOf(movement),
-          designedFor && `for ${label(designedFor)} watches`,
+          designedFor && designedFor !== 'wrist' && `for ${label(designedFor)} watches`,
           formatPeriods(periods),
           used > 0 && `in ${plural(used, 'reference')}`,
         ]),

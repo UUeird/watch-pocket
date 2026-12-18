@@ -2,8 +2,8 @@
 import Flag from '../../components/Flag.astro';
 import Owners from '../../components/Owners.astro';
 import Catalog from '../../layouts/Catalog.astro';
-import { countries, type CountryName } from '../../lib/countries';
-import { brandYears, countryHref, countrySlug, href, loadCatalog, plural, type Brand } from '../../lib/catalog';
+import type { CountryName } from '../../lib/countries';
+import { brandYears, countrySlug, href, loadCatalog, plural, type Brand } from '../../lib/catalog';
 
 export async function getStaticPaths() {
   const { brands } = await loadCatalog(null);
@@ -35,8 +35,7 @@ const others = [
 
 <Catalog title={country} place={{ level: 'countries', country }}>
   <h1>
-    <Flag country={country} />
-    {country}
+    <Flag country={country} />{' '}{country}
   </h1>
   <p class="lede">{plural(founded.length, 'brand')} founded here</p>
 

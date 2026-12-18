@@ -8,7 +8,7 @@ const pages = ['docs/', 'docs/logos/'];
 // The Docs are left out of an ordinary build (see astro.config.mjs), so these run after `npm run test:docs`, which builds them.
 test.skip(!existsSync('dist/docs'), 'The Docs are only built with DOCS=1; run `npm run test:docs`.');
 
-test('the site nav links to the Docs', async ({ page }) => {
+test('the header links to the Docs', async ({ page }) => {
   await page.goto('brands/');
   await page.getByRole('navigation').first().getByRole('link', { name: 'Docs' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Overview');
@@ -31,7 +31,7 @@ for (const path of pages) {
   });
 }
 
-// The site menu's rules are its own: the Docs list beside a page once took them, and fell in after the page's text.
+// The Docs list sits beside a page's text, not after it.
 test.describe('Docs on a desktop', () => {
   test.use({ viewport: { width: 1600, height: 900 } });
 

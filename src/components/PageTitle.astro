@@ -76,5 +76,13 @@ const { title, lede, count } = Astro.props;
     .count {
       display: inline;
     }
+
+    /* Home shows the site's name there instead. */
+    :global(header.home) .page-title h1 {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+    }
   }
 </style>

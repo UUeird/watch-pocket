@@ -2,7 +2,7 @@
 import ModelPhoto from '../../../../components/ModelPhoto.astro';
 import Sources from '../../../../components/Sources.astro';
 import Catalog from '../../../../layouts/Catalog.astro';
-import { href, label, loadCatalog, sourceHost, type Brand, type Line, type Model } from '../../../../lib/catalog';
+import { href, label, loadCatalog, type Brand, type Line, type Model } from '../../../../lib/catalog';
 import { defaultView } from '../../../../lib/frames';
 
 export async function getStaticPaths() {
@@ -24,7 +24,7 @@ interface Props {
 const { model, line, brand } = Astro.props;
 const catalog = await loadCatalog(Astro.request);
 const place = { level: 'models' as const, model, line, brand };
-const { name, sources, website, style, theme } = model.data;
+const { name, sources, style, theme } = model.data;
 const collaborators = model.data.collaborators.map(({ id }) => catalog.brands.find((candidate) => candidate.id === id)!);
 const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
 ---
@@ -45,16 +45,6 @@ const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slic
           ))
         }
       </p>
-      {
-        website && (
-          <p class="maker">
-            <a href={website} target="_blank" rel="noopener">
-              See it on {sourceHost(website)} <span aria-hidden="true">↗</span>
-              <span class="visually-hidden">(opens in a new tab)</span>
-            </a>
-          </p>
-        )
-      }
     </div>
     <ModelPhoto model={model} brandName={brand.data.name} />
   </div>
@@ -77,9 +67,5 @@ const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slic
     margin-bottom: 0;
   }
 
-  .maker {
-    margin: 8px 0 0;
-    font-size: 0.875rem;
-  }
 
 </style>

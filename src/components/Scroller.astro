@@ -22,6 +22,8 @@ const { id, class: className } = Astro.props;
   }
 
   .scroller {
+    /* Holds its own positioned content, so none of it lengthens the page. */
+    position: relative;
     height: 100%;
     overflow: auto;
     overscroll-behavior: contain;
