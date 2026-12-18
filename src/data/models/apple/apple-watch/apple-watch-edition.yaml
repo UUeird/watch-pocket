@@ -5,6 +5,10 @@ sources:
   - https://support.apple.com/en-us/108056
 references:
   - ref: "Edition 1st generation, 38 mm, yellow gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [yellow-gold]
@@ -12,6 +16,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "Edition 1st generation, 38 mm, rose gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [rose-gold]
@@ -19,6 +27,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "Edition 1st generation, 42 mm, yellow gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [yellow-gold]
@@ -26,6 +38,10 @@ references:
     modelNumbers:
       - { number: A1554 }
   - ref: "Edition 1st generation, 42 mm, rose gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [rose-gold]
@@ -143,6 +159,10 @@ references:
       - { number: A2095, connectivity: gps-cellular, regions: "NA" }
       - { number: A2157, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 6, 40 mm, titanium"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-titanium-colors.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 40
     metals: [titanium]
@@ -151,6 +171,10 @@ references:
       - { number: A2293, connectivity: gps-cellular, regions: "NA" }
       - { number: A2375, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 6, 44 mm, titanium"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-titanium-colors.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 44
     metals: [titanium]
@@ -159,6 +183,10 @@ references:
       - { number: A2294, connectivity: gps-cellular, regions: "NA" }
       - { number: A2376, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 7, 41 mm, titanium"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [titanium]
@@ -167,6 +195,10 @@ references:
       - { number: A2475, connectivity: gps-cellular, regions: "NA" }
       - { number: A2476, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 7, 45 mm, titanium"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [titanium]
