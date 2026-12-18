@@ -252,6 +252,16 @@ const data = {
     return next ? data[next].filter((child) => under(next, child, [level, item.id])).length : 0;
   };
 
+  // Opening a tile passes through any level below it that holds just one item (Apple's one line), so the grid never
+  // shows a single tile to click. The item passed still gets its frame and tab. Stops above references, which hold
+  // nothing to show.
+  const passThrough = (target: [Level, string]): [Level, string] => {
+    const next = childLevel(target[0]);
+    if (!next || !childLevel(next)) return target;
+    const kids = data[next].filter((child) => under(next, child, target));
+    return kids.length === 1 ? passThrough([next, kids[0].id]) : target;
+  };
+
   function tile(level: Level, item: Item) {
     const next = childLevel(level);
     const n = next ? childCount(level, item) : 0;
@@ -270,7 +280,7 @@ const data = {
     if (!opens) {
       link.addEventListener('click', (event) => {
         event.preventDefault();
-        go([level, item.id]);
+        go(passThrough([level, item.id]));
       });
     }
     return el('li', {}, [link]);
