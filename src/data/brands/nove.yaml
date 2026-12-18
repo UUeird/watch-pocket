@@ -3,6 +3,10 @@ logo: ../logos/nove.png
 logoCredit:
   source: https://nove.com/
   license: © Nove
+logomark: ../logos/nove-logomark.png
+logomarkCredit:
+  source: https://nove.com/
+  license: © Nove
 origin: Switzerland
 status: active
 segment: mid-range

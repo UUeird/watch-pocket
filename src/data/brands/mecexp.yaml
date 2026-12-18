@@ -3,6 +3,10 @@ logo: ../logos/mecexp.png
 logoCredit:
   source: https://mecexp.com/
   license: © MECEXP
+logomark: ../logos/mecexp-logomark.png
+logomarkCredit:
+  source: https://mecexp.com/
+  license: © MECEXP
 origin: United States
 status: active
 segment: mid-range

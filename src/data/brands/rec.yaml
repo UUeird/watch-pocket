@@ -3,6 +3,10 @@ logo: ../logos/rec.svg
 logoCredit:
   source: https://www.recwatches.com/
   license: © REC
+logomark: ../logos/rec-logomark.svg
+logomarkCredit:
+  source: https://www.recwatches.com/
+  license: © REC
 origin: Denmark
 periods: [{ from: 2014 }]
 website: https://www.recwatches.com

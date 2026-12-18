@@ -3,6 +3,10 @@ logo: ../logos/woodwatch.svg
 logoCredit:
   source: https://www.woodwatch.com/en/
   license: © WoodWatch
+logomark: ../logos/woodwatch-logomark.svg
+logomarkCredit:
+  source: https://www.woodwatch.com/en/
+  license: © WoodWatch
 origin: Netherlands
 periods: [{ from: 2013 }]
 segment: budget

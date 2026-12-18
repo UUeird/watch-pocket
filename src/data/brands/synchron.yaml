@@ -3,6 +3,10 @@ logo: ../logos/synchron.webp
 logoCredit:
   source: https://synchronusa.com/
   license: © Synchron
+logomark: ../logos/synchron-logomark.png
+logomarkCredit:
+  source: https://synchronusa.com/
+  license: © Synchron
 origin: Switzerland
 status: active
 segment: mid-range

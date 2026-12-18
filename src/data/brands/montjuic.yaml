@@ -3,6 +3,10 @@ logo: ../logos/montjuic.png
 logoCredit:
   source: https://montjuicwatches.com/en/we-are-racing/
   license: © Montjuïc
+logomark: ../logos/montjuic-logomark.png
+logomarkCredit:
+  source: https://montjuicwatches.com/en/we-are-racing/
+  license: © Montjuïc
 status: active
 segment: mid-range
 makes: [mechanical-watches]

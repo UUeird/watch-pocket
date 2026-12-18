@@ -3,6 +3,10 @@ logo: ../logos/schroeder.jpg
 logoCredit:
   source: https://www.schroeder1877.com/
   license: © Schroeder
+logomark: ../logos/schroeder-logomark.png
+logomarkCredit:
+  source: https://www.schroeder1877.com/
+  license: © Schroeder
 origin: Luxembourg
 periods: [{ from: 1877 }]
 website: https://www.schroeder1877.com

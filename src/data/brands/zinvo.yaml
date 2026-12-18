@@ -3,6 +3,10 @@ logo: ../logos/zinvo.svg
 logoCredit:
   source: https://zinvo.us/
   license: © Zinvo
+logomark: ../logos/zinvo-logomark.svg
+logomarkCredit:
+  source: https://zinvo.us/
+  license: © Zinvo
 periods: [{ from: 2014 }]
 segment: mid-range
 makes: [mechanical-watches]

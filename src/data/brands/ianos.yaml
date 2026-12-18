@@ -3,6 +3,10 @@ logo: ../logos/ianos.webp
 logoCredit:
   source: https://ianoswatches.com/
   license: © Ianos
+logomark: ../logos/ianos-logomark.png
+logomarkCredit:
+  source: https://ianoswatches.com/
+  license: © Ianos
 origin: Switzerland
 periods: [{ from: 2019 }]
 segment: mid-range

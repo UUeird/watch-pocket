@@ -3,6 +3,10 @@ logo: ../logos/teknon.png
 logoCredit:
   source: https://teknonwatchco.com/
   license: © Teknon
+logomark: ../logos/teknon-logomark.png
+logomarkCredit:
+  source: https://teknonwatchco.com/
+  license: © Teknon
 origin: France
 status: active
 segment: mid-range

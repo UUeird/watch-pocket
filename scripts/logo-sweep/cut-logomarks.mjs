@@ -8,7 +8,8 @@
 //
 // <ids.json> is a JSON list of brand ids (groups as `group:<id>`). An entry may instead be `{ "id": …, "box": [x0, y0,
 // x1, y1] }`, fractions of the logo's width and height where the symbol sits, for logos the search can't split: the
-// symbol is then the ink inside that box. Writes `src/data/logos/<id>-logomark.<ext>`, adds
+// symbol is then the ink inside that box. Add `"exact": true` to take the box as it is, for a symbol on a plate or a
+// photo, where everything in the box counts as ink. Writes `src/data/logos/<id>-logomark.<ext>`, adds
 // `logomark` and a `logomarkCredit` copied from `logoCredit` to the brand's file, and never overwrites either. Lists
 // the ones where no symbol was found, to be cut by hand.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -21,7 +22,8 @@ const ids = JSON.parse(readFileSync(idsFile, 'utf8'));
 const logosDir = 'src/data/logos';
 
 // The symbol's box, as fractions of the image's width and height, or null.
-async function findMark(file, region) {
+async function findMark(file, region, exact) {
+  if (region && exact) return { x: region[0], y: region[1], w: region[2] - region[0], h: region[3] - region[1] };
   const { data, info } = await sharp(file, { density: 300 }).resize(1000, 1000, { fit: 'inside' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
   const { width: w, height: h } = info;
   const px = (x, y) => [...data.subarray((y * w + x) * 4, (y * w + x) * 4 + 4)];
@@ -104,7 +106,7 @@ for (const entry of ids) {
   const base = id.replace(/^group:/, '');
   const target = join(logosDir, `${base}-logomark${ext === '.svg' ? '.svg' : '.png'}`);
   if (existsSync(target)) { skipped.push(`${id}: ${target} exists`); continue; }
-  const box = await findMark(source, entry.box);
+  const box = await findMark(source, entry.box, entry.exact);
   if (!box) { notFound.push(id); continue; }
   if (!dry) {
     if (ext === '.svg') {

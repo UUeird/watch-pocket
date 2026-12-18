@@ -3,6 +3,10 @@ logo: ../logos/pompeak.png
 logoCredit:
   source: https://pompeak.com/
   license: © Pompeak
+logomark: ../logos/pompeak-logomark.png
+logomarkCredit:
+  source: https://pompeak.com/
+  license: © Pompeak
 origin: United Kingdom
 status: active
 segment: mid-range

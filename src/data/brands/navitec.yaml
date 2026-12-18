@@ -3,6 +3,10 @@ logo: ../logos/navitec.png
 logoCredit:
   source: https://www.navitec.fr/
   license: © Navitec
+logomark: ../logos/navitec-logomark.png
+logomarkCredit:
+  source: https://www.navitec.fr/
+  license: © Navitec
 status: active
 segment: mid-range
 website: https://www.navitec.fr

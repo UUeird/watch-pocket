@@ -3,6 +3,10 @@ logo: ../logos/nite.svg
 logoCredit:
   source: https://us.nitewatches.com/
   license: © Nite
+logomark: ../logos/nite-logomark.svg
+logomarkCredit:
+  source: https://us.nitewatches.com/
+  license: © Nite
 origin: United Kingdom
 periods: [{ from: 2003 }]
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/norqain.svg
 logoCredit:
   source: https://norqain.com/
   license: © Norqain
+logomark: ../logos/norqain-logomark.svg
+logomarkCredit:
+  source: https://norqain.com/
+  license: © Norqain
 origin: Switzerland
 control: family
 periods: [{ from: 2018 }]

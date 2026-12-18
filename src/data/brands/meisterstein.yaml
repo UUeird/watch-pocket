@@ -3,6 +3,10 @@ logo: ../logos/meisterstein.webp
 logoCredit:
   source: https://www.meisterstein.com/
   license: © Meisterstein
+logomark: ../logos/meisterstein-logomark.png
+logomarkCredit:
+  source: https://www.meisterstein.com/
+  license: © Meisterstein
 origin: Germany
 periods: [{ from: 2019 }]
 segment: mid-range

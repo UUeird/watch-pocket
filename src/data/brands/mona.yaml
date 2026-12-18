@@ -3,6 +3,10 @@ logo: ../logos/mona.svg
 logoCredit:
   source: https://monawatches.com/
   license: © Mona
+logomark: ../logos/mona-logomark.png
+logomarkCredit:
+  source: https://monawatches.com/
+  license: © Mona
 origin: France
 periods: [{ from: 2012 }]
 segment: mid-range

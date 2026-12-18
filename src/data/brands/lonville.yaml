@@ -3,6 +3,10 @@ logo: ../logos/lonville.png
 logoCredit:
   source: https://lonville.com/
   license: © Lonville
+logomark: ../logos/lonville-logomark.png
+logomarkCredit:
+  source: https://lonville.com/
+  license: © Lonville
 origin: Switzerland
 periods: [{ from: 2009 }]
 makes: [mechanical-watches]

@@ -3,6 +3,10 @@ logo: ../logos/shoreham.png
 logoCredit:
   source: https://www.shorehamwatches.com/
   license: © Shoreham
+logomark: ../logos/shoreham-logomark.png
+logomarkCredit:
+  source: https://www.shorehamwatches.com/
+  license: © Shoreham
 status: active
 makes: [mechanical-watches]
 website: https://www.shorehamwatches.com

@@ -3,6 +3,10 @@ logo: ../logos/nepto.png
 logoCredit:
   source: https://nepto.net/
   license: © Nepto
+logomark: ../logos/nepto-logomark.png
+logomarkCredit:
+  source: https://nepto.net/
+  license: © Nepto
 origin: France
 periods: [{ from: 2018 }]
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/triton.png
 logoCredit:
   source: https://tritonwatch.ch/
   license: © Triton
+logomark: ../logos/triton-logomark.png
+logomarkCredit:
+  source: https://tritonwatch.ch/
+  license: © Triton
 origin: France
 periods: [{ from: 1963 }]
 segment: luxury

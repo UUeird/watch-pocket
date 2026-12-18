@@ -3,6 +3,10 @@ logo: ../logos/matterhorn.png
 logoCredit:
   source: https://www.matterhornwatchco.com/
   license: © MatterHorn
+logomark: ../logos/matterhorn-logomark.png
+logomarkCredit:
+  source: https://www.matterhornwatchco.com/
+  license: © MatterHorn
 origin: United Kingdom
 periods: [{ from: 2019 }]
 segment: mid-range

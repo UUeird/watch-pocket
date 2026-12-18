@@ -3,6 +3,10 @@ logo: ../logos/karlskrona.webp
 logoCredit:
   source: https://www.karlskronawatch.com/
   license: © Karlskrona
+logomark: ../logos/karlskrona-logomark.png
+logomarkCredit:
+  source: https://www.karlskronawatch.com/
+  license: © Karlskrona
 origin: Sweden
 status: active
 makes: [mechanical-watches]

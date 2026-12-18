@@ -3,6 +3,10 @@ logo: ../logos/tuseno.png
 logoCredit:
   source: https://tuseno.com/en-us
   license: © Tusenö
+logomark: ../logos/tuseno-logomark.png
+logomarkCredit:
+  source: https://tuseno.com/en-us
+  license: © Tusenö
 origin: Sweden
 periods: [{ from: 2015 }]
 segment: mid-range

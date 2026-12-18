@@ -3,6 +3,10 @@ logo: ../logos/nivrel.png
 logoCredit:
   source: https://www.nivrel.com/
   license: © Nivrel
+logomark: ../logos/nivrel-logomark.png
+logomarkCredit:
+  source: https://www.nivrel.com/
+  license: © Nivrel
 status: active
 website: https://www.nivrel.com
 sources:

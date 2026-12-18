@@ -3,6 +3,10 @@ logo: ../logos/ming.svg
 logoCredit:
   source: https://www.ming.watch/
   license: © Ming
+logomark: ../logos/ming-logomark.svg
+logomarkCredit:
+  source: https://www.ming.watch/
+  license: © Ming
 periods: [{ from: 2017 }]
 makes: [mechanical-watches]
 website: https://www.ming.watch

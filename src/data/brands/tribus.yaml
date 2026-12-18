@@ -3,6 +3,10 @@ logo: ../logos/tribus.png
 logoCredit:
   source: https://tribus-watches.com/
   license: © Tribus
+logomark: ../logos/tribus-logomark.png
+logomarkCredit:
+  source: https://tribus-watches.com/
+  license: © Tribus
 origin: Switzerland
 status: active
 segment: mid-range

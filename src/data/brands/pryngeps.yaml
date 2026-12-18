@@ -3,6 +3,10 @@ logo: ../logos/pryngeps.png
 logoCredit:
   source: https://www.pryngeps.it/
   license: © Pryngeps
+logomark: ../logos/pryngeps-logomark.png
+logomarkCredit:
+  source: https://www.pryngeps.it/
+  license: © Pryngeps
 periods: [{ from: 1953 }]
 segment: mid-range
 website: https://www.pryngeps.it

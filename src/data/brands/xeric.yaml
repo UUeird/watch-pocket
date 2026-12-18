@@ -3,6 +3,10 @@ logo: ../logos/xeric.png
 logoCredit:
   source: https://www.xeric.com/
   license: © Xeric
+logomark: ../logos/xeric-logomark.png
+logomarkCredit:
+  source: https://www.xeric.com/
+  license: © Xeric
 origin: United States
 periods: [{ from: 2013 }]
 segment: mid-range

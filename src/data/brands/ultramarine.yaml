@@ -3,6 +3,10 @@ logo: ../logos/ultramarine.png
 logoCredit:
   source: https://www.ultramarine-watches.com/
   license: © Ultramarine
+logomark: ../logos/ultramarine-logomark.png
+logomarkCredit:
+  source: https://www.ultramarine-watches.com/
+  license: © Ultramarine
 origin: Switzerland
 periods: [{ from: 2018 }]
 segment: mid-range

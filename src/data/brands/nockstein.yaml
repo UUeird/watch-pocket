@@ -3,6 +3,10 @@ logo: ../logos/nockstein.png
 logoCredit:
   source: https://www.nockstein.com/
   license: © Nockstein
+logomark: ../logos/nockstein-logomark.png
+logomarkCredit:
+  source: https://www.nockstein.com/
+  license: © Nockstein
 status: active
 website: https://www.nockstein.com
 sources:

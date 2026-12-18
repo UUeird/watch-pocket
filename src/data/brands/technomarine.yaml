@@ -3,6 +3,10 @@ logo: ../logos/technomarine.svg
 logoCredit:
   source: https://www.technomarine.com/
   license: © Technomarine
+logomark: ../logos/technomarine-logomark.svg
+logomarkCredit:
+  source: https://www.technomarine.com/
+  license: © Technomarine
 periods: [{ from: 1997 }]
 segment: budget
 website: https://www.technomarine.com

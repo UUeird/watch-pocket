@@ -3,6 +3,10 @@ logo: ../logos/ratel.png
 logoCredit:
   source: https://ratelgeneve.com/
   license: © Ratel
+logomark: ../logos/ratel-logomark.png
+logomarkCredit:
+  source: https://ratelgeneve.com/
+  license: © Ratel
 origin: Switzerland
 status: active
 makes: [mechanical-watches]

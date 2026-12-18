@@ -3,6 +3,10 @@ logo: ../logos/lehmann.svg
 logoCredit:
   source: https://www.lehmann-uhren.com/
   license: © Lehmann
+logomark: ../logos/lehmann-logomark.svg
+logomarkCredit:
+  source: https://www.lehmann-uhren.com/
+  license: © Lehmann
 periods: [{ from: 2011 }]
 website: https://www.lehmann-uhren.com
 sources:
