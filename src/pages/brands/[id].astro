@@ -1,7 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
-import CountryBadge from '../../components/CountryBadge.astro';
 import CountryLink from '../../components/CountryLink.astro';
 import Holdings from '../../components/Holdings.astro';
 import Logo from '../../components/Logo.astro';
@@ -55,10 +54,9 @@ const statusText =
 
 <Base title={name}>
   <Breadcrumb brand={brand} self />
-  <Logo name={name} record={brand}>{origin && <CountryBadge slot="corner" country={origin} />}</Logo>
+  <Logo name={name} record={brand} />
   <div class="title-row">
     <h1>{name}</h1>
-    {origin && !brand.data.logo && <CountryBadge country={origin} />}
     <span class:list={['status', status]}>{statusText}</span>
   </div>
   <p class="lede">
@@ -134,7 +132,17 @@ const statusText =
       )
     }
     {
-      headquarters && (
+      origin && (
+        <>
+          <dt>Origin</dt>
+          <dd>
+            <CountryLink country={origin} />
+          </dd>
+        </>
+      )
+    }
+    {
+      headquarters && headquarters !== origin && (
         <>
           <dt>Headquarters</dt>
           <dd>

@@ -81,6 +81,7 @@ const data = {
       </label>
       <span class="count" id="count"></span>
     </div>
+    <div class="charts-box" id="charts" hidden></div>
     <div class="grid-box scroll-fade">
       <div class="grid-scroll scroll-ui" id="scroller">
         <ul class="grid" id="grid"></ul>
@@ -94,6 +95,8 @@ const data = {
 
 <script>
   import { attachScroll } from '../../lib/scroll-ui';
+  import { wireFoundingChart } from '../../lib/founding-chart-ui';
+  import { wireTimeline } from '../../lib/timeline-ui';
 
   type Item = { id: string; name: string; href: string; logo?: { src: string; fill: string }; photo?: string; sub?: string; group?: string; brand?: string; line?: string; model?: string };
   type Level = 'groups' | 'brands' | 'lines' | 'models' | 'references';
@@ -132,6 +135,9 @@ const data = {
   let scope: [Level, string] | undefined;
   let shown: Level = 'brands';
   let leaf = false;
+  // The Charts tab: charts of the picked group or brand (its timeline), or with nothing picked, the site's charts.
+  let charts = false;
+  let chartsOf: Item | undefined;
   const read = () => {
     const [, at, show] = location.hash.match(/^#(?:([a-z]+:[^/]+)\/)?([a-z]+)?$/) ?? [];
     const [level, id] = at ? (decodeURIComponent(at).split(':') as [Level, string]) : [];
@@ -143,8 +149,9 @@ const data = {
     // page in place of a grid, so the nesting stays around it.
     leaf = !!scope && below.every((next) => count(next) === 0);
     if (leaf) shown = scope![0];
+    charts = show === 'charts' && !leaf;
   };
-  const go = (next: [Level, string] | undefined, level?: Level) => {
+  const go = (next: [Level, string] | undefined, level?: Level | 'charts') => {
     const at = next ? `${next[0]}:${encodeURIComponent(next[1])}/` : '';
     location.hash = `${at}${level ?? ''}`;
   };
@@ -164,10 +171,11 @@ const data = {
   const find = document.getElementById('find') as HTMLInputElement;
   const counter = document.getElementById('count')!;
   const scroller = document.getElementById('scroller')!;
+  const chartsBox = document.getElementById('charts')!;
 
   // A group's or brand's info, for now taken from its own page: everything on it but the breadcrumb and the lists the
   // grid already shows. The page's styles come along. Its scripts don't (photo cycling, the timeline's controls).
-  const infoCache = new Map<string, Promise<HTMLElement>>();
+  const infoCache = new Map<string, Promise<{ info: HTMLElement; charts: HTMLElement }>>();
   const stylesHad = new Set([...document.head.querySelectorAll('style, link[rel="stylesheet"]')].map((node) => node.getAttribute('data-vite-dev-id') ?? node.getAttribute('href') ?? node.textContent));
   const shownByGrid = ['Product lines', 'Brands', 'Companies owned'];
   const loadInfo = (url: string) => {
@@ -196,13 +204,22 @@ const data = {
               }
               heading.remove();
             }
+            // The timeline goes to the Charts tab, where it has the width it needs.
+            const chartsBox = document.createElement('div');
+            const timeline = [...main.querySelectorAll('h2')].find((heading) => heading.textContent!.trim() === 'Timeline');
+            if (timeline) {
+              const moved: Element[] = [timeline];
+              for (let next = timeline.nextElementSibling; next && next.tagName !== 'H2'; next = next.nextElementSibling) moved.push(next);
+              chartsBox.append(...moved.map((node) => document.importNode(node, true)));
+              for (const node of moved) node.remove();
+            }
             const box = document.createElement('div');
             box.append(...[...main.childNodes].map((node) => document.importNode(node, true)));
-            return box;
+            return { info: box, charts: chartsBox };
           }),
       );
     }
-    return infoCache.get(url)!.then((box) => box.cloneNode(true) as HTMLElement);
+    return infoCache.get(url)!.then(({ info, charts }) => ({ info: info.cloneNode(true) as HTMLElement, charts: charts.cloneNode(true) as HTMLElement }));
   };
   // On phones the sidebar folds into a bar above the grid that opens on a tap.
   const wide = matchMedia('(min-width: 641px)');
@@ -212,7 +229,7 @@ const data = {
     const aside = el('aside', { className: `info${wide.matches || whole ? ' open' : ''}`, ariaLabel: `About ${item.name}` }, [toggle, body]);
     toggle.addEventListener('click', () => aside.classList.toggle('open'));
     loadInfo(item.href).then(
-      (box) => body.replaceChildren(...box.childNodes),
+      ({ info }) => body.replaceChildren(...info.childNodes),
       () => (body.textContent = 'Could not load this page.'),
     );
     return aside;
@@ -232,7 +249,7 @@ const data = {
     // Levels between the scope and the one shown keep their frames too (all of Apple's lines, holding all their
     // models, holding the references), so the nesting never skips a level the grid reaches through.
     const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
-    between = leaf ? [] : below.slice(0, below.indexOf(shown));
+    between = leaf || charts ? [] : below.slice(0, below.indexOf(shown));
     proto.style.setProperty('--depth', String(depth + between.length));
     const heads: Node[] = [];
     if (chain.length) {
@@ -251,6 +268,7 @@ const data = {
       if (level === 'groups' || level === 'brands') infoAt = index;
     });
     if (leaf) infoAt = chain.length - 1;
+    chartsOf = infoAt >= 0 ? chain[infoAt][1] : undefined;
     chain.forEach(([level, item], index) => {
       const name = el('a', { href: '#', className: 'name', textContent: item.name, title: `Show everything in ${item.name}` });
       name.addEventListener('click', (event) => {
@@ -276,7 +294,8 @@ const data = {
       } else if (index === infoAt) {
         const nest = el('div', { className: 'nest' });
         frame.classList.add('has-info');
-        frame.append(infoPanel(item), nest);
+        // The sidebar on the right, so the tabs stand right over the grid they open.
+        frame.append(nest, infoPanel(item));
         holder = nest;
       }
     });
@@ -290,8 +309,28 @@ const data = {
     row.replaceChildren(...heads, ...(leaf ? [] : [tabs]));
     if (!leaf) holder.append(panel);
     proto.replaceChildren(row, outer ?? panel);
-    panel.dataset.level = shown;
+    panel.dataset.level = charts ? 'charts' : shown;
     grid.dataset.level = shown;
+  }
+
+  // The Charts view, in the grid's panel. The charts' own scripts are run on them once they're in the page.
+  let chartsFor = '';
+  function drawCharts() {
+    for (const node of panel.querySelectorAll<HTMLElement>('.tools, .grid-box')) node.hidden = charts;
+    chartsBox.hidden = !charts;
+    if (!charts) return;
+    const url = chartsOf ? chartsOf.href : `${import.meta.env.BASE_URL.replace(/\/$/, '')}/chart/`;
+    if (chartsFor === url) return;
+    chartsFor = url;
+    chartsBox.replaceChildren(el('p', { className: 'note', textContent: 'Loading…' }));
+    loadInfo(url).then(({ info, charts: drawn }) => {
+      if (chartsFor !== url) return;
+      const box = chartsOf ? drawn : info;
+      if (!box.childElementCount) box.append(el('p', { className: 'note', textContent: `No charts for ${chartsOf!.name} yet.` }));
+      chartsBox.replaceChildren(...box.childNodes);
+      for (const section of chartsBox.querySelectorAll<HTMLElement>('[data-timeline]')) wireTimeline(section);
+      for (const section of chartsBox.querySelectorAll<HTMLElement>('[data-founding]')) wireFoundingChart(section);
+    });
   }
 
   function drawTabs() {
@@ -303,11 +342,20 @@ const data = {
         tab.dataset.level = level;
         // Each tab stands on its own level's frame; tabs for levels past the one shown stand beside it.
         tab.style.setProperty('--i', String(depth + Math.min(index, between.length)));
-        tab.setAttribute('aria-selected', String(level === shown));
+        tab.setAttribute('aria-selected', String(level === shown && !charts));
         tab.addEventListener('click', () => go(scope, level));
         return tab;
       }),
     );
+    if (scope && !chartsOf) return;
+    const tab = el('button', { type: 'button', role: 'tab', className: 'tab charts-tab', textContent: 'Charts' });
+    tab.dataset.level = 'charts';
+    tab.style.setProperty('--i', String(depth));
+    tab.setAttribute('aria-selected', String(charts));
+    tab.addEventListener('click', () => go(scope, 'charts'));
+    tabs.append(tab);
+    // Only brands that own others have a timeline; the tab leaves once their page shows there's none.
+    if (chartsOf && !charts) loadInfo(chartsOf.href).then(({ charts: drawn }) => drawn.childElementCount || tab.remove());
   }
 
   // What a tile says under its name: where it sits, as far as the scope doesn't already say it.
@@ -358,7 +406,7 @@ const data = {
   }
 
   function drawGrid() {
-    if (leaf) return;
+    if (leaf || charts) return;
     const q = find.value.trim().toLowerCase();
     let items = data[shown].filter((item) => under(shown, item, scope));
     if (shown === 'groups' && !scope) items = [...items, { ...independent, name: 'Independent brands' }];
@@ -383,6 +431,7 @@ const data = {
     read();
     drawPath();
     drawTabs();
+    drawCharts();
     drawGrid();
   };
   addEventListener('hashchange', () => {
@@ -419,6 +468,7 @@ const data = {
   .proto [data-level='lines'] { --c: oklch(0.75 0.11 160); }
   .proto [data-level='models'] { --c: oklch(0.79 0.11 80); }
   .proto [data-level='references'] { --c: oklch(0.72 0.12 30); }
+  .proto [data-level='charts'] { --c: oklch(0.8 0.03 90); }
 
   .proto {
     --ring: 2px;
@@ -605,7 +655,7 @@ const data = {
     flex: 1;
     min-height: 0;
     overflow: auto;
-    padding: 10px 12px 16px 8px;
+    padding: 10px 8px 16px 12px;
     font-size: 0.875rem;
     scrollbar-width: thin;
   }
@@ -644,6 +694,27 @@ const data = {
 
   .proto .frame.info-only .info-toggle {
     display: none;
+  }
+
+  .proto .charts-tab {
+    margin-left: 10px;
+  }
+
+  .proto .charts-box {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    padding: 0 6px 12px;
+    scrollbar-width: thin;
+  }
+
+  .proto .charts-box[hidden],
+  .proto .panel > [hidden] {
+    display: none;
+  }
+
+  .proto .charts-box > h2:first-child {
+    margin-top: 4px;
   }
 
   /* After the tabs' own rules, so the drop wins. */
