@@ -1,7 +1,7 @@
 import { expect, test, type Locator, type Page } from '@playwright/test';
 
-const visibleRows = (page: Page, table: string) => page.locator(`#${table} tr:not([hidden])`);
-const allRows = (page: Page, table: string) => page.locator(`#${table} tr`);
+const visibleRows = (page: Page, table: string) => page.locator(`#${table} > :is(tr, li):not([hidden])`);
+const allRows = (page: Page, table: string) => page.locator(`#${table} > :is(tr, li)`);
 // Picks a filter's value from the Filter menu, which drops a pill into the search box.
 const filter = async (page: Page, name: string, value: string) => {
   await page.locator('.filter-button').click();
@@ -43,12 +43,12 @@ test.describe('Brands filters', () => {
     await filter(page, 'segment', 'haute');
     const rows = visibleRows(page, 'brands');
     expect(await rows.count()).toBeGreaterThan(0);
-    // A brand's nation of origin is the flag after its name, labeled with the nation.
-    expect(new Set(await rows.locator('a.origin').evaluateAll((links) => links.map((link) => link.getAttribute('aria-label'))))).toEqual(
+    // A brand's nation of origin is the flag in its tile's corner, labeled with the nation.
+    expect(new Set(await rows.locator('.flag-badge').evaluateAll((flags) => flags.map((flag) => flag.getAttribute('aria-label'))))).toEqual(
       new Set(['Switzerland']),
     );
-    expect(await rows.locator('a.origin').count()).toBe(await rows.count());
-    expect(new Set(await column(rows, 4))).toEqual(new Set(['haute']));
+    expect(await rows.locator('.flag-badge').count()).toBe(await rows.count());
+    expect(new Set(await rows.evaluateAll((tiles) => tiles.map((tile) => tile.getAttribute('data-segment'))))).toEqual(new Set(['haute']));
   });
 
   test('a multi-value field matches any of its values', async ({ page }) => {
@@ -83,7 +83,7 @@ test.describe('Brands filters', () => {
     await filter(page, 'segment', 'luxury');
     await expect(pills(page)).toHaveCount(1);
     await expect(pills(page)).toContainText(/luxury/i);
-    expect(new Set(await column(visibleRows(page, 'brands'), 4))).toEqual(new Set(['luxury']));
+    expect(new Set(await visibleRows(page, 'brands').evaluateAll((tiles) => tiles.map((tile) => tile.getAttribute('data-segment'))))).toEqual(new Set(['luxury']));
   });
 
   test('Backspace in an empty search box takes off the last pill', async ({ page }) => {
