@@ -3,6 +3,7 @@
 //
 //   node scripts/logo-sweep/find-dark-logos.mjs                # every record whose site logo is mostly white
 //   node scripts/logo-sweep/find-dark-logos.mjs aera gigandet  # just these ids
+//   node scripts/logo-sweep/find-dark-logos.mjs --any vault 96zero  # every logo on these sites, any color
 //
 // Sites often carry both: a white logo over a dark hero and a dark one the header swaps in once the page scrolls,
 // or a dark one in the footer or a menu. Each page is read at the top, scrolled a little (for a sticky header) and at
@@ -10,8 +11,12 @@
 // as the site serves it, or as the page draws it, and kept only if it reads on white by the build's own measure
 // (src/lib/logo-tone.ts). Nothing is recolored.
 //
+// With --any, the given sites are read the same way for every logo they carry, whatever its color, with the og:image
+// as well: for brands whose header shows only a symbol, or nothing the first sweep could find.
+//
 // Out: scripts/out/dark-logos/<id>/ (files, and a screenshot where the logo is on screen) and
-// scripts/out/dark-logos.json. Sites that refuse or fail to load are listed under `refused`.
+// scripts/out/dark-logos.json; with --any, scripts/out/page-logos/ and page-logos.json. Sites that refuse or fail to
+// load are listed under `refused`.
 import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { chromium } from '@playwright/test';
@@ -19,15 +24,21 @@ import { logoTone } from '../../src/lib/logo-tone.ts';
 import { load } from '../lib/data.mjs';
 import { extensionOf, serializeSvg } from './site-page.mjs';
 
-const only = process.argv.slice(2);
-const outDir = 'scripts/out/dark-logos';
-const outFile = 'scripts/out/dark-logos.json';
+const any = process.argv.includes('--any');
+const only = process.argv.slice(2).filter((arg) => !arg.startsWith('--'));
+const outDir = any ? 'scripts/out/page-logos' : 'scripts/out/dark-logos';
+const outFile = `${outDir}.json`;
+if (any && only.length === 0) throw new Error('--any needs the ids of the sites to read.');
 
 // Records with a logo from their own site (credited to the brand, not a free license) that is mostly white, and no
 // version for white yet. The page the logo came from is read again, else the website.
 const targets = [];
 for (const { collection, id, data, file } of [...load('brands'), ...load('groups')]) {
   if (only.length > 0 && !only.includes(id)) continue;
+  if (any) {
+    if (data.website) targets.push({ collection, id, name: data.name, page: data.website, website: data.website, logo: data.logo ?? null });
+    continue;
+  }
   if (!data.logo || !data.logoCredit?.license?.startsWith('©')) continue;
   const logoPath = join(file, '..', data.logo);
   if (!existsSync(logoPath)) continue;
@@ -140,7 +151,7 @@ async function visit(target) {
       if (!file) continue;
       // Kept only if it reads on white and brings no background of its own.
       const tone = await logoTone(file).catch(() => null);
-      if (!tone?.onWhite || tone.background) {
+      if (!tone || (!any && (!tone.onWhite || tone.background))) {
         rmSync(file);
         continue;
       }
@@ -150,6 +161,17 @@ async function visit(target) {
         await page.locator(`[data-dark-logo="${item.tag}"]`).first().screenshot({ path: shot, timeout: 5000 }).catch(() => (shot = null));
       }
       candidates.push({ file, shot, kind: item.kind, src: item.src, shown: item.shown, at: item.at });
+    }
+    const og = any && (await page.locator('meta[property="og:image"]').first().getAttribute('content', { timeout: 1000 }).catch(() => null));
+    if (og) {
+      const url = new URL(og, page.url()).href;
+      const got = await page.request.get(url, { timeout: 15000 }).catch(() => null);
+      const ext = got?.ok() ? extensionOf(got.headers()['content-type'] ?? '', url) : null;
+      if (ext) {
+        const file = join(dir, `og.${ext}`);
+        writeFileSync(file, await got.body());
+        candidates.push({ file, shot: null, kind: 'og:image', src: url, shown: false, at: 0 });
+      }
     }
     if (candidates.length === 0) rmSync(dir, { recursive: true, force: true });
     results.push({ ...target, read: page.url(), candidates });
@@ -177,4 +199,4 @@ results.sort((a, b) => a.id.localeCompare(b.id));
 refused.sort((a, b) => a.id.localeCompare(b.id));
 writeFileSync(outFile, JSON.stringify({ found: results, refused }, null, 2) + '\n');
 const withDark = results.filter((r) => r.candidates.length > 0).length;
-console.log(`${targets.length} white logos: ${withDark} with a dark version on the site, ${results.length - withDark} without, ${refused.length} refused.`);
+console.log(`${targets.length} ${any ? 'sites' : 'white logos'}: ${withDark} with ${any ? 'a logo' : 'a dark version'} on the site, ${results.length - withDark} without, ${refused.length} refused.`);

@@ -1,4 +1,8 @@
 name: Mercure
+logo: ../logos/mercure.png
+logoCredit:
+  source: https://mercure-uhren.com/home
+  license: © Mercure
 status: active
 website: https://mercure-uhren.com
 sources:

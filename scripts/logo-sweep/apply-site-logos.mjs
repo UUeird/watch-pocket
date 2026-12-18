@@ -1,6 +1,9 @@
 // Adds the brand-site logos approved on the review page to the brands' and groups' files.
 //
-//   node scripts/logo-sweep/apply-site-logos.mjs <decisions.json>
+//   node scripts/logo-sweep/apply-site-logos.mjs <decisions.json> [--from page-logos]
+//
+// --from names another search's results to take the files from (scripts/out/<name>.json and scripts/out/<name>/),
+// such as find-dark-logos.mjs --any's page-logos.
 //
 // <decisions.json> is an object of the page's `siteDecisions` documents by id ({ "<id>": { "logo": "<id>/<file>",
 // "logomark": "<id>/<file>", "logoOnDark": "<id>/<file>" } }, groups as `group:<id>`). Each approved file is copied from scripts/out/site-logos/ to
@@ -14,8 +17,9 @@ import { extname, join } from 'node:path';
 import { copyLogo } from './site-page.mjs';
 
 const [decisionsFile] = process.argv.slice(2);
+const results = process.argv.includes('--from') ? process.argv[process.argv.indexOf('--from') + 1] : 'site-logos';
 const decisions = JSON.parse(readFileSync(decisionsFile, 'utf8'));
-const { found } = JSON.parse(readFileSync('scripts/out/site-logos.json', 'utf8'));
+const { found } = JSON.parse(readFileSync(`scripts/out/${results}.json`, 'utf8'));
 const pageOf = new Map(found.map((site) => [`${site.collection === 'groups' ? 'group:' : ''}${site.id}`, site]));
 
 const added = [];
@@ -43,7 +47,7 @@ for (const [docId, decision] of Object.entries(decisions)) {
   const lines = [];
   for (const { key, field, suffix } of roles) {
     if (!decision[key]) continue;
-    const from = join('scripts/out/site-logos', decision[key]);
+    const from = join('scripts/out', results, decision[key]);
     const ext = extname(from).toLowerCase();
     const to = join('src/data/logos', `${id}${suffix}${ext}`);
     if (!existsSync(from)) skipped.push(`${docId}: candidate file ${from} not found`);
@@ -51,7 +55,7 @@ for (const [docId, decision] of Object.entries(decisions)) {
     else if (existsSync(to)) skipped.push(`${docId}: ${to} already exists`);
     else {
       copyLogo(from, to);
-      lines.push(`${field}: ../logos/${id}${suffix}${ext}\n${field}Credit:\n  source: ${site.page}\n  license: © ${name}\n`);
+      lines.push(`${field}: ../logos/${id}${suffix}${ext}\n${field}Credit:\n  source: ${site.read ?? site.page}\n  license: © ${name}\n`);
     }
   }
   if (lines.length === 0) continue;

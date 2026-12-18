@@ -1,4 +1,12 @@
 name: Tolentino
+logo: ../logos/tolentino.png
+logoCredit:
+  source: https://tolentinowatches.com/gb/
+  license: © Tolentino
+logomark: ../logos/tolentino-logomark.png
+logomarkCredit:
+  source: https://tolentinowatches.com/gb/
+  license: © Tolentino
 origin: Switzerland
 periods: [{ from: 2020 }]
 segment: mid-range

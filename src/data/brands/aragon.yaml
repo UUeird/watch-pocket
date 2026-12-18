@@ -1,4 +1,12 @@
 name: Aragon
+logo: ../logos/aragon.png
+logoCredit:
+  source: https://www.aragonwatch.com/
+  license: © Aragon
+logomark: ../logos/aragon-logomark.png
+logomarkCredit:
+  source: https://www.aragonwatch.com/
+  license: © Aragon
 periods: [{ from: 1991 }]
 makes: [mechanical-watches]
 website: https://www.aragonwatch.com
