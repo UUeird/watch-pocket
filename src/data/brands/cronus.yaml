@@ -1,4 +1,8 @@
 name: Cronus
+logo: ../logos/cronus.png
+logoCredit:
+  source: https://cronus-watches.de/?lang=en
+  license: © Cronus
 origin: Germany
 status: active
 segment: mid-range

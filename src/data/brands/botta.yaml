@@ -1,4 +1,12 @@
 name: Botta
+logo: ../logos/botta.jpg
+logoCredit:
+  source: https://www.botta-design.de/
+  license: © Botta
+logomark: ../logos/botta-logomark.png
+logomarkCredit:
+  source: https://www.botta-design.de/
+  license: © Botta
 origin: Germany
 periods: [{ from: 1986 }]
 segment: mid-range
