@@ -1,4 +1,12 @@
 name: Cattin
+logo: ../logos/cattin.png
+logoCredit:
+  source: https://cattin.swiss/
+  license: © Cattin
+logomark: ../logos/cattin-logomark.png
+logomarkCredit:
+  source: https://cattin.swiss/
+  license: © Cattin
 origin: Switzerland
 periods: [{ from: 1858 }]
 website: http://cattin.swiss

@@ -1,4 +1,12 @@
 name: Valpin
+logo: ../logos/valpin.png
+logoCredit:
+  source: https://www.valpin.com/
+  license: © Valpin
+logomark: ../logos/valpin-logomark.png
+logomarkCredit:
+  source: https://www.valpin.com/
+  license: © Valpin
 origin: Switzerland
 periods: [{ from: 2014 }]
 website: https://www.valpin.com
