@@ -329,6 +329,7 @@ const data = {
     --ring: 2px;
     --g: 4px;
     --step: calc(var(--ring) + var(--g));
+    --tab-h: 30px;
   }
 
   .proto .frame {
@@ -379,11 +380,13 @@ const data = {
 
   .proto .btab {
     display: flex;
+    box-sizing: border-box;
     flex: 0 1 auto;
-    align-items: baseline;
+    align-items: center;
     gap: 8px;
     min-width: 0;
-    padding: 4px 12px;
+    height: var(--tab-h);
+    padding: 0 12px;
     background: color-mix(in oklch, var(--c) 22%, var(--bg));
     border-radius: 10px 10px 0 0;
   }
@@ -413,8 +416,12 @@ const data = {
   }
 
   .proto .all {
+    display: flex;
+    box-sizing: border-box;
     flex: none;
-    padding: 7px 6px;
+    align-items: center;
+    height: var(--tab-h);
+    padding: 0 6px;
     color: var(--muted);
     font-size: 0.8125rem;
     text-decoration: none;
@@ -438,10 +445,12 @@ const data = {
 
   .proto .tab {
     display: inline-flex;
+    box-sizing: border-box;
     flex: none;
-    align-items: baseline;
+    align-items: center;
     gap: 6px;
-    padding: 4px 12px;
+    height: var(--tab-h);
+    padding: 0 12px;
     font: inherit;
     font-size: 0.875rem;
     color: color-mix(in oklch, var(--c) 70%, var(--text));
@@ -476,7 +485,9 @@ const data = {
     --sink: calc(var(--i, 0) * var(--step));
     margin-top: var(--sink);
     margin-bottom: calc(-1 * (var(--sink) + var(--ring)));
-    padding-bottom: calc(4px + var(--ring));
+    /* One height for every tab, so each reaches exactly through its frame's edge and leaves no line. */
+    height: calc(var(--tab-h) + var(--ring));
+    padding-bottom: var(--ring);
     border: var(--ring) solid var(--c);
     border-bottom: 0;
   }
@@ -497,12 +508,14 @@ const data = {
 
     .proto .btab {
       margin: 0 calc(var(--i) * var(--step)) 0;
-      padding-bottom: 4px;
+      height: var(--tab-h);
+      padding-bottom: 0;
       border-radius: 8px;
       border-bottom: var(--ring) solid var(--c);
     }
 
     .proto .all {
+      height: auto;
       padding: 0 0 4px;
     }
 
