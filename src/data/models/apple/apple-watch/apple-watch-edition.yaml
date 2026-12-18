@@ -184,9 +184,13 @@ references:
       - { number: A2376, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 7, 41 mm, titanium"
     officialPhoto:
-      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
-      page: https://support.apple.com/en-us/108056
-      view: front
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7-availability_titanium_10052021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/10/apple-watch-series-7-orders-start-friday-october-8/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [titanium]
@@ -196,9 +200,13 @@ references:
       - { number: A2476, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 7, 45 mm, titanium"
     officialPhoto:
-      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
-      page: https://support.apple.com/en-us/108056
-      view: front
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7-availability_titanium_10052021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/10/apple-watch-series-7-orders-start-friday-october-8/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [titanium]

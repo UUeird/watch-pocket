@@ -379,9 +379,13 @@ references:
       - { number: A2476, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 7, 41 mm, steel"
     officialPhoto:
-      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-stainless-gps-cellular.png
-      page: https://support.apple.com/en-us/108056
-      view: front
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_lineup-01_09142021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-stainless-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [steel]
@@ -408,9 +412,13 @@ references:
       - { number: A2478, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 7, 45 mm, steel"
     officialPhoto:
-      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-stainless-gps-cellular.png
-      page: https://support.apple.com/en-us/108056
-      view: front
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_lineup-01_09142021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-stainless-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [steel]
