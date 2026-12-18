@@ -13,6 +13,10 @@ sources:
   - https://support.apple.com/en-us/108056
 references:
   - ref: "1st generation, 38 mm, aluminum"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-sport-1st-gen.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [aluminum]
@@ -20,6 +24,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "1st generation, 38 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [steel]
@@ -27,6 +35,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "1st generation, 42 mm, aluminum"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-sport-1st-gen.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [aluminum]
@@ -34,6 +46,10 @@ references:
     modelNumbers:
       - { number: A1554 }
   - ref: "1st generation, 42 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [steel]
@@ -41,6 +57,10 @@ references:
     modelNumbers:
       - { number: A1554 }
   - ref: "Series 1, 38 mm, aluminum"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series1-aluminum.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2016, to: 2018 }]
     caseSize: 38
     metals: [aluminum]
@@ -48,6 +68,10 @@ references:
     modelNumbers:
       - { number: A1802 }
   - ref: "Series 1, 42 mm, aluminum"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series1-aluminum.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2016, to: 2018 }]
     caseSize: 42
     metals: [aluminum]
@@ -55,6 +79,14 @@ references:
     modelNumbers:
       - { number: A1803 }
   - ref: "Series 2, 38 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch2-rosegold_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2016/09/apple-introduces-apple-watch-series-2/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series2-aluminum.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 38
     metals: [aluminum]
@@ -62,6 +94,10 @@ references:
     modelNumbers:
       - { number: A1757 }
   - ref: "Series 2, 38 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series2-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 38
     metals: [steel]
@@ -69,6 +105,14 @@ references:
     modelNumbers:
       - { number: A1757 }
   - ref: "Series 2, 42 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch2-rosegold_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2016/09/apple-introduces-apple-watch-series-2/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series2-aluminum.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 42
     metals: [aluminum]
@@ -76,6 +120,10 @@ references:
     modelNumbers:
       - { number: A1758 }
   - ref: "Series 2, 42 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/watch-series2-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 42
     metals: [steel]
@@ -83,6 +131,14 @@ references:
     modelNumbers:
       - { number: A1758 }
   - ref: "Series 3, 38 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_dualcore_newband_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series3-apple-watch-gps-aluminum.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2017, to: 2022 }]
     caseSize: 38
     metals: [aluminum]
@@ -93,6 +149,14 @@ references:
       - { number: A1889, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A1890, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 3, 42 mm, aluminum"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_dualcore_newband_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series3-apple-watch-gps-aluminum.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2017, to: 2022 }]
     caseSize: 42
     metals: [aluminum]
@@ -103,6 +167,10 @@ references:
       - { number: A1891, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A1892, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 3, 38 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series3-apple-watch-cellular-gps-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 38
     metals: [steel]
@@ -112,6 +180,10 @@ references:
       - { number: A1889, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A1890, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 3, 42 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series3-apple-watch-cellular-gps-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 42
     metals: [steel]
@@ -121,6 +193,10 @@ references:
       - { number: A1891, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A1892, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 4, 40 mm, aluminum"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series4-apple-watch-aluminum-gps.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 40
     metals: [aluminum]
@@ -134,6 +210,13 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_gold-stainless-steel_09122018_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_gold-milanese_09122018_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_watch-front-training_09122018_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
+        view: crown
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 40
     metals: [steel]
@@ -142,6 +225,10 @@ references:
       - { number: A1975, connectivity: gps-cellular, regions: "NA" }
       - { number: A2007, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 4, 44 mm, aluminum"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series4-apple-watch-aluminum-gps.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 44
     metals: [aluminum]
@@ -155,6 +242,13 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_gold-stainless-steel_09122018_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_gold-milanese_09122018_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch-series4_watch-front-training_09122018_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2018/09/redesigned-apple-watch-series-4-revolutionizes-communication-fitness-and-health/
+        view: crown
     periods: [{ from: 2018, to: 2019 }]
     caseSize: 44
     metals: [steel]
@@ -166,7 +260,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-silver-aluminum-case-camel-band-091019_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 40
     metals: [aluminum]
@@ -176,6 +270,10 @@ references:
       - { number: A2094, connectivity: gps-cellular, regions: "NA" }
       - { number: A2156, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 5, 40 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series5-apple-watch-cellular-gps-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 40
     metals: [steel]
@@ -187,7 +285,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-silver-aluminum-case-camel-band-091019_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 44
     metals: [aluminum]
@@ -197,6 +295,10 @@ references:
       - { number: A2095, connectivity: gps-cellular, regions: "NA" }
       - { number: A2157, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 5, 44 mm, steel"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/series5-apple-watch-cellular-gps-stainless.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 44
     metals: [steel]
@@ -208,7 +310,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series-6-aluminum-blue-case_09152020_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2020/09/apple-watch-series-6-delivers-breakthrough-wellness-and-fitness-capabilities/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 40
     metals: [aluminum]
@@ -218,6 +320,10 @@ references:
       - { number: A2293, connectivity: gps-cellular, regions: "NA" }
       - { number: A2375, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 6, 40 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series-6-stainless-steel-gold-case_09152020_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2020/09/apple-watch-series-6-delivers-breakthrough-wellness-and-fitness-capabilities/
+      view: three-quarter-right
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 40
     metals: [steel]
@@ -229,7 +335,11 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series-6-aluminum-blue-case_09152020_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2020/09/apple-watch-series-6-delivers-breakthrough-wellness-and-fitness-capabilities/
-      view: front
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series-6-sensor_09152020_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2020/09/apple-watch-series-6-delivers-breakthrough-wellness-and-fitness-capabilities/
+        view: caseback
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 44
     metals: [aluminum]
@@ -239,6 +349,10 @@ references:
       - { number: A2294, connectivity: gps-cellular, regions: "NA" }
       - { number: A2376, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 6, 44 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series-6-stainless-steel-gold-case_09152020_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2020/09/apple-watch-series-6-delivers-breakthrough-wellness-and-fitness-capabilities/
+      view: three-quarter-right
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 44
     metals: [steel]
@@ -251,6 +365,10 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_modular-face_09142021_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_durability_09142021_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+        view: side
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [aluminum]
@@ -260,6 +378,14 @@ references:
       - { number: A2475, connectivity: gps-cellular, regions: "NA" }
       - { number: A2476, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 7, 41 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_lineup-01_09142021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-stainless-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [steel]
@@ -272,6 +398,10 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_modular-face_09142021_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_durability_09142021_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+        view: side
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [aluminum]
@@ -281,6 +411,14 @@ references:
       - { number: A2477, connectivity: gps-cellular, regions: "NA" }
       - { number: A2478, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Series 7, 45 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_lineup-01_09142021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-stainless-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [steel]
@@ -356,6 +494,14 @@ references:
       - { number: A2982, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2983, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 9, 41 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-silver-stainless-steel-FineWoven-Modern-Buckle-230912_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-stainless-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 41
     metals: [steel]
@@ -377,6 +523,14 @@ references:
       - { number: A2984, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2985, connectivity: gps-cellular, regions: "CN" }
   - ref: "Series 9, 45 mm, steel"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-silver-stainless-steel-FineWoven-Modern-Buckle-230912_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-stainless-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 45
     metals: [steel]
@@ -389,6 +543,10 @@ references:
       src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-aluminum-silver-240909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
       view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-hero-240909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
+        view: side
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 42
     metals: [aluminum]
@@ -415,6 +573,13 @@ references:
       src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-aluminum-silver-240909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
       view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-hero-240909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
+        view: side
+      - src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-profile-240909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
+        view: caseback
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 46
     metals: [aluminum]
@@ -441,6 +606,10 @@ references:
       src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-aluminum-silver-250909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
       view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-hero-250909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
+        view: side
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 42
     metals: [aluminum]
@@ -467,6 +636,13 @@ references:
       src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-aluminum-silver-250909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
       view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-hero-250909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
+        view: side
+      - src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-back-250909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
+        view: caseback
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 46
     metals: [aluminum]

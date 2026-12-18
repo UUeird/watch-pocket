@@ -650,6 +650,15 @@ const models = defineCollection({
               officialPhoto: z
                 .object({ src: z.url(), page: z.url(), view })
                 .optional(),
+              // The maker's other images of this reference, from other angles (the side with its crown, the caseback,
+              // the band and clasp), loaded and credited the same way. Its gallery shows them after `officialPhoto`.
+              officialAngles: z
+                .array(z.object({ src: z.url(), page: z.url(), view }))
+                .refine(
+                  (list) => new Set(list.map(({ src }) => src)).size === list.length,
+                  { message: "The same image is listed twice in `officialAngles`." },
+                )
+                .default([]),
               // The first period's `from` is the year the reference was released.
               periods,
               // The maker's list price in a given year, in its home currency where it publishes one.
@@ -743,6 +752,17 @@ const models = defineCollection({
                 message:
                   "Only a mechanical reference can have a `winding`; set `movementType: mechanical` too.",
                 path: ["winding"],
+              },
+            )
+            .refine(
+              (reference) =>
+                !reference.officialAngles.some(
+                  ({ src }) => src === reference.officialPhoto?.src,
+                ),
+              {
+                message:
+                  "An image in `officialAngles` is already the reference's `officialPhoto`.",
+                path: ["officialAngles"],
               },
             ),
         )

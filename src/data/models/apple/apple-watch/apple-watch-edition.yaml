@@ -5,6 +5,10 @@ sources:
   - https://support.apple.com/en-us/108056
 references:
   - ref: "Edition 1st generation, 38 mm, yellow gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [yellow-gold]
@@ -12,6 +16,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "Edition 1st generation, 38 mm, rose gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [rose-gold]
@@ -19,6 +27,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "Edition 1st generation, 42 mm, yellow gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [yellow-gold]
@@ -26,6 +38,10 @@ references:
     modelNumbers:
       - { number: A1554 }
   - ref: "Edition 1st generation, 42 mm, rose gold"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/1st-gen-apple-watch-edition-gold.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [rose-gold]
@@ -33,6 +49,10 @@ references:
     modelNumbers:
       - { number: A1554 }
   - ref: "Edition Series 2, 38 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch2-ceramic_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2016/09/apple-introduces-apple-watch-series-2/
+      view: three-quarter-right
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 38
     metals: [ceramic]
@@ -40,6 +60,10 @@ references:
     modelNumbers:
       - { number: A1816 }
   - ref: "Edition Series 2, 42 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/apple-watch2-ceramic_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2016/09/apple-introduces-apple-watch-series-2/
+      view: three-quarter-right
     periods: [{ from: 2016, to: 2017 }]
     caseSize: 42
     metals: [ceramic]
@@ -47,6 +71,10 @@ references:
     modelNumbers:
       - { number: A1817 }
   - ref: "Edition Series 3, 38 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_ceramic_newband_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+      view: three-quarter-right
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 38
     metals: [ceramic]
@@ -56,6 +84,10 @@ references:
       - { number: A1889, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A1890, connectivity: gps-cellular, regions: "CN" }
   - ref: "Edition Series 3, 42 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_ceramic_newband_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+      view: three-quarter-right
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 42
     metals: [ceramic]
@@ -68,7 +100,14 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-natural-brushed-titanium-case-viper-natural-band-091019_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
-      view: front
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-new-case-material-made-of-titanium-091019_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-space-black-titanium-case-viper-dark-091019_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+        view: three-quarter-right
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 40
     metals: [titanium]
@@ -77,6 +116,10 @@ references:
       - { number: A2094, connectivity: gps-cellular, regions: "NA" }
       - { number: A2156, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 5, 40 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-white-ceramic-case-vanilla-band-091019_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: three-quarter-right
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 40
     metals: [ceramic]
@@ -88,7 +131,14 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-natural-brushed-titanium-case-viper-natural-band-091019_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
-      view: front
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-new-case-material-made-of-titanium-091019_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-space-black-titanium-case-viper-dark-091019_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+        view: three-quarter-right
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 44
     metals: [titanium]
@@ -97,6 +147,10 @@ references:
       - { number: A2095, connectivity: gps-cellular, regions: "NA" }
       - { number: A2157, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 5, 44 mm, ceramic"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch_series_5-white-ceramic-case-vanilla-band-091019_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2019/09/apple-unveils-apple-watch-series-5/
+      view: three-quarter-right
     periods: [{ from: 2019, to: 2020 }]
     caseSize: 44
     metals: [ceramic]
@@ -105,6 +159,10 @@ references:
       - { number: A2095, connectivity: gps-cellular, regions: "NA" }
       - { number: A2157, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 6, 40 mm, titanium"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-titanium-colors.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 40
     metals: [titanium]
@@ -113,6 +171,10 @@ references:
       - { number: A2293, connectivity: gps-cellular, regions: "NA" }
       - { number: A2375, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 6, 44 mm, titanium"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-titanium-colors.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2020, to: 2021 }]
     caseSize: 44
     metals: [titanium]
@@ -121,6 +183,14 @@ references:
       - { number: A2294, connectivity: gps-cellular, regions: "NA" }
       - { number: A2376, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 7, 41 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7-availability_titanium_10052021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/10/apple-watch-series-7-orders-start-friday-october-8/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [titanium]
@@ -129,6 +199,14 @@ references:
       - { number: A2475, connectivity: gps-cellular, regions: "NA" }
       - { number: A2476, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Edition Series 7, 45 mm, titanium"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7-availability_titanium_10052021_big_carousel.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2021/10/apple-watch-series-7-orders-start-friday-october-8/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/2021-apple-watch-series7-titanium-gps-cellular.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [titanium]

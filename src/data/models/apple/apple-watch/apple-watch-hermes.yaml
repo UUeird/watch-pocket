@@ -7,6 +7,10 @@ sources:
   - https://support.apple.com/en-us/108056
 references:
   - ref: "Hermès 1st generation, 38 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-hermes-1st-gen.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [steel]
@@ -14,6 +18,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "Hermès 1st generation, 42 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-hermes-1st-gen.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [steel]
@@ -46,7 +54,11 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_singletour_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
-      view: front
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_buckle_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+        view: clasp
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 38
     metals: [steel]
@@ -59,7 +71,11 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_singletour_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
-      view: front
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_buckle_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+        view: clasp
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 42
     metals: [steel]
@@ -144,7 +160,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_hermes-01_09142021_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [steel]
@@ -156,7 +172,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_hermes-01_09142021_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [steel]
@@ -168,7 +184,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-Hermes-Gourmette-Metal-220907_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 41
     metals: [steel]
@@ -181,7 +197,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-Hermes-Gourmette-Metal-220907_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 45
     metals: [steel]
@@ -191,6 +207,23 @@ references:
       - { number: A2775, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2858, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Series 9, 41 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Toile-H-band-230912_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Bridon-band-230912_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Twill-Jump-band-230912_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Kilim-band-230912_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+        view: clasp
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-hermes.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 41
     metals: [steel]
@@ -199,6 +232,23 @@ references:
       - { number: A2982, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2983, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Series 9, 45 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Toile-H-band-230912_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Bridon-band-230912_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Twill-Jump-band-230912_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+        view: three-quarter-right
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/article/Apple-Watch-S9-Hermes-Kilim-band-230912_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-introduces-the-advanced-new-apple-watch-series-9/
+        view: clasp
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-hermes.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 45
     metals: [steel]
@@ -210,7 +260,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-Hermes-Torsade-Single-Tour-band-240909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 42
     metals: [titanium]
@@ -222,7 +272,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-Hermes-Torsade-Single-Tour-band-240909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 46
     metals: [titanium]
@@ -234,7 +284,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-Hermes-Faubourg-Party-band-250909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 42
     metals: [titanium]
@@ -246,7 +296,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-Hermes-Faubourg-Party-band-250909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 46
     metals: [titanium]
@@ -258,7 +308,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Radiant-Gold-with-Noir-Hermes-Satin-Clou-de-Selle-Band-260909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 42
     metals: [titanium]
@@ -270,7 +320,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Radiant-Gold-with-Noir-Hermes-Satin-Clou-de-Selle-Band-260909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 46
     metals: [titanium]
@@ -279,6 +329,14 @@ references:
       - { number: A3587, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3588, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Ultra 2, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/article/Apple-Watch-Hermes-Ultra-2-240909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-hermes.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 49
     metals: [titanium]
@@ -287,6 +345,17 @@ references:
       - { number: A2986, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2987, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Ultra 3, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2025/09/introducing-apple-watch-ultra-3/article/Apple-Watch-Ultra-3-Hermes-rubber-bands-250909_big.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/introducing-apple-watch-ultra-3/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2025/09/introducing-apple-watch-ultra-3/article/Apple-Watch-Ultra-3-Hermes-En-Mer-bands-250909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2025/09/introducing-apple-watch-ultra-3/
+        view: three-quarter-right
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-3-hermes.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 49
     metals: [titanium]
@@ -295,6 +364,17 @@ references:
       - { number: A3281, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3282, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Ultra 4, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/v/apple-watch-hermes/am/images/overview/hero/hero_watch__bo1sq48f4s1y_large.jpg
+      page: https://www.apple.com/apple-watch-hermes/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/v/apple-watch-hermes/am/images/overview/shop_u4__dr5h4v9auhiu_large.jpg
+        page: https://www.apple.com/apple-watch-hermes/
+        view: front
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-4-hermes.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2026 }]
     caseSize: 49
     metals: [titanium]

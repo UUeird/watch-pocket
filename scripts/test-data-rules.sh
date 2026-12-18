@@ -105,5 +105,7 @@ try "movement based on one not on file" $D/movements/unitas/6498.yaml 's#^basedO
 try "manual winding on a quartz movement" $D/movements/unitas/6498.yaml 's/^movementType: mechanical$/movementType: quartz/'
 try "reference naming a calibre not on file" $D/models/hamilton/khaki-aviation/khaki-pilot-pioneer-mechanical-bronze.yaml 's#calibre: eta/6498-1#calibre: unitas/0000#'
 try "reference winding disagreeing with its calibre" $D/models/hamilton/khaki-aviation/khaki-pilot-pioneer-mechanical-bronze.yaml '/calibre: eta\/6498-1/{n;n;s/winding: manual/winding: automatic/;}'
+try "maker's angle repeating its product shot" $D/models/apple/apple-watch/apple-watch-ultra.yaml 's/Apple-Watch-Ultra-4-hero-260909_big/Apple-Watch-Ultra-4-Trail-Loop-sand-260909_inline/'
+try "maker's angle listed twice" $D/models/apple/apple-watch/apple-watch-ultra.yaml 's/Apple-Watch-Ultra-4-heart-rate-sensing-260909_inline/Apple-Watch-Ultra-4-hero-260909_big/'
 
 exit $failures
