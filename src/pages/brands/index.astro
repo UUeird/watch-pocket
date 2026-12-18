@@ -103,6 +103,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
               data-makes={makes.join('|')}
               data-status={brandStatus(brand)}
               data-founded={decadeOf(brand)}
+              data-flag={origin && flagId(origin)}
+              title={origin}
             >
               <BrandLogo record={brand} width={128} height={56} class="plate">
                 <span class="monogram" aria-hidden="true">
@@ -110,7 +112,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                 </span>
               </BrandLogo>
               <span class="figure" />
-              <div class="foot" data-flag={origin && flagId(origin)} title={origin}>
+              <div class="foot">
                 <a class="name" href={href(`/brands/${brand.id}/`)}>
                   {brand.data.name}
                   {origin && <span class="visually-hidden">, {origin}</span>}
@@ -319,7 +321,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
 
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     gap: 10px;
     margin: 0;
     padding: 12px 0 0;
@@ -333,17 +335,20 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     }
   }
 
-  /* A tile: the logo across the top, then its name on a band set on its nation's flag,
-     dimmed so the name reads. The name's link covers the whole tile. */
+  /* A tile: the logo across the top, both on the brand's nation's flag, which fills the
+     tile under a wash of its color, with a glow around the logo and the name. The name's link covers the whole tile. */
   .grid li {
     position: relative;
     display: flex;
     flex-direction: column;
     gap: 6px;
-    padding: 8px 8px 0;
+    padding: 10px 8px 0;
     box-sizing: border-box;
-    background: var(--surface);
+    background-color: var(--surface);
+    background-image: linear-gradient(var(--wash), var(--wash)), var(--flag, none);
+    background-size: 100% 100%;
     border: 1px solid var(--line);
+    --wash: color-mix(in srgb, var(--surface) 82%, transparent);
     border-radius: 6px;
     transition: border-color 0.15s;
     scroll-margin-top: 56px;
@@ -375,10 +380,12 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 84px;
+    height: 76px;
     padding: 6px;
     box-sizing: border-box;
     border-radius: 4px;
+    /* A glow of the tile's color lifts the logo's plate off the flag. */
+    box-shadow: 0 0 10px 3px color-mix(in srgb, var(--surface) 85%, transparent);
   }
 
   /* A brand with no logo that reads here shows its initials in place of one. */
@@ -401,15 +408,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 58px;
-    margin: auto -8px 0;
-    padding: 6px 10px;
-    border-radius: 0 0 5px 5px;
-    background-color: var(--surface);
-    background-image: linear-gradient(var(--wash), var(--wash)), var(--flag, none);
-    background-position: center;
-    background-size: 100% 100%;
-    --wash: color-mix(in srgb, var(--surface) 72%, transparent);
+    min-height: 44px;
+    margin-top: auto;
+    padding: 4px 2px 8px;
   }
 
   .name {
@@ -420,6 +421,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     text-align: center;
     text-decoration: none;
     overflow-wrap: anywhere;
+    /* A glow of the tile's color keeps the name clear of the flag's stripes. */
+    text-shadow: 0 0 2px var(--surface), 0 0 6px var(--surface), 0 0 10px var(--surface);
   }
 
   /* The figure sorted by, at the tile's foot, with a bar behind it scaled to the largest in the whole list. */

@@ -45,8 +45,8 @@ test.describe('Brands filters', () => {
     await filter(page, 'segment', 'haute');
     const rows = visibleRows(page, 'brands');
     expect(await rows.count()).toBeGreaterThan(0);
-    // A brand's nation of origin is the flag behind its name, titled with the nation.
-    expect(new Set(await rows.locator('.foot').evaluateAll((bands) => bands.map((band) => band.getAttribute('title'))))).toEqual(
+    // A brand's nation of origin is the flag behind its tile, titled with the nation.
+    expect(new Set(await rows.evaluateAll((tiles) => tiles.map((tile) => tile.getAttribute('title'))))).toEqual(
       new Set(['Switzerland']),
     );
     expect(new Set(await rows.evaluateAll((tiles) => tiles.map((tile) => tile.getAttribute('data-segment'))))).toEqual(new Set(['haute']));
