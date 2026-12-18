@@ -117,20 +117,12 @@ const span = (from: number, to?: number) => ({ '--from': from, '--to': to ?? end
   .timeline {
     --name: 180px;
     --row: 22px;
-    --mark: #2a78d6;
-    --mark-past: #9dbde6;
-    --life: #8f8b82;
+    --mark: #5598e7;
+    --mark-past: #34567f;
+    --life: #77736b;
     --on-mark: #ffffff;
     --span: calc(var(--end) - var(--start));
     position: relative;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    .timeline {
-      --mark: #5598e7;
-      --mark-past: #34567f;
-      --life: #77736b;
-    }
   }
 
   .timeline[data-scale='recent'] {

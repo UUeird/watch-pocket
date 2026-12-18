@@ -25,10 +25,10 @@ your job is drawings that are right at the sizes they'll be seen at.
   basic shapes only; convert any lettering to paths unless the brief allows
   live text.
 - Monochrome by default: `stroke="currentColor"` / `fill="currentColor"`, so
-  the art takes the text color in light and dark schemes. Use the accent
-  (`#8a5a1c` light, `#d9a55a` dark) only where the house style says so, through
-  `var(--accent)`, never as a hard-coded fill that must work on both
-  backgrounds.
+  the art takes the text color. The site has one color set, dark (since
+  2026-12-18); the light values below are kept only for art shown elsewhere.
+  Use the accent (`#d9a55a`) only where the house style says so, through
+  `var(--accent)`, never as a hard-coded fill.
 - Site palette, for reference (light / dark): background `#faf9f6` /
   `#151412`, surface `#ffffff` / `#1e1d1a`, text `#1c1b19` / `#ece9e2`, muted
   `#6b6860` / `#a09c92`, lines `#e2dfd7` / `#33312c`. Headings and the current

@@ -122,25 +122,15 @@ const current = (path: string) => {
 </script>
 
 <style is:global>
+  /* One color set, dark, whatever the visitor's system is set to (Sam, 2026-12-18). */
   :root {
-    --bg: #faf9f6;
-    --surface: #ffffff;
-    --text: #1c1b19;
-    --muted: #6b6860;
-    --line: #e2dfd7;
-    --accent: #8a5a1c;
-    color-scheme: light dark;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #151412;
-      --surface: #1e1d1a;
-      --text: #ece9e2;
-      --muted: #a09c92;
-      --line: #33312c;
-      --accent: #d9a55a;
-    }
+    --bg: #151412;
+    --surface: #1e1d1a;
+    --text: #ece9e2;
+    --muted: #a09c92;
+    --line: #33312c;
+    --accent: #d9a55a;
+    color-scheme: dark;
   }
 
   * {
