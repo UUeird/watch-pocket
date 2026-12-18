@@ -242,6 +242,10 @@ const findFrom = 12;
     border-color: var(--muted);
   }
 
+  .menu::-webkit-scrollbar {
+    width: 0;
+  }
+
   .menu {
     position: absolute;
     top: calc(100% + 4px);
@@ -250,6 +254,7 @@ const findFrom = 12;
     width: 260px;
     max-height: min(60vh, 420px);
     overflow: auto;
+    scrollbar-width: none;
     padding: 4px;
     box-sizing: border-box;
     background: var(--bg);
@@ -399,6 +404,8 @@ const findFrom = 12;
 </style>
 
 <script>
+  import { attachScroll } from '../lib/scroll-ui';
+
   for (const form of document.querySelectorAll<HTMLFormElement>('[data-filters]')) {
     const target = form.dataset.target!;
     const rows = [...document.querySelectorAll<HTMLElement>(`#${target} [data-q]`)];
@@ -416,6 +423,8 @@ const findFrom = 12;
     const empty = document.querySelector<HTMLElement>(`[data-empty-for="${target}"]`)!;
     const button = form.querySelector<HTMLButtonElement>('.filter-button');
     const menu = form.querySelector<HTMLElement>('.menu');
+    // The menu's scrollbar shows only while it scrolls, as the page's does (src/lib/scroll-ui.ts).
+    if (menu) attachScroll(menu);
     const steps = [...form.querySelectorAll<HTMLElement>('.step')];
 
     // The filters in use, name to value, in the order they were added.

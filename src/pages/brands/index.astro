@@ -86,6 +86,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
       </label>
     </div>
 
+    <div class="grid-box scroll-fade">
+      <div class="grid-scroll scroll-ui" id="brand-scroll">
     <ul class="grid" id="brands">
       {
         brands.map((brand) => {
@@ -123,6 +125,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
         })
       }
     </ul>
+      </div>
+    </div>
   </div>
 </Base>
 
@@ -132,6 +136,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
 
 <script>
   import { metricById } from '../../lib/metrics';
+  import { attachScroll } from '../../lib/scroll-ui';
 
   // Sorting: by name (the order the tiles were built in), by nation of origin (A to Z, brands by name within each,
   // those with none last), or by a figure, largest first, which each tile then shows with a bar scaled to the largest.
@@ -169,11 +174,14 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     grid.append(...order);
   };
 
-  // The page fits the window and only the grid scrolls, in its own box under the filters, so they stay in view
-  // however far down it goes. The box takes whatever height the rest of the page leaves; on a window too short
-  // for that, it keeps a usable minimum and the page scrolls as well.
+  // The page fits the window and only the grid scrolls, in its own box under the filters and the A–Z bar, so they
+  // stay in view however far down it goes. The box takes whatever height the rest of the page leaves; on a window
+  // too short for that, it keeps a usable minimum and the page scrolls as well. Its scrollbar and end fades are
+  // Tada's (src/lib/scroll-ui.ts).
   const list = document.getElementById('brand-list')!;
   const toolbar = list.querySelector<HTMLElement>('.toolbar')!;
+  const scroller = document.getElementById('brand-scroll')!;
+  attachScroll(scroller, scroller.parentElement!);
   const fit = () => {
     const rest = document.documentElement.getBoundingClientRect().height - list.offsetHeight;
     list.style.height = `${Math.max(240, innerHeight - rest)}px`;
@@ -182,7 +190,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   addEventListener('resize', fit);
   new ResizeObserver(fit).observe(document.querySelector('header')!);
   new ResizeObserver(fit).observe(toolbar);
-  document.addEventListener('filters:applied', () => list.scrollTo({ top: 0 }));
+  document.addEventListener('filters:applied', () => scroller.scrollTo({ top: 0 }));
 
   // The A–Z bar jumps to the first tile showing under a letter, so it still works with a filter or a sort on, and
   // greys out letters with none showing.
@@ -197,8 +205,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
       const tile = firstShowing(link.dataset.letter!);
       event.preventDefault();
       if (!tile) return;
-      // Lands the tile's row just under the pinned toolbar.
-      list.scrollTo({ top: list.scrollTop + tile.getBoundingClientRect().top - list.getBoundingClientRect().top - toolbar.offsetHeight - 8 });
+      // Lands the tile's row at the top of the grid's box.
+      scroller.scrollTo({ top: scroller.scrollTop + tile.getBoundingClientRect().top - scroller.getBoundingClientRect().top - 8 });
       history.replaceState(null, '', `#${tile.id}`);
     });
   }
@@ -209,13 +217,24 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   select.addEventListener('change', () => {
     draw();
     markLetters();
-    list.scrollTo({ top: 0 });
+    scroller.scrollTo({ top: 0 });
   });
 </script>
 
 <style>
   .brand-list {
+    display: flex;
+    flex-direction: column;
     height: 60vh;
+  }
+
+  .grid-box {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .grid-scroll {
+    height: 100%;
     overflow: auto;
     overscroll-behavior: contain;
   }
@@ -225,11 +244,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     padding-bottom: 16px;
   }
 
-  /* The A–Z bar and the sort stay pinned at the top of the list's own box. */
+  /* The A–Z bar and the sort, above the grid's scrolling box. */
   .toolbar {
-    position: sticky;
-    top: 0;
-    z-index: 2;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -355,7 +371,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     --wash: color-mix(in srgb, var(--surface) 82%, transparent);
     border-radius: 6px;
     transition: border-color 0.15s;
-    scroll-margin-top: 56px;
+    scroll-margin-top: 8px;
   }
 
   /* A tile the filters hide; its display: flex would otherwise keep it showing. */
