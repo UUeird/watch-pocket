@@ -267,7 +267,10 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     display: grid;
     gap: 10px;
     justify-items: start;
-    width: min(360px, 100%);
+    /* A fixed width rather than min(360px, 100%): a page's grid sizes its column from this, and a percentage there
+       counts as no width at all, so a large photo would take its own full width and squeeze the text beside it. */
+    width: 360px;
+    max-width: 100%;
   }
 
   figure {

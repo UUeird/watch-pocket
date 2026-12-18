@@ -101,3 +101,18 @@ test.describe('Ownership group cards', () => {
     for (const gap of stacked) expect(gap).toBeGreaterThanOrEqual(14), expect(gap).toBeLessThan(22);
   });
 });
+
+// A reference's facts sit beside its photo; a large photo must not take the facts' room.
+test.describe('Reference page beside its photo', () => {
+  test.use({ viewport: { width: 840, height: 900 } });
+
+  test('keeps the photo in its own column', async ({ page }) => {
+    await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');
+    await expect(page.locator('.model-photo figure img').first()).toBeVisible();
+    await page.waitForLoadState('load');
+    const details = (await page.locator('.details').boundingBox())!;
+    const photo = (await page.locator('.model-photo').boundingBox())!;
+    expect(details.width).toBeGreaterThan(300);
+    expect(details.x + details.width).toBeLessThanOrEqual(photo.x);
+  });
+});
