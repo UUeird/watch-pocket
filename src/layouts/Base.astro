@@ -358,9 +358,11 @@ const current = (path: string) => {
     border-radius: 999px;
   }
 
-  a.badge:hover {
-    color: var(--text);
-    border-color: var(--muted);
+  @media (hover: hover) {
+    a.badge:hover {
+      color: var(--text);
+      border-color: var(--muted);
+    }
   }
 
   .logo-credit {
