@@ -4,7 +4,7 @@
 // are reworked. Everything is in this one page: the catalog is flattened to JSON and the browsing runs in the browser.
 import { getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { currentOwners, href, loadCatalog, refHref, referenceName, type Brand, type Group } from '../../lib/catalog';
+import { currentOwners, formatPeriods, href, label, loadCatalog, refHref, referenceName, sharedMovementType, sourceHost, type Brand, type Group, type Line, type Model } from '../../lib/catalog';
 import { logoFill, logoReads, pickLogo } from '../../lib/logo';
 import { logoSetOf } from '../../lib/logo-set';
 import { linePhotos, modelPhotos, referencePhotos, type TilePhoto } from '../../lib/tile-photos';
@@ -34,6 +34,32 @@ const topGroup = (brand: Brand) => {
   return chain.at(-1)?.id;
 };
 
+// A line's or model's facts, for the strip over its grid: what the page says besides the list the grid shows.
+const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
+const linkTo = (url: string) => ({ label: sourceHost(url), href: url });
+const lineFacts = (line: Line) => {
+  const { periods, description, website, sources } = line.data;
+  const discontinued = periods.at(-1)?.to !== undefined;
+  return {
+    parts: ['Product line', periods.length ? (discontinued ? 'discontinued' : 'current') : '', periods.length ? `on sale ${formatPeriods(periods)}` : ''].filter(Boolean),
+    description,
+    website: website && linkTo(website),
+    sources: sources.map(linkTo),
+  };
+};
+const modelFacts = (model: Model) => {
+  const { style, theme, references, website, sources, collaborators } = model.data;
+  return {
+    parts: [
+      ...['Model', style, theme].filter(Boolean).map((part) => capitalize(label(part!))),
+      sharedMovementType(references),
+      ...collaborators.map(({ id }) => `with ${brandsById.get(id)?.data.name ?? id}`),
+    ].filter(Boolean),
+    website: website && linkTo(website),
+    sources: sources.map(linkTo),
+  };
+};
+
 const data = {
   groups: await Promise.all(groups.filter((group) => !group.data.dissolved).map(async (group) => ({ id: group.id, name: group.data.name, logo: await logoOf(group), href: href(`/ownership-groups/${group.id}/`) }))),
   brands: await Promise.all(brands.map(async (brand) => ({ id: brand.id, name: brand.data.name, group: topGroup(brand), logo: await logoOf(brand), href: href(`/brands/${brand.id}/`) }))),
@@ -41,14 +67,14 @@ const data = {
     lines.map(async (line) => {
       const brandName = brandsById.get(line.data.brand.id)!.data.name;
       const own = models.filter((model) => model.data.line.id === line.id);
-      return { id: line.id, name: line.data.name, brand: line.data.brand.id, photo: await thumb(linePhotos(own, brandName, 1)), href: href(`/brands/${line.id}/`) };
+      return { id: line.id, name: line.data.name, brand: line.data.brand.id, photo: await thumb(linePhotos(own, brandName, 1)), href: href(`/brands/${line.id}/`), facts: lineFacts(line) };
     }),
   ),
   models: await Promise.all(
     models.map(async (model) => {
       const line = linesById.get(model.data.line.id)!;
       const brandName = brandsById.get(line.data.brand.id)!.data.name;
-      return { id: model.id, name: model.data.name, line: line.id, photo: await thumb(modelPhotos(model, brandName)), href: href(`/brands/${model.id}/`) };
+      return { id: model.id, name: model.data.name, line: line.id, photo: await thumb(modelPhotos(model, brandName)), href: href(`/brands/${model.id}/`), facts: modelFacts(model) };
     }),
   ),
   references: await Promise.all(
@@ -74,6 +100,7 @@ const data = {
       <div class="levels" role="tablist" aria-label="Show" id="levels"></div>
     </div>
       <div class="panel" id="panel">
+    <div class="facts-strip" id="facts" hidden></div>
     <div class="tools">
       <label class="find">
         <span class="visually-hidden">Find in this list</span>
@@ -98,7 +125,9 @@ const data = {
   import { wireFoundingChart } from '../../lib/founding-chart-ui';
   import { wireTimeline } from '../../lib/timeline-ui';
 
-  type Item = { id: string; name: string; href: string; logo?: { src: string; fill: string }; photo?: string; sub?: string; group?: string; brand?: string; line?: string; model?: string };
+  type Item = { id: string; name: string; href: string; logo?: { src: string; fill: string }; photo?: string; sub?: string; facts?: Facts; group?: string; brand?: string; line?: string; model?: string };
+  type Link = { label: string; href: string };
+  type Facts = { parts: string[]; description?: string; website?: Link; sources: Link[] };
   type Level = 'groups' | 'brands' | 'lines' | 'models' | 'references';
   const data: Record<Level, Item[]> = JSON.parse(document.getElementById('proto-data')!.textContent!);
   const levels: Level[] = ['groups', 'brands', 'lines', 'models', 'references'];
@@ -172,6 +201,7 @@ const data = {
   const counter = document.getElementById('count')!;
   const scroller = document.getElementById('scroller')!;
   const chartsBox = document.getElementById('charts')!;
+  const factsStrip = document.getElementById('facts')!;
 
   // A group's or brand's info, for now taken from its own page: everything on it but the breadcrumb and the lists the
   // grid already shows. The page's styles come along. Its scripts don't (photo cycling, the timeline's controls).
@@ -319,7 +349,34 @@ const data = {
     if (!leaf) holder.append(panel);
     proto.replaceChildren(row, outer ?? panel);
     panel.dataset.level = charts ? 'charts' : shown;
+    drawFacts(!leaf && !charts && scope && (scope[0] === 'lines' || scope[0] === 'models') ? byId[scope[0]].get(scope[1]) : undefined);
     grid.dataset.level = shown;
+  }
+
+  // The facts strip: a picked line's or model's facts on one line over its grid, where brands and groups have a
+  // sidebar. Its description, if any, below; the maker's page and the sources as links.
+  function drawFacts(item?: Item) {
+    factsStrip.hidden = !item?.facts;
+    if (!item?.facts) return;
+    const { parts, description, website, sources } = item.facts;
+    const link = ({ label, href }: Link, text = label) => el('a', { href, target: '_blank', rel: 'noopener', textContent: text });
+    const line = el('p', { className: 'facts-line' }, [el('strong', { textContent: item.name }), ` · ${parts.join(' · ')}`]);
+    if (website) line.append(' · ', link(website, `${website.label} ↗`));
+    // The sources fold away behind their count, as on the pages; open, each shows its address.
+    const list = el('ol', { className: 'facts-sources', hidden: true }, sources.map((source) => el('li', {}, [link(source, source.href.replace(/^https?:\/\/(www\.)?/, ''))])));
+    if (sources.length) {
+      const toggle = el('button', { type: 'button', className: 'sources-toggle', textContent: `Sources (${sources.length})` });
+      toggle.addEventListener('click', () => (list.hidden = !list.hidden));
+      line.append(' · ', toggle);
+    }
+    factsStrip.replaceChildren(line);
+    if (description) {
+      // Two lines of it; a click shows the rest.
+      const more = el('p', { className: 'facts-description', textContent: description, title: description });
+      more.addEventListener('click', () => more.classList.toggle('open'));
+      factsStrip.append(more);
+    }
+    if (sources.length) factsStrip.append(list);
   }
 
   // The Charts view, in the grid's panel. The charts' own scripts are run on them once they're in the page.
@@ -735,6 +792,54 @@ const data = {
     .proto.with-info .row {
       padding-right: 0;
     }
+  }
+
+  .proto .facts-strip {
+    padding: 0 2px;
+    font-size: 0.8125rem;
+    color: var(--muted);
+  }
+
+  .proto .facts-strip p {
+    margin: 0;
+  }
+
+  .proto .sources-toggle {
+    padding: 0;
+    font: inherit;
+    color: var(--accent);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .proto .facts-sources {
+    max-height: 30vh;
+    margin: 4px 0 0;
+    padding-left: 22px;
+    overflow: auto;
+    overflow-wrap: anywhere;
+  }
+
+  .proto .facts-sources[hidden] {
+    display: none;
+  }
+
+  .proto .facts-strip strong {
+    color: var(--text);
+  }
+
+  .proto .facts-description {
+    display: -webkit-box;
+    margin-top: 2px !important;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    cursor: pointer;
+  }
+
+  .proto .facts-description.open {
+    display: block;
   }
 
   /* After the tabs' own rules, so the drop wins. */
