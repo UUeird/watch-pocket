@@ -492,6 +492,15 @@ const data = {
     border-bottom: 0;
   }
 
+  /* A tab behind the open one: the same shape, standing on the same frame's edge, which runs on under it. */
+  .proto .tab:not([aria-selected='true']) {
+    --sink: calc(var(--i, 0) * var(--step));
+    margin-top: var(--sink);
+    margin-bottom: calc(-1 * var(--sink));
+    border-bottom: 0;
+    border-radius: 10px 10px 0 0;
+  }
+
   /* Phones: the nesting runs down the page. The frames' tabs stack as bands, each as wide as its frame, then the level
      tabs, the open one dropping into the panel; the frames keep only a 2px band at each side. */
   @media (max-width: 640px) {
