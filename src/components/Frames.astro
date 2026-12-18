@@ -26,7 +26,7 @@ const openTab = tabs.find((tab) => tab.open);
 const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab) => tab.view === 'brands')!.countries : undefined);
 ---
 
-<div class:list={['frames', { 'with-info': aside }]} data-frames style={`--info-at:${(aside?.at ?? 0) + 1};--depth:${levels.length}`}>
+<div class:list={['frames', { 'with-info': aside }]} data-frames style={`--info-at:${(aside?.at ?? 0) + 1};--depth:${levels.length};--heads:${heads.length}`}>
   <nav class="row" aria-label="Catalog">
     {heads.length > 0 && <a class="all" href={href(all || '/brands/')}>‹ All</a>}
     {
@@ -252,9 +252,36 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     outline-offset: -2px;
   }
 
-  /* Phones: the nesting runs down the page. The frames' tabs stack as bands, each as wide as its frame, then the
+  /* As the window narrows, the tabs give up what they can spare so every name still reads: the counts on the tabs behind
+     the open one, then the level names, which the colors already tell. */
+  .head {
+    min-width: 76px;
+  }
+
+  @media (max-width: 1240px) {
+    .tab:not(.open) .n,
+    .with-info .level {
+      display: none;
+    }
+  }
+
+  @media (max-width: 1080px) {
+    .frames {
+      --info-w: 270px;
+    }
+
+    .level {
+      display: none;
+    }
+
+    .tab {
+      padding-inline: 9px;
+    }
+  }
+
+  /* Phones and narrow windows: the nesting runs down the page. The frames' tabs stack as bands, each as wide as its frame, then the
      views, the open one dropping into the panel; the frames keep only a 2px band at each side. */
-  @media (max-width: 640px) {
+  @media (max-width: 900px) {
     .frames {
       --g: 2px;
     }
@@ -265,6 +292,10 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       align-items: stretch;
       gap: 3px;
       padding: 0;
+    }
+
+    .level {
+      display: block !important;
     }
 
     .head {
@@ -280,13 +311,13 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       padding: 0 0 6px;
     }
 
-    /* Up by the open tab's step, which phones don't need: the bands above already show the levels. The row scrolls
+    /* Up by the step of the frames with a band above, which already show those levels. The row scrolls
        sideways when its tabs don't fit; its padding holds the open tab's drop, so the scroll doesn't clip it. */
     .tabs {
       --hold: calc(var(--depth) * var(--step) + var(--ring));
       order: 1;
       gap: 3px;
-      margin: calc(3px - var(--depth) * var(--step)) 0 calc(-1 * var(--hold)) calc(var(--depth) * var(--step) + 4px) !important;
+      margin: calc(3px - var(--heads) * var(--step)) 0 calc(-1 * var(--hold)) calc(var(--depth) * var(--step) + 4px) !important;
       padding: 0 8px var(--hold) 0;
       overflow-x: auto;
       scrollbar-width: none;
@@ -298,9 +329,6 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       font-size: 0.75rem;
     }
 
-    .tab:not(.open) .n {
-      display: none;
-    }
   }
 </style>
 
@@ -320,7 +348,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   draw();
   document.addEventListener('country:changed', draw);
 
-  // On a phone the row of views scrolls sideways; the open one starts in view.
+  // On a narrow window the row of views scrolls sideways; the open one starts in view.
   const open = document.querySelector<HTMLElement>('[data-frames] .tab.open');
   const row = open?.parentElement;
   if (open && row) row.scrollLeft = open.offsetLeft - (row.clientWidth - open.offsetWidth) / 2;

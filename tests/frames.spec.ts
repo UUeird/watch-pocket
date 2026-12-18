@@ -126,3 +126,26 @@ test.describe('The frames on a phone', () => {
     }
   });
 });
+
+test.describe('The frames at any width', () => {
+  // The widths where the layout gives up a label or stacks, and between them.
+  for (const width of [390, 641, 720, 899, 901, 980, 1081, 1241]) {
+    test(`keep every tab in the window and every name readable at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 800 });
+      for (const path of ['references/?country=Japan', 'ownership-groups/swatch-group/', 'brands/omega/', 'brands/omega/seamaster/diver-300m/']) {
+        await page.goto(path);
+        expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), path).toBeLessThanOrEqual(0);
+        for (const name of await heads(page).all()) expect((await name.boundingBox())!.width, path).toBeGreaterThan(34);
+        // The chip never sits on a tab.
+        const clash = await page.evaluate(() => {
+          const chip = document.querySelector('[data-country-chip]')?.getBoundingClientRect();
+          return [...document.querySelectorAll('[data-frames] .tab')].some((each) => {
+            const box = each.getBoundingClientRect();
+            return chip !== undefined && chip.left < box.right && chip.right > box.left && chip.top < box.bottom && chip.bottom > box.top;
+          });
+        });
+        expect(clash, path).toBe(false);
+      }
+    });
+  }
+});
