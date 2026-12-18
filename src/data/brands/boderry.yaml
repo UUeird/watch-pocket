@@ -3,6 +3,10 @@ logo: ../logos/boderry.png
 logoCredit:
   source: https://www.boderry.com/
   license: © Boderry
+logomark: ../logos/boderry-logomark.png
+logomarkCredit:
+  source: https://www.boderry.com/
+  license: © Boderry
 origin: China
 periods: [{ from: 2019 }]
 segment: budget

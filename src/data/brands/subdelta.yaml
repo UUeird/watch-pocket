@@ -3,6 +3,10 @@ logo: ../logos/subdelta.jpg
 logoCredit:
   source: https://subdelta.com/password
   license: © Subdelta
+logomark: ../logos/subdelta-logomark.png
+logomarkCredit:
+  source: https://subdelta.com/password
+  license: © Subdelta
 website: https://subdelta.com
 sources:
   - https://www.dialicious.com/en/subdelta

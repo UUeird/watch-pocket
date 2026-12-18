@@ -3,6 +3,10 @@ logo: ../logos/khs.svg
 logoCredit:
   source: https://www.khs.net/
   license: © KHS
+logomark: ../logos/khs-logomark.svg
+logomarkCredit:
+  source: https://www.khs.net/
+  license: © KHS
 status: active
 segment: mid-range
 website: https://www.khs.net

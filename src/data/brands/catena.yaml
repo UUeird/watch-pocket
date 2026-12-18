@@ -3,6 +3,10 @@ logo: ../logos/catena.png
 logoCredit:
   source: http://www.catena.ch/en/index.php
   license: © Catena
+logomark: ../logos/catena-logomark.png
+logomarkCredit:
+  source: http://www.catena.ch/en/index.php
+  license: © Catena
 periods: [{ from: 1947 }]
 segment: mid-range
 website: http://www.catena.ch

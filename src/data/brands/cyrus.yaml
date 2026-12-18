@@ -3,6 +3,10 @@ logo: ../logos/cyrus.svg
 logoCredit:
   source: https://cyrus-watches.ch/
   license: © Cyrus
+logomark: ../logos/cyrus-logomark.svg
+logomarkCredit:
+  source: https://cyrus-watches.ch/
+  license: © Cyrus
 origin: Switzerland
 periods: [{ from: 2010 }]
 makes: [mechanical-watches]

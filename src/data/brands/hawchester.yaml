@@ -3,6 +3,10 @@ logo: ../logos/hawchester.png
 logoCredit:
   source: https://hawchester.com/
   license: © Hawchester
+logomark: ../logos/hawchester-logomark.png
+logomarkCredit:
+  source: https://hawchester.com/
+  license: © Hawchester
 origin: United Kingdom
 status: active
 segment: mid-range

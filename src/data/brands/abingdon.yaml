@@ -3,6 +3,10 @@ logo: ../logos/abingdon.png
 logoCredit:
   source: https://abingdonco.com/
   license: © Abingdon
+logomark: ../logos/abingdon-logomark.png
+logomarkCredit:
+  source: https://abingdonco.com/
+  license: © Abingdon
 origin: United States
 status: active
 website: https://abingdonco.com

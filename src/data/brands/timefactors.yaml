@@ -3,6 +3,10 @@ logo: ../logos/timefactors.png
 logoCredit:
   source: https://www.timefactors.com/
   license: © Timefactors
+logomark: ../logos/timefactors-logomark.png
+logomarkCredit:
+  source: https://www.timefactors.com/
+  license: © Timefactors
 origin: United Kingdom
 periods: [{ from: 1996 }]
 segment: mid-range

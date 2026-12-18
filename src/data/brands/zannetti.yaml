@@ -3,6 +3,10 @@ logo: ../logos/zannetti.png
 logoCredit:
   source: https://zannetti.com/
   license: © Zannetti
+logomark: ../logos/zannetti-logomark.png
+logomarkCredit:
+  source: https://zannetti.com/
+  license: © Zannetti
 origin: Italy
 periods: [{ from: 1982 }]
 makes: [mechanical-watches]

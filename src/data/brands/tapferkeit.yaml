@@ -3,6 +3,10 @@ logo: ../logos/tapferkeit.png
 logoCredit:
   source: https://tapferkeit.com/
   license: © Tapferkeit
+logomark: ../logos/tapferkeit-logomark.png
+logomarkCredit:
+  source: https://tapferkeit.com/
+  license: © Tapferkeit
 origin: Germany
 status: active
 segment: budget

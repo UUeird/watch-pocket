@@ -3,6 +3,10 @@ logo: ../logos/envision.png
 logoCredit:
   source: https://www.envision-watches.com/
   license: © Envision
+logomark: ../logos/envision-logomark.png
+logomarkCredit:
+  source: https://www.envision-watches.com/
+  license: © Envision
 origin: Italy
 status: active
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/ublast.png
 logoCredit:
   source: https://ublastwatch.com/
   license: © Ublast
+logomark: ../logos/ublast-logomark.png
+logomarkCredit:
+  source: https://ublastwatch.com/
+  license: © Ublast
 origin: Italy
 status: active
 segment: mid-range

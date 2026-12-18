@@ -3,6 +3,10 @@ logo: ../logos/newmark.png
 logoCredit:
   source: https://newmarkwatchcompany.com/
   license: © Newmark
+logomark: ../logos/newmark-logomark.png
+logomarkCredit:
+  source: https://newmarkwatchcompany.com/
+  license: © Newmark
 origin: United Kingdom
 status: active
 segment: mid-range

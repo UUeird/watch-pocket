@@ -3,6 +3,10 @@ logo: ../logos/mec.webp
 logoCredit:
   source: https://www.mecwatches.com/
   license: © MEC
+logomark: ../logos/mec-logomark.png
+logomarkCredit:
+  source: https://www.mecwatches.com/
+  license: © MEC
 origin: United States
 status: active
 website: https://www.mecwatches.com

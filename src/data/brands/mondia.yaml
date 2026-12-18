@@ -3,6 +3,10 @@ logo: ../logos/mondia.png
 logoCredit:
   source: https://mondiaswiss.com/
   license: © Mondia
+logomark: ../logos/mondia-logomark.png
+logomarkCredit:
+  source: https://mondiaswiss.com/
+  license: © Mondia
 origin: Switzerland
 periods: [{ from: 1935 }]
 segment: mid-range

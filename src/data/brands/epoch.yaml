@@ -3,6 +3,10 @@ logo: ../logos/epoch.png
 logoCredit:
   source: https://www.epoch.se/
   license: © Epoch
+logomark: ../logos/epoch-logomark.png
+logomarkCredit:
+  source: https://www.epoch.se/
+  license: © Epoch
 status: active
 segment: mid-range
 makes: [mechanical-watches]

@@ -3,6 +3,10 @@ logo: ../logos/manager.png
 logoCredit:
   source: http://www.manager-watches.com/
   license: © Manager
+logomark: ../logos/manager-logomark.png
+logomarkCredit:
+  source: http://www.manager-watches.com/
+  license: © Manager
 origin: Switzerland
 status: active
 website: http://www.manager-watches.com

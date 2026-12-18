@@ -3,6 +3,10 @@ logo: ../logos/dksh.png
 logoCredit:
   source: https://www.dksh.com/us-en/home
   license: © DKSH
+logomark: ../logos/dksh-logomark.png
+logomarkCredit:
+  source: https://www.dksh.com/us-en/home
+  license: © DKSH
 country: Switzerland
 control: public
 website: https://www.dksh.com

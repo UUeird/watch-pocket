@@ -3,6 +3,10 @@ logo: ../logos/barbier-mueller.webp
 logoCredit:
   source: https://www.montresbarbiermueller.com/
   license: © Barbier-Mueller
+logomark: ../logos/barbier-mueller-logomark.png
+logomarkCredit:
+  source: https://www.montresbarbiermueller.com/
+  license: © Barbier-Mueller
 status: active
 website: https://www.montresbarbiermueller.com
 sources:

@@ -3,6 +3,10 @@ logo: ../logos/ketelaars.jpg
 logoCredit:
   source: https://ketelaarswatches.com/
   license: © Ketelaars
+logomark: ../logos/ketelaars-logomark.png
+logomarkCredit:
+  source: https://ketelaarswatches.com/
+  license: © Ketelaars
 status: active
 website: https://ketelaarswatches.com
 sources:

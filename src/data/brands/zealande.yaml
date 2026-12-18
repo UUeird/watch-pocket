@@ -3,6 +3,10 @@ logo: ../logos/zealande.png
 logoCredit:
   source: https://zealande.com/
   license: © Zealande
+logomark: ../logos/zealande-logomark.png
+logomarkCredit:
+  source: https://zealande.com/
+  license: © Zealande
 status: active
 website: https://zealande.com
 sources:

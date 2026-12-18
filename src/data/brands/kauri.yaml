@@ -3,6 +3,10 @@ logo: ../logos/kauri.svg
 logoCredit:
   source: https://kauri-watches.ch/
   license: © Kauri
+logomark: ../logos/kauri-logomark.svg
+logomarkCredit:
+  source: https://kauri-watches.ch/
+  license: © Kauri
 origin: Switzerland
 periods: [{ from: 2019 }]
 segment: luxury

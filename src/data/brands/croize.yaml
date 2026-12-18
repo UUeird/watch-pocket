@@ -3,6 +3,10 @@ logo: ../logos/croize.webp
 logoCredit:
   source: https://www.croize-watches.com/
   license: © Croizé
+logomark: ../logos/croize-logomark.png
+logomarkCredit:
+  source: https://www.croize-watches.com/
+  license: © Croizé
 status: active
 website: https://www.croize-watches.com
 sources:

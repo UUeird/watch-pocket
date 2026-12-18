@@ -3,6 +3,10 @@ logo: ../logos/prometheus.png
 logoCredit:
   source: https://www.prometheuswatch.com/
   license: © Prometheus
+logomark: ../logos/prometheus-logomark.png
+logomarkCredit:
+  source: https://www.prometheuswatch.com/
+  license: © Prometheus
 origin: Portugal
 periods: [{ from: 2008 }]
 segment: mid-range

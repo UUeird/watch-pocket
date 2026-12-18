@@ -3,6 +3,10 @@ logo: ../logos/detroit.png
 logoCredit:
   source: https://detroitwatchco.com/
   license: © Detroit
+logomark: ../logos/detroit-logomark.png
+logomarkCredit:
+  source: https://detroitwatchco.com/
+  license: © Detroit
 origin: United States
 periods: [{ from: 2013 }]
 segment: mid-range

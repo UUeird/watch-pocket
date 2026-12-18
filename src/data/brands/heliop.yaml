@@ -3,6 +3,10 @@ logo: ../logos/heliop.png
 logoCredit:
   source: https://www.heliop-watches.com/
   license: © Heliop
+logomark: ../logos/heliop-logomark.png
+logomarkCredit:
+  source: https://www.heliop-watches.com/
+  license: © Heliop
 origin: France
 status: active
 segment: mid-range

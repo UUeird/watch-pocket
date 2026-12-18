@@ -3,6 +3,10 @@ logo: ../logos/delta.png
 logoCredit:
   source: https://deltawatch.co/
   license: © Delta
+logomark: ../logos/delta-logomark.png
+logomarkCredit:
+  source: https://deltawatch.co/
+  license: © Delta
 status: active
 segment: mid-range
 makes: [mechanical-watches]

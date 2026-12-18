@@ -3,6 +3,10 @@ logo: ../logos/pinion.webp
 logoCredit:
   source: https://www.pinionwatches.com/
   license: © Pinion
+logomark: ../logos/pinion-logomark.png
+logomarkCredit:
+  source: https://www.pinionwatches.com/
+  license: © Pinion
 origin: United Kingdom
 periods: [{ from: 2013 }]
 segment: mid-range

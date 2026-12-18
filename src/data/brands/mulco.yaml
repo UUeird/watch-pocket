@@ -3,6 +3,10 @@ logo: ../logos/mulco.png
 logoCredit:
   source: https://mulco.com/
   license: © Mulco
+logomark: ../logos/mulco-logomark.png
+logomarkCredit:
+  source: https://mulco.com/
+  license: © Mulco
 periods: [{ from: 1958 }]
 segment: budget
 makes: [mechanical-watches, quartz-watches]

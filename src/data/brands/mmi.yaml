@@ -3,6 +3,10 @@ logo: ../logos/mmi.png
 logoCredit:
   source: https://www.mmiwatches.com/
   license: © MMI
+logomark: ../logos/mmi-logomark.png
+logomarkCredit:
+  source: https://www.mmiwatches.com/
+  license: © MMI
 origin: Singapore
 periods: [{ from: 2019 }]
 segment: mid-range

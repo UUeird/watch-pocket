@@ -3,6 +3,10 @@ logo: ../logos/fvf.svg
 logoCredit:
   source: https://www.fvfgeneve.com/en/
   license: © FVF
+logomark: ../logos/fvf-logomark.svg
+logomarkCredit:
+  source: https://www.fvfgeneve.com/en/
+  license: © FVF
 status: active
 website: https://www.fvfgeneve.com
 sources:

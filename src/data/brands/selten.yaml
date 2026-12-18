@@ -3,6 +3,10 @@ logo: ../logos/selten.png
 logoCredit:
   source: https://seltenwatch.com/
   license: © Selten
+logomark: ../logos/selten-logomark.png
+logomarkCredit:
+  source: https://seltenwatch.com/
+  license: © Selten
 periods: [{ from: 2021 }]
 makes: [mechanical-watches]
 website: https://seltenwatch.com

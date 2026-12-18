@@ -3,6 +3,10 @@ logo: ../logos/ratio.png
 logoCredit:
   source: https://www.ratiowatches.com/
   license: © Ratio
+logomark: ../logos/ratio-logomark.png
+logomarkCredit:
+  source: https://www.ratiowatches.com/
+  license: © Ratio
 periods: [{ from: 2017 }]
 makes: [mechanical-watches, quartz-watches]
 website: https://www.ratiowatches.com

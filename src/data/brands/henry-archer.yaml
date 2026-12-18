@@ -3,6 +3,10 @@ logo: ../logos/henry-archer.png
 logoCredit:
   source: https://henryarcher.com/en-us
   license: © Henry Archer
+logomark: ../logos/henry-archer-logomark.png
+logomarkCredit:
+  source: https://henryarcher.com/en-us
+  license: © Henry Archer
 status: active
 segment: mid-range
 makes: [mechanical-watches]

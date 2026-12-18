@@ -3,6 +3,10 @@ logo: ../logos/raven.png
 logoCredit:
   source: https://ravenwatches.com/
   license: © Raven
+logomark: ../logos/raven-logomark.png
+logomarkCredit:
+  source: https://ravenwatches.com/
+  license: © Raven
 origin: United States
 periods: [{ from: 2008 }]
 segment: mid-range

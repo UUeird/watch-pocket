@@ -3,6 +3,10 @@ logo: ../logos/takano.svg
 logoCredit:
   source: https://takanowatch.jp/
   license: © Takano
+logomark: ../logos/takano-logomark.svg
+logomarkCredit:
+  source: https://takanowatch.jp/
+  license: © Takano
 origin: Japan
 status: active
 segment: luxury

@@ -3,6 +3,10 @@ logo: ../logos/ba111od.png
 logoCredit:
   source: https://ba111od.com/
   license: © BA111OD
+logomark: ../logos/ba111od-logomark.png
+logomarkCredit:
+  source: https://ba111od.com/
+  license: © BA111OD
 origin: Switzerland
 periods: [{ from: 2019 }]
 segment: mid-range

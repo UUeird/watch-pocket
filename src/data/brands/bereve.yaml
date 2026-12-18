@@ -3,6 +3,10 @@ logo: ../logos/bereve.png
 logoCredit:
   source: https://www.bereve.com/
   license: © Bereve
+logomark: ../logos/bereve-logomark.png
+logomarkCredit:
+  source: https://www.bereve.com/
+  license: © Bereve
 origin: Switzerland
 status: active
 website: https://www.bereve.com

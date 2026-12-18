@@ -3,6 +3,10 @@ logo: ../logos/holgar.png
 logoCredit:
   source: https://holgarswiss.com/
   license: © Holgar
+logomark: ../logos/holgar-logomark.png
+logomarkCredit:
+  source: https://holgarswiss.com/
+  license: © Holgar
 origin: Switzerland
 periods: [{ from: 2021 }]
 segment: mid-range

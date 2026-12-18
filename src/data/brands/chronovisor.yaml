@@ -3,6 +3,10 @@ logo: ../logos/chronovisor.png
 logoCredit:
   source: https://chronovisor.ch/
   license: © Chronovisor
+logomark: ../logos/chronovisor-logomark.png
+logomarkCredit:
+  source: https://chronovisor.ch/
+  license: © Chronovisor
 origin: Switzerland
 status: active
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/vogard.png
 logoCredit:
   source: https://vogard.com/
   license: © Vogard
+logomark: ../logos/vogard-logomark.png
+logomarkCredit:
+  source: https://vogard.com/
+  license: © Vogard
 origin: Switzerland
 periods: [{ from: 2001 }]
 website: https://vogard.com

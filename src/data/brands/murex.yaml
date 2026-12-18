@@ -3,6 +3,10 @@ logo: ../logos/murex.png
 logoCredit:
   source: https://murexwatch.com/
   license: © Murex
+logomark: ../logos/murex-logomark.png
+logomarkCredit:
+  source: https://murexwatch.com/
+  license: © Murex
 origin: Switzerland
 status: active
 segment: mid-range

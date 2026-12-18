@@ -3,6 +3,10 @@ logo: ../logos/oceanica.png
 logoCredit:
   source: https://www.oceanicawatches.com/
   license: © Oceanica
+logomark: ../logos/oceanica-logomark.png
+logomarkCredit:
+  source: https://www.oceanicawatches.com/
+  license: © Oceanica
 periods: [{ from: 2017 }]
 segment: mid-range
 website: https://www.oceanicawatches.com

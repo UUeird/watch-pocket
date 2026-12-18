@@ -3,6 +3,10 @@ logo: ../logos/escudo.png
 logoCredit:
   source: https://escudo-watches.com/
   license: © Escudo
+logomark: ../logos/escudo-logomark.png
+logomarkCredit:
+  source: https://escudo-watches.com/
+  license: © Escudo
 origin: United Kingdom
 status: active
 segment: mid-range

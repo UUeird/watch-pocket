@@ -3,6 +3,10 @@ logo: ../logos/satori.jpg
 logoCredit:
   source: https://www.satoriwatches.com/
   license: © Satori
+logomark: ../logos/satori-logomark.png
+logomarkCredit:
+  source: https://www.satoriwatches.com/
+  license: © Satori
 status: active
 segment: mid-range
 makes: [mechanical-watches]

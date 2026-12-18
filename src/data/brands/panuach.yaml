@@ -3,6 +3,10 @@ logo: ../logos/panuach.png
 logoCredit:
   source: https://panuach.com/
   license: © Panuach
+logomark: ../logos/panuach-logomark.png
+logomarkCredit:
+  source: https://panuach.com/
+  license: © Panuach
 status: active
 segment: budget
 website: https://panuach.com

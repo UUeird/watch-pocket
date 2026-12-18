@@ -3,6 +3,10 @@ logo: ../logos/traska.png
 logoCredit:
   source: https://www.traskawatch.com/
   license: © Traska
+logomark: ../logos/traska-logomark.png
+logomarkCredit:
+  source: https://www.traskawatch.com/
+  license: © Traska
 origin: United States
 periods: [{ from: 2018 }]
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/vertex.png
 logoCredit:
   source: https://vertex-watches.com/en-us
   license: © Vertex
+logomark: ../logos/vertex-logomark.png
+logomarkCredit:
+  source: https://vertex-watches.com/en-us
+  license: © Vertex
 origin: Switzerland
 status: active
 segment: mid-range

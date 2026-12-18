@@ -3,6 +3,10 @@ logo: ../logos/ikigai.png
 logoCredit:
   source: https://ikigaiwatches.com/
   license: © Ikigai
+logomark: ../logos/ikigai-logomark.png
+logomarkCredit:
+  source: https://ikigaiwatches.com/
+  license: © Ikigai
 origin: Singapore
 status: active
 segment: mid-range

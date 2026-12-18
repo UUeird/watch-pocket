@@ -3,6 +3,10 @@ logo: ../logos/crepas.png
 logoCredit:
   source: https://www.crepaswatches.com/
   license: © Crepas
+logomark: ../logos/crepas-logomark.png
+logomarkCredit:
+  source: https://www.crepaswatches.com/
+  license: © Crepas
 status: active
 makes: [mechanical-watches]
 website: https://www.crepaswatches.com

@@ -3,6 +3,10 @@ logo: ../logos/revolo.png
 logoCredit:
   source: http://www.revolo-watches.com/en
   license: © Revolo
+logomark: ../logos/revolo-logomark.png
+logomarkCredit:
+  source: http://www.revolo-watches.com/en
+  license: © Revolo
 periods: [{ from: 2016 }]
 website: http://www.revolo-watches.com
 sources:

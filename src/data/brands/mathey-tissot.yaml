@@ -3,6 +3,10 @@ logo: ../logos/mathey-tissot.png
 logoCredit:
   source: https://matheytissot.com/
   license: © Mathey-Tissot
+logomark: ../logos/mathey-tissot-logomark.png
+logomarkCredit:
+  source: https://matheytissot.com/
+  license: © Mathey-Tissot
 origin: Switzerland
 periods: [{ from: 1886 }]
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/archetype.png
 logoCredit:
   source: https://www.archetypewatches.com/
   license: © Archetype
+logomark: ../logos/archetype-logomark.png
+logomarkCredit:
+  source: https://www.archetypewatches.com/
+  license: © Archetype
 periods: [{ from: 2020 }]
 segment: mid-range
 makes: [mechanical-watches]

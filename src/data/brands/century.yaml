@@ -3,6 +3,10 @@ logo: ../logos/century.png
 logoCredit:
   source: https://century.ch/
   license: © Century
+logomark: ../logos/century-logomark.png
+logomarkCredit:
+  source: https://century.ch/
+  license: © Century
 periods: [{ from: 1966 }]
 segment: luxury
 makes: [mechanical-watches, quartz-watches]

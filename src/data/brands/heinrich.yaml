@@ -3,6 +3,10 @@ logo: ../logos/heinrich.svg
 logoCredit:
   source: https://heinrich.watch/en
   license: © Heinrich
+logomark: ../logos/heinrich-logomark.svg
+logomarkCredit:
+  source: https://heinrich.watch/en
+  license: © Heinrich
 origin: Germany
 periods: [{ from: 2021 }]
 segment: mid-range

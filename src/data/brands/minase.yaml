@@ -3,6 +3,10 @@ logo: ../logos/minase.webp
 logoCredit:
   source: https://minasewatches.com/
   license: © Minase
+logomark: ../logos/minase-logomark.png
+logomarkCredit:
+  source: https://minasewatches.com/
+  license: © Minase
 origin: Japan
 periods: [{ from: 2005 }]
 segment: luxury

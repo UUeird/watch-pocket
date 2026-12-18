@@ -3,6 +3,10 @@ logo: ../logos/sovrygn.png
 logoCredit:
   source: https://sovrygnwatches.com/
   license: © Sovrygn
+logomark: ../logos/sovrygn-logomark.png
+logomarkCredit:
+  source: https://sovrygnwatches.com/
+  license: © Sovrygn
 origin: Canada
 status: active
 segment: mid-range

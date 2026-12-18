@@ -3,6 +3,10 @@ logo: ../logos/clemence.svg
 logoCredit:
   source: https://www.clemencewatches.com/
   license: © Clemence
+logomark: ../logos/clemence-logomark.svg
+logomarkCredit:
+  source: https://www.clemencewatches.com/
+  license: © Clemence
 origin: United Kingdom
 status: active
 segment: mid-range

@@ -3,6 +3,10 @@ logo: ../logos/sarcar.png
 logoCredit:
   source: https://sarcar.com/
   license: © Sarcar
+logomark: ../logos/sarcar-logomark.png
+logomarkCredit:
+  source: https://sarcar.com/
+  license: © Sarcar
 origin: Switzerland
 periods: [{ from: 1948 }]
 makes: [mechanical-watches]

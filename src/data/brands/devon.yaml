@@ -3,6 +3,10 @@ logo: ../logos/devon.png
 logoCredit:
   source: https://www.devonworks.com/
   license: © Devon
+logomark: ../logos/devon-logomark.png
+logomarkCredit:
+  source: https://www.devonworks.com/
+  license: © Devon
 origin: United States
 status: active
 website: https://www.devonworks.com

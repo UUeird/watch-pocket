@@ -3,6 +3,10 @@ logo: ../logos/depancel.png
 logoCredit:
   source: https://depancel.com/
   license: © Depancel
+logomark: ../logos/depancel-logomark.png
+logomarkCredit:
+  source: https://depancel.com/
+  license: © Depancel
 origin: France
 periods: [{ from: 2018 }]
 segment: mid-range

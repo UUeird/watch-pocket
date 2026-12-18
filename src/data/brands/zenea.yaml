@@ -3,6 +3,10 @@ logo: ../logos/zenea.jpg
 logoCredit:
   source: https://www.zeneawatches.com/
   license: © Zenea
+logomark: ../logos/zenea-logomark.png
+logomarkCredit:
+  source: https://www.zeneawatches.com/
+  license: © Zenea
 origin: Canada
 periods: [{ from: 2019 }]
 segment: mid-range

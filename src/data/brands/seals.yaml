@@ -3,6 +3,10 @@ logo: ../logos/seals.jpg
 logoCredit:
   source: https://seals-watches.com/
   license: © Seals
+logomark: ../logos/seals-logomark.png
+logomarkCredit:
+  source: https://seals-watches.com/
+  license: © Seals
 origin: United States
 periods: [{ from: 2014 }]
 segment: mid-range

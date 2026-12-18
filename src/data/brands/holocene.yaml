@@ -3,6 +3,10 @@ logo: ../logos/holocene.png
 logoCredit:
   source: https://holocene-watches.com/
   license: © Holocene
+logomark: ../logos/holocene-logomark.png
+logomarkCredit:
+  source: https://holocene-watches.com/
+  license: © Holocene
 origin: Belgium
 status: active
 makes: [mechanical-watches]

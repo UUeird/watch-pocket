@@ -3,6 +3,10 @@ logo: ../logos/horloscaphe.png
 logoCredit:
   source: https://www.horloscaphe-watches-paris.com/
   license: © Horloscaphe
+logomark: ../logos/horloscaphe-logomark.png
+logomarkCredit:
+  source: https://www.horloscaphe-watches-paris.com/
+  license: © Horloscaphe
 origin: France
 periods: [{ from: 2017 }]
 segment: mid-range

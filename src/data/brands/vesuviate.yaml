@@ -3,6 +3,10 @@ logo: ../logos/vesuviate.jpg
 logoCredit:
   source: https://vesuviate.com/
   license: © Vesuviate
+logomark: ../logos/vesuviate-logomark.png
+logomarkCredit:
+  source: https://vesuviate.com/
+  license: © Vesuviate
 status: active
 segment: mid-range
 makes: [mechanical-watches]

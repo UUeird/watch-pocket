@@ -3,6 +3,10 @@ logo: ../logos/vertigo.svg
 logoCredit:
   source: https://www.vertigowatches.com/en
   license: © Vertigo
+logomark: ../logos/vertigo-logomark.svg
+logomarkCredit:
+  source: https://www.vertigowatches.com/en
+  license: © Vertigo
 origin: Italy
 status: active
 segment: mid-range

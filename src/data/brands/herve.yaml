@@ -3,6 +3,10 @@ logo: ../logos/herve.webp
 logoCredit:
   source: https://hervewatches.com/
   license: © Hervé
+logomark: ../logos/herve-logomark.png
+logomarkCredit:
+  source: https://hervewatches.com/
+  license: © Hervé
 origin: United Kingdom
 status: active
 segment: mid-range
