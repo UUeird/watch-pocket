@@ -1,0 +1,498 @@
+---
+// Prototype (watch-pocket-30): one scope bar as both the nav and the breadcrumb across group › brand › line › model ›
+// reference, over a grid of the level chosen. Not linked from the site; for Sam to click through before the list pages
+// are reworked. Everything is in this one page: the catalog is flattened to JSON and the browsing runs in the browser.
+import { getImage } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import { currentOwners, href, loadCatalog, refHref, referenceName, type Brand, type Group } from '../../lib/catalog';
+import { logoFill, logoReads, pickLogo } from '../../lib/logo';
+import { logoSetOf } from '../../lib/logo-set';
+import { linePhotos, modelPhotos, referencePhotos, type TilePhoto } from '../../lib/tile-photos';
+
+const { brands, groups, lines, models, ownersAbove } = await loadCatalog(Astro.request);
+const brandsById = new Map(brands.map((brand) => [brand.id, brand]));
+const linesById = new Map(lines.map((line) => [line.id, line]));
+
+const logoOf = async (record: Brand | Group) => {
+  const set = await logoSetOf(record);
+  const logo = pickLogo(set, 120, 48);
+  return logo && logoReads(set, logo, 120, 48) ? { src: logo.src, fill: logoFill(set, logo) } : undefined;
+};
+// A photo as a small image: our own copies resized, the makers' loaded from their sites as they are.
+const thumb = async (photos: TilePhoto[]) => {
+  const photo = photos[0];
+  if (!photo) return undefined;
+  if ('src' in photo) return photo.src;
+  return (await getImage({ src: photo.file, width: 240 })).src;
+};
+// The group at the top of a brand's chain of owners: through a parent brand or group to the topmost group. None for an
+// independent brand, or one with several part-owners.
+const topGroup = (brand: Brand) => {
+  const owners = currentOwners(brand);
+  if (owners.length !== 1) return undefined;
+  const chain = [owners[0], ...ownersAbove(owners[0])].filter((owner) => owner.collection === 'groups');
+  return chain.at(-1)?.id;
+};
+
+const data = {
+  groups: await Promise.all(groups.filter((group) => !group.data.dissolved).map(async (group) => ({ id: group.id, name: group.data.name, logo: await logoOf(group), href: href(`/ownership-groups/${group.id}/`) }))),
+  brands: await Promise.all(brands.map(async (brand) => ({ id: brand.id, name: brand.data.name, group: topGroup(brand), logo: await logoOf(brand), href: href(`/brands/${brand.id}/`) }))),
+  lines: await Promise.all(
+    lines.map(async (line) => {
+      const brandName = brandsById.get(line.data.brand.id)!.data.name;
+      const own = models.filter((model) => model.data.line.id === line.id);
+      return { id: line.id, name: line.data.name, brand: line.data.brand.id, photo: await thumb(linePhotos(own, brandName, 1)), href: href(`/brands/${line.id}/`) };
+    }),
+  ),
+  models: await Promise.all(
+    models.map(async (model) => {
+      const line = linesById.get(model.data.line.id)!;
+      const brandName = brandsById.get(line.data.brand.id)!.data.name;
+      return { id: model.id, name: model.data.name, line: line.id, photo: await thumb(modelPhotos(model, brandName)), href: href(`/brands/${model.id}/`) };
+    }),
+  ),
+  references: await Promise.all(
+    models.flatMap((model) => {
+      const line = linesById.get(model.data.line.id)!;
+      const brandName = brandsById.get(line.data.brand.id)!.data.name;
+      return model.data.references.map(async (reference) => ({
+        id: `${model.id}#${reference.ref}`,
+        name: reference.ref,
+        sub: referenceName(reference, model.data.references),
+        model: model.id,
+        photo: await thumb(referencePhotos(model, reference, brandName)),
+        href: refHref(model, reference),
+      }));
+    }),
+  ),
+};
+---
+
+<Base title="Browse (prototype)">
+  <div class="proto" id="proto">
+    <div class="scopebar">
+      <nav class="path" aria-label="Scope" id="path"></nav>
+      <div class="levels" role="tablist" aria-label="Show" id="levels"></div>
+    </div>
+    <div class="tools">
+      <label class="find">
+        <span class="visually-hidden">Find in this list</span>
+        <input type="search" id="find" placeholder="Find in this list" autocomplete="off" />
+      </label>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="grid-box scroll-fade">
+      <div class="grid-scroll scroll-ui" id="scroller">
+        <ul class="grid" id="grid"></ul>
+      </div>
+    </div>
+  </div>
+</Base>
+
+<script is:inline type="application/json" id="proto-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+
+<script>
+  import { attachScroll } from '../../lib/scroll-ui';
+
+  type Item = { id: string; name: string; href: string; logo?: { src: string; fill: string }; photo?: string; sub?: string; group?: string; brand?: string; line?: string; model?: string };
+  type Level = 'groups' | 'brands' | 'lines' | 'models' | 'references';
+  const data: Record<Level, Item[]> = JSON.parse(document.getElementById('proto-data')!.textContent!);
+  const levels: Level[] = ['groups', 'brands', 'lines', 'models', 'references'];
+  const names: Record<Level, [string, string]> = {
+    groups: ['Group', 'Groups'],
+    brands: ['Brand', 'Brands'],
+    lines: ['Line', 'Lines'],
+    models: ['Model', 'Models'],
+    references: ['Reference', 'References'],
+  };
+  const byId = Object.fromEntries(levels.map((level) => [level, new Map(data[level].map((item) => [item.id, item]))])) as Record<Level, Map<string, Item>>;
+  // Brands with no group gather under one stand-in, so the group level still covers every brand.
+  const independent: Item = { id: '_independent', name: 'Independent', href: '' };
+  byId.groups.set(independent.id, independent);
+
+  // Each item's parent one level up.
+  const parentOf = (level: Level, item: Item): [Level, string] | undefined =>
+    level === 'brands' ? ['groups', item.group ?? independent.id] : level === 'lines' ? ['brands', item.brand!] : level === 'models' ? ['lines', item.line!] : level === 'references' ? ['models', item.model!] : undefined;
+  // An item's chain from the top, itself last.
+  const chainOf = (level: Level, id: string): [Level, Item][] => {
+    const item = byId[level].get(id)!;
+    const up = parentOf(level, item);
+    return [...(up ? chainOf(...up) : []), [level, item]];
+  };
+  // Whether an item sits under the scope item.
+  const under = (level: Level, item: Item, scope?: [Level, string]): boolean => {
+    if (!scope) return true;
+    if (level === scope[0]) return item.id === scope[1];
+    const up = parentOf(level, item);
+    return up ? under(up[0], byId[up[0]].get(up[1])!, scope) : false;
+  };
+
+  // State: the deepest item picked, and the level shown under it. Kept in the URL, so Back works.
+  let scope: [Level, string] | undefined;
+  let shown: Level = 'brands';
+  const read = () => {
+    const [, at, show] = location.hash.match(/^#(?:([a-z]+:[^/]+)\/)?([a-z]+)?$/) ?? [];
+    const [level, id] = at ? (decodeURIComponent(at).split(':') as [Level, string]) : [];
+    scope = level && id && byId[level]?.has(id) ? [level, id] : undefined;
+    const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
+    // With nothing picked, it opens on brands, the level most people start from.
+    shown = below.includes(show as Level) ? (show as Level) : !scope ? 'brands' : (below.find((next) => count(next) > 0) ?? below[0]);
+  };
+  const go = (next: [Level, string] | undefined, level?: Level) => {
+    const at = next ? `${next[0]}:${encodeURIComponent(next[1])}/` : '';
+    location.hash = `${at}${level ?? ''}`;
+  };
+  const count = (level: Level) => (level === 'groups' && !scope ? data.groups.length + 1 : data[level].filter((item) => under(level, item, scope)).length);
+
+  const el = (tag: string, props: Record<string, unknown> = {}, children: (Node | string | null | undefined)[] = []) => {
+    const node = Object.assign(document.createElement(tag), props);
+    for (const child of children) if (child != null) node.append(child);
+    return node;
+  };
+
+  const path = document.getElementById('path')!;
+  const tabs = document.getElementById('levels')!;
+  const grid = document.getElementById('grid')!;
+  const find = document.getElementById('find') as HTMLInputElement;
+  const counter = document.getElementById('count')!;
+  const scroller = document.getElementById('scroller')!;
+
+  function drawPath() {
+    const crumbs: Node[] = [];
+    const all = el('a', { href: '#', className: 'crumb root', textContent: 'All watches' });
+    all.addEventListener('click', (event) => {
+      event.preventDefault();
+      go(undefined, shown === 'groups' ? 'groups' : undefined);
+    });
+    crumbs.push(all);
+    for (const [level, item] of scope ? chainOf(...scope) : []) {
+      crumbs.push(el('span', { className: 'sep', textContent: '›', ariaHidden: 'true' }));
+      // Each step names its level, with a link to its own page beside that; the name itself scopes the grid to it.
+      const name = el('a', { href: '#', textContent: item.name });
+      name.addEventListener('click', (event) => {
+        event.preventDefault();
+        go([level, item.id]);
+      });
+      const label = el('small', {}, [names[level][0], item.href ? el('a', { href: item.href, className: 'open', title: `Open ${item.name}'s page`, textContent: 'page ↗' }) : null]);
+      crumbs.push(el('span', { className: 'crumb' }, [label, name]));
+    }
+    path.replaceChildren(...crumbs);
+  }
+
+  function drawTabs() {
+    const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
+    tabs.replaceChildren(
+      ...below.map((level) => {
+        const n = count(level);
+        const tab = el('button', { type: 'button', role: 'tab', className: 'tab', disabled: n === 0 }, [names[level][1], el('span', { className: 'n', textContent: n.toLocaleString('en-US') })]);
+        tab.setAttribute('aria-selected', String(level === shown));
+        tab.addEventListener('click', () => go(scope, level));
+        return tab;
+      }),
+    );
+  }
+
+  // What a tile says under its name: where it sits, as far as the scope doesn't already say it.
+  const context = (level: Level, item: Item) => {
+    const chain = chainOf(level, item.id).slice(0, -1);
+    const depth = scope ? levels.indexOf(scope[0]) : -1;
+    return chain
+      .filter(([up, parent]) => levels.indexOf(up) > depth && parent.id !== independent.id && up !== 'groups')
+      .map(([, parent]) => parent.name)
+      .join(' · ');
+  };
+  const childLevel = (level: Level) => levels[levels.indexOf(level) + 1];
+  const childCount = (level: Level, item: Item) => {
+    const next = childLevel(level);
+    return next ? data[next].filter((child) => under(next, child, [level, item.id])).length : 0;
+  };
+
+  function tile(level: Level, item: Item) {
+    const next = childLevel(level);
+    const n = next ? childCount(level, item) : 0;
+    const art = item.logo
+      ? el('span', { className: 'art logo', style: `background:${item.logo.fill}` }, [el('img', { src: item.logo.src, alt: '', loading: 'lazy' })])
+      : item.photo
+        ? el('span', { className: 'art photo' }, [el('img', { src: item.photo, alt: '', loading: 'lazy', referrerPolicy: 'no-referrer' })])
+        : el('span', { className: 'art none', textContent: item.name.slice(0, 2) });
+    // A tile with nothing under it (a brand with no lines yet) opens its page instead.
+    const opens = !next || n === 0;
+    const link = el('a', { href: opens ? item.href : '#', className: 'tile' }, [
+      art,
+      el('strong', { textContent: item.name }),
+      el('span', { className: 'meta', textContent: [item.sub, context(level, item), n ? `${n} ${names[next][n === 1 ? 0 : 1].toLowerCase()}` : ''].filter(Boolean).join(' · ') }),
+    ]);
+    if (!opens) {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        go([level, item.id]);
+      });
+    }
+    return el('li', {}, [link]);
+  }
+
+  function drawGrid() {
+    const q = find.value.trim().toLowerCase();
+    let items = data[shown].filter((item) => under(shown, item, scope));
+    if (shown === 'groups' && !scope) items = [...items, { ...independent, name: 'Independent brands' }];
+    const total = items.length;
+    if (q) items = items.filter((item) => item.name.toLowerCase().includes(q));
+    // Long lists draw in pages as the grid scrolls, so the first paint is quick.
+    grid.replaceChildren();
+    let drawn = 0;
+    const more = () => {
+      grid.append(...items.slice(drawn, drawn + 120).map((item) => tile(shown, item)));
+      drawn += 120;
+    };
+    more();
+    scroller.onscroll = () => {
+      if (drawn < items.length && scroller.scrollTop + scroller.clientHeight > scroller.scrollHeight - 600) more();
+    };
+    scroller.scrollTo({ top: 0 });
+    counter.textContent = q ? `${items.length} of ${total}` : `${total.toLocaleString('en-US')} ${names[shown][total === 1 ? 0 : 1].toLowerCase()}`;
+  }
+
+  const draw = () => {
+    read();
+    drawPath();
+    drawTabs();
+    drawGrid();
+  };
+  addEventListener('hashchange', () => {
+    find.value = '';
+    draw();
+  });
+  find.addEventListener('input', drawGrid);
+  draw();
+
+  // The grid fills the window under the scope bar and scrolls on its own, as on Brands.
+  const proto = document.getElementById('proto')!;
+  const fit = () => {
+    const rest = document.documentElement.getBoundingClientRect().height - proto.offsetHeight;
+    proto.style.height = `${Math.max(320, innerHeight - rest)}px`;
+  };
+  fit();
+  addEventListener('resize', fit);
+  attachScroll(scroller, scroller.parentElement!);
+</script>
+
+<style is:global>
+  .proto {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  main:has(.proto) {
+    padding-bottom: 16px;
+  }
+
+  /* The scope bar: the path picked so far, then the levels under it to show, each with its count. */
+  .proto .scopebar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+
+  .proto .path {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 8px;
+    font-size: 1.0625rem;
+  }
+
+  .proto .crumb {
+    display: inline-flex;
+    flex-direction: column;
+  }
+
+  .proto .crumb > a,
+  .proto .crumb.root {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .proto .crumb small {
+    display: flex;
+    align-items: baseline;
+    color: var(--muted);
+    font-size: 0.6875rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .proto .crumb.root {
+    color: var(--accent);
+    font-weight: 400;
+  }
+
+  .proto .crumb > a:hover,
+  .proto .crumb.root:hover {
+    color: var(--accent);
+  }
+
+  .proto .sep {
+    color: var(--muted);
+  }
+
+  .proto .open {
+    margin-left: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .proto .levels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .proto .tab {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    padding: 4px 12px;
+    font: inherit;
+    font-size: 0.875rem;
+    color: var(--muted);
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  .proto .tab .n {
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .proto .tab[aria-selected='true'] {
+    color: var(--text);
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+  }
+
+  .proto .tab:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+
+  .proto .tools {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .proto .find {
+    flex: 1;
+  }
+
+  .proto .find input {
+    width: 100%;
+    padding: 6px 10px;
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+
+  .proto .count {
+    color: var(--muted);
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+
+  .proto .grid-box {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .proto .grid-scroll {
+    height: 100%;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  .proto .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .proto .grid .tile {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    height: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    color: var(--text);
+    text-decoration: none;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+
+  @media (hover: hover) {
+    .proto .grid .tile:hover {
+      border-color: var(--accent);
+    }
+  }
+
+  .proto .grid .art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 96px;
+    margin-bottom: 4px;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+
+  .proto .grid .art.logo {
+    padding: 8px;
+  }
+
+  .proto .grid .art img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .proto .grid .art.photo {
+    background: #fff;
+  }
+
+  .proto .grid .art.none {
+    color: var(--muted);
+    font-family: Georgia, serif;
+    font-size: 1.25rem;
+    background: color-mix(in srgb, var(--text) 5%, transparent);
+  }
+
+  .proto .grid strong {
+    font-size: 0.875rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .proto .grid .meta {
+    color: var(--muted);
+    font-size: 0.75rem;
+    line-height: 1.3;
+  }
+</style>
