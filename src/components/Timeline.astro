@@ -303,8 +303,10 @@ const span = (from: number, to?: number) => ({ '--from': from, '--to': to ?? end
     height: calc(var(--row) + (var(--lanes) - 1) * 14px);
   }
 
-  .row:hover {
-    background: color-mix(in srgb, var(--text) 4%, transparent);
+  @media (hover: hover) {
+    .row:hover {
+      background: color-mix(in srgb, var(--text) 4%, transparent);
+    }
   }
 
   .row.head {
@@ -375,10 +377,16 @@ const span = (from: number, to?: number) => ({ '--from': from, '--to': to ?? end
     box-shadow: inset 2px 0 0 var(--bg);
   }
 
-  .band:hover,
   .band:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 1px;
+  }
+
+  @media (hover: hover) {
+    .band:hover {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
   }
 
   .band.past {
@@ -438,9 +446,14 @@ const span = (from: number, to?: number) => ({ '--from': from, '--to': to ?? end
     border-color: var(--mark);
   }
 
-  .buy:hover,
   .buy:focus-visible {
     outline: 2px solid var(--accent);
+  }
+
+  @media (hover: hover) {
+    .buy:hover {
+      outline: 2px solid var(--accent);
+    }
   }
 
   .tip {

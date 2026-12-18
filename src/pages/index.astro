@@ -97,9 +97,14 @@ const sections = [
     border-radius: 6px;
   }
 
-  .sections a:hover,
   .sections a:focus-visible {
     border-color: var(--accent);
+  }
+
+  @media (hover: hover) {
+    .sections a:hover {
+      border-color: var(--accent);
+    }
   }
 
   .sections h2 {
