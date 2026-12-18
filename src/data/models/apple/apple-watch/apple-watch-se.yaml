@@ -65,9 +65,13 @@ references:
       - { number: A2856, connectivity: gps-cellular, regions: "CN" }
   - ref: "SE 3, 40 mm"
     officialPhoto:
-      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png
-      page: https://support.apple.com/en-us/108056
-      view: front
+      src: https://www.apple.com/newsroom/images/2025/09/apple-introduces-apple-watch-se-3/article/Apple-Watch-SE-3-hero-250909_big.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/apple-introduces-apple-watch-se-3/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2025 }]
     caseSize: 40
     metals: [aluminum]
@@ -79,9 +83,13 @@ references:
       - { number: A3327, connectivity: gps-cellular, regions: "CN" }
   - ref: "SE 3, 44 mm"
     officialPhoto:
-      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png
-      page: https://support.apple.com/en-us/108056
-      view: front
+      src: https://www.apple.com/newsroom/images/2025/09/apple-introduces-apple-watch-se-3/article/Apple-Watch-SE-3-hero-250909_big.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/apple-introduces-apple-watch-se-3/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2025 }]
     caseSize: 44
     metals: [aluminum]
