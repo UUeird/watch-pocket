@@ -1,7 +1,10 @@
 // Renders SVG files into one contact sheet, so the designer agent (or anyone) can check a mark or icon at the sizes
 // it will really be seen at, on the site's light and dark backgrounds, before it goes up for review.
 //
-//   node scripts/design/render-svg.mjs <out.png> <a.svg> [b.svg …] [--sizes 16,24,48,128]
+//   node scripts/design/render-svg.mjs <out.png> <a.svg> [b.svg …] [--sizes 16,24,48,128] [--wide]
+//
+// Sizes are the square cell each SVG is fitted into. With --wide (for wordmarks and other wide art) they are heights
+// instead, and each SVG keeps its own width.
 //
 // Each SVG gets one row: every size on the light background (--bg #faf9f6), then every size on the dark one
 // (#151412). The SVG is inlined, so `currentColor` takes the site's text color in each scheme.
@@ -13,6 +16,8 @@ import { chromium } from '@playwright/test';
 const args = process.argv.slice(2);
 const sizesAt = args.indexOf('--sizes');
 const sizes = sizesAt >= 0 ? args.splice(sizesAt, 2)[1].split(',').map(Number) : [16, 24, 48, 128];
+const wideAt = args.indexOf("--wide");
+const wide = wideAt >= 0 && Boolean(args.splice(wideAt, 1));
 const [out, ...files] = args;
 if (!out || !files.length) {
   console.error('usage: node scripts/design/render-svg.mjs <out.png> <a.svg> [b.svg …] [--sizes 16,24,48,128]');
@@ -25,7 +30,7 @@ const schemes = [
 ];
 
 const cell = (svg, size) =>
-  `<div class="cell"><div style="width:${size}px;height:${size}px">${svg}</div><small>${size}</small></div>`;
+  `<div class="cell"><div style="${wide ? "" : `width:${size}px;`}height:${size}px">${svg}</div><small>${size}</small></div>`;
 
 const rows = files
   .map((file) => {
@@ -47,8 +52,9 @@ const html = `<!doctype html><style>
   .half { display: flex; align-items: flex-end; gap: 16px; padding: 16px; }
   .cell { display: flex; flex-direction: column; align-items: center; gap: 4px; }
   .cell svg { width: 100%; height: 100%; display: block; }
+  .wide .cell svg { width: auto; }
   small, em { opacity: .6; }
-</style><main style="display:inline-block">${rows}</main>`;
+</style><main class="${wide ? "wide" : ""}" style="display:inline-block">${rows}</main>`;
 
 const browser = await chromium.launch();
 const page = await browser.newPage({ deviceScaleFactor: 2 });
