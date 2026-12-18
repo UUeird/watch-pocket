@@ -24,11 +24,21 @@ export const flagSvg = (country: CountryName) => {
   return flag ? iconSet[`../../node_modules/flag-icons/flags/4x3/${id}.svg`] : ownSet[`../../public/flags/${id}.svg`];
 };
 
-// One CSS rule per country, giving `[data-flag="<id>"]` its flag in `--flag`, as a background image. Each flag is inlined once.
+// Flags of horizontal stripes, which a wide band would crop to the middle stripe alone (the Netherlands to white). They
+// are stretched to the band instead, which keeps every stripe; others are cropped, so a circle or star keeps its shape.
+const striped = new Set(['at', 'by', 'de', 'ee', 'es', 'hu', 'id', 'lt', 'lu', 'nl', 'pl', 'ru', 'th', 'ua']);
+
+// One CSS rule per country, giving `[data-flag="<id>"]` its flag in `--flag`, as a background image, and in
+// `--flag-size` how it fits. Each flag is inlined once.
 export const flagBackgrounds = (names: CountryName[]) =>
   [...new Set(names)]
     .flatMap((country) => {
       const svg = flagSvg(country);
-      return svg ? [`[data-flag="${flagId(country)}"]{--flag:url("data:image/svg+xml,${encodeURIComponent(svg.trim())}")}`] : [];
+      const id = flagId(country)!;
+      if (!svg) return [];
+      const stretch = striped.has(id);
+      // An SVG keeps its proportions inside any box unless told not to.
+      const art = stretch ? svg.trim().replace('<svg', '<svg preserveAspectRatio="none"') : svg.trim();
+      return [`[data-flag="${id}"]{--flag:url("data:image/svg+xml,${encodeURIComponent(art)}");--flag-size:${stretch ? '100% 100%' : 'cover'}}`];
     })
     .join('\n');

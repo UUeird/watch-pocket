@@ -34,6 +34,8 @@ test.describe('Brands filters', () => {
     await page.getByPlaceholder('Search brands and product lines').fill('G-Shock');
     await expect(visibleRows(page, 'brands')).toHaveCount(1);
     await expect(visibleRows(page, 'brands')).toContainText('Casio');
+    // Hidden means not drawn, not just marked.
+    await expect(page.locator('#brands > [hidden]').first()).toBeHidden();
     await expect(count(page)).toHaveText(`1 of ${total} brands`);
     await expect(clear(page)).toBeVisible();
   });

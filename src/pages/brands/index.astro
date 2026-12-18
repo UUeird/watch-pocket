@@ -349,6 +349,11 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     scroll-margin-top: 56px;
   }
 
+  /* A tile the filters hide; its display: flex would otherwise keep it showing. */
+  .grid li[hidden] {
+    display: none;
+  }
+
   .grid li:hover,
   .grid li:has(.name:focus-visible) {
     border-color: var(--accent);
@@ -403,7 +408,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     background-color: var(--surface);
     background-image: linear-gradient(var(--wash), var(--wash)), var(--flag, none);
     background-position: center;
-    background-size: cover;
+    background-size: cover, var(--flag-size, cover);
     --wash: color-mix(in srgb, var(--surface) 72%, transparent);
   }
 
