@@ -383,7 +383,7 @@ const data = {
     align-items: baseline;
     gap: 8px;
     min-width: 0;
-    padding: 6px 12px;
+    padding: 4px 12px;
     background: color-mix(in oklch, var(--c) 22%, var(--bg));
     border-radius: 10px 10px 0 0;
   }
@@ -441,7 +441,7 @@ const data = {
     flex: none;
     align-items: baseline;
     gap: 6px;
-    padding: 6px 12px 6px;
+    padding: 4px 12px;
     font: inherit;
     font-size: 0.875rem;
     color: color-mix(in oklch, var(--c) 70%, var(--text));
@@ -472,9 +472,11 @@ const data = {
   /* After the tabs' own rules, so the drop wins. */
   .proto .btab,
   .proto .tab[aria-selected='true'] {
-    --drop: calc(var(--i, 0) * var(--step) + var(--ring));
-    margin-bottom: calc(-1 * var(--drop));
-    padding-bottom: calc(6px + var(--drop));
+    /* Each tab stands the same short height above its own frame's edge, so the tabs step down a band per level. */
+    --sink: calc(var(--i, 0) * var(--step));
+    margin-top: var(--sink);
+    margin-bottom: calc(-1 * (var(--sink) + var(--ring)));
+    padding-bottom: calc(4px + var(--ring));
     border: var(--ring) solid var(--c);
     border-bottom: 0;
   }
@@ -495,7 +497,7 @@ const data = {
 
     .proto .btab {
       margin: 0 calc(var(--i) * var(--step)) 0;
-      padding-bottom: 6px;
+      padding-bottom: 4px;
       border-radius: 8px;
       border-bottom: var(--ring) solid var(--c);
     }
@@ -506,7 +508,8 @@ const data = {
 
     .proto .levels {
       gap: 3px;
-      margin: 3px 0 0 calc(var(--depth) * var(--step) + 4px);
+      /* Up by the open tab's step, which phones don't need: the bands above already show the levels. */
+      margin: calc(3px - var(--depth) * var(--step)) 0 0 calc(var(--depth) * var(--step) + 4px);
     }
 
     .proto .tab {
