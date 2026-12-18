@@ -41,7 +41,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_nike_newband_white_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 38
     metals: [aluminum]
@@ -55,7 +55,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_nike_newband_white_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 42
     metals: [aluminum]

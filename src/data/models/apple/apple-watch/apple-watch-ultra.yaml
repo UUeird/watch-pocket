@@ -21,7 +21,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2023/09/apple-unveils-apple-watch-ultra-2/article/Apple-Watch-Ultra-2-Alpine-Loop-Blue-230912_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
-      view: front
+      view: three-quarter-right
     officialAngles:
       - src: https://www.apple.com/newsroom/images/2023/09/apple-unveils-apple-watch-ultra-2/article/Apple-Watch-Ultra-2-side-button-Digital-Crown-230912_Full-Bleed-Image.jpg.large.jpg
         page: https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
@@ -34,7 +34,7 @@ references:
         view: clasp
     photos:
       - file: ../../../photos/apple/apple-watch/apple-watch-ultra.jpg
-        view: three-quarter-right
+        view: three-quarter-left
         credit:
           source: https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_2.jpg
           license: CC BY-SA 4.0

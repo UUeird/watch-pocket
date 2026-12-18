@@ -54,7 +54,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_singletour_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
-      view: front
+      view: three-quarter-right
     officialAngles:
       - src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_buckle_carousel.jpg.large.jpg
         page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
@@ -71,7 +71,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_singletour_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
-      view: front
+      view: three-quarter-right
     officialAngles:
       - src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_buckle_carousel.jpg.large.jpg
         page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
@@ -160,7 +160,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_hermes-01_09142021_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 41
     metals: [steel]
@@ -172,7 +172,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple_watch-series7_hermes-01_09142021_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2021/09/apple-reveals-apple-watch-series-7-featuring-the-largest-most-advanced-display/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2021, to: 2022 }]
     caseSize: 45
     metals: [steel]
@@ -184,7 +184,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-Hermes-Gourmette-Metal-220907_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 41
     metals: [steel]
@@ -197,7 +197,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-Hermes-Gourmette-Metal-220907_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2022, to: 2023 }]
     caseSize: 45
     metals: [steel]
@@ -234,7 +234,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-Hermes-Torsade-Single-Tour-band-240909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 42
     metals: [titanium]
@@ -246,7 +246,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-Hermes-Torsade-Single-Tour-band-240909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 46
     metals: [titanium]
@@ -258,7 +258,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-Hermes-Faubourg-Party-band-250909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 42
     metals: [titanium]
@@ -270,7 +270,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-Hermes-Faubourg-Party-band-250909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 46
     metals: [titanium]
@@ -282,7 +282,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Radiant-Gold-with-Noir-Hermes-Satin-Clou-de-Selle-Band-260909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 42
     metals: [titanium]
@@ -294,7 +294,7 @@ references:
     officialPhoto:
       src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Radiant-Gold-with-Noir-Hermes-Satin-Clou-de-Selle-Band-260909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
-      view: front
+      view: three-quarter-right
     periods: [{ from: 2026 }]
     caseSize: 46
     metals: [titanium]
