@@ -166,6 +166,8 @@ const data = {
   let leaf = false;
   // The Charts tab: charts of the picked group or brand (its timeline), or with nothing picked, the site's charts.
   let charts = false;
+  // The Compare tab: a picked model's references side by side in its compare table.
+  let compare = false;
   let chartsOf: Item | undefined;
   const read = () => {
     const [, at, show] = location.hash.match(/^#(?:([a-z]+:[^/]+)\/)?([a-z]+)?$/) ?? [];
@@ -179,8 +181,9 @@ const data = {
     leaf = !!scope && below.every((next) => count(next) === 0);
     if (leaf) shown = scope![0];
     charts = show === 'charts' && !leaf;
+    compare = show === 'compare' && !leaf && scope?.[0] === 'models';
   };
-  const go = (next: [Level, string] | undefined, level?: Level | 'charts') => {
+  const go = (next: [Level, string] | undefined, level?: Level | 'charts' | 'compare') => {
     const at = next ? `${next[0]}:${encodeURIComponent(next[1])}/` : '';
     location.hash = `${at}${level ?? ''}`;
   };
@@ -205,7 +208,8 @@ const data = {
 
   // A group's or brand's info, for now taken from its own page: everything on it but the breadcrumb and the lists the
   // grid already shows. The page's styles come along. Its scripts don't (photo cycling, the timeline's controls).
-  const infoCache = new Map<string, Promise<{ info: HTMLElement; charts: HTMLElement }>>();
+  type Page = { info: HTMLElement; charts: HTMLElement; compare: HTMLElement };
+  const infoCache = new Map<string, Promise<Page>>();
   const stylesHad = new Set([...document.head.querySelectorAll('style, link[rel="stylesheet"]')].map((node) => node.getAttribute('data-vite-dev-id') ?? node.getAttribute('href') ?? node.textContent));
   const shownByGrid = ['Product lines', 'Brands', 'Companies owned'];
   const loadInfo = (url: string) => {
@@ -243,13 +247,23 @@ const data = {
               chartsBox.append(...moved.map((node) => document.importNode(node, true)));
               for (const node of moved) node.remove();
             }
+            // A model's compare table goes to the Compare tab.
+            const compareBox = document.createElement('div');
+            const compareHead = [...main.querySelectorAll('h3')].find((heading) => heading.textContent!.trim() === 'Compare references');
+            const table = compareHead?.nextElementSibling;
+            if (compareHead && table?.classList.contains('table-wrap')) {
+              compareBox.append(document.importNode(table, true));
+              compareHead.remove();
+              table.remove();
+            }
             const box = document.createElement('div');
             box.append(...[...main.childNodes].map((node) => document.importNode(node, true)));
-            return { info: box, charts: chartsBox };
+            return { info: box, charts: chartsBox, compare: compareBox };
           }),
       );
     }
-    return infoCache.get(url)!.then(({ info, charts }) => ({ info: info.cloneNode(true) as HTMLElement, charts: charts.cloneNode(true) as HTMLElement }));
+    const copy = (node: HTMLElement) => node.cloneNode(true) as HTMLElement;
+    return infoCache.get(url)!.then((page): Page => ({ info: copy(page.info), charts: copy(page.charts), compare: copy(page.compare) }));
   };
   // On phones the sidebar folds into a bar above the grid that opens on a tap.
   const wide = matchMedia('(min-width: 641px)');
@@ -279,7 +293,7 @@ const data = {
     // Levels between the scope and the one shown keep their frames too (all of Apple's lines, holding all their
     // models, holding the references), so the nesting never skips a level the grid reaches through.
     const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
-    between = leaf || charts ? [] : below.slice(0, below.indexOf(shown));
+    between = leaf || charts || compare ? [] : below.slice(0, below.indexOf(shown));
     proto.style.setProperty('--depth', String(depth + between.length));
     const heads: Node[] = [];
     if (chain.length) {
@@ -350,7 +364,7 @@ const data = {
     row.replaceChildren(...heads, ...(leaf ? [] : [tabs]));
     if (!leaf) holder.append(panel);
     proto.replaceChildren(row, outer ?? panel);
-    panel.dataset.level = charts ? 'charts' : shown;
+    panel.dataset.level = charts ? 'charts' : compare ? 'references' : shown;
     // A picked line's or model's facts sit at the foot of its own frame, in its color, under the grid it holds.
     const factsOf = !leaf && !charts && scope && (scope[0] === 'lines' || scope[0] === 'models') ? byId[scope[0]].get(scope[1]) : undefined;
     drawFacts(factsOf);
@@ -387,17 +401,20 @@ const data = {
   // The Charts view, in the grid's panel. The charts' own scripts are run on them once they're in the page.
   let chartsFor = '';
   function drawCharts() {
-    for (const node of panel.querySelectorAll<HTMLElement>('.tools, .grid-box')) node.hidden = charts;
-    chartsBox.hidden = !charts;
-    if (!charts) return;
-    const url = chartsOf ? chartsOf.href : `${import.meta.env.BASE_URL.replace(/\/$/, '')}/chart/`;
-    if (chartsFor === url) return;
-    chartsFor = url;
+    const other = charts || compare;
+    for (const node of panel.querySelectorAll<HTMLElement>('.tools, .grid-box')) node.hidden = other;
+    chartsBox.hidden = !other;
+    if (!other) return;
+    const model = compare ? byId.models.get(scope![1])! : undefined;
+    const url = model ? model.href : chartsOf ? chartsOf.href : `${import.meta.env.BASE_URL.replace(/\/$/, '')}/chart/`;
+    const key = `${compare ? 'compare' : 'charts'} ${url}`;
+    if (chartsFor === key) return;
+    chartsFor = key;
     chartsBox.replaceChildren(el('p', { className: 'note', textContent: 'Loading…' }));
-    loadInfo(url).then(({ info, charts: drawn }) => {
-      if (chartsFor !== url) return;
-      const box = chartsOf ? drawn : info;
-      if (!box.childElementCount) box.append(el('p', { className: 'note', textContent: `No charts for ${chartsOf!.name} yet.` }));
+    loadInfo(url).then(({ info, charts: drawn, compare: table }) => {
+      if (chartsFor !== key) return;
+      const box = model ? table : chartsOf ? drawn : info;
+      if (!box.childElementCount) box.append(el('p', { className: 'note', textContent: model ? `No references to compare yet.` : `No charts for ${chartsOf!.name} yet.` }));
       chartsBox.replaceChildren(...box.childNodes);
       for (const section of chartsBox.querySelectorAll<HTMLElement>('[data-timeline]')) wireTimeline(section);
       for (const section of chartsBox.querySelectorAll<HTMLElement>('[data-founding]')) wireFoundingChart(section);
@@ -413,11 +430,20 @@ const data = {
         tab.dataset.level = level;
         // Each tab stands on its own level's frame; tabs for levels past the one shown stand beside it.
         tab.style.setProperty('--i', String(depth + Math.min(index, between.length)));
-        tab.setAttribute('aria-selected', String(level === shown && !charts));
+        tab.setAttribute('aria-selected', String(level === shown && !charts && !compare));
         tab.addEventListener('click', () => go(scope, level));
         return tab;
       }),
     );
+    // A model's references side by side, standing beside its References tab and in its color.
+    if (scope?.[0] === 'models' && count('references') > 1) {
+      const tab = el('button', { type: 'button', role: 'tab', className: 'tab', textContent: 'Compare' });
+      tab.dataset.level = 'references';
+      tab.style.setProperty('--i', String(depth));
+      tab.setAttribute('aria-selected', String(compare));
+      tab.addEventListener('click', () => go(scope, 'compare'));
+      tabs.append(tab);
+    }
     if (scope && !chartsOf) return;
     const tab = el('button', { type: 'button', role: 'tab', className: 'tab charts-tab', textContent: 'Charts' });
     tab.dataset.level = 'charts';
@@ -477,7 +503,7 @@ const data = {
   }
 
   function drawGrid() {
-    if (leaf || charts) return;
+    if (leaf || charts || compare) return;
     const q = find.value.trim().toLowerCase();
     let items = data[shown].filter((item) => under(shown, item, scope));
     if (shown === 'groups' && !scope) items = [...items, { ...independent, name: 'Independent brands' }];
@@ -505,6 +531,20 @@ const data = {
     drawCharts();
     drawGrid();
   };
+  // Links to anything in the catalog, in the sidebar, the charts or the compare table, open in place as tiles do.
+  const byHref = new Map<string, [Level, string]>();
+  for (const level of levels) for (const item of data[level]) if (item.href) byHref.set(decodeURI(new URL(item.href, location.href).pathname), [level, item.id]);
+  proto.addEventListener('click', (event) => {
+    const link = (event.target as HTMLElement).closest('a');
+    if (!link || link.target === '_blank' || event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+    if (link.closest('.tile, .btab')) return;
+    const url = new URL(link.href, location.href);
+    const at = url.origin === location.origin ? byHref.get(decodeURI(url.pathname)) : undefined;
+    if (!at) return;
+    event.preventDefault();
+    go(passThrough(at));
+  });
+
   addEventListener('hashchange', () => {
     find.value = '';
     draw();
