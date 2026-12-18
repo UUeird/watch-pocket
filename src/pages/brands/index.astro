@@ -341,8 +341,10 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    padding: 10px 8px 0;
+    gap: 4px;
+    /* Shaped like most flags, 3:2, so the flag behind keeps close to its own proportions. */
+    aspect-ratio: 3 / 2;
+    padding: 8px 8px 0;
     box-sizing: border-box;
     background-color: var(--surface);
     background-image: linear-gradient(var(--wash), var(--wash)), var(--flag, none);
@@ -380,8 +382,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 76px;
-    padding: 6px;
+    flex: 1;
+    min-height: 44px;
+    padding: 4px 6px;
     box-sizing: border-box;
     border-radius: 4px;
     /* A glow of the tile's color lifts the logo's plate off the flag. */
@@ -408,9 +411,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 44px;
     margin-top: auto;
-    padding: 4px 2px 8px;
+    padding: 2px 2px 7px;
   }
 
   .name {
