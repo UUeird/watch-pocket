@@ -18,18 +18,25 @@ interface Props {
   class?: string;
   alt?: string;
   loading?: 'lazy' | 'eager';
+  // Where the space has a background of its own (the brands grid's flags): a logo with a transparent background
+  // goes without its plate, with a thin outline around its shapes to stand out; one whose file brings a solid background, or that
+  // the brand sets on a color, keeps its plate.
+  bare?: boolean;
 }
 
-const { record, width, height, area, class: className, alt = '', loading = 'lazy' } = Astro.props;
+const { record, width, height, area, class: className, alt = '', loading = 'lazy', bare: wantBare } = Astro.props;
 const set = await logoSetOf(record);
 const picked = pickLogo(set, width, height);
 const logo = picked && logoReads(set, picked, width, height) ? picked : undefined;
 // The height to draw at to cover `area`, kept within the space.
 const heightFor = ({ width: w, height: h }: LogoFile, cover: number) => Math.round(Math.min(height, Math.max(10, Math.sqrt(cover / (w / h)))));
 const fill = logoFill(set, logo);
+const bare = wantBare && !set.background && !logo?.background;
+// The outline is white around dark ink, and black around a logo drawn mostly in white.
+const glow = logo?.onWhite === false ? 'dark' : 'light';
 ---
 
-<span class:list={['brand-logo-plate', className]} style={`background:${fill}`}>
+<span class:list={['brand-logo-plate', className, { bare }]} style={bare ? undefined : `background:${fill}`} data-glow={bare ? glow : undefined}>
   {
     logo ? (
       <img
@@ -59,5 +66,16 @@ const fill = logoFill(set, logo);
     width: 100%;
     height: 100%;
     object-fit: contain;
+  }
+
+  /* A thin outline traced around the logo's own shapes, from four sharp shadows, one to each side, half see-through so
+     thin lettering isn't blown out: white around dark ink, black around a logo drawn mostly in white. */
+  .bare img {
+    --edge: rgb(255 255 255 / 0.55);
+    filter: drop-shadow(1px 0 0 var(--edge)) drop-shadow(-1px 0 0 var(--edge)) drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 -1px 0 var(--edge));
+  }
+
+  .bare[data-glow='dark'] img {
+    --edge: rgb(0 0 0 / 0.55);
   }
 </style>

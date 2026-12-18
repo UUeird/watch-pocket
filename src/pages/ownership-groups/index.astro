@@ -4,7 +4,7 @@ import BrandLogo from '../../components/BrandLogo.astro';
 import Filters from '../../components/Filters.astro';
 import FlagBadge from '../../components/FlagBadge.astro';
 import Base from '../../layouts/Base.astro';
-import { activeGroups, describeControl, formatStake, href, label, loadCatalog, plural, type Brand, type Group } from '../../lib/catalog';
+import { activeGroups, describeControl, formatStake, href, initials, label, loadCatalog, plural, type Brand, type Group } from '../../lib/catalog';
 
 const catalog = await loadCatalog(Astro.request);
 const { brandsOf, licensesOf } = catalog;
@@ -26,14 +26,6 @@ const held = groups
   })
   .sort((a, b) => b.owned.length - a.owned.length || b.licensed.length - a.licensed.length);
 
-// Up to two initials, standing in for a brand with no logo file, e.g. `Harry Winston` → `HW`.
-const initials = (name: string) =>
-  name
-    .split(/[\s-]+/)
-    .map((word) => word.match(/\p{L}/u)?.[0] ?? '')
-    .join('')
-    .slice(0, 2)
-    .toUpperCase();
 
 // The filters work on each brand tile, by the brand's own fields and its group's, so a card shows the brands that
 // match and hides when none do. A brand searches by its name and its group's.

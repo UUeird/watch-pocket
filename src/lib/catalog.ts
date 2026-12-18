@@ -57,6 +57,15 @@ export const formatPeriods = (periods: Period[]) =>
 // Line ids are `<brand>/<line>`, which is also the path under /brands/.
 export const lineHref = (line: Line) => href(`/brands/${line.id}/`);
 
+// Up to two initials, standing in for a brand with no logo file, e.g. `Harry Winston` → `HW`.
+export const initials = (name: string) =>
+  name
+    .split(/[\s-]+/)
+    .map((word) => word.match(/\p{L}/u)?.[0] ?? '')
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
+
 export const brandStatus = ({ data }: Brand) => {
   if (data.periods.length === 0) return data.status ?? 'active';
   if (data.periods.at(-1)!.to !== undefined) return 'defunct';
