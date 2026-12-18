@@ -4,12 +4,12 @@
 // are reworked. Everything is in this one page: the catalog is flattened to JSON and the browsing runs in the browser.
 import { getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { currentOwners, formatPeriods, href, label, loadCatalog, refHref, referenceName, sharedMovementType, sourceHost, type Brand, type Group, type Line, type Model } from '../../lib/catalog';
+import { currentOwners, formatPeriods, href, movementHref, label, loadCatalog, refHref, referenceName, sharedMovementType, sourceHost, type Brand, type Group, type Line, type Model } from '../../lib/catalog';
 import { logoFill, logoReads, pickLogo } from '../../lib/logo';
 import { logoSetOf } from '../../lib/logo-set';
-import { linePhotos, modelPhotos, referencePhotos, type TilePhoto } from '../../lib/tile-photos';
+import { linePhotos, modelPhotos, movementPhotos, referencePhotos, type TilePhoto } from '../../lib/tile-photos';
 
-const { brands, groups, lines, models, ownersAbove } = await loadCatalog(Astro.request);
+const { brands, groups, lines, models, movements, ownersAbove, usersOf } = await loadCatalog(Astro.request);
 const brandsById = new Map(brands.map((brand) => [brand.id, brand]));
 const linesById = new Map(lines.map((line) => [line.id, line]));
 
@@ -60,7 +60,11 @@ const modelFacts = (model: Model) => {
   };
 };
 
+import movementIcon from '../../icons/makes/movements.svg?raw';
+
 const data = {
+  // Drawn for a calibre with no photo of its own.
+  movementIcon,
   groups: await Promise.all(groups.filter((group) => !group.data.dissolved).map(async (group) => ({ id: group.id, name: group.data.name, logo: await logoOf(group), href: href(`/ownership-groups/${group.id}/`) }))),
   brands: await Promise.all(brands.map(async (brand) => ({ id: brand.id, name: brand.data.name, group: topGroup(brand), logo: await logoOf(brand), href: href(`/brands/${brand.id}/`) }))),
   lines: await Promise.all(
@@ -89,6 +93,22 @@ const data = {
         photo: await thumb(referencePhotos(model, reference, brandName)),
         href: refHref(model, reference),
       }));
+    }),
+  ),
+  // Calibres, under the brand that makes them.
+  movements: await Promise.all(
+    movements.map(async (movement) => {
+      const maker = brandsById.get(movement.data.brand.id)!.data.name;
+      const { movementType, winding } = movement.data;
+      const used = usersOf(movement.id).length;
+      return {
+        id: movement.id,
+        name: movement.data.name,
+        brand: movement.data.brand.id,
+        sub: [movementType === 'quartz' ? 'Quartz' : winding ? capitalize(winding) : 'Mechanical', used ? `in ${used} reference${used === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · '),
+        photo: await thumb(movementPhotos(movement, maker)),
+        href: movementHref(movement),
+      };
     }),
   ),
 };
@@ -128,24 +148,34 @@ const data = {
   type Item = { id: string; name: string; href: string; logo?: { src: string; fill: string }; photo?: string; sub?: string; facts?: Facts; group?: string; brand?: string; line?: string; model?: string };
   type Link = { label: string; href: string };
   type Facts = { parts: string[]; description?: string; website?: Link; sources: Link[] };
-  type Level = 'groups' | 'brands' | 'lines' | 'models' | 'references';
-  const data: Record<Level, Item[]> = JSON.parse(document.getElementById('proto-data')!.textContent!);
+  type Level = 'groups' | 'brands' | 'lines' | 'models' | 'references' | 'movements';
+  const { movementIcon, ...data }: Record<Level, Item[]> & { movementIcon: string } = JSON.parse(document.getElementById('proto-data')!.textContent!);
+  // The watches' chain, top to bottom. Movements branch off it at brands: a brand's calibres sit beside its lines.
   const levels: Level[] = ['groups', 'brands', 'lines', 'models', 'references'];
+  const allLevels: Level[] = [...levels, 'movements'];
+  // The levels above one, top first.
+  const ancestorsOf = (level: Level): Level[] => (level === 'movements' ? ['groups', 'brands'] : levels.slice(0, levels.indexOf(level)));
+  // The levels that can be shown under a scope: the chain below it, and movements from a brand or anything above one.
+  const belowOf = (at?: Level): Level[] => [
+    ...levels.slice(at ? levels.indexOf(at) + 1 : 0),
+    ...(!at || at === 'groups' || at === 'brands' ? (['movements'] as Level[]) : []),
+  ];
   const names: Record<Level, [string, string]> = {
     groups: ['Group', 'Groups'],
     brands: ['Brand', 'Brands'],
     lines: ['Line', 'Lines'],
     models: ['Model', 'Models'],
     references: ['Reference', 'References'],
+    movements: ['Movement', 'Movements'],
   };
-  const byId = Object.fromEntries(levels.map((level) => [level, new Map(data[level].map((item) => [item.id, item]))])) as Record<Level, Map<string, Item>>;
+  const byId = Object.fromEntries(allLevels.map((level) => [level, new Map(data[level].map((item) => [item.id, item]))])) as Record<Level, Map<string, Item>>;
   // Brands with no group gather under one stand-in, so the group level still covers every brand.
   const independent: Item = { id: '_independent', name: 'Independent', href: '' };
   byId.groups.set(independent.id, independent);
 
   // Each item's parent one level up.
   const parentOf = (level: Level, item: Item): [Level, string] | undefined =>
-    level === 'brands' ? ['groups', item.group ?? independent.id] : level === 'lines' ? ['brands', item.brand!] : level === 'models' ? ['lines', item.line!] : level === 'references' ? ['models', item.model!] : undefined;
+    level === 'brands' ? ['groups', item.group ?? independent.id] : level === 'lines' ? ['brands', item.brand!] : level === 'models' ? ['lines', item.line!] : level === 'references' ? ['models', item.model!] : level === 'movements' ? ['brands', item.brand!] : undefined;
   // An item's chain from the top, itself last.
   const chainOf = (level: Level, id: string): [Level, Item][] => {
     const item = byId[level].get(id)!;
@@ -173,7 +203,7 @@ const data = {
     const [, at, show] = location.hash.match(/^#(?:([a-z]+:[^/]+)\/)?([a-z]+)?$/) ?? [];
     const [level, id] = at ? (decodeURIComponent(at).split(':') as [Level, string]) : [];
     scope = level && id && byId[level]?.has(id) ? [level, id] : undefined;
-    const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
+    const below = belowOf(scope?.[0]);
     // With nothing picked, it opens on brands, the level most people start from.
     shown = below.includes(show as Level) ? (show as Level) : !scope ? 'brands' : (below.find((next) => count(next) > 0) ?? below[0]);
     // An item with nothing under it (a reference, or a brand with no lines yet) opens as its own frame, showing its
@@ -187,7 +217,7 @@ const data = {
     const at = next ? `${next[0]}:${encodeURIComponent(next[1])}/` : '';
     location.hash = `${at}${level ?? ''}`;
   };
-  const count = (level: Level) => (level === 'groups' && !scope ? data.groups.length + 1 : data[level].filter((item) => under(level, item, scope)).length);
+  const count = (level: Level, at = scope) => (level === 'groups' && !at ? data.groups.length + 1 : data[level].filter((item) => under(level, item, at)).length);
 
   const el = (tag: string, props: Record<string, unknown> = {}, children: (Node | string | null | undefined)[] = []) => {
     const node = Object.assign(document.createElement(tag), props);
@@ -211,7 +241,7 @@ const data = {
   type Page = { info: HTMLElement; charts: HTMLElement; compare: HTMLElement };
   const infoCache = new Map<string, Promise<Page>>();
   const stylesHad = new Set([...document.head.querySelectorAll('style, link[rel="stylesheet"]')].map((node) => node.getAttribute('data-vite-dev-id') ?? node.getAttribute('href') ?? node.textContent));
-  const shownByGrid = ['Product lines', 'Brands', 'Companies owned'];
+  const shownByGrid = ['Product lines', 'Brands', 'Companies owned', 'Movements'];
   const loadInfo = (url: string) => {
     if (!infoCache.has(url)) {
       infoCache.set(
@@ -292,8 +322,8 @@ const data = {
     depth = chain.length;
     // Levels between the scope and the one shown keep their frames too (all of Apple's lines, holding all their
     // models, holding the references), so the nesting never skips a level the grid reaches through.
-    const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
-    between = leaf || charts || compare ? [] : below.slice(0, below.indexOf(shown));
+    const framesTo = (level: Level) => ancestorsOf(level).filter((up) => !scope || ancestorsOf(up).includes(scope[0]));
+    between = leaf || charts || compare ? [] : framesTo(shown);
     proto.style.setProperty('--depth', String(depth + between.length));
     const heads: Node[] = [];
     if (chain.length) {
@@ -422,14 +452,16 @@ const data = {
   }
 
   function drawTabs() {
-    const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
+    const below = belowOf(scope?.[0]);
+    // How many frames lie between the scope and a level's own.
+    const framesTo = (level: Level) => ancestorsOf(level).filter((up) => !scope || ancestorsOf(up).includes(scope[0])).length;
     tabs.replaceChildren(
-      ...below.map((level, index) => {
+      ...below.map((level) => {
         const n = count(level);
         const tab = el('button', { type: 'button', role: 'tab', className: 'tab', disabled: n === 0 }, [names[level][1], el('span', { className: 'n', textContent: n.toLocaleString('en-US') })]);
         tab.dataset.level = level;
         // Each tab stands on its own level's frame; tabs for levels past the one shown stand beside it.
-        tab.style.setProperty('--i', String(depth + Math.min(index, between.length)));
+        tab.style.setProperty('--i', String(depth + Math.min(framesTo(level), between.length)));
         tab.setAttribute('aria-selected', String(level === shown && !charts && !compare));
         tab.addEventListener('click', () => go(scope, level));
         return tab;
@@ -464,7 +496,7 @@ const data = {
       .map(([, parent]) => parent.name)
       .join(' · ');
   };
-  const childLevel = (level: Level) => levels[levels.indexOf(level) + 1];
+  const childLevel = (level: Level): Level | undefined => (level === 'movements' ? undefined : levels[levels.indexOf(level) + 1]);
   const childCount = (level: Level, item: Item) => {
     const next = childLevel(level);
     return next ? data[next].filter((child) => under(next, child, [level, item.id])).length : 0;
@@ -476,6 +508,8 @@ const data = {
   const passThrough = (target: [Level, string]): [Level, string] => {
     const next = childLevel(target[0]);
     if (!next || !childLevel(next)) return target;
+    // A brand that makes calibres stays itself, so its Movements tab shows.
+    if (target[0] === 'brands' && count('movements', target) > 0) return target;
     const kids = data[next].filter((child) => under(next, child, target));
     return kids.length === 1 ? passThrough([next, kids[0].id]) : target;
   };
@@ -487,12 +521,14 @@ const data = {
       ? el('span', { className: 'art logo', style: `background:${item.logo.fill}` }, [el('img', { src: item.logo.src, alt: '', loading: 'lazy' })])
       : item.photo
         ? el('span', { className: 'art photo' }, [el('img', { src: item.photo, alt: '', loading: 'lazy', referrerPolicy: 'no-referrer' })])
-        : el('span', { className: 'art none', textContent: item.name.slice(0, 2) });
+        : level === 'movements'
+          ? el('span', { className: 'art none icon', innerHTML: movementIcon })
+          : el('span', { className: 'art none', textContent: item.name.slice(0, 2) });
     // Every tile opens in place; its real page stays the link, for a new tab.
     const link = el('a', { href: item.href, className: 'tile' }, [
       art,
       el('strong', { textContent: item.name }),
-      el('span', { className: 'meta', textContent: [item.sub, context(level, item), n ? `${n} ${names[next][n === 1 ? 0 : 1].toLowerCase()}` : ''].filter(Boolean).join(' · ') }),
+      el('span', { className: 'meta', textContent: [item.sub, context(level, item), next && n ? `${n} ${names[next][n === 1 ? 0 : 1].toLowerCase()}` : ''].filter(Boolean).join(' · ') }),
     ]);
     link.addEventListener('click', (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
@@ -533,7 +569,7 @@ const data = {
   };
   // Links to anything in the catalog, in the sidebar, the charts or the compare table, open in place as tiles do.
   const byHref = new Map<string, [Level, string]>();
-  for (const level of levels) for (const item of data[level]) if (item.href) byHref.set(decodeURI(new URL(item.href, location.href).pathname), [level, item.id]);
+  for (const level of allLevels) for (const item of data[level]) if (item.href) byHref.set(decodeURI(new URL(item.href, location.href).pathname), [level, item.id]);
   proto.addEventListener('click', (event) => {
     const link = (event.target as HTMLElement).closest('a');
     if (!link || link.target === '_blank' || event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
@@ -579,6 +615,7 @@ const data = {
   .proto [data-level='lines'] { --c: oklch(0.75 0.11 160); }
   .proto [data-level='models'] { --c: oklch(0.79 0.11 80); }
   .proto [data-level='references'] { --c: oklch(0.72 0.12 30); }
+  .proto [data-level='movements'] { --c: oklch(0.74 0.12 350); }
   .proto [data-level='charts'] { --c: oklch(0.8 0.03 90); }
 
   .proto {
@@ -837,6 +874,13 @@ const data = {
     .proto.with-info .row {
       padding-right: 0;
     }
+  }
+
+  .proto .grid .art.icon svg {
+    width: 44px;
+    height: 44px;
+    color: var(--c);
+    opacity: 0.7;
   }
 
   .proto .facts-strip {
