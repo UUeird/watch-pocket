@@ -3,6 +3,10 @@ logo: ../logos/praesidus.png
 logoCredit:
   source: https://praesidus.com/
   license: © Praesidus
+logoOnDark: ../logos/praesidus-on-dark.png
+logoOnDarkCredit:
+  source: https://praesidus.com/
+  license: © Praesidus
 origin: United States
 periods: [{ from: 2019 }]
 segment: mid-range

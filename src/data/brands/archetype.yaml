@@ -7,6 +7,14 @@ logomark: ../logos/archetype-logomark.png
 logomarkCredit:
   source: https://www.archetypewatches.com/
   license: © Archetype
+logoOnDark: ../logos/archetype-on-dark.png
+logoOnDarkCredit:
+  source: https://www.archetypewatches.com/
+  license: © Archetype
+logomarkOnDark: ../logos/archetype-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://www.archetypewatches.com/
+  license: © Archetype
 periods: [{ from: 2020 }]
 segment: mid-range
 makes: [mechanical-watches]

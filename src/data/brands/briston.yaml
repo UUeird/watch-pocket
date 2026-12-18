@@ -7,6 +7,14 @@ logomark: ../logos/briston-logomark.png
 logomarkCredit:
   source: https://briston-watches.com/
   license: © Briston
+logoOnDark: ../logos/briston-on-dark.png
+logoOnDarkCredit:
+  source: https://briston-watches.com/
+  license: © Briston
+logomarkOnDark: ../logos/briston-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://briston-watches.com/
+  license: © Briston
 origin: France
 periods: [{ from: 2012 }]
 segment: mid-range

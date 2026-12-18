@@ -3,6 +3,10 @@ logo: ../logos/monchard.png
 logoCredit:
   source: https://monchardwatches.com/
   license: © Monchard
+logoOnDark: ../logos/monchard-on-dark.png
+logoOnDarkCredit:
+  source: https://monchardwatches.com/
+  license: © Monchard
 origin: Sweden
 status: active
 segment: mid-range

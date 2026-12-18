@@ -1,6 +1,10 @@
 name: Angelus
-logo: ../logos/angelus.svg
+logo: ../logos/angelus.png
 logoCredit:
+  source: https://angelus-watches.com/
+  license: © Angelus
+logoOnDark: ../logos/angelus-on-dark.svg
+logoOnDarkCredit:
   source: https://angelus-watches.com/
   license: © Angelus
 origin: Switzerland

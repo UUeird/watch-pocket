@@ -7,6 +7,14 @@ logomark: ../logos/boderry-logomark.png
 logomarkCredit:
   source: https://www.boderry.com/
   license: © Boderry
+logoOnDark: ../logos/boderry-on-dark.png
+logoOnDarkCredit:
+  source: https://www.boderry.com/
+  license: © Boderry
+logomarkOnDark: ../logos/boderry-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://www.boderry.com/
+  license: © Boderry
 origin: China
 periods: [{ from: 2019 }]
 segment: budget

@@ -7,6 +7,14 @@ logomark: ../logos/unity-logomark.png
 logomarkCredit:
   source: https://unitywatches.com/
   license: © Unity
+logoOnDark: ../logos/unity-on-dark.png
+logoOnDarkCredit:
+  source: https://unitywatches.com/
+  license: © Unity
+logomarkOnDark: ../logos/unity-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://unitywatches.com/
+  license: © Unity
 periods: [{ from: 2010 }]
 segment: mid-range
 makes: [mechanical-watches]

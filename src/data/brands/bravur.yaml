@@ -3,6 +3,10 @@ logo: ../logos/bravur.png
 logoCredit:
   source: https://bravurwatches.com/
   license: © Bravur
+logoOnDark: ../logos/bravur-on-dark.png
+logoOnDarkCredit:
+  source: https://bravurwatches.com/
+  license: © Bravur
 origin: Sweden
 status: active
 segment: mid-range

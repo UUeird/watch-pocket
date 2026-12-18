@@ -7,6 +7,14 @@ logomark: ../logos/heinrich-logomark.svg
 logomarkCredit:
   source: https://heinrich.watch/en
   license: © Heinrich
+logoOnDark: ../logos/heinrich-on-dark.svg
+logoOnDarkCredit:
+  source: https://heinrich.watch/en
+  license: © Heinrich
+logomarkOnDark: ../logos/heinrich-logomark-on-dark.svg
+logomarkOnDarkCredit:
+  source: https://heinrich.watch/en
+  license: © Heinrich
 origin: Germany
 periods: [{ from: 2021 }]
 segment: mid-range

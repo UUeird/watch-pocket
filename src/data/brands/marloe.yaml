@@ -3,6 +3,10 @@ logo: ../logos/marloe.png
 logoCredit:
   source: https://www.marloewatchcompany.com/
   license: © Marloe
+logoOnDark: ../logos/marloe-on-dark.png
+logoOnDarkCredit:
+  source: https://www.marloewatchcompany.com/
+  license: © Marloe
 origin: United Kingdom
 periods: [{ from: 2015 }]
 segment: mid-range

@@ -3,8 +3,12 @@ logo: ../logos/mona.svg
 logoCredit:
   source: https://monawatches.com/
   license: © Mona
-logomark: ../logos/mona-logomark.png
-logomarkCredit:
+logoOnDark: ../logos/mona-on-dark.svg
+logoOnDarkCredit:
+  source: https://monawatches.com/
+  license: © Mona
+logomarkOnDark: ../logos/mona-logomark-on-dark.png
+logomarkOnDarkCredit:
   source: https://monawatches.com/
   license: © Mona
 origin: France

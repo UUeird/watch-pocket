@@ -3,6 +3,10 @@ logo: ../logos/mkii.png
 logoCredit:
   source: https://mkiiwatches.com/
   license: © MkII
+logoOnDark: ../logos/mkii-on-dark.png
+logoOnDarkCredit:
+  source: https://mkiiwatches.com/
+  license: © MkII
 origin: United States
 periods: [{ from: 2002 }]
 segment: mid-range

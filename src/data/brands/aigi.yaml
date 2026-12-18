@@ -3,6 +3,10 @@ logo: ../logos/aigi.png
 logoCredit:
   source: https://aigitime.com/
   license: © Aigi
+logoOnDark: ../logos/aigi-on-dark.png
+logoOnDarkCredit:
+  source: https://aigitime.com/
+  license: © Aigi
 origin: Norway
 periods: [{ from: 2017 }]
 segment: mid-range

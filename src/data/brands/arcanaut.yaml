@@ -7,6 +7,14 @@ logomark: ../logos/arcanaut-logomark.png
 logomarkCredit:
   source: https://arcanaut.watch/
   license: © Arcanaut
+logoOnDark: ../logos/arcanaut-on-dark.png
+logoOnDarkCredit:
+  source: https://arcanaut.watch/
+  license: © Arcanaut
+logomarkOnDark: ../logos/arcanaut-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://arcanaut.watch/
+  license: © Arcanaut
 origin: Denmark
 status: active
 segment: luxury

@@ -3,8 +3,12 @@ logo: ../logos/xeric.png
 logoCredit:
   source: https://www.xeric.com/
   license: © Xeric
-logomark: ../logos/xeric-logomark.png
-logomarkCredit:
+logoOnDark: ../logos/xeric-on-dark.png
+logoOnDarkCredit:
+  source: https://www.xeric.com/
+  license: © Xeric
+logomarkOnDark: ../logos/xeric-logomark-on-dark.png
+logomarkOnDarkCredit:
   source: https://www.xeric.com/
   license: © Xeric
 origin: United States

@@ -7,6 +7,14 @@ logomark: ../logos/traska-logomark.png
 logomarkCredit:
   source: https://www.traskawatch.com/
   license: © Traska
+logoOnDark: ../logos/traska-on-dark.png
+logoOnDarkCredit:
+  source: https://www.traskawatch.com/
+  license: © Traska
+logomarkOnDark: ../logos/traska-logomark-on-dark.png
+logomarkOnDarkCredit:
+  source: https://www.traskawatch.com/
+  license: © Traska
 origin: United States
 periods: [{ from: 2018 }]
 segment: mid-range

@@ -16,6 +16,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { chromium } from '@playwright/test';
 import { load } from '../lib/data.mjs';
+import { extensionOf, serializeSvg } from './site-page.mjs';
 
 // Brand ids to visit (all without a logo when none), and options for a retry of sites that failed:
 //   --out <file>  write the results there instead of scripts/out/site-logos.json
@@ -101,61 +102,6 @@ function findLogos() {
     return true;
   }).slice(0, 3);
 }
-
-// Runs in the page: an inline SVG as drawn, standalone. Colors from CSS are written in as attributes, <use> of a
-// symbol is replaced by the symbol's content, and the size it is drawn at is kept where it has no viewBox.
-async function serializeSvg(tag) {
-  const svg = document.querySelector(`[data-site-logo="${tag}"]`);
-  const copy = svg.cloneNode(true);
-  const originals = [svg, ...svg.querySelectorAll('*')];
-  const copies = [copy, ...copy.querySelectorAll('*')];
-  originals.forEach((el, i) => {
-    const style = getComputedStyle(el);
-    const target = copies[i];
-    for (const prop of ['fill', 'stroke', 'stroke-width', 'opacity', 'fill-opacity', 'stroke-opacity', 'fill-rule']) {
-      const value = style.getPropertyValue(prop);
-      if (value && !target.getAttribute(prop)) target.setAttribute(prop, value);
-    }
-    if (style.display === 'none') target.setAttribute('display', 'none');
-    target.removeAttribute('class');
-    target.removeAttribute('style');
-  });
-  for (const use of copy.querySelectorAll('use')) {
-    const ref = use.getAttribute('href') || use.getAttribute('xlink:href') || '';
-    const [file, id] = ref.split('#');
-    let symbol = null;
-    if (!file) symbol = document.getElementById(id);
-    else {
-      try {
-        const text = await (await fetch(new URL(file, location.href))).text();
-        symbol = new DOMParser().parseFromString(text, 'image/svg+xml').getElementById(id);
-      } catch {}
-    }
-    if (!symbol) continue;
-    const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-    for (const child of symbol.childNodes) group.appendChild(child.cloneNode(true));
-    if (!copy.getAttribute('viewBox') && symbol.getAttribute('viewBox')) copy.setAttribute('viewBox', symbol.getAttribute('viewBox'));
-    use.replaceWith(group);
-  }
-  const box = svg.getBoundingClientRect();
-  if (!copy.getAttribute('viewBox')) copy.setAttribute('viewBox', `0 0 ${box.width} ${box.height}`);
-  copy.setAttribute('width', String(Math.round(box.width * 4)));
-  copy.setAttribute('height', String(Math.round(box.height * 4)));
-  copy.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
-  copy.removeAttribute('data-site-logo');
-  for (const el of copy.querySelectorAll('[data-site-logo]')) el.removeAttribute('data-site-logo');
-  return new XMLSerializer().serializeToString(copy);
-}
-
-const extensionOf = (type, url) => {
-  if (/svg/.test(type)) return 'svg';
-  if (/png/.test(type)) return 'png';
-  if (/webp/.test(type)) return 'webp';
-  if (/jpe?g/.test(type)) return 'jpg';
-  if (/gif/.test(type)) return 'gif';
-  const match = /\.(svg|png|webp|jpe?g|gif)(\?|$)/i.exec(url);
-  return match ? match[1].toLowerCase().replace('jpeg', 'jpg') : null;
-};
 
 const results = [];
 const refused = [];

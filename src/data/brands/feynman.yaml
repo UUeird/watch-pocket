@@ -3,6 +3,10 @@ logo: ../logos/feynman.png
 logoCredit:
   source: https://feynman.watch/
   license: © Feynman
+logoOnDark: ../logos/feynman-on-dark.png
+logoOnDarkCredit:
+  source: https://feynman.watch/
+  license: © Feynman
 origin: Singapore
 status: active
 segment: mid-range

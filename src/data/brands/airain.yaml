@@ -3,6 +3,10 @@ logo: ../logos/airain.png
 logoCredit:
   source: https://www.airain.com/
   license: © Airain
+logoOnDark: ../logos/airain-on-dark.png
+logoOnDarkCredit:
+  source: https://www.airain.com/
+  license: © Airain
 periods: [{ from: 1934 }]
 segment: luxury
 makes: [mechanical-watches]
