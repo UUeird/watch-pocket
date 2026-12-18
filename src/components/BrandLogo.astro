@@ -18,18 +18,25 @@ interface Props {
   class?: string;
   alt?: string;
   loading?: 'lazy' | 'eager';
+  // Where the space has a background of its own (the brands grid's flags): a logo with a transparent background
+  // goes without its plate, with a glow behind it to stand out; one whose file brings a solid background, or that
+  // the brand sets on a color, keeps its plate.
+  bare?: boolean;
 }
 
-const { record, width, height, area, class: className, alt = '', loading = 'lazy' } = Astro.props;
+const { record, width, height, area, class: className, alt = '', loading = 'lazy', bare: wantBare } = Astro.props;
 const set = await logoSetOf(record);
 const picked = pickLogo(set, width, height);
 const logo = picked && logoReads(set, picked, width, height) ? picked : undefined;
 // The height to draw at to cover `area`, kept within the space.
 const heightFor = ({ width: w, height: h }: LogoFile, cover: number) => Math.round(Math.min(height, Math.max(10, Math.sqrt(cover / (w / h)))));
 const fill = logoFill(set, logo);
+const bare = wantBare && !set.background && !logo?.background;
+// The glow is white behind dark ink, and black behind a logo drawn mostly in white.
+const glow = logo?.onWhite === false ? 'dark' : 'light';
 ---
 
-<span class:list={['brand-logo-plate', className]} style={`background:${fill}`}>
+<span class:list={['brand-logo-plate', className, { bare }]} style={bare ? undefined : `background:${fill}`} data-glow={bare ? glow : undefined}>
   {
     logo ? (
       <img
@@ -59,5 +66,13 @@ const fill = logoFill(set, logo);
     width: 100%;
     height: 100%;
     object-fit: contain;
+  }
+
+  .bare[data-glow='light'] img {
+    filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 0 6px rgb(255 255 255 / 0.8));
+  }
+
+  .bare[data-glow='dark'] img {
+    filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 3px #000) drop-shadow(0 0 6px rgb(0 0 0 / 0.8));
   }
 </style>

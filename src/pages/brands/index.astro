@@ -106,7 +106,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
               data-flag={origin && flagId(origin)}
               title={origin}
             >
-              <BrandLogo record={brand} width={128} height={56} class="plate">
+              <BrandLogo record={brand} width={128} height={56} class="plate" bare>
                 <span class="monogram" aria-hidden="true">
                   {initials(brand.data.name)}
                 </span>
@@ -377,7 +377,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     outline: none;
   }
 
-  /* The logo on its fill (see src/lib/logo.ts), as large as the tile allows. */
+  /* The logo as large as the tile allows: on its fill (see src/lib/logo.ts) where its file brings a background, and
+     otherwise straight on the flag (see BrandLogo's `bare`). */
   .grid :global(.plate) {
     display: flex;
     align-items: center;
@@ -387,7 +388,10 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     padding: 4px 6px;
     box-sizing: border-box;
     border-radius: 4px;
-    /* A glow of the tile's color lifts the logo's plate off the flag. */
+  }
+
+  /* A glow of the tile's color lifts a logo's plate off the flag; a logo without one has a glow of its own. */
+  .grid :global(.plate:not(.bare)) {
     box-shadow: 0 0 10px 3px color-mix(in srgb, var(--surface) 85%, transparent);
   }
 
@@ -400,6 +404,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     height: 44px;
     font-family: Georgia, serif;
     font-size: 1rem;
+    background: var(--surface);
     letter-spacing: 0.04em;
     color: #6b6860;
     border: 1px solid #d4d0c6;
