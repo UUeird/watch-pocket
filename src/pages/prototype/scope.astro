@@ -72,6 +72,7 @@ const data = {
   <div class="proto" id="proto">
     <div class="inner" id="inner">
       <div class="levels" role="tablist" aria-label="Show" id="levels"></div>
+      <div class="panel">
     <div class="tools">
       <label class="find">
         <span class="visually-hidden">Find in this list</span>
@@ -84,6 +85,7 @@ const data = {
         <ul class="grid" id="grid"></ul>
       </div>
     </div>
+      </div>
     </div>
   </div>
 </Base>
@@ -331,7 +333,7 @@ const data = {
     min-height: 0;
     border: var(--ring) solid var(--c);
     border-radius: var(--r);
-    background: color-mix(in oklch, var(--c) 6%, transparent);
+    background: color-mix(in oklch, var(--c) 20%, var(--bg));
   }
 
   .proto .blade .blade {
@@ -359,7 +361,7 @@ const data = {
     gap: 10px;
     padding: 6px 12px 7px;
     border-radius: calc(var(--r) - var(--ring)) calc(var(--r) - var(--ring)) 0 0;
-    background: color-mix(in oklch, var(--c) 24%, var(--bg));
+    background: color-mix(in oklch, var(--c) 38%, var(--bg));
   }
 
   .proto .head .level {
@@ -387,7 +389,7 @@ const data = {
     flex: 1;
     flex-direction: column;
     min-height: 0;
-    padding: 10px;
+    padding: 12px;
   }
 
   @media (hover: hover) {
@@ -407,7 +409,7 @@ const data = {
     }
 
     .proto .body {
-      padding: 6px 0 0;
+      padding: 6px 4px 4px;
     }
 
     .proto .head {
@@ -415,48 +417,78 @@ const data = {
     }
   }
 
+  /* The level shown is a frame too: its own color fills the panel that holds the grid, and the levels under the
+     scope are folder tabs on that panel's top edge, each in its color. The open tab joins the panel. */
   .proto .inner {
+    --panel: color-mix(in oklch, var(--c) 24%, var(--bg));
     display: flex;
     flex: 1;
     flex-direction: column;
-    gap: 8px;
     min-height: 0;
   }
 
   .proto .levels {
+    position: relative;
+    z-index: 1;
     display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
+    gap: 4px;
+    margin-bottom: calc(-1 * 2px);
+    padding: 0 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
 
   .proto .tab {
     display: inline-flex;
+    flex: none;
     align-items: baseline;
     gap: 6px;
-    padding: 4px 12px;
+    padding: 6px 14px 7px;
     font: inherit;
     font-size: 0.875rem;
-    color: var(--muted);
-    background: none;
-    border: 1px solid var(--line);
-    border-radius: 999px;
+    color: color-mix(in oklch, var(--c) 70%, var(--text));
+    background: color-mix(in oklch, var(--c) 9%, var(--bg));
+    border: 2px solid color-mix(in oklch, var(--c) 35%, var(--bg));
+    border-bottom: 0;
+    border-radius: 10px 10px 0 0;
     cursor: pointer;
   }
 
   .proto .tab .n {
     font-size: 0.75rem;
     font-variant-numeric: tabular-nums;
+    opacity: 0.8;
   }
 
   .proto .tab[aria-selected='true'] {
     color: var(--text);
+    font-weight: 600;
+    background: color-mix(in oklch, var(--c) 24%, var(--bg));
     border-color: var(--c);
-    background: color-mix(in oklch, var(--c) 18%, transparent);
+    padding-bottom: 9px;
   }
 
   .proto .tab:disabled {
     opacity: 0.4;
     cursor: default;
+  }
+
+  .proto .panel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 0;
+    padding: 10px;
+    background: var(--panel);
+    border: 2px solid var(--c);
+    border-radius: 12px;
+  }
+
+  @media (max-width: 640px) {
+    .proto .panel {
+      padding: 8px 6px;
+    }
   }
 
   .proto .tools {
@@ -475,8 +507,8 @@ const data = {
     padding: 6px 10px;
     font: inherit;
     color: var(--text);
-    background: var(--surface);
-    border: 1px solid var(--line);
+    background: color-mix(in oklch, var(--c) 6%, var(--bg));
+    border: 1px solid color-mix(in oklch, var(--c) 35%, var(--bg));
     border-radius: 6px;
   }
 
@@ -515,8 +547,8 @@ const data = {
     box-sizing: border-box;
     color: var(--text);
     text-decoration: none;
-    background: var(--surface);
-    border: 1px solid var(--line);
+    background: color-mix(in oklch, var(--c) 10%, var(--bg));
+    border: 1px solid color-mix(in oklch, var(--c) 40%, var(--bg));
     border-radius: 6px;
   }
 
@@ -560,7 +592,9 @@ const data = {
   .proto .grid[data-level='references'] strong {
     font-size: 0.8125rem;
     font-variant-numeric: tabular-nums;
-    overflow-wrap: normal;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .proto .grid strong {
