@@ -1,4 +1,12 @@
 name: Trintec
+logo: ../logos/trintec.png
+logoCredit:
+  source: https://trintecwatches.com/
+  license: © Trintec
+logomark: ../logos/trintec-logomark.png
+logomarkCredit:
+  source: https://trintecwatches.com/
+  license: © Trintec
 periods: [{ from: 1984 }]
 segment: mid-range
 makes: [mechanical-watches]

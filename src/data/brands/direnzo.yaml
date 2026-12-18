@@ -1,4 +1,12 @@
 name: Direnzo
+logo: ../logos/direnzo.png
+logoCredit:
+  source: https://direnzowatches.com/
+  license: © Direnzo
+logomark: ../logos/direnzo-logomark.png
+logomarkCredit:
+  source: https://direnzowatches.com/
+  license: © Direnzo
 periods: [{ from: 2016 }]
 segment: mid-range
 makes: [mechanical-watches]

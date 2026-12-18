@@ -1,4 +1,12 @@
 name: Reservoir
+logo: ../logos/reservoir.svg
+logoCredit:
+  source: https://www.reservoir-watch.com/
+  license: © Reservoir
+logomark: ../logos/reservoir-logomark.svg
+logomarkCredit:
+  source: https://www.reservoir-watch.com/
+  license: © Reservoir
 origin: France
 periods: [{ from: 2017 }]
 segment: luxury
