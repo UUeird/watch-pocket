@@ -1,4 +1,8 @@
 name: Fred
+logo: ../logos/fred.png
+logoCredit:
+  source: https://commons.wikimedia.org/wiki/File:Fred_Joaillier_logo.png
+  license: Public domain
 origin: France
 periods: [{ from: 1936 }]
 segment: luxury

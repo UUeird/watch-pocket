@@ -1,4 +1,8 @@
 name: Caliper
+logo: ../logos/caliper.png
+logoCredit:
+  source: https://calipertimepieces.com/
+  license: © Caliper
 origin: Canada
 status: active
 website: https://calipertimepieces.com

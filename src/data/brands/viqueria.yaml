@@ -1,4 +1,12 @@
 name: Viqueria
+logo: ../logos/viqueria.png
+logoCredit:
+  source: https://www.viqueriawatches.com/
+  license: © Viqueria
+logomark: ../logos/viqueria-logomark.png
+logomarkCredit:
+  source: https://www.viqueriawatches.com/
+  license: © Viqueria
 origin: Italy
 periods: [{ from: 2017 }]
 segment: mid-range

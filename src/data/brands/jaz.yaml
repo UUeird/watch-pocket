@@ -1,4 +1,12 @@
 name: JAZ
+logo: ../logos/jaz.jpg
+logoCredit:
+  source: https://jaz.fr/
+  license: © JAZ
+logomark: ../logos/jaz-logomark.png
+logomarkCredit:
+  source: https://jaz.fr/
+  license: © JAZ
 periods: [{ from: 1919 }]
 segment: budget
 website: http://jaz.fr

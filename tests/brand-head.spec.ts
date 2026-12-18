@@ -9,9 +9,9 @@ test.describe("A brand page's head", () => {
   });
 
   test('puts its country beside its name when it has no logo', async ({ page }) => {
-    await page.goto('brands/fred/');
-    await expect(page.locator('.title-row .country-badge')).toHaveAccessibleName('Nation of origin: France');
-    await expect(page.locator('.lede .website-badge')).toHaveText(/fred\.com/);
+    await page.goto('brands/tourby/');
+    await expect(page.locator('.title-row .country-badge')).toHaveAccessibleName('Nation of origin: Germany');
+    await expect(page.locator('.lede .website-badge')).toHaveText(/tourbywatches\.com/);
   });
 
   test('lists what it makes as badges on its segment line', async ({ page }) => {

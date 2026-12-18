@@ -1,4 +1,8 @@
 name: Krayon
+logo: ../logos/krayon.svg
+logoCredit:
+  source: https://www.krayon.ch/
+  license: © Krayon
 status: active
 website: http://www.krayon.ch
 sources:

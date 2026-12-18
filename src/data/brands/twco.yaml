@@ -1,4 +1,12 @@
 name: TWCO
+logo: ../logos/twco.png
+logoCredit:
+  source: https://www.twcowatches.com/
+  license: © TWCO
+logomark: ../logos/twco-logomark.png
+logomarkCredit:
+  source: https://www.twcowatches.com/
+  license: © TWCO
 status: active
 segment: mid-range
 website: https://www.twcowatches.com

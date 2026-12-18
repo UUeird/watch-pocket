@@ -58,6 +58,23 @@ its candidates.
   fine. Recoloring or redrawing a mark is not.
 - Each file's origin goes in `logoCredit` or `logomarkCredit` (`source` is the Commons file page).
 
+## Logos from brands' own sites
+
+Where Commons has none, a logo may come from the brand's own website, credited `license: © <Brand>` with `source`
+the page it was on.
+
+- `find-site-logos.mjs`: the header logo of each brand with a website and no logo. `apply-site-logos.mjs` adds the
+  approved picks (`--from` takes another search's results).
+- `find-dark-logos.mjs`: for logos drawn in white, the brand's own dark version on the same site;
+  `apply-dark-logos.mjs` swaps it in and keeps the white one as `logoOnDark`. With `--any`, every logo on the given
+  sites, whatever its color.
+- `cut-logomarks.mjs`: cuts the symbol out of a logo, found automatically or from a box set by hand.
+
+**Sites that refuse a script** (a 403, a bot check, a page that never loads): run `find-site-logos.mjs --headed
+<ids>`, which opens them one at a time in a visible window of the installed Chrome, with Sam there to click through
+any check. Claude in Chrome, in Sam's own browser, also works. Don't use proxies or CAPTCHA solvers, and don't keep
+retrying a site that refuses.
+
 ## The scripts
 
 They run outside the repo build and only read the brand files.

@@ -1,4 +1,8 @@
 name: Aquadive
+logo: ../logos/aquadive.png
+logoCredit:
+  source: https://aquadive.com/
+  license: © Aquadive
 status: active
 segment: mid-range
 website: https://aquadive.com

@@ -1,4 +1,8 @@
 name: Tesouro
+logo: ../logos/tesouro.png
+logoCredit:
+  source: https://tesourotimepiece.com/
+  license: © Tesouro
 origin: United Kingdom
 status: active
 segment: mid-range
