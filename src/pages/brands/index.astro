@@ -6,7 +6,6 @@ import Filters from '../../components/Filters.astro';
 import Base from '../../layouts/Base.astro';
 import { brandStatus, controlNames, href, initials, label, loadCatalog } from '../../lib/catalog';
 import { measuresOf, metrics } from '../../lib/metrics';
-import { segmentEmoji } from '../../lib/segments';
 
 const catalog = await loadCatalog(Astro.request);
 const { brands, linesOf, brandControl } = catalog;
@@ -109,15 +108,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                 </span>
               </BrandLogo>
               <div class="foot">
-                {(origin || segment) && (
+                {origin && (
                   <div class="marks">
-                    {origin && <FlagBadge country={origin} />}
-                    {segment && (
-                      <span class="segment" title={`Segment: ${label(segment)}`}>
-                        <span aria-hidden="true">{segmentEmoji[segment]}</span>
-                        <span class="visually-hidden">Segment: {label(segment)}</span>
-                      </span>
-                    )}
+                    <FlagBadge country={origin} />
                   </div>
                 )}
                 <div class="text">
@@ -340,7 +333,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     }
   }
 
-  /* A tile: the logo across the top, then the brand's flag and segment stacked at the left of its name.
+  /* A tile: the logo across the top, then the brand's flag at the left of its name.
      The name's link covers the whole tile; the flag is a button of its own, so it sits above that link. */
   .grid li {
     position: relative;
@@ -407,9 +400,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   .marks {
     flex: none;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 3px;
     width: 30px;
   }
 
@@ -417,11 +407,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     z-index: 1;
     padding: 0 5px;
     font-size: 0.875rem;
-  }
-
-  .segment {
-    font-size: 0.9375rem;
-    line-height: 1.2;
   }
 
   .text {
