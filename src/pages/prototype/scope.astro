@@ -131,6 +131,7 @@ const data = {
   // State: the deepest item picked, and the level shown under it. Kept in the URL, so Back works.
   let scope: [Level, string] | undefined;
   let shown: Level = 'brands';
+  let leaf = false;
   const read = () => {
     const [, at, show] = location.hash.match(/^#(?:([a-z]+:[^/]+)\/)?([a-z]+)?$/) ?? [];
     const [level, id] = at ? (decodeURIComponent(at).split(':') as [Level, string]) : [];
@@ -138,6 +139,10 @@ const data = {
     const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
     // With nothing picked, it opens on brands, the level most people start from.
     shown = below.includes(show as Level) ? (show as Level) : !scope ? 'brands' : (below.find((next) => count(next) > 0) ?? below[0]);
+    // An item with nothing under it (a reference, or a brand with no lines yet) opens as its own frame, showing its
+    // page in place of a grid, so the nesting stays around it.
+    leaf = !!scope && below.every((next) => count(next) === 0);
+    if (leaf) shown = scope![0];
   };
   const go = (next: [Level, string] | undefined, level?: Level) => {
     const at = next ? `${next[0]}:${encodeURIComponent(next[1])}/` : '';
@@ -160,6 +165,59 @@ const data = {
   const counter = document.getElementById('count')!;
   const scroller = document.getElementById('scroller')!;
 
+  // A group's or brand's info, for now taken from its own page: everything on it but the breadcrumb and the lists the
+  // grid already shows. The page's styles come along. Its scripts don't (photo cycling, the timeline's controls).
+  const infoCache = new Map<string, Promise<HTMLElement>>();
+  const stylesHad = new Set([...document.head.querySelectorAll('style, link[rel="stylesheet"]')].map((node) => node.getAttribute('data-vite-dev-id') ?? node.getAttribute('href') ?? node.textContent));
+  const shownByGrid = ['Product lines', 'Brands', 'Companies owned'];
+  const loadInfo = (url: string) => {
+    if (!infoCache.has(url)) {
+      infoCache.set(
+        url,
+        fetch(url)
+          .then((response) => response.text())
+          .then((html) => {
+            const page = new DOMParser().parseFromString(html, 'text/html');
+            for (const node of page.head.querySelectorAll('style, link[rel="stylesheet"]')) {
+              const key = node.getAttribute('data-vite-dev-id') ?? node.getAttribute('href') ?? node.textContent;
+              if (stylesHad.has(key)) continue;
+              stylesHad.add(key);
+              document.head.append(document.importNode(node, true));
+            }
+            const main = page.querySelector('main')!;
+            main.querySelector('nav.crumbs')?.remove();
+            for (const heading of [...main.querySelectorAll('h2')]) {
+              if (!shownByGrid.includes(heading.textContent!.trim())) continue;
+              let next = heading.nextElementSibling;
+              while (next && next.tagName !== 'H2') {
+                const after = next.nextElementSibling;
+                next.remove();
+                next = after;
+              }
+              heading.remove();
+            }
+            const box = document.createElement('div');
+            box.append(...[...main.childNodes].map((node) => document.importNode(node, true)));
+            return box;
+          }),
+      );
+    }
+    return infoCache.get(url)!.then((box) => box.cloneNode(true) as HTMLElement);
+  };
+  // On phones the sidebar folds into a bar above the grid that opens on a tap.
+  const wide = matchMedia('(min-width: 641px)');
+  function infoPanel(item: Item, whole = false) {
+    const body = el('div', { className: 'info-body', textContent: 'Loading…' });
+    const toggle = el('button', { type: 'button', className: 'info-toggle', textContent: `About ${item.name}` });
+    const aside = el('aside', { className: `info${wide.matches || whole ? ' open' : ''}`, ariaLabel: `About ${item.name}` }, [toggle, body]);
+    toggle.addEventListener('click', () => aside.classList.toggle('open'));
+    loadInfo(item.href).then(
+      (box) => body.replaceChildren(...box.childNodes),
+      () => (body.textContent = 'Could not load this page.'),
+    );
+    return aside;
+  }
+
   // The blades: one colored frame for each level picked, each holding the next, with the grid's panel inside the
   // innermost. Their heads are folder tabs side by side in one row above the frames, each dropping down through the
   // outer frames' edges into its own frame, so a frame and its tab read as one shape. The level tabs for the grid
@@ -174,7 +232,7 @@ const data = {
     // Levels between the scope and the one shown keep their frames too (all of Apple's lines, holding all their
     // models, holding the references), so the nesting never skips a level the grid reaches through.
     const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
-    between = below.slice(0, below.indexOf(shown));
+    between = leaf ? [] : below.slice(0, below.indexOf(shown));
     proto.style.setProperty('--depth', String(depth + between.length));
     const heads: Node[] = [];
     if (chain.length) {
@@ -187,6 +245,12 @@ const data = {
     }
     let holder: HTMLElement = proto;
     let outer: HTMLElement | undefined;
+    // The deepest group or brand picked shows its info in a sidebar inside its own frame, beside what it holds.
+    let infoAt = -1;
+    chain.forEach(([level], index) => {
+      if (level === 'groups' || level === 'brands') infoAt = index;
+    });
+    if (leaf) infoAt = chain.length - 1;
     chain.forEach(([level, item], index) => {
       const name = el('a', { href: '#', className: 'name', textContent: item.name, title: `Show everything in ${item.name}` });
       name.addEventListener('click', (event) => {
@@ -206,6 +270,15 @@ const data = {
       if (outer) holder.append(frame);
       else outer = frame;
       holder = frame;
+      if (index === infoAt && leaf) {
+        frame.classList.add('info-only');
+        frame.append(infoPanel(item, true));
+      } else if (index === infoAt) {
+        const nest = el('div', { className: 'nest' });
+        frame.classList.add('has-info');
+        frame.append(infoPanel(item), nest);
+        holder = nest;
+      }
     });
     for (const level of between) {
       const frame = el('section', { className: 'frame' });
@@ -214,8 +287,8 @@ const data = {
       else outer = frame;
       holder = frame;
     }
-    row.replaceChildren(...heads, tabs);
-    holder.append(panel);
+    row.replaceChildren(...heads, ...(leaf ? [] : [tabs]));
+    if (!leaf) holder.append(panel);
     proto.replaceChildren(row, outer ?? panel);
     panel.dataset.level = shown;
     grid.dataset.level = shown;
@@ -270,23 +343,22 @@ const data = {
       : item.photo
         ? el('span', { className: 'art photo' }, [el('img', { src: item.photo, alt: '', loading: 'lazy', referrerPolicy: 'no-referrer' })])
         : el('span', { className: 'art none', textContent: item.name.slice(0, 2) });
-    // A tile with nothing under it (a brand with no lines yet) opens its page instead.
-    const opens = !next || n === 0;
-    const link = el('a', { href: opens ? item.href : '#', className: 'tile' }, [
+    // Every tile opens in place; its real page stays the link, for a new tab.
+    const link = el('a', { href: item.href, className: 'tile' }, [
       art,
       el('strong', { textContent: item.name }),
       el('span', { className: 'meta', textContent: [item.sub, context(level, item), n ? `${n} ${names[next][n === 1 ? 0 : 1].toLowerCase()}` : ''].filter(Boolean).join(' · ') }),
     ]);
-    if (!opens) {
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        go(passThrough([level, item.id]));
-      });
-    }
+    link.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+      event.preventDefault();
+      go(passThrough([level, item.id]));
+    });
     return el('li', {}, [link]);
   }
 
   function drawGrid() {
+    if (leaf) return;
     const q = find.value.trim().toLowerCase();
     let items = data[shown].filter((item) => under(shown, item, scope));
     if (shown === 'groups' && !scope) items = [...items, { ...independent, name: 'Independent brands' }];
@@ -359,6 +431,7 @@ const data = {
     display: flex;
     flex: 1;
     flex-direction: column;
+    min-width: 0;
     min-height: 0;
     padding: var(--g);
     background: color-mix(in oklch, var(--c) 22%, var(--bg));
@@ -501,6 +574,78 @@ const data = {
     cursor: default;
   }
 
+  /* The sidebar: the picked group's or brand's own page, beside the frames and grid it holds. */
+  .proto .frame.has-info {
+    flex-direction: row;
+    gap: var(--g);
+  }
+
+  .proto .nest {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .proto .info {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    width: 320px;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .proto .info-toggle {
+    display: none;
+  }
+
+  .proto .info-body {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    padding: 10px 12px 16px 8px;
+    font-size: 0.875rem;
+    scrollbar-width: thin;
+  }
+
+  .proto .info-body h1 {
+    margin: 8px 0 4px;
+    font-size: 1.5rem;
+  }
+
+  .proto .info-body h2 {
+    margin: 20px 0 6px;
+    font-size: 1rem;
+  }
+
+  .proto .info-body .table-wrap,
+  .proto .info-body table {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .proto .info-body img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* An item with nothing under it: its page fills its frame. */
+  .proto .frame.info-only .info {
+    flex: 1;
+    width: auto;
+  }
+
+  .proto .frame.info-only .info-body {
+    padding: 12px 20px 24px;
+    max-height: none;
+  }
+
+  .proto .frame.info-only .info-toggle {
+    display: none;
+  }
+
   /* After the tabs' own rules, so the drop wins. */
   .proto .btab,
   .proto .tab[aria-selected='true'] {
@@ -569,6 +714,54 @@ const data = {
 
     .proto .frame {
       border-radius: 10px;
+    }
+
+    .proto .frame.has-info {
+      flex-direction: column;
+    }
+
+    .proto .info {
+      width: auto;
+    }
+
+    .proto .frame.info-only .info-body {
+      padding: 8px 10px 16px;
+    }
+
+    /* The pages' own layouts assume the whole width; keep their columns inside the frame. */
+    .proto .info-body .head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .proto .info-toggle {
+      display: block;
+      padding: 6px 8px;
+      font: inherit;
+      font-size: 0.875rem;
+      text-align: left;
+      color: var(--text);
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .proto .info-toggle::after {
+      content: ' ▾';
+      color: var(--muted);
+    }
+
+    .proto .info.open .info-toggle::after {
+      content: ' ▴';
+    }
+
+    .proto .info-body {
+      display: none;
+      max-height: 45vh;
+      padding: 0 8px 12px;
+    }
+
+    .proto .info.open .info-body {
+      display: block;
     }
 
     .proto .panel {
