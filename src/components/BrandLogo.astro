@@ -68,14 +68,14 @@ const glow = logo?.onWhite === false ? 'dark' : 'light';
     object-fit: contain;
   }
 
-  /* A thin outline traced around the logo's own shapes, from four sharp shadows, one to each side: white around dark
-     ink, black around a logo drawn mostly in white. */
+  /* A thin outline traced around the logo's own shapes, from four sharp shadows, one to each side, half see-through so
+     thin lettering isn't blown out: white around dark ink, black around a logo drawn mostly in white. */
   .bare img {
-    --edge: #fff;
+    --edge: rgb(255 255 255 / 0.55);
     filter: drop-shadow(1px 0 0 var(--edge)) drop-shadow(-1px 0 0 var(--edge)) drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 -1px 0 var(--edge));
   }
 
   .bare[data-glow='dark'] img {
-    --edge: #000;
+    --edge: rgb(0 0 0 / 0.55);
   }
 </style>
