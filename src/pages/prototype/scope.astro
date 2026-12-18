@@ -60,13 +60,19 @@ const modelFacts = (model: Model) => {
   };
 };
 
+import { countries } from '../../lib/countries';
 import movementIcon from '../../icons/makes/movements.svg?raw';
+
+// The countries brands come from, for the Country chip, with their flags and how many brands each.
+const countryList = [...new Set(brands.map((brand) => brand.data.origin).filter((origin) => origin !== undefined))]
+  .map((name) => ({ name, flag: (countries[name] as { flag?: string }).flag ?? '', count: brands.filter((brand) => brand.data.origin === name).length }))
+  .sort((a, b) => a.name.localeCompare(b.name));
 
 const data = {
   // Drawn for a calibre with no photo of its own.
   movementIcon,
   groups: await Promise.all(groups.filter((group) => !group.data.dissolved).map(async (group) => ({ id: group.id, name: group.data.name, logo: await logoOf(group), href: href(`/ownership-groups/${group.id}/`) }))),
-  brands: await Promise.all(brands.map(async (brand) => ({ id: brand.id, name: brand.data.name, group: topGroup(brand), logo: await logoOf(brand), href: href(`/brands/${brand.id}/`) }))),
+  brands: await Promise.all(brands.map(async (brand) => ({ id: brand.id, name: brand.data.name, group: topGroup(brand), country: brand.data.origin, logo: await logoOf(brand), href: href(`/brands/${brand.id}/`) }))),
   lines: await Promise.all(
     lines.map(async (line) => {
       const brandName = brandsById.get(line.data.brand.id)!.data.name;
@@ -121,6 +127,16 @@ const data = {
     </div>
       <div class="panel" id="panel">
     <div class="tools">
+      <span class="country-chip" id="country-chip">
+        <label>
+          <span class="visually-hidden">Brands from</span>
+          <select id="country">
+            <option value="">All countries</option>
+            {countryList.map(({ name, flag, count }) => <option value={name}>{`${flag} ${name} (${count})`}</option>)}
+          </select>
+        </label>
+        <button type="button" class="clear" id="country-clear" title="Show every country">×</button>
+      </span>
       <label class="find">
         <span class="visually-hidden">Find in this list</span>
         <input type="search" id="find" placeholder="Find in this list" autocomplete="off" />
@@ -145,7 +161,7 @@ const data = {
   import { wireFoundingChart } from '../../lib/founding-chart-ui';
   import { wireTimeline } from '../../lib/timeline-ui';
 
-  type Item = { id: string; name: string; href: string; logo?: { src: string; fill: string }; photo?: string; sub?: string; facts?: Facts; group?: string; brand?: string; line?: string; model?: string };
+  type Item = { id: string; name: string; href: string; logo?: { src: string; fill: string }; photo?: string; sub?: string; facts?: Facts; country?: string; group?: string; brand?: string; line?: string; model?: string };
   type Link = { label: string; href: string };
   type Facts = { parts: string[]; description?: string; website?: Link; sources: Link[] };
   type Level = 'groups' | 'brands' | 'lines' | 'models' | 'references' | 'movements';
@@ -200,7 +216,11 @@ const data = {
   let compare = false;
   let chartsOf: Item | undefined;
   const read = () => {
-    const [, at, show] = location.hash.match(/^#(?:([a-z]+:[^/]+)\/)?([a-z]+)?$/) ?? [];
+    const [path, query = ''] = location.hash.slice(1).split('?');
+    country = new URLSearchParams(query).get('country') ?? '';
+    groupsIn = new Set(data.brands.filter((brand) => brand.country === country).map((brand) => brand.group ?? independent.id));
+    const [, at, show] = path.match(/^(?:([a-z]+:[^/]+)\/)?([a-z]+)?$/) ?? [];
+    showToken = show ?? '';
     const [level, id] = at ? (decodeURIComponent(at).split(':') as [Level, string]) : [];
     scope = level && id && byId[level]?.has(id) ? [level, id] : undefined;
     const below = belowOf(scope?.[0]);
@@ -215,9 +235,30 @@ const data = {
   };
   const go = (next: [Level, string] | undefined, level?: Level | 'charts' | 'compare') => {
     const at = next ? `${next[0]}:${encodeURIComponent(next[1])}/` : '';
-    location.hash = `${at}${level ?? ''}`;
+    location.hash = `${at}${level ?? ''}${country ? `?country=${encodeURIComponent(country)}` : ''}`;
   };
-  const count = (level: Level, at = scope) => (level === 'groups' && !at ? data.groups.length + 1 : data[level].filter((item) => under(level, item, at)).length);
+  // The Country chip: brands from one country, and everything under them; groups holding any. It stays on as you go
+  // in and out, and is kept in the URL with the rest.
+  let country = '';
+  let groupsIn = new Set<string>();
+  let showToken = '';
+  const brandIdOf = (level: Level, item: Item): string | undefined => {
+    if (level === 'brands') return item.id;
+    const up = parentOf(level, item);
+    return up && up[0] !== 'groups' ? brandIdOf(up[0], byId[up[0]].get(up[1])!) : undefined;
+  };
+  const passes = (level: Level, item: Item) => {
+    if (!country) return true;
+    if (level === 'groups') return groupsIn.has(item.id);
+    const brand = brandIdOf(level, item);
+    return !!brand && byId.brands.get(brand)!.country === country;
+  };
+  // What a level holds under a scope, as the country allows; with nothing picked, groups end with the independents.
+  const listOf = (level: Level, at = scope) => {
+    const items = data[level].filter((item) => under(level, item, at) && passes(level, item));
+    return level === 'groups' && !at && passes('groups', independent) ? [...items, { ...independent, name: 'Independent brands' }] : items;
+  };
+  const count = (level: Level, at = scope) => listOf(level, at).length;
 
   const el = (tag: string, props: Record<string, unknown> = {}, children: (Node | string | null | undefined)[] = []) => {
     const node = Object.assign(document.createElement(tag), props);
@@ -499,7 +540,7 @@ const data = {
   const childLevel = (level: Level): Level | undefined => (level === 'movements' ? undefined : levels[levels.indexOf(level) + 1]);
   const childCount = (level: Level, item: Item) => {
     const next = childLevel(level);
-    return next ? data[next].filter((child) => under(next, child, [level, item.id])).length : 0;
+    return next ? listOf(next, [level, item.id]).length : 0;
   };
 
   // Opening a tile passes through any level below it that holds just one item (Apple's one line), so the grid never
@@ -541,8 +582,7 @@ const data = {
   function drawGrid() {
     if (leaf || charts || compare) return;
     const q = find.value.trim().toLowerCase();
-    let items = data[shown].filter((item) => under(shown, item, scope));
-    if (shown === 'groups' && !scope) items = [...items, { ...independent, name: 'Independent brands' }];
+    let items = listOf(shown);
     const total = items.length;
     if (q) items = items.filter((item) => item.name.toLowerCase().includes(q));
     // Long lists draw in pages as the grid scrolls, so the first paint is quick.
@@ -563,6 +603,7 @@ const data = {
   const draw = () => {
     read();
     drawPath();
+    drawChip();
     drawTabs();
     drawCharts();
     drawGrid();
@@ -586,6 +627,20 @@ const data = {
     draw();
   });
   find.addEventListener('input', drawGrid);
+  const countrySelect = document.getElementById('country') as HTMLSelectElement;
+  const chip = document.getElementById('country-chip')!;
+  const setCountry = (value: string) => {
+    country = value;
+    go(scope, (showToken || undefined) as Level | undefined);
+  };
+  countrySelect.addEventListener('change', () => setCountry(countrySelect.value));
+  document.getElementById('country-clear')!.addEventListener('click', () => setCountry(''));
+  const drawChip = () => {
+    countrySelect.value = country;
+    chip.classList.toggle('on', !!country);
+    // Inside one brand every item shares its country, so the chip only shows above brands, or while it's on.
+    chip.hidden = !country && !!scope && scope[0] !== 'groups';
+  };
   draw();
 
   // The grid fills the window under the scope bar and scrolls on its own, as on Brands.
@@ -883,6 +938,53 @@ const data = {
     opacity: 0.7;
   }
 
+  .proto .country-chip {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    border: 1px solid color-mix(in oklch, var(--c) 35%, var(--bg));
+    border-radius: 999px;
+    background: color-mix(in oklch, var(--c) 6%, var(--bg));
+  }
+
+  .proto .country-chip select {
+    max-width: 190px;
+    padding: 6px 4px 6px 12px;
+    font: inherit;
+    font-size: 0.875rem;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .proto .country-chip .clear {
+    display: none;
+    padding: 0 10px 0 2px;
+    font: inherit;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .proto .country-chip[hidden] {
+    display: none;
+  }
+
+  .proto .country-chip.on {
+    border-color: var(--accent);
+    background: color-mix(in oklch, var(--accent) 16%, var(--bg));
+  }
+
+  .proto .country-chip.on select {
+    color: var(--text);
+  }
+
+  .proto .country-chip.on .clear {
+    display: block;
+  }
+
   .proto .facts-strip {
     flex: none;
     padding: 6px 8px 3px;
@@ -984,8 +1086,23 @@ const data = {
 
     .proto .levels {
       gap: 3px;
-      /* Up by the open tab's step, which phones don't need: the bands above already show the levels. */
-      margin: calc(3px - var(--depth) * var(--step)) 0 0 calc(var(--depth) * var(--step) + 4px);
+      /* Up by the open tab's step, which phones don't need: the bands above already show the levels. The row
+         scrolls sideways when its tabs don't fit; its padding holds the open tab's drop, so the scroll doesn't clip it. */
+      --hold: calc(var(--depth) * var(--step) + var(--ring));
+      margin: calc(3px - var(--depth) * var(--step)) 0 calc(-1 * var(--hold)) calc(var(--depth) * var(--step) + 4px);
+      padding: 0 8px var(--hold) 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .proto .tools {
+      flex-wrap: wrap;
+      gap: 6px 8px;
+    }
+
+    .proto .tools .find {
+      flex-basis: 100%;
+      order: 3;
     }
 
     .proto .tab {
