@@ -539,9 +539,6 @@ references:
       - src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-hero-240909_big.jpg.large.jpg
         page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
         view: side
-      - src: https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-profile-240909_big.jpg.large.jpg
-        page: https://www.apple.com/newsroom/2024/09/introducing-apple-watch-series-10/
-        view: caseback
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 42
     metals: [aluminum]
@@ -605,9 +602,6 @@ references:
       - src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-hero-250909_big.jpg.large.jpg
         page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
         view: side
-      - src: https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-back-250909_big.jpg.large.jpg
-        page: https://www.apple.com/newsroom/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/
-        view: caseback
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 42
     metals: [aluminum]
@@ -681,10 +675,6 @@ references:
       src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Natural-Titanium-with-Milanese-Loop-260909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
       view: three-quarter-right
-    officialAngles:
-      - src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-2up-260909_big.jpg.large.jpg
-        page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
-        view: caseback
     periods: [{ from: 2026 }]
     caseSize: 42
     metals: [titanium]
@@ -723,10 +713,6 @@ references:
       src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-Natural-Titanium-with-Milanese-Loop-260909_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
       view: three-quarter-right
-    officialAngles:
-      - src: https://www.apple.com/newsroom/images/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/article/Apple-Watch-Series-12-2up-260909_big.jpg.large.jpg
-        page: https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/
-        view: caseback
     periods: [{ from: 2026 }]
     caseSize: 46
     metals: [titanium]

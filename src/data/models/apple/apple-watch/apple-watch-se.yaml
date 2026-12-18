@@ -36,10 +36,6 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/lifestyle/Apple-Watch-SE-aluminum-silver-220907_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
       view: three-quarter-right
-    officialAngles:
-      - src: https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-SE-back-aluminum-stardust-220907_inline.jpg.large.jpg
-        page: https://www.apple.com/newsroom/2022/09/apple-reveals-apple-watch-series-8-and-the-new-apple-watch-se/
-        view: caseback
     periods: [{ from: 2022, to: 2025 }]
     caseSize: 40
     metals: [aluminum]
