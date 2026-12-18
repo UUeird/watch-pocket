@@ -1,0 +1,339 @@
+---
+// The site's navigation (src/lib/frames.ts): the page's content inside the nested frames of what holds it, each in its
+// level's color, with a tab for every frame standing on its own edge and the open frame's views beside them. It is
+// breadcrumb, section nav and layout in one. The slot is what the open tab shows, or the item itself where it has nothing
+// under it.
+import { href, loadCatalog } from '../lib/catalog';
+import { framesFor, levelNames, type Place, type View } from '../lib/frames';
+import CountryChip from './CountryChip.astro';
+import FrameNest from './FrameNest.astro';
+
+interface Props {
+  place?: Place;
+  open?: View;
+}
+
+const { place, open } = Astro.props;
+const { heads, between, tabs, sidebar } = framesFor(await loadCatalog(Astro.request), place, open);
+const levels = [...heads.map((head) => head.level), ...between];
+const indexOf = (level: Place['level']) => heads.findLastIndex((head) => head.level === level);
+const aside = sidebar && { place: sidebar, at: indexOf(sidebar.level), subject: sidebar === place };
+const facts = open && place && (place.level === 'lines' || place.level === 'models') ? { place, at: heads.length - 1 } : undefined;
+// The way back out to everything, from any depth.
+const all = heads.length > 0 && { groups: '/ownership-groups/', countries: '/countries/' }[heads[0].level as string];
+const openTab = tabs.find((tab) => tab.open);
+// On the founding chart, which draws every brand, the chip narrows by brand.
+const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab) => tab.view === 'brands')!.countries : undefined);
+---
+
+<div class:list={['frames', { 'with-info': aside }]} data-frames style={`--info-at:${(aside?.at ?? 0) + 1};--depth:${levels.length}`}>
+  <nav class="row" aria-label="Catalog">
+    {heads.length > 0 && <a class="all" href={href(all || '/brands/')}>‹ All</a>}
+    {
+      heads.map((head, index) => (
+        <span class="head" data-level={head.level} style={`--i:${index}`}>
+          <span class="level">{levelNames[head.level]}</span>
+          <a class="name" href={head.href} title={head.name} aria-current={index === heads.length - 1 ? (Astro.url.pathname === head.href ? 'page' : 'true') : undefined}>
+            {head.name}
+          </a>
+        </span>
+      ))
+    }
+    {
+      tabs.length > 0 && (
+        <div class="tabs">
+          {tabs.map((tab) => (
+            <a
+              class:list={['tab', { open: tab.open }]}
+              data-level={tab.view}
+              style={`--i:${tab.depth}`}
+              href={tab.href}
+              aria-current={tab.open ? 'page' : undefined}
+              data-total={tab.count}
+              data-countries={tab.countries && JSON.stringify(tab.countries)}
+            >
+              {tab.name}
+              {tab.count !== undefined && <span class="n">{tab.count.toLocaleString('en-US')}</span>}
+            </a>
+          ))}
+        </div>
+      )
+    }
+    {chip && <CountryChip countries={chip} />}
+  </nav>
+  <FrameNest levels={levels} panel={open} sidebar={aside} facts={facts}>
+    <slot />
+  </FrameNest>
+</div>
+
+<style is:global>
+  /* One color per level, worn by its frame and its tab. */
+  [data-level='groups'] { --c: oklch(0.7 0.12 300); }
+  [data-level='brands'] { --c: oklch(0.72 0.1 235); }
+  [data-level='lines'] { --c: oklch(0.75 0.11 160); }
+  [data-level='models'] { --c: oklch(0.79 0.11 80); }
+  [data-level='references'],
+  [data-level='compare'] { --c: oklch(0.72 0.12 30); }
+  [data-level='movements'] { --c: oklch(0.74 0.12 350); }
+  [data-level='countries'] { --c: oklch(0.76 0.09 195); }
+  [data-level='charts'] { --c: oklch(0.8 0.03 90); }
+
+  /* The frames fill the window under the header, and only their contents scroll. On a window too short for that they
+     keep a usable height and the page scrolls. */
+  body:has([data-frames]) {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    min-height: 440px;
+  }
+
+  body:has([data-frames]) > header {
+    flex: none;
+    width: 100%;
+  }
+
+  body:has([data-frames]) > main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    width: 100%;
+    min-height: 0;
+    padding-top: 10px;
+    padding-bottom: 12px;
+  }
+
+  /* Moving between levels fades from one set of frames to the next rather than blinking. */
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+      navigation: auto;
+    }
+
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+      animation-duration: 0.14s;
+    }
+  }
+</style>
+
+<style>
+  /* Each frame wears its color as a 2px ring and a tint over its whole inside; frames sit 4px apart, so every outer
+     level shows as a thin band around the inner ones. */
+  .frames {
+    --ring: 2px;
+    --g: 4px;
+    --step: calc(var(--ring) + var(--g));
+    --tab-h: 30px;
+    --info-w: 320px;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .row {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+    padding: 0 16px;
+  }
+
+  /* Above the filters and the grid while the Country chip's menu is open over them. */
+  .row:has([aria-expanded='true']) {
+    z-index: 12;
+  }
+
+  /* With a sidebar, the tabs keep to the width over the grid; long names shorten. */
+  .with-info .row {
+    padding-right: calc(var(--info-w) + var(--g) + var(--step) * var(--info-at) + 16px);
+  }
+
+  .all {
+    display: flex;
+    flex: none;
+    align-items: center;
+    height: var(--tab-h);
+    padding: 0 6px;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    text-decoration: none;
+  }
+
+  .tabs {
+    display: flex;
+    flex: none;
+    align-items: flex-start;
+    gap: 4px;
+    margin-left: 6px;
+  }
+
+  .all + .tabs,
+  .tabs:first-child {
+    margin-left: 0;
+  }
+
+  /* A tab stands the same short height above its own frame's edge, so the tabs step down a band per level. One that
+     belongs to a frame reaches through that edge and takes the frame's fill, so it joins it with no seam; one behind
+     the open tab stands on the edge, which runs on under it. */
+  .head,
+  .tab {
+    --sink: calc(var(--i, 0) * var(--step));
+    display: flex;
+    align-items: center;
+    height: var(--tab-h);
+    margin-top: var(--sink);
+    margin-bottom: calc(-1 * var(--sink));
+    padding: 0 12px;
+    border: var(--ring) solid var(--c);
+    border-bottom: 0;
+    border-radius: 10px 10px 0 0;
+  }
+
+  .head,
+  .tab.open {
+    height: calc(var(--tab-h) + var(--ring));
+    margin-bottom: calc(-1 * (var(--sink) + var(--ring)));
+    padding-bottom: var(--ring);
+  }
+
+  .head {
+    flex: 0 1 auto;
+    gap: 8px;
+    min-width: 0;
+    background: color-mix(in oklch, var(--c) 22%, var(--bg));
+  }
+
+  .level {
+    flex: none;
+    color: var(--c);
+    font-size: 0.6875rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .name {
+    overflow: hidden;
+    color: var(--text);
+    font-weight: 600;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .tab {
+    flex: none;
+    gap: 6px;
+    color: color-mix(in oklch, var(--c) 70%, var(--text));
+    font-size: 0.875rem;
+    text-decoration: none;
+    background: color-mix(in oklch, var(--c) 9%, var(--bg));
+    border-color: color-mix(in oklch, var(--c) 35%, var(--bg));
+  }
+
+  .tab.open {
+    color: var(--text);
+    font-weight: 600;
+    background: color-mix(in oklch, var(--c) 26%, var(--bg));
+    border-color: var(--c);
+  }
+
+  .tab .n {
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    opacity: 0.8;
+  }
+
+  @media (hover: hover) {
+    .name:hover,
+    .all:hover {
+      color: var(--c, var(--accent));
+    }
+
+    .tab:not(.open):hover {
+      background: color-mix(in oklch, var(--c) 18%, var(--bg));
+    }
+  }
+
+  .name:focus-visible,
+  .all:focus-visible,
+  .tab:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: -2px;
+  }
+
+  /* Phones: the nesting runs down the page. The frames' tabs stack as bands, each as wide as its frame, then the
+     views, the open one dropping into the panel; the frames keep only a 2px band at each side. */
+  @media (max-width: 640px) {
+    .frames {
+      --g: 2px;
+    }
+
+    .row,
+    .with-info .row {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 3px;
+      padding: 0;
+    }
+
+    .head {
+      height: var(--tab-h);
+      margin: 0 calc(var(--i) * var(--step));
+      padding-bottom: 0;
+      border-bottom: var(--ring) solid var(--c);
+      border-radius: 8px;
+    }
+
+    .all {
+      height: auto;
+      padding: 0 0 4px;
+    }
+
+    /* Up by the open tab's step, which phones don't need: the bands above already show the levels. The row scrolls
+       sideways when its tabs don't fit; its padding holds the open tab's drop, so the scroll doesn't clip it. */
+    .tabs {
+      --hold: calc(var(--depth) * var(--step) + var(--ring));
+      order: 1;
+      gap: 3px;
+      margin: calc(3px - var(--depth) * var(--step)) 0 calc(-1 * var(--hold)) calc(var(--depth) * var(--step) + 4px) !important;
+      padding: 0 8px var(--hold) 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tab {
+      gap: 4px;
+      padding-inline: 7px;
+      font-size: 0.75rem;
+    }
+
+    .tab:not(.open) .n {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  import { activeCountry, carryCountry } from '../lib/country-filter';
+
+  // The tabs count what the Country chip leaves, and every link keeps its country.
+  const tabs = [...document.querySelectorAll<HTMLElement>('[data-frames] .tab[data-countries]')];
+  const draw = () => {
+    const country = activeCountry();
+    for (const tab of tabs) {
+      const counts: Record<string, number> = JSON.parse(tab.dataset.countries!);
+      tab.querySelector('.n')!.textContent = (country ? (counts[country] ?? 0) : Number(tab.dataset.total)).toLocaleString('en-US');
+    }
+    carryCountry();
+  };
+  draw();
+  document.addEventListener('country:changed', draw);
+
+  // On a phone the row of views scrolls sideways; the open one starts in view.
+  const open = document.querySelector<HTMLElement>('[data-frames] .tab.open');
+  const row = open?.parentElement;
+  if (open && row) row.scrollLeft = open.offsetLeft - (row.clientWidth - open.offsetWidth) / 2;
+</script>

@@ -1,0 +1,40 @@
+---
+// A box that takes the height left to it and scrolls inside, with Tada's fading thumb and end fades (src/lib/scroll-ui.ts).
+interface Props {
+  id?: string;
+  class?: string;
+}
+
+const { id, class: className } = Astro.props;
+---
+
+<div class:list={['box scroll-fade', className]}>
+  <div class="scroller scroll-ui" id={id} data-scroller tabindex="-1">
+    <slot />
+  </div>
+</div>
+
+<style>
+  .box {
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+  }
+
+  .scroller {
+    height: 100%;
+    overflow: auto;
+    overscroll-behavior: contain;
+    outline: none;
+  }
+</style>
+
+<script>
+  import { attachScroll } from '../lib/scroll-ui';
+
+  for (const scroller of document.querySelectorAll<HTMLElement>('[data-scroller]')) {
+    attachScroll(scroller, scroller.parentElement!);
+    // A narrowed list starts from its top again.
+    document.addEventListener('filters:applied', () => scroller.querySelector('[data-q]') && scroller.scrollTo({ top: 0 }));
+  }
+</script>

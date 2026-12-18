@@ -1,0 +1,325 @@
+---
+// The Country chip, at the right end of the tabs: narrows every list to brands from one country (src/lib/country-filter.ts).
+// Closed, it's a quiet button; with a country on, it shows the flag and name, with an × to take it off.
+import { countrySlug, href } from '../lib/catalog';
+import type { CountryName } from '../lib/countries';
+import Flag from './Flag.astro';
+
+interface Props {
+  // How many of the open list's items belong to brands from each country.
+  countries: Record<string, number>;
+}
+
+const list = (Object.entries(Astro.props.countries) as [CountryName, number][]).sort(([a], [b]) => a.localeCompare(b));
+---
+
+<div class="chip" data-country-chip>
+  <button type="button" class="face" aria-haspopup="dialog" aria-expanded="false" aria-controls="country-menu">
+    <span class="any">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25"></circle><path d="M2.75 10h14.5M10 2.75c2.4 2 3.6 4.4 3.6 7.25s-1.2 5.25-3.6 7.25c-2.4-2-3.6-4.4-3.6-7.25S7.6 4.75 10 2.75z"></path></svg>
+      All countries
+    </span>
+    <span class="picked" hidden></span>
+  </button>
+  <button type="button" class="off" aria-label="Show every country" hidden>×</button>
+
+  <div class="menu" id="country-menu" role="dialog" aria-label="Brands from" hidden>
+    <input type="search" class="find" placeholder="Find a country" aria-label="Find a country" autocomplete="off" />
+    <div class="options scroll-ui">
+      {
+        list.map(([country, count]) => (
+          <button type="button" class="option" data-country={country} aria-pressed="false">
+            <span class="which">
+              <span class="slot">
+                <Flag country={country} />
+              </span>
+              <span>{country}</span>
+            </span>
+            <span class="n">{count.toLocaleString('en-US')}</span>
+          </button>
+        ))
+      }
+    </div>
+    <a class="about" href={href('/countries/')} data-slug-base={href('/countries/')} data-slugs={JSON.stringify(Object.fromEntries(list.map(([country]) => [country, countrySlug(country)])))}>All countries, with where brands are run and made</a>
+  </div>
+</div>
+
+<style>
+  .chip {
+    position: relative;
+    display: flex;
+    flex: none;
+    align-items: stretch;
+    height: 28px;
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    background: var(--panel-surface, #1e1d1a);
+    border: 1px solid #4a473f;
+    border-radius: 8px;
+  }
+
+  .chip.on {
+    color: var(--text);
+    border-color: var(--accent);
+    background: color-mix(in oklch, var(--accent) 18%, var(--bg));
+  }
+
+  .face {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    padding: 0 10px;
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+
+  .face::after {
+    content: '';
+    flex: none;
+    width: 5px;
+    height: 5px;
+    margin: -3px 1px 0 9px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    rotate: 45deg;
+  }
+
+  .chip.on .face {
+    padding-right: 6px;
+    font-weight: 600;
+  }
+
+  .chip.on .face::after {
+    display: none;
+  }
+
+  .any,
+  .picked,
+  .which {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+  }
+
+  .any svg {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+  }
+
+  .off {
+    padding: 0 9px 0 4px;
+    font: inherit;
+    font-size: 1.0625rem;
+    line-height: 1;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+
+  .face:focus-visible,
+  .off:focus-visible,
+  .find:focus-visible {
+    outline: 2px solid var(--muted);
+    outline-offset: 1px;
+  }
+
+  @media (hover: hover) {
+    .chip:not(.on):hover {
+      color: var(--text);
+      border-color: var(--muted);
+    }
+
+    .off:hover {
+      color: var(--text);
+    }
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  .menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    width: min(270px, calc(100vw - 32px));
+    max-height: min(60vh, 440px);
+    padding: 6px;
+    color: var(--text);
+    font-weight: normal;
+    background: var(--bg);
+    border: 1px solid #4a473f;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.5);
+  }
+
+  .find {
+    flex: none;
+    height: 32px;
+    margin-bottom: 4px;
+    padding: 0 10px;
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+
+  .options {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  .option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 6px 8px;
+    font: inherit;
+    font-size: 0.875rem;
+    text-align: left;
+    color: inherit;
+    background: none;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .slot {
+    width: 1.4em;
+  }
+
+  .n {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .option[aria-pressed='true'] {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .option:focus-visible {
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    outline: none;
+  }
+
+  @media (hover: hover) {
+    .option:hover {
+      background: color-mix(in srgb, var(--accent) 14%, transparent);
+    }
+  }
+
+  .about {
+    flex: none;
+    margin-top: 4px;
+    padding: 8px 8px 4px;
+    font-size: 0.75rem;
+    border-top: 1px solid var(--line);
+  }
+
+  @media (max-width: 640px) {
+    .chip {
+      align-self: flex-end;
+      margin-bottom: 4px;
+    }
+  }
+</style>
+
+<script>
+  import { countryInAddress, setCountry } from '../lib/country-filter';
+
+  const chip = document.querySelector<HTMLElement>('[data-country-chip]');
+  if (chip) {
+    const face = chip.querySelector<HTMLButtonElement>('.face')!;
+    const any = chip.querySelector<HTMLElement>('.any')!;
+    const picked = chip.querySelector<HTMLElement>('.picked')!;
+    const off = chip.querySelector<HTMLButtonElement>('.off')!;
+    const menu = chip.querySelector<HTMLElement>('.menu')!;
+    const find = chip.querySelector<HTMLInputElement>('.find')!;
+    const options = [...chip.querySelectorAll<HTMLButtonElement>('.option')];
+    const about = chip.querySelector<HTMLAnchorElement>('.about')!;
+    const slugs: Record<string, string> = JSON.parse(about.dataset.slugs!);
+    const aboutAll = about.textContent!;
+
+    const draw = () => {
+      const country = countryInAddress();
+      const option = options.find((each) => each.dataset.country === country);
+      chip.classList.toggle('on', country !== '');
+      any.hidden = country !== '';
+      picked.hidden = country === '';
+      off.hidden = country === '';
+      picked.replaceChildren(...(option ? [...option.querySelector('.which')!.childNodes].map((node) => node.cloneNode(true)) : [country]));
+      for (const each of options) each.setAttribute('aria-pressed', String(each === option));
+      // The menu's foot leads to the picked country's own page.
+      about.href = about.dataset.slugBase! + (slugs[country] ? `${slugs[country]}/` : '');
+      about.textContent = slugs[country] ? `More on ${country}: brands run or made there` : aboutAll;
+    };
+    const narrow = () => {
+      const text = find.value.trim().toLowerCase();
+      for (const option of options) option.hidden = !option.dataset.country!.toLowerCase().includes(text);
+    };
+    const close = (refocus = false) => {
+      menu.hidden = true;
+      face.setAttribute('aria-expanded', 'false');
+      if (refocus) face.focus();
+    };
+    const open = () => {
+      menu.hidden = false;
+      face.setAttribute('aria-expanded', 'true');
+      find.value = '';
+      narrow();
+      const current = options.find((option) => option.getAttribute('aria-pressed') === 'true');
+      current?.scrollIntoView({ block: 'nearest' });
+      // Not on touch screens, where it would raise the keyboard over the list.
+      if (matchMedia('(pointer: fine)').matches) find.focus();
+    };
+
+    face.addEventListener('click', () => (menu.hidden ? open() : close()));
+    off.addEventListener('click', () => {
+      setCountry('');
+      face.focus();
+    });
+    for (const option of options) {
+      option.addEventListener('click', () => {
+        setCountry(option.dataset.country === countryInAddress() ? '' : option.dataset.country!);
+        close(true);
+      });
+    }
+    find.addEventListener('input', narrow);
+    menu.addEventListener('keydown', (event) => {
+      const showing = options.filter((option) => !option.hidden);
+      if (event.key === 'Escape') close(true);
+      else if (event.key === 'Enter' && event.target === find) showing[0]?.click();
+      else if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        const stops = [find, ...showing];
+        const at = stops.indexOf(document.activeElement as HTMLButtonElement);
+        stops[Math.min(stops.length - 1, Math.max(0, at + (event.key === 'ArrowDown' ? 1 : -1)))]?.focus();
+      } else return;
+      event.preventDefault();
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (!chip.contains(event.target as Node)) close();
+    });
+    document.addEventListener('country:changed', draw);
+    draw();
+  }
+</script>

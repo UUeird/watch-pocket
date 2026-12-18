@@ -5,26 +5,41 @@ import { Image } from 'astro:assets';
 import type { TilePhoto } from '../lib/tile-photos';
 import PhotoCredits from './PhotoCredits.astro';
 
+export interface Tile {
+  href: string;
+  title: string;
+  detail?: string;
+  badge?: string;
+  photos: TilePhoto[];
+  brandName?: string;
+  data?: Record<`data-${string}`, string | undefined>;
+}
+
 interface Props {
   label: string;
   // The brand whose watches these are, which the maker's own images are credited to. A tile of another brand's watch
   // (on a movement's page, say) names its own.
   brandName: string;
   // `badge` is a short fact pinned to the photo's top right corner, such as a reference's case size.
-  tiles: { href: string; title: string; detail?: string; badge?: string; photos: TilePhoto[]; brandName?: string }[];
+  // `data` is what the filters over the grid search and match (see Filters.astro).
+  tiles: Tile[];
+  // The grid's id, for the filters over it.
+  id?: string;
   // `small` packs more tiles to a row, for a long list of watches that are only being pointed to.
   size?: 'small';
   // What a tile with no photo shows: a plain watch, or for a movement a drawing of one.
   placeholder?: 'watch' | 'movement';
 }
 
-const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
+const { label, brandName, tiles, id, size, placeholder = 'watch' } = Astro.props;
+// A list of thousands shows one photo a tile: the rest would only load the page down.
+const cycling = tiles.length <= 400;
 ---
 
-<ul class:list={["tiles", size]} aria-label={label}>
+<ul class:list={['tiles', size]} id={id} aria-label={label}>
   {
-    tiles.map(({ href, title, detail, badge, photos }) => (
-      <li>
+    tiles.map(({ href, title, detail, badge, photos, data }) => ({ href, title, detail, badge, data, photos: cycling ? photos : photos.slice(0, 1) })).map(({ href, title, detail, badge, photos, data }) => (
+      <li {...data}>
         <a href={href} data-cycle={photos.length > 1 ? '' : undefined}>
           <span class="frame">
             {badge && <span class="badge">{badge}</span>}
@@ -42,27 +57,7 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
                 />
               ),
             )}
-            {placeholder === 'movement' ? (
-              <svg class="blank" viewBox="0 0 48 48" aria-hidden="true">
-                <circle cx="24" cy="24" r="20" />
-                <path d="M44 22h2v4h-2" />
-                <path d="M9 17c6-8 18-9 24-3l-6 7c-3-3-9-3-12 1z" />
-                <circle cx="17" cy="30" r="6" />
-                <path d="M17 24v12M11 30h12" />
-                <circle cx="17" cy="30" r="1.5" />
-                <circle cx="32" cy="29" r="5" stroke-dasharray="1.6 1.6" />
-                <circle cx="32" cy="29" r="1.2" />
-                <circle cx="25" cy="38" r="2.5" stroke-dasharray="1.2 1.2" />
-                <circle cx="22" cy="14" r="1" />
-                <circle cx="30" cy="16" r="1" />
-              </svg>
-            ) : (
-              <svg class="blank" viewBox="0 0 48 48" aria-hidden="true">
-                <path d="M18 4h12l2 9M18 4l-2 9M18 44h12l2-9M18 44l-2-9" />
-                <circle cx="24" cy="24" r="12" />
-                <path d="M24 17v7l5 3" />
-              </svg>
-            )}
+            <span class:list={['blank', placeholder]} />
           </span>
           <span class="label">
             <strong>{title}</strong>
@@ -79,7 +74,7 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
   .tiles {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 16px;
+    gap: 10px;
     margin: 0 0 32px;
     padding: 0;
     list-style: none;
@@ -104,6 +99,16 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
 
   .small .detail {
     font-size: 0.75rem;
+  }
+
+  /* Tiles far out of view aren't laid out until they near it, which keeps the longest lists quick. */
+  .tiles li {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 220px;
+  }
+
+  .tiles li[hidden] {
+    display: none;
   }
 
   .tiles a {
@@ -214,14 +219,18 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
     white-space: nowrap;
   }
 
-  /* Shown only where no photo is left in the frame. */
+  /* A drawn watch, or movement, shown only where no photo is left in the frame. Kept in the stylesheet, since a list
+     can hold thousands. */
   .blank {
     width: 40%;
-    fill: none;
-    stroke: #b9b5ab;
-    stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-linejoin: round;
+    aspect-ratio: 1;
+    background: #b9b5ab;
+    mask: var(--drawing) center / contain no-repeat;
+    --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 4h12l2 9M18 4l-2 9M18 44h12l2-9M18 44l-2-9'/%3E%3Ccircle cx='24' cy='24' r='12'/%3E%3Cpath d='M24 17v7l5 3'/%3E%3C/svg%3E");
+  }
+
+  .blank.movement {
+    --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='24' cy='24' r='20'/%3E%3Cpath d='M44 22h2v4h-2M9 17c6-8 18-9 24-3l-6 7c-3-3-9-3-12 1zM17 24v12M11 30h12'/%3E%3Ccircle cx='17' cy='30' r='6'/%3E%3Ccircle cx='17' cy='30' r='1.5'/%3E%3Ccircle cx='32' cy='29' r='5' stroke-dasharray='1.6 1.6'/%3E%3Ccircle cx='32' cy='29' r='1.2'/%3E%3Ccircle cx='25' cy='38' r='2.5' stroke-dasharray='1.2 1.2'/%3E%3Ccircle cx='22' cy='14' r='1'/%3E%3Ccircle cx='30' cy='16' r='1'/%3E%3C/svg%3E");
   }
 
   .frame:has(img) .blank {

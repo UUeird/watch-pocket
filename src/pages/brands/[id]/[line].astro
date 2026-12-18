@@ -1,76 +1,31 @@
 ---
-import Breadcrumb from '../../../components/Breadcrumb.astro';
-import Base from '../../../layouts/Base.astro';
-import Tiles from '../../../components/Tiles.astro';
-import { modelPhotos } from '../../../lib/tile-photos';
-import { formatPeriods, href, loadCatalog, plural, type Brand, type Line, type Model } from '../../../lib/catalog';
+import Catalog from '../../../layouts/Catalog.astro';
+import { formatPeriods, loadCatalog, type Brand, type Line } from '../../../lib/catalog';
+import { defaultView } from '../../../lib/frames';
 
 export async function getStaticPaths() {
-  const { brands, lines, modelsOf } = await loadCatalog(null);
+  const { brands, lines } = await loadCatalog(null);
   return lines.map((line) => {
     const brand = brands.find((candidate) => candidate.id === line.data.brand.id)!;
-    return { params: { id: brand.id, line: line.id.split('/')[1] }, props: { line, brand, models: modelsOf(line.id) } };
+    return { params: { id: brand.id, line: line.id.split('/')[1] }, props: { line, brand } };
   });
 }
 
 interface Props {
   line: Line;
   brand: Brand;
-  models: Model[];
 }
 
-const { line, brand, models } = Astro.props;
+const { line, brand } = Astro.props;
+const place = { level: 'lines' as const, line, brand };
 const { name, description, periods, website } = line.data;
-const discontinued = periods.at(-1)?.to !== undefined;
 ---
 
-<Base title={`${brand.data.name} ${name}`}>
-  <Breadcrumb brand={brand} />
+<Catalog title={`${brand.data.name} ${name}`} place={place} open={defaultView(await loadCatalog(Astro.request), place)}>
+  {/* Only for a line with no models recorded; otherwise its facts run under their grid. */}
   <h1>{name}</h1>
-  <p class="lede">Product line{periods.length > 0 && (discontinued ? ' · discontinued' : ' · current')}</p>
-  {description && <p class="description">{description}</p>}
-
-  <dl class="facts">
-    <dt>Brand</dt>
-    <dd>
-      <a href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
-    </dd>
-    <dt>On sale</dt>
-    <dd>{formatPeriods(periods) || 'Not recorded'}</dd>
-    {
-      website && (
-        <>
-          <dt>Website</dt>
-          <dd>
-            <a href={website}>{website}</a>
-          </dd>
-        </>
-      )
-    }
-  </dl>
-
-  <h2>Models</h2>
-  {
-    models.length === 0 ? (
-      <p>No models recorded yet.</p>
-    ) : (
-      <Tiles
-        label="Models"
-        brandName={brand.data.name}
-        tiles={models.map((model) => ({
-          href: href(`/brands/${model.id}/`),
-          title: model.data.name,
-          detail: plural(model.data.references.length, 'reference'),
-          photos: modelPhotos(model, brand.data.name),
-        }))}
-      />
-    )
-  }
-</Base>
-
-<style>
-  .description {
-    max-width: 65ch;
-    margin: -8px 0 24px;
-  }
-</style>
+  <p class="lede">Product line{periods.length > 0 && ` · on sale ${formatPeriods(periods)}`}</p>
+  {description && <p>{description}</p>}
+  {website && <p><a href={website}>{website}</a></p>}
+  <p>No models recorded yet.</p>
+</Catalog>

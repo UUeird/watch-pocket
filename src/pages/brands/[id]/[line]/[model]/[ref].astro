@@ -1,7 +1,6 @@
 ---
-import Breadcrumb from '../../../../../components/Breadcrumb.astro';
 import ModelPhoto from '../../../../../components/ModelPhoto.astro';
-import Base from '../../../../../layouts/Base.astro';
+import Catalog from '../../../../../layouts/Catalog.astro';
 import {
   describeBezel,
   genderLabel,
@@ -59,8 +58,7 @@ const facts: [string, string | string[] | undefined, boolean?][] = [
 const shown = facts.filter(([, value]) => (Array.isArray(value) ? value.length > 0 : value));
 ---
 
-<Base title={`${brand.data.name} ${ref}`}>
-  <Breadcrumb brand={brand} line={line} model={model} />
+<Catalog title={`${brand.data.name} ${ref}`} place={{ level: 'references', reference, model, line, brand }}>
   <div class="head">
     <div class="title">
       <h1>{ref}</h1>
@@ -90,7 +88,7 @@ const shown = facts.filter(([, value]) => (Array.isArray(value) ? value.length >
       </dl>
     </div>
   </div>
-</Base>
+</Catalog>
 
 <style>
   .line {

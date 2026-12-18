@@ -1,0 +1,93 @@
+---
+// A line's or model's own facts, in a strip at the foot of its frame, under the grid of what it holds. Its name is
+// the page's heading.
+import { formatPeriods, href, label, loadCatalog, plural, sharedMovementType, sourceHost } from '../lib/catalog';
+import type { Place } from '../lib/frames';
+import Sources from './Sources.astro';
+
+interface Props {
+  place: Extract<Place, { level: 'lines' | 'models' }>;
+}
+
+const { place } = Astro.props;
+const { brands } = await loadCatalog(Astro.request);
+const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
+const { name, website, sources } = place.level === 'lines' ? place.line.data : place.model.data;
+const description = place.level === 'lines' ? place.line.data.description : undefined;
+const parts =
+  place.level === 'lines'
+    ? (() => {
+        const { periods } = place.line.data;
+        if (periods.length === 0) return ['Product line'];
+        return ['Product line', periods.at(-1)!.to === undefined ? 'current' : 'discontinued', `on sale ${formatPeriods(periods)}`];
+      })()
+    : (() => {
+        const { style, theme, references } = place.model.data;
+        return [...['Model', style, theme].filter(Boolean).map((part) => capitalize(label(part!))), sharedMovementType(references), plural(references.length, 'reference')].filter(Boolean);
+      })();
+const collaborators = place.level === 'models' ? place.model.data.collaborators.map(({ id }) => brands.find((brand) => brand.id === id)!) : [];
+---
+
+<div class="strip">
+  <div class="line">
+    <h1>{name}</h1>
+    <span>{parts.join(' · ')}</span>
+    {
+      collaborators.map((collaborator) => (
+        <span>
+          with <a href={href(`/brands/${collaborator.id}/`)}>{collaborator.data.name}</a>
+        </span>
+      ))
+    }
+    {
+      website && (
+        <a href={website} target="_blank" rel="noopener">
+          See it on {sourceHost(website)} <span aria-hidden="true">↗</span>
+          <span class="visually-hidden">(opens in a new tab)</span>
+        </a>
+      )
+    }
+  </div>
+  {description && <p class="description">{description}</p>}
+  <Sources sources={sources} />
+</div>
+
+<style>
+  .strip {
+    flex: none;
+    padding: 6px 8px 3px;
+    color: var(--muted);
+    font-size: 0.8125rem;
+  }
+
+  .line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 12px;
+    margin: 0;
+  }
+
+  h1 {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.0625rem;
+  }
+
+  .description {
+    max-width: 110ch;
+    max-height: 4.5em;
+    margin: 2px 0 0;
+    overflow: auto;
+    scrollbar-width: none;
+  }
+
+  .strip :global(.footnote) {
+    margin: 2px 0 0;
+  }
+
+  .strip :global(.footnote ul) {
+    max-height: 30vh;
+    overflow: auto;
+  }
+</style>

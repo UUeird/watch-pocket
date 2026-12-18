@@ -1,7 +1,7 @@
 ---
 import Flag from '../../components/Flag.astro';
 import Owners from '../../components/Owners.astro';
-import Base from '../../layouts/Base.astro';
+import Catalog from '../../layouts/Catalog.astro';
 import { countries, type CountryName } from '../../lib/countries';
 import { brandYears, countryHref, countrySlug, href, loadCatalog, plural, type Brand } from '../../lib/catalog';
 
@@ -33,7 +33,7 @@ const others = [
 ].filter((section) => section.brands.length > 0);
 ---
 
-<Base title={country}>
+<Catalog title={country} place={{ level: 'countries', country }}>
   <h1>
     <Flag country={country} />
     {country}
@@ -92,4 +92,4 @@ const others = [
       </>
     ))
   }
-</Base>
+</Catalog>
