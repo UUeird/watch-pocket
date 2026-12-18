@@ -1,7 +1,10 @@
 name: Nike
 logo: ../logos/nike.svg
-logomark: ../logos/nike.svg
+logomark: ../logos/nike-logomark.svg
 logoCredit:
+  source: https://commons.wikimedia.org/wiki/File:Nike_logo_1978.svg
+  license: Public domain
+logomarkCredit:
   source: https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg
   license: Public domain
 origin: United States

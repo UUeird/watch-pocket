@@ -1,7 +1,10 @@
 name: Aquastar
-logo: ../logos/aquastar.png
-logomark: ../logos/aquastar-logomark.png
+logo: ../logos/aquastar.webp
 logoCredit:
+  source: https://aquastar.ch/
+  license: © Aquastar
+logomark: ../logos/aquastar-logomark.png
+logomarkCredit:
   source: https://commons.wikimedia.org/wiki/File:AS_LOGO.png
   license: CC BY-SA 4.0
   licenseUrl: https://creativecommons.org/licenses/by-sa/4.0
