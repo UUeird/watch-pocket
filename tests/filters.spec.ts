@@ -43,11 +43,10 @@ test.describe('Brands filters', () => {
     await filter(page, 'segment', 'haute');
     const rows = visibleRows(page, 'brands');
     expect(await rows.count()).toBeGreaterThan(0);
-    // A brand's nation of origin is the flag in its tile's corner, labeled with the nation.
-    expect(new Set(await rows.locator('.flag-badge').evaluateAll((flags) => flags.map((flag) => flag.getAttribute('aria-label'))))).toEqual(
+    // A brand's nation of origin is the flag behind its name, titled with the nation.
+    expect(new Set(await rows.locator('.foot').evaluateAll((bands) => bands.map((band) => band.getAttribute('title'))))).toEqual(
       new Set(['Switzerland']),
     );
-    expect(await rows.locator('.flag-badge').count()).toBe(await rows.count());
     expect(new Set(await rows.evaluateAll((tiles) => tiles.map((tile) => tile.getAttribute('data-segment'))))).toEqual(new Set(['haute']));
   });
 

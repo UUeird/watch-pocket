@@ -1,10 +1,10 @@
 ---
 import PageTitle from '../../components/PageTitle.astro';
 import BrandLogo from '../../components/BrandLogo.astro';
-import FlagBadge from '../../components/FlagBadge.astro';
 import Filters from '../../components/Filters.astro';
 import Base from '../../layouts/Base.astro';
 import { brandStatus, controlNames, href, initials, label, loadCatalog } from '../../lib/catalog';
+import { flagBackgrounds, flagId } from '../../lib/flag-art';
 import { measuresOf, metrics } from '../../lib/metrics';
 
 const catalog = await loadCatalog(Astro.request);
@@ -39,6 +39,8 @@ for (const brand of brands) {
   const letter = letterOf(brand.data.name);
   if (!firstOf.has(letter)) firstOf.set(letter, `brand-${brand.id}`);
 }
+// The flags the tiles' name bands are set on, each inlined once for the whole page.
+const flagStyles = flagBackgrounds(brands.flatMap((brand) => (brand.data.origin ? [brand.data.origin] : [])));
 const options = (values: string[]) => values.map((value) => ({ value, label: label(value) }));
 ---
 
@@ -107,17 +109,13 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
                   {initials(brand.data.name)}
                 </span>
               </BrandLogo>
-              <div class="foot">
-                {origin && (
-                  <div class="marks">
-                    <FlagBadge country={origin} />
-                  </div>
-                )}
-                <div class="text">
-                  <a class="name" href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
-                </div>
-              </div>
               <span class="figure" />
+              <div class="foot" data-flag={origin && flagId(origin)} title={origin}>
+                <a class="name" href={href(`/brands/${brand.id}/`)}>
+                  {brand.data.name}
+                  {origin && <span class="visually-hidden">, {origin}</span>}
+                </a>
+              </div>
             </li>
           );
         })
@@ -125,6 +123,8 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     </ul>
   </div>
 </Base>
+
+<style is:inline set:html={flagStyles}></style>
 
 <script is:inline type="application/json" id="sort-values" set:html={JSON.stringify(sortValues).replace(/</g, '\\u003c')} />
 
@@ -333,14 +333,14 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     }
   }
 
-  /* A tile: the logo across the top, then the brand's flag at the left of its name.
-     The name's link covers the whole tile; the flag is a button of its own, so it sits above that link. */
+  /* A tile: the logo across the top, then its name on a band set on its nation's flag,
+     dimmed so the name reads. The name's link covers the whole tile. */
   .grid li {
     position: relative;
     display: flex;
     flex-direction: column;
     gap: 6px;
-    padding: 8px 8px 10px;
+    padding: 8px 8px 0;
     box-sizing: border-box;
     background: var(--surface);
     border: 1px solid var(--line);
@@ -391,28 +391,20 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     border-radius: 50%;
   }
 
+  /* The name's band: the flag covering it, under a wash of the tile's color so the name reads in either scheme. */
   .foot {
     display: flex;
-    align-items: flex-start;
-    gap: 8px;
-  }
-
-  .marks {
-    flex: none;
-    display: flex;
-    width: 30px;
-  }
-
-  .marks :global(.flag-badge) {
-    z-index: 1;
-    padding: 0 5px;
-    font-size: 0.875rem;
-  }
-
-  .text {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    margin: auto -8px 0;
+    padding: 6px 10px;
+    border-radius: 0 0 5px 5px;
+    background-color: var(--surface);
+    background-image: linear-gradient(var(--wash), var(--wash)), var(--flag, none);
+    background-position: center;
+    background-size: cover;
+    --wash: color-mix(in srgb, var(--surface) 72%, transparent);
   }
 
   .name {
@@ -420,6 +412,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     font-weight: 600;
     font-size: 0.875rem;
     line-height: 1.25;
+    text-align: center;
     text-decoration: none;
     overflow-wrap: anywhere;
   }
@@ -427,7 +420,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
   /* The figure sorted by, at the tile's foot, with a bar behind it scaled to the largest in the whole list. */
   .figure {
     position: relative;
-    margin-top: auto;
+    margin-bottom: 2px;
   }
 
   .figure:empty {
