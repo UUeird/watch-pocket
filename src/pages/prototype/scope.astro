@@ -100,7 +100,6 @@ const data = {
       <div class="levels" role="tablist" aria-label="Show" id="levels"></div>
     </div>
       <div class="panel" id="panel">
-    <div class="facts-strip" id="facts" hidden></div>
     <div class="tools">
       <label class="find">
         <span class="visually-hidden">Find in this list</span>
@@ -115,6 +114,7 @@ const data = {
       </div>
     </div>
       </div>
+    <div class="facts-strip" id="facts" hidden></div>
   </div>
 </Base>
 
@@ -291,6 +291,7 @@ const data = {
       heads.push(all);
     }
     let holder: HTMLElement = proto;
+    let scopeFrame: HTMLElement | undefined;
     let outer: HTMLElement | undefined;
     // The deepest group or brand picked shows its info in a sidebar inside its own frame, beside what it holds.
     let infoAt = -1;
@@ -327,6 +328,7 @@ const data = {
       if (outer) holder.append(frame);
       else outer = frame;
       holder = frame;
+      scopeFrame = frame;
       if (index === infoAt && leaf) {
         frame.classList.add('info-only');
         frame.append(infoPanel(item, true));
@@ -349,7 +351,10 @@ const data = {
     if (!leaf) holder.append(panel);
     proto.replaceChildren(row, outer ?? panel);
     panel.dataset.level = charts ? 'charts' : shown;
-    drawFacts(!leaf && !charts && scope && (scope[0] === 'lines' || scope[0] === 'models') ? byId[scope[0]].get(scope[1]) : undefined);
+    // A picked line's or model's facts sit at the foot of its own frame, in its color, under the grid it holds.
+    const factsOf = !leaf && !charts && scope && (scope[0] === 'lines' || scope[0] === 'models') ? byId[scope[0]].get(scope[1]) : undefined;
+    drawFacts(factsOf);
+    if (factsOf && scopeFrame) scopeFrame.append(factsStrip);
     grid.dataset.level = shown;
   }
 
@@ -795,7 +800,8 @@ const data = {
   }
 
   .proto .facts-strip {
-    padding: 0 2px;
+    flex: none;
+    padding: 6px 8px 3px;
     font-size: 0.8125rem;
     color: var(--muted);
   }
