@@ -208,6 +208,11 @@ const current = (path: string) => {
     padding-bottom: 48px;
   }
 
+  /* A list page with filters starts closer under the header, so more of the list shows. */
+  main:has([data-filters]) {
+    padding-top: 12px;
+  }
+
   .menu-toggle {
     display: none;
   }
@@ -227,6 +232,10 @@ const current = (path: string) => {
 
     main {
       padding-top: 16px;
+    }
+
+    main:has([data-filters]) {
+      padding-top: 8px;
     }
 
     header:not(.home) .wordmark .name {
