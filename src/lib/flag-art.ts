@@ -24,16 +24,12 @@ export const flagSvg = (country: CountryName) => {
   return flag ? iconSet[`../../node_modules/flag-icons/flags/4x3/${id}.svg`] : ownSet[`../../public/flags/${id}.svg`];
 };
 
-// One CSS rule per country, giving `[data-flag="<id>"]` its flag in `--flag`, stretched to whatever box it fills, so a
-// wide band shows the whole flag rather than its middle (the Netherlands would show only white). Each flag is
+// One CSS rule per country, giving `[data-flag="<id>"]` its flag in `--flag`, for a background image. Each flag is
 // inlined once.
 export const flagBackgrounds = (names: CountryName[]) =>
   [...new Set(names)]
     .flatMap((country) => {
       const svg = flagSvg(country);
-      if (!svg) return [];
-      // An SVG keeps its proportions inside any box unless told not to.
-      const art = svg.trim().replace('<svg', '<svg preserveAspectRatio="none"');
-      return [`[data-flag="${flagId(country)}"]{--flag:url("data:image/svg+xml,${encodeURIComponent(art)}")}`];
+      return svg ? [`[data-flag="${flagId(country)}"]{--flag:url("data:image/svg+xml,${encodeURIComponent(svg.trim())}")}`] : [];
     })
     .join('\n');
