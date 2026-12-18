@@ -70,10 +70,8 @@ const data = {
 
 <Base title="Browse (prototype)">
   <div class="proto" id="proto">
-    <div class="scopebar">
-      <nav class="path" aria-label="Scope" id="path"></nav>
+    <div class="inner" id="inner">
       <div class="levels" role="tablist" aria-label="Show" id="levels"></div>
-    </div>
     <div class="tools">
       <label class="find">
         <span class="visually-hidden">Find in this list</span>
@@ -85,6 +83,7 @@ const data = {
       <div class="grid-scroll scroll-ui" id="scroller">
         <ul class="grid" id="grid"></ul>
       </div>
+    </div>
     </div>
   </div>
 </Base>
@@ -150,33 +149,53 @@ const data = {
     return node;
   };
 
-  const path = document.getElementById('path')!;
+  const proto = document.getElementById('proto')!;
+  const inner = document.getElementById('inner')!;
   const tabs = document.getElementById('levels')!;
   const grid = document.getElementById('grid')!;
   const find = document.getElementById('find') as HTMLInputElement;
   const counter = document.getElementById('count')!;
   const scroller = document.getElementById('scroller')!;
 
+  // The blades: one colored frame for each level picked, each holding the next, with the grid inside the innermost.
+  // A frame's head names it and, clicked, steps back out to it. A level skipped (an independent brand's group) leaves
+  // no frame. The script moves the one grid panel into the innermost frame, so its scroll state and listeners stay.
+  let depth = 0;
   function drawPath() {
-    const crumbs: Node[] = [];
-    const all = el('a', { href: '#', className: 'crumb root', textContent: 'All watches' });
-    all.addEventListener('click', (event) => {
-      event.preventDefault();
-      go(undefined, shown === 'groups' ? 'groups' : undefined);
-    });
-    crumbs.push(all);
-    for (const [level, item] of scope ? chainOf(...scope) : []) {
-      crumbs.push(el('span', { className: 'sep', textContent: '›', ariaHidden: 'true' }));
-      // Each step names its level, with a link to its own page beside that; the name itself scopes the grid to it.
-      const name = el('a', { href: '#', textContent: item.name });
+    const chain = (scope ? chainOf(...scope) : []).filter(([, item]) => item.id !== independent.id);
+    let holder: HTMLElement = proto;
+    const top: Node[] = [];
+    if (chain.length) {
+      const all = el('a', { href: '#', className: 'all', textContent: '‹ All watches' });
+      all.addEventListener('click', (event) => {
+        event.preventDefault();
+        go(undefined);
+      });
+      top.push(all);
+    }
+    chain.forEach(([level, item], index) => {
+      const name = el('a', { href: '#', className: 'name', textContent: item.name, title: `Show everything in ${item.name}` });
       name.addEventListener('click', (event) => {
         event.preventDefault();
         go([level, item.id]);
       });
-      const label = el('small', {}, [names[level][0], item.href ? el('a', { href: item.href, className: 'open', title: `Open ${item.name}'s page`, textContent: 'page ↗' }) : null]);
-      crumbs.push(el('span', { className: 'crumb' }, [label, name]));
-    }
-    path.replaceChildren(...crumbs);
+      const head = el('div', { className: 'head' }, [
+        el('span', { className: 'level', textContent: names[level][0] }),
+        name,
+        item.href ? el('a', { href: item.href, className: 'open', title: `Open ${item.name}'s page`, textContent: 'page ↗' }) : null,
+      ]);
+      const body = el('div', { className: 'body' });
+      const blade = el('section', { className: `blade${index >= depth ? ' enter' : ''}` }, [head, body]);
+      blade.dataset.level = level;
+      if (index === 0) top.push(blade);
+      else holder.append(blade);
+      holder = body;
+    });
+    depth = chain.length;
+    proto.replaceChildren(...top);
+    holder.append(inner);
+    inner.dataset.level = shown;
+    grid.dataset.level = shown;
   }
 
   function drawTabs() {
@@ -185,6 +204,7 @@ const data = {
       ...below.map((level) => {
         const n = count(level);
         const tab = el('button', { type: 'button', role: 'tab', className: 'tab', disabled: n === 0 }, [names[level][1], el('span', { className: 'n', textContent: n.toLocaleString('en-US') })]);
+        tab.dataset.level = level;
         tab.setAttribute('aria-selected', String(level === shown));
         tab.addEventListener('click', () => go(scope, level));
         return tab;
@@ -266,7 +286,6 @@ const data = {
   draw();
 
   // The grid fills the window under the scope bar and scrolls on its own, as on Brands.
-  const proto = document.getElementById('proto')!;
   const fit = () => {
     const rest = document.documentElement.getBoundingClientRect().height - proto.offsetHeight;
     proto.style.height = `${Math.max(320, innerHeight - rest)}px`;
@@ -287,68 +306,121 @@ const data = {
     padding-bottom: 16px;
   }
 
-  /* The scope bar: the path picked so far, then the levels under it to show, each with its count. */
-  .proto .scopebar {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 10px 12px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-  }
+  /* One color per level. A frame wears its level's color as a 2px ring (as Tada's lanes do), with a faint wash inside
+     that deepens with each frame it sits in, and a stronger band as its head. The tabs and the tiles take the color of
+     the level they show, so a tab says which frame it would open. */
+  .proto [data-level='groups'] { --c: oklch(0.7 0.12 300); }
+  .proto [data-level='brands'] { --c: oklch(0.72 0.1 235); }
+  .proto [data-level='lines'] { --c: oklch(0.75 0.11 160); }
+  .proto [data-level='models'] { --c: oklch(0.79 0.11 80); }
+  .proto [data-level='references'] { --c: oklch(0.72 0.12 30); }
 
-  .proto .path {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 8px;
-    font-size: 1.0625rem;
-  }
-
-  .proto .crumb {
-    display: inline-flex;
-    flex-direction: column;
-  }
-
-  .proto .crumb > a,
-  .proto .crumb.root {
-    color: var(--text);
-    text-decoration: none;
-    font-weight: 600;
-    line-height: 1.2;
-  }
-
-  .proto .crumb small {
-    display: flex;
-    align-items: baseline;
+  .proto .all {
+    align-self: flex-start;
     color: var(--muted);
+    font-size: 0.8125rem;
+    text-decoration: none;
+  }
+
+  .proto .blade {
+    --ring: 2px;
+    --r: 14px;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+    border: var(--ring) solid var(--c);
+    border-radius: var(--r);
+    background: color-mix(in oklch, var(--c) 6%, transparent);
+  }
+
+  .proto .blade .blade {
+    --r: 11px;
+  }
+
+  .proto .blade .blade .blade {
+    --r: 8px;
+  }
+
+  .proto .blade.enter {
+    animation: blade-in 0.28s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  @keyframes blade-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px) scale(0.985);
+    }
+  }
+
+  .proto .head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 6px 12px 7px;
+    border-radius: calc(var(--r) - var(--ring)) calc(var(--r) - var(--ring)) 0 0;
+    background: color-mix(in oklch, var(--c) 24%, var(--bg));
+  }
+
+  .proto .head .level {
+    color: var(--c);
     font-size: 0.6875rem;
-    font-weight: 400;
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
 
-  .proto .crumb.root {
-    color: var(--accent);
-    font-weight: 400;
-  }
-
-  .proto .crumb > a:hover,
-  .proto .crumb.root:hover {
-    color: var(--accent);
-  }
-
-  .proto .sep {
-    color: var(--muted);
-  }
-
-  .proto .open {
-    margin-left: 6px;
-    color: var(--muted);
+  .proto .head .name {
+    color: var(--text);
+    font-weight: 600;
     text-decoration: none;
-    letter-spacing: 0;
-    text-transform: none;
+  }
+
+  .proto .head .open {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-decoration: none;
+  }
+
+  .proto .body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+    padding: 10px;
+  }
+
+  @media (hover: hover) {
+    .proto .head .name:hover,
+    .proto .head .open:hover,
+    .proto .all:hover {
+      color: var(--c, var(--accent));
+    }
+  }
+
+  /* Phones: the nesting runs down the page. Frames drop their side rings and padding so the tiles keep the width;
+     each still shows as its colored head, stacked over the next, and a top edge. */
+  @media (max-width: 640px) {
+    .proto .blade {
+      border-width: var(--ring) 0 0;
+      border-radius: var(--r) var(--r) 0 0;
+    }
+
+    .proto .body {
+      padding: 6px 0 0;
+    }
+
+    .proto .head {
+      padding: 5px 10px 6px;
+    }
+  }
+
+  .proto .inner {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 0;
   }
 
   .proto .levels {
@@ -378,8 +450,8 @@ const data = {
 
   .proto .tab[aria-selected='true'] {
     color: var(--text);
-    border-color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    border-color: var(--c);
+    background: color-mix(in oklch, var(--c) 18%, transparent);
   }
 
   .proto .tab:disabled {
@@ -395,6 +467,7 @@ const data = {
 
   .proto .find {
     flex: 1;
+    min-width: 0;
   }
 
   .proto .find input {
@@ -449,7 +522,7 @@ const data = {
 
   @media (hover: hover) {
     .proto .grid .tile:hover {
-      border-color: var(--accent);
+      border-color: var(--c);
     }
   }
 
@@ -482,6 +555,12 @@ const data = {
     font-family: Georgia, serif;
     font-size: 1.25rem;
     background: color-mix(in srgb, var(--text) 5%, transparent);
+  }
+
+  .proto .grid[data-level='references'] strong {
+    font-size: 0.8125rem;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: normal;
   }
 
   .proto .grid strong {
