@@ -1,4 +1,8 @@
 name: Maghnam
+logo: ../logos/maghnam.png
+logoCredit:
+  source: https://www.maghnam.com/
+  license: © Maghnam
 status: active
 website: https://www.maghnam.com
 sources:

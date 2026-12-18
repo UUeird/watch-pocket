@@ -1,4 +1,12 @@
 name: Mauboussin
+logo: ../logos/mauboussin.png
+logoCredit:
+  source: https://www.mauboussin.com/
+  license: © Mauboussin
+logomark: ../logos/mauboussin-logomark.png
+logomarkCredit:
+  source: https://www.mauboussin.com/
+  license: © Mauboussin
 origin: France
 periods: [{ from: 1827 }]
 segment: mid-range

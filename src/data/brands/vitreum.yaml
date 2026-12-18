@@ -1,4 +1,12 @@
 name: Vitreum
+logo: ../logos/vitreum.png
+logoCredit:
+  source: https://www.vitreumwatches.com/
+  license: © Vitreum
+logomark: ../logos/vitreum-logomark.png
+logomarkCredit:
+  source: https://www.vitreumwatches.com/
+  license: © Vitreum
 origin: Denmark
 status: active
 website: https://www.vitreumwatches.com

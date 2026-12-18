@@ -1,4 +1,8 @@
 name: Hirwill
+logo: ../logos/hirwill.svg
+logoCredit:
+  source: https://www.hirwill.com/
+  license: © Hirwill
 origin: Sweden
 status: active
 segment: mid-range
