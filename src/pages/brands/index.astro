@@ -104,27 +104,29 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
               data-status={brandStatus(brand)}
               data-founded={decadeOf(brand)}
             >
-              <a class="tile" href={href(`/brands/${brand.id}/`)}>
-                <BrandLogo record={brand} width={120} height={44} class="plate">
-                  <span class="monogram" aria-hidden="true">
-                    {initials(brand.data.name)}
-                  </span>
-                </BrandLogo>
-                <span class="name">{brand.data.name}</span>
-                {years && <span class="years">{years}</span>}
-                <span class="figure" />
-              </a>
-              {segment && (
-                <span class="segment" title={`Segment: ${label(segment)}`}>
-                  <span aria-hidden="true">{segmentEmoji[segment]}</span>
-                  <span class="visually-hidden">Segment: {label(segment)}</span>
+              <BrandLogo record={brand} width={128} height={56} class="plate">
+                <span class="monogram" aria-hidden="true">
+                  {initials(brand.data.name)}
                 </span>
-              )}
-              {origin && (
-                <span class="corner">
-                  <FlagBadge country={origin} />
-                </span>
-              )}
+              </BrandLogo>
+              <div class="foot">
+                {(origin || segment) && (
+                  <div class="marks">
+                    {origin && <FlagBadge country={origin} />}
+                    {segment && (
+                      <span class="segment" title={`Segment: ${label(segment)}`}>
+                        <span aria-hidden="true">{segmentEmoji[segment]}</span>
+                        <span class="visually-hidden">Segment: {label(segment)}</span>
+                      </span>
+                    )}
+                  </div>
+                )}
+                <div class="text">
+                  <a class="name" href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
+                  {years && <span class="years">{years}</span>}
+                </div>
+              </div>
+              <span class="figure" />
             </li>
           );
         })
@@ -340,45 +342,45 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     }
   }
 
-  /* The tile links to the brand's page; the segment and the flag sit over its top corners, outside the link, since the
-     flag is a button of its own. */
+  /* A tile: the logo across the top, then the brand's flag and segment stacked at the left of its name and years.
+     The name's link covers the whole tile; the flag is a button of its own, so it sits above that link. */
   .grid li {
     position: relative;
-    scroll-margin-top: 56px;
-  }
-
-  .tile {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 2px;
-    height: 100%;
+    gap: 6px;
+    padding: 8px 8px 10px;
     box-sizing: border-box;
-    padding: 0 0 8px;
-    color: var(--text);
-    text-align: center;
-    text-decoration: none;
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 6px;
     transition: border-color 0.15s;
+    scroll-margin-top: 56px;
   }
 
-  .tile:hover,
-  .tile:focus-visible {
+  .grid li:hover,
+  .grid li:has(.name:focus-visible) {
     border-color: var(--accent);
   }
 
-  /* The logo on its fill (see src/lib/logo.ts), inset under the corner badges so a colored fill doesn't run under
-     them or to the tile's edges. */
-  .tile :global(.plate) {
+  .name::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 6px;
+  }
+
+  .name:focus-visible {
+    outline: none;
+  }
+
+  /* The logo on its fill (see src/lib/logo.ts), as large as the tile allows. */
+  .grid :global(.plate) {
     display: flex;
     align-items: center;
     justify-content: center;
-    align-self: stretch;
-    height: 52px;
-    margin: 28px 8px 6px;
-    padding: 4px 6px;
+    height: 72px;
+    padding: 6px;
     box-sizing: border-box;
     border-radius: 4px;
   }
@@ -388,36 +390,67 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     font-family: Georgia, serif;
-    font-size: 0.9375rem;
+    font-size: 1rem;
     letter-spacing: 0.04em;
     color: #6b6860;
     border: 1px solid #d4d0c6;
     border-radius: 50%;
   }
 
+  .foot {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .marks {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    width: 30px;
+  }
+
+  .marks :global(.flag-badge) {
+    z-index: 1;
+    padding: 0 5px;
+    font-size: 0.875rem;
+  }
+
+  .segment {
+    font-size: 0.9375rem;
+    line-height: 1.2;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
   .name {
-    padding: 0 8px;
+    color: var(--text);
     font-weight: 600;
     font-size: 0.875rem;
     line-height: 1.25;
+    text-decoration: none;
     overflow-wrap: anywhere;
   }
 
   .years {
-    padding: 0 8px;
     color: var(--muted);
     font-size: 0.75rem;
     font-variant-numeric: tabular-nums;
   }
 
-  /* The figure sorted by, with a bar behind it scaled to the largest in the whole list. */
+  /* The figure sorted by, at the tile's foot, with a bar behind it scaled to the largest in the whole list. */
   .figure {
     position: relative;
-    align-self: stretch;
-    margin: auto 8px 0;
+    margin-top: auto;
   }
 
   .figure:empty {
@@ -436,28 +469,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
 
   .figure :global(.value) {
     position: relative;
+    padding-left: 6px;
     font-size: 0.75rem;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
-  }
-
-  .segment {
-    position: absolute;
-    top: 6px;
-    left: 8px;
-    font-size: 0.9375rem;
-    line-height: 1;
-    pointer-events: none;
-  }
-
-  .corner {
-    position: absolute;
-    top: 4px;
-    right: 4px;
-  }
-
-  .corner :global(.flag-badge) {
-    padding: 0 6px;
-    font-size: 0.875rem;
   }
 </style>
