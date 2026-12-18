@@ -1,6 +1,11 @@
 name: Agelocer
+logo: ../logos/agelocer.png
+logoCredit:
+  source: https://www.agelocer.com/
+  license: © Agelocer
 periods: [{ from: 2013 }]
-website: http://www.agelocer.ch
+website: https://www.agelocer.com
 sources:
   - https://www.dialicious.com/en/agelocer
   - http://www.agelocer.ch/
+  - https://www.agelocer.com/
