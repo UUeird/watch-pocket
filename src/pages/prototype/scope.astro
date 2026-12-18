@@ -166,11 +166,16 @@ const data = {
   // follow in the same row, the open one dropping into the panel. A level skipped (an independent brand's group)
   // leaves no frame. The panel and the level tabs are moved, not redrawn, so the grid keeps its scroll and listeners.
   let depth = 0;
+  let between: Level[] = [];
   function drawPath() {
     const chain = (scope ? chainOf(...scope) : []).filter(([, item]) => item.id !== independent.id);
     const before = depth;
     depth = chain.length;
-    proto.style.setProperty('--depth', String(depth));
+    // Levels between the scope and the one shown keep their frames too (all of Apple's lines, holding all their
+    // models, holding the references), so the nesting never skips a level the grid reaches through.
+    const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
+    between = below.slice(0, below.indexOf(shown));
+    proto.style.setProperty('--depth', String(depth + between.length));
     const heads: Node[] = [];
     if (chain.length) {
       const all = el('a', { href: '#', className: 'all', textContent: '‹ All', title: 'All watches' });
@@ -202,6 +207,13 @@ const data = {
       else outer = frame;
       holder = frame;
     });
+    for (const level of between) {
+      const frame = el('section', { className: 'frame' });
+      frame.dataset.level = level;
+      if (outer) holder.append(frame);
+      else outer = frame;
+      holder = frame;
+    }
     row.replaceChildren(...heads, tabs);
     holder.append(panel);
     proto.replaceChildren(row, outer ?? panel);
@@ -212,11 +224,12 @@ const data = {
   function drawTabs() {
     const below = levels.slice(scope ? levels.indexOf(scope[0]) + 1 : 0);
     tabs.replaceChildren(
-      ...below.map((level) => {
+      ...below.map((level, index) => {
         const n = count(level);
         const tab = el('button', { type: 'button', role: 'tab', className: 'tab', disabled: n === 0 }, [names[level][1], el('span', { className: 'n', textContent: n.toLocaleString('en-US') })]);
         tab.dataset.level = level;
-        tab.style.setProperty('--i', String(depth));
+        // Each tab stands on its own level's frame; tabs for levels past the one shown stand beside it.
+        tab.style.setProperty('--i', String(depth + Math.min(index, between.length)));
         tab.setAttribute('aria-selected', String(level === shown));
         tab.addEventListener('click', () => go(scope, level));
         return tab;
