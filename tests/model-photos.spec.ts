@@ -20,6 +20,20 @@ test.describe('Model photos', () => {
     await expect(page.getByRole('link', { name: /See it on richardmille\.com/ })).toBeVisible();
   });
 
+  test("a reference's page steps through the maker's other angles after its product shot, dropping any that won't load", async ({ page }) => {
+    // The route added last is tried first.
+    await page.route(/(apple\.com\/newsroom|cdsassets\.apple\.com)\//, (route) => route.fulfill({ contentType: 'image/png', body: pixel }));
+    await page.route(/heart-rate-sensing/, (route) => route.abort());
+    await page.goto('brands/apple/apple-watch/apple-watch-ultra/ultra-4-49-mm/');
+    const shown = page.locator('.model-photo figure:visible');
+    await expect(shown.locator('figcaption')).toContainText('Three quarter right');
+    await expect(shown.locator('figcaption')).toContainText('Image © Apple');
+    // The caseback image fails, so its thumbnail goes and three remain: the product shot, the side and the front.
+    await expect(page.locator('[data-official-thumb]')).toHaveCount(3);
+    await page.getByRole('button', { name: 'Show photo 2' }).click();
+    await expect(shown.locator('figcaption')).toContainText('Side');
+  });
+
   test("a reference's page shows its own photos, the primary first, with their credits", async ({ page }) => {
     await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');
     const shown = page.locator('.model-photo figure:visible');

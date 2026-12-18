@@ -7,6 +7,10 @@ sources:
   - https://support.apple.com/en-us/108056
 references:
   - ref: "Hermès 1st generation, 38 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-hermes-1st-gen.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 38
     metals: [steel]
@@ -14,6 +18,10 @@ references:
     modelNumbers:
       - { number: A1553 }
   - ref: "Hermès 1st generation, 42 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-hermes-1st-gen.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2015, to: 2016 }]
     caseSize: 42
     metals: [steel]
@@ -47,6 +55,10 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_singletour_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_buckle_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+        view: clasp
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 38
     metals: [steel]
@@ -60,6 +72,10 @@ references:
       src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_singletour_carousel.jpg.large.jpg
       page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/product/watch/standard/watch_series_3_hermes_buckle_carousel.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2017/09/apple-watch-series-3-features-built-in-cellular-and-more/
+        view: clasp
     periods: [{ from: 2017, to: 2018 }]
     caseSize: 42
     metals: [steel]
@@ -191,6 +207,10 @@ references:
       - { number: A2775, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2858, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Series 9, 41 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-hermes.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 41
     metals: [steel]
@@ -199,6 +219,10 @@ references:
       - { number: A2982, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2983, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Series 9, 45 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series-9-hermes.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2023, to: 2024 }]
     caseSize: 45
     metals: [steel]
@@ -279,6 +303,14 @@ references:
       - { number: A3587, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3588, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Ultra 2, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/article/Apple-Watch-Hermes-Ultra-2-240909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-hermes.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2024, to: 2025 }]
     caseSize: 49
     metals: [titanium]
@@ -287,6 +319,10 @@ references:
       - { number: A2986, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2987, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Ultra 3, 49 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-3-hermes.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 49
     metals: [titanium]
@@ -295,6 +331,10 @@ references:
       - { number: A3281, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3282, connectivity: gps-cellular, regions: "CN" }
   - ref: "Hermès Ultra 4, 49 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-4-hermes.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2026 }]
     caseSize: 49
     metals: [titanium]

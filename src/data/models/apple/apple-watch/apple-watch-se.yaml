@@ -60,6 +60,10 @@ references:
       - { number: A2724, connectivity: gps-cellular, regions: "EU/APAC" }
       - { number: A2856, connectivity: gps-cellular, regions: "CN" }
   - ref: "SE 3, 40 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2025 }]
     caseSize: 40
     metals: [aluminum]
@@ -70,6 +74,10 @@ references:
       - { number: A3326, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3327, connectivity: gps-cellular, regions: "CN" }
   - ref: "SE 3, 44 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-se-3.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2025 }]
     caseSize: 44
     metals: [aluminum]

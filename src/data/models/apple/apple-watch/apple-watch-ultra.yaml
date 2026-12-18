@@ -22,6 +22,16 @@ references:
       src: https://www.apple.com/newsroom/images/2023/09/apple-unveils-apple-watch-ultra-2/article/Apple-Watch-Ultra-2-Alpine-Loop-Blue-230912_inline.jpg.large.jpg
       page: https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
       view: front
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-unveils-apple-watch-ultra-2/article/Apple-Watch-Ultra-2-side-button-Digital-Crown-230912_Full-Bleed-Image.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
+        view: side
+      - src: https://www.apple.com/newsroom/images/2023/09/apple-unveils-apple-watch-ultra-2/article/Apple-Watch-Ultra-2-bottom-230912_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2023/09/apple-unveils-apple-watch-ultra-2/
+        view: detail
+      - src: https://www.apple.com/newsroom/images/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/article/Apple-Watch-Ultra-2-Titanium-Milanese-Loop-clasp-240909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2024/09/apple-watch-ultra-2-now-available-in-black-titanium/
+        view: clasp
     photos:
       - file: ../../../photos/apple/apple-watch/apple-watch-ultra.jpg
         view: three-quarter-right
@@ -38,6 +48,14 @@ references:
       - { number: A2986, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A2987, connectivity: gps-cellular, regions: "CN" }
   - ref: "Ultra 3, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2025/09/introducing-apple-watch-ultra-3/article/Apple-Watch-Ultra-3-hero-250909_big.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2025/09/introducing-apple-watch-ultra-3/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-3-colors.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2025, to: 2026 }]
     caseSize: 49
     metals: [titanium]
@@ -46,6 +64,20 @@ references:
       - { number: A3281, connectivity: gps-cellular, regions: "NA/EU/APAC" }
       - { number: A3282, connectivity: gps-cellular, regions: "CN" }
   - ref: "Ultra 4, 49 mm"
+    officialPhoto:
+      src: https://www.apple.com/newsroom/images/2026/09/apple-unveils-apple-watch-ultra-4/article/Apple-Watch-Ultra-4-Trail-Loop-sand-260909_inline.jpg.large.jpg
+      page: https://www.apple.com/newsroom/2026/09/apple-unveils-apple-watch-ultra-4/
+      view: three-quarter-right
+    officialAngles:
+      - src: https://www.apple.com/newsroom/images/2026/09/apple-unveils-apple-watch-ultra-4/article/Apple-Watch-Ultra-4-hero-260909_big.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2026/09/apple-unveils-apple-watch-ultra-4/
+        view: side
+      - src: https://www.apple.com/newsroom/images/2026/09/apple-unveils-apple-watch-ultra-4/article/Apple-Watch-Ultra-4-heart-rate-sensing-260909_inline.jpg.large.jpg
+        page: https://www.apple.com/newsroom/2026/09/apple-unveils-apple-watch-ultra-4/
+        view: caseback
+      - src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-ultra-4.png
+        page: https://support.apple.com/en-us/108056
+        view: front
     periods: [{ from: 2026 }]
     caseSize: 49
     metals: [titanium]

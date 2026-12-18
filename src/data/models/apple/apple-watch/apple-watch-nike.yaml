@@ -144,6 +144,10 @@ references:
       - { number: A2294, connectivity: gps-cellular, regions: "NA" }
       - { number: A2376, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Nike SE, 40 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-000-aluminum-gps-nike-colors.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2020, to: 2022 }]
     caseSize: 40
     metals: [aluminum]
@@ -153,6 +157,10 @@ references:
       - { number: A2353, connectivity: gps-cellular, regions: "NA" }
       - { number: A2355, connectivity: gps-cellular, regions: "EU/APAC/CN" }
   - ref: "Nike SE, 44 mm"
+    officialPhoto:
+      src: https://cdsassets.apple.com/live/7WUAS350/images/apple-watch/apple-watch-series6-000-aluminum-gps-nike-colors.png
+      page: https://support.apple.com/en-us/108056
+      view: front
     periods: [{ from: 2020, to: 2022 }]
     caseSize: 44
     metals: [aluminum]
