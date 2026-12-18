@@ -203,9 +203,11 @@ const findFrom = 12;
     cursor: pointer;
   }
 
-  .pills :global(.pill button:hover) {
-    color: var(--text);
-    background: color-mix(in srgb, var(--accent) 20%, transparent);
+  @media (hover: hover) {
+    .pills :global(.pill button:hover) {
+      color: var(--text);
+      background: color-mix(in srgb, var(--accent) 20%, transparent);
+    }
   }
 
   .picker {
@@ -237,9 +239,14 @@ const findFrom = 12;
     rotate: 45deg;
   }
 
-  .filter-button:hover,
   .filter-button[aria-expanded='true'] {
     border-color: var(--muted);
+  }
+
+  @media (hover: hover) {
+    .filter-button:hover {
+      border-color: var(--muted);
+    }
   }
 
   .menu::-webkit-scrollbar {
@@ -293,12 +300,18 @@ const findFrom = 12;
     cursor: pointer;
   }
 
-  .item:hover,
   .item:focus-visible,
-  .back:hover,
   .back:focus-visible {
     background: color-mix(in srgb, var(--accent) 12%, transparent);
     outline: none;
+  }
+
+  @media (hover: hover) {
+    .item:hover,
+    .back:hover {
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      outline: none;
+    }
   }
 
   .value {

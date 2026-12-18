@@ -326,9 +326,14 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     transition: opacity 120ms;
   }
 
-  .zoom:hover .zoom-icon,
   .zoom:focus-visible .zoom-icon {
     opacity: 1;
+  }
+
+  @media (hover: hover) {
+    .zoom:hover .zoom-icon {
+      opacity: 1;
+    }
   }
 
   .lightbox {
@@ -418,9 +423,11 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     right: 8px;
   }
 
-  .nav:hover,
-  .close:hover {
-    background: rgba(0, 0, 0, 0.85);
+  @media (hover: hover) {
+    .nav:hover,
+    .close:hover {
+      background: rgba(0, 0, 0, 0.85);
+    }
   }
 
   .nav:focus-visible,
@@ -479,8 +486,13 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     border-radius: 999px;
   }
 
-  .official:hover,
   .official:focus-visible {
     text-decoration: underline;
+  }
+
+  @media (hover: hover) {
+    .official:hover {
+      text-decoration: underline;
+    }
   }
 </style>

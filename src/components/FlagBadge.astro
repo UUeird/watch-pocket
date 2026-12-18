@@ -49,10 +49,15 @@ const { flag, flagImage } = countries[country] as { flag?: string; flagImage?: s
     transition: opacity 0.1s;
   }
 
-  .flag-badge:hover::after,
   .flag-badge:focus-visible::after,
   .flag-badge[data-open]::after {
     opacity: 1;
+  }
+
+  @media (hover: hover) {
+    .flag-badge:hover::after {
+      opacity: 1;
+    }
   }
 </style>
 

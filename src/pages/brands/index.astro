@@ -290,8 +290,10 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     text-decoration: none;
   }
 
-  .az a:hover {
-    background: color-mix(in srgb, var(--accent) 12%, transparent);
+  @media (hover: hover) {
+    .az a:hover {
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+    }
   }
 
   .az span,
@@ -379,9 +381,14 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     display: none;
   }
 
-  .grid li:hover,
   .grid li:has(.name:focus-visible) {
     border-color: var(--accent);
+  }
+
+  @media (hover: hover) {
+    .grid li:hover {
+      border-color: var(--accent);
+    }
   }
 
   .name::after {

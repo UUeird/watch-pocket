@@ -142,8 +142,10 @@ const at = (year: number) => `${(((year - first) / (last + 10 - first)) * 100).t
     border-radius: 3px 3px 0 0;
   }
 
-  .bars li:hover .bar {
-    outline: 2px solid var(--accent);
+  @media (hover: hover) {
+    .bars li:hover .bar {
+      outline: 2px solid var(--accent);
+    }
   }
 
   .labels {

@@ -84,8 +84,10 @@ const here = Astro.url.pathname.replace(/\/?$/, '/');
     text-decoration: none;
   }
 
-  .docs-nav a:hover {
-    color: var(--accent);
+  @media (hover: hover) {
+    .docs-nav a:hover {
+      color: var(--accent);
+    }
   }
 
   .docs-nav a[aria-current] {
