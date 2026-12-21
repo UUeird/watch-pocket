@@ -181,7 +181,7 @@ const references = (): List => {
         ? { name: 'brand', label: 'Brand', options: named(items.map(({ brand }) => brand.data.name)) }
         : { name: 'model', label: 'Model', options: named(items.map(({ model }) => model.data.name)) },
       { name: 'gender', label: 'Gender', options: genderOptions(items.flatMap(({ reference }) => genderMatches(reference.gender))) },
-      { name: 'metal', label: 'Metal', options: options(items.flatMap(({ reference }) => reference.metals)) },
+      { name: 'metal', label: 'Case material', options: options(items.flatMap(({ reference }) => reference.metals)) },
       { name: 'case', label: 'Case color', options: options(items.flatMap(({ reference }) => reference.caseColors.map((finish) => finish.color))) },
       { name: 'dial', label: 'Dial color', options: options(items.flatMap(({ reference }) => reference.dials.map((dial) => dial.color))) },
       { name: 'bracelet', label: 'Bracelet or strap', options: options(items.flatMap(({ reference }) => reference.bracelets.map((bracelet) => bracelet.type))) },
