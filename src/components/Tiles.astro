@@ -1,7 +1,8 @@
 ---
 // A grid of tiles for lines, models or references: a photo on top and a label that is always shown under it.
 // A tile with several photos cycles through them while pointed at or focused. One with none shows a plain watch.
-import { Image } from 'astro:assets';
+import { getImage, Image } from 'astro:assets';
+import { batch, type TileData } from '../lib/long-list';
 import type { TilePhoto } from '../lib/tile-photos';
 import PhotoCredits from './PhotoCredits.astro';
 
@@ -32,20 +33,39 @@ interface Props {
 }
 
 const { label, brandName, tiles, id, size, placeholder = 'watch' } = Astro.props;
-// A list of thousands shows one photo a tile: the rest would only load the page down.
-const cycling = tiles.length <= 400;
+// A long list shows one photo a tile, and starts with its first tiles: the rest are data the page builds tiles from as
+// they are scrolled to (src/lib/long-list.ts), in the shape of the empty tile in the <template>.
+const long = tiles.length > 400;
+const inPage = long ? tiles.slice(0, batch).map((tile) => ({ ...tile, photos: tile.photos.slice(0, 1) })) : tiles;
+const own = { widths: [240, 480], sizes: '240px', loading: 'lazy' as const };
+const photoAttributes = async (photo: TilePhoto): Promise<Record<string, string>> => {
+  if (!('file' in photo)) return { referrerpolicy: 'no-referrer', src: photo.src, alt: photo.alt };
+  const { src, srcSet, attributes } = await getImage({ src: photo.file, alt: photo.alt, ...own });
+  const all = { class: 'fill', ...attributes, srcset: srcSet.attribute, src };
+  return Object.fromEntries(Object.entries(all).filter(([, value]) => value != null).map(([name, value]) => [name, String(value)]));
+};
+const waiting: TileData[] = await Promise.all(
+  (long ? tiles.slice(batch) : []).map(async ({ href, title, detail, badge, photos, data = {} }) => ({
+    href,
+    title,
+    detail: detail || undefined,
+    badge,
+    photo: photos[0] && (await photoAttributes(photos[0])),
+    data: Object.fromEntries(Object.entries(data).flatMap(([name, value]) => (value ? [[name.replace('data-', ''), value]] : []))),
+  })),
+);
 ---
 
-<ul class:list={['tiles', size]} id={id} aria-label={label}>
+<ul class:list={['tiles', size]} id={id} aria-label={label} data-long={long ? '' : undefined}>
   {
-    tiles.map(({ href, title, detail, badge, photos, data }) => ({ href, title, detail, badge, data, photos: cycling ? photos : photos.slice(0, 1) })).map(({ href, title, detail, badge, photos, data }) => (
+    inPage.map(({ href, title, detail, badge, photos, data }) => (
       <li {...data}>
         <a href={href} data-cycle={photos.length > 1 ? '' : undefined}>
           <span class="frame">
             {badge && <span class="badge">{badge}</span>}
             {photos.map((photo, index) =>
               'file' in photo ? (
-                <Image class="fill" src={photo.file} alt={index === 0 ? photo.alt : ''} widths={[240, 480]} sizes="240px" loading="lazy" hidden={index > 0} />
+                <Image class="fill" src={photo.file} alt={index === 0 ? photo.alt : ''} {...own} hidden={index > 0} />
               ) : (
                 <img
                   src={photo.src}
@@ -68,6 +88,27 @@ const cycling = tiles.length <= 400;
     ))
   }
 </ul>
+{
+  long && (
+    <>
+      <template data-tile>
+        <li>
+          <a>
+            <span class="frame">
+              <span class="badge" />
+              <span class:list={['blank', placeholder]} />
+            </span>
+            <span class="label">
+              <strong />
+              <span class="detail" />
+            </span>
+          </a>
+        </li>
+      </template>
+      <script is:inline type="application/json" data-tiles set:html={JSON.stringify(waiting).replace(/</g, '\\u003c')} />
+    </>
+  )
+}
 <PhotoCredits items={tiles.map(({ title, photos, brandName: own }) => ({ title, brandName: own ?? brandName, photos }))} />
 
 <style>
@@ -263,6 +304,10 @@ const cycling = tiles.length <= 400;
 </style>
 
 <script>
+  import { longList } from '../lib/long-list';
+
+  for (const list of document.querySelectorAll<HTMLElement>('.tiles[data-long]')) longList(list);
+
   // A tile with several photos steps through them while pointed at or focused, then returns to the first.
   // Each photo is loaded and decoded before it is shown, so the frame never flashes empty.
   const still = matchMedia('(prefers-reduced-motion: reduce)');

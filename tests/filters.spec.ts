@@ -204,26 +204,89 @@ test.describe('Ownership groups filters', () => {
 });
 
 test.describe('Gender filter', () => {
-  const row = (page: Page, ref: string) => page.locator('#references li:not([hidden])', { hasText: ref });
+  // Searched for, since a long list has only its first matches in the page.
+  const row = async (page: Page, ref: string) => {
+    await page.getByPlaceholder('Search references').fill(ref);
+    return page.locator('#references li', { hasText: ref });
+  };
 
   test("women's shows women's and unisex references, not men's", async ({ page }) => {
     await page.goto('references/');
     await filter(page, 'gender', 'women');
-    await expect(row(page, 'T058.009.11.031.00')).toHaveCount(1); // Tissot Lovely Round: women's
-    await expect(row(page, 'T137.207.11.041.00')).toHaveCount(1); // Tissot PRX 35mm: unisex
-    await expect(row(page, 'T137.407.11.041.00')).toHaveCount(0); // Tissot PRX 40mm: men's
+    await expect(await row(page, 'T058.009.11.031.00')).toHaveCount(1); // Tissot Lovely Round: women's
+    await expect(await row(page, 'T137.207.11.041.00')).toHaveCount(1); // Tissot PRX 35mm: unisex
+    await expect(await row(page, 'T137.407.11.041.00')).toHaveCount(0); // Tissot PRX 40mm: men's
   });
 
   test('unisex shows only unisex references', async ({ page }) => {
     await page.goto('references/');
     await filter(page, 'gender', 'unisex');
-    await expect(row(page, 'T137.207.11.041.00')).toHaveCount(1);
-    await expect(row(page, 'T058.009.11.031.00')).toHaveCount(0);
-    await expect(row(page, 'T137.407.11.041.00')).toHaveCount(0);
+    await expect(await row(page, 'T137.207.11.041.00')).toHaveCount(1);
+    await expect(await row(page, 'T058.009.11.031.00')).toHaveCount(0);
+    await expect(await row(page, 'T137.407.11.041.00')).toHaveCount(0);
   });
 
   test('a model shows its references\' gender', async ({ page }) => {
     await page.goto('brands/tissot/lovely/lovely-round/compare/');
     await expect(page.locator('table').first()).toContainText("Women's");
+  });
+});
+
+test.describe('A long list', () => {
+  const tiles = (page: Page) => page.locator('#references > li');
+  const total = async (page: Page) => Number((await count(page).textContent())!.match(/(\d+) references/)![1]);
+
+  test.beforeEach(async ({ page }) => {
+    await page.goto('references/');
+  });
+
+  test('starts with some of its tiles and adds more on the way down', async ({ page }) => {
+    const started = await tiles(page).count();
+    expect(started).toBeLessThan(await total(page));
+    await page.locator('[data-scroller]').evaluate((box) => box.scrollTo({ top: box.scrollHeight }));
+    await expect.poll(() => tiles(page).count()).toBeGreaterThan(started);
+    // Tiles added are like those the page came with.
+    const parts = (at: number) =>
+      tiles(page).nth(at).evaluate((tile) =>
+        [tile, ...tile.querySelectorAll('a, .frame, .label, strong')].map((part) => {
+          const { display, border, padding, fontSize, contentVisibility } = getComputedStyle(part);
+          return [display, border, padding, fontSize, contentVisibility];
+        }),
+      );
+    expect(await parts(started)).toEqual(await parts(0));
+    await expect(tiles(page).nth(started).locator('a')).toHaveAttribute('href', /^\/brands\/.+/);
+  });
+
+  test('scrolls through to its last tile, each once', async ({ page }) => {
+    const all = await total(page);
+    await expect
+      .poll(async () => {
+        await page.locator('[data-scroller]').evaluate((box) => box.scrollTo({ top: box.scrollHeight }));
+        return tiles(page).count();
+      }, { timeout: 25_000, intervals: [50] })
+      .toBe(all);
+    const links = await tiles(page).locator('a').evaluateAll((every) => every.map((link) => link.getAttribute('href')));
+    expect(new Set(links).size).toBe(all);
+  });
+
+  test('finds a tile not yet in the page, and comes back whole when cleared', async ({ page }) => {
+    const started = await tiles(page).count();
+    const all = await total(page);
+    await expect(tiles(page).filter({ hasText: 'T137.407.11.041.00' })).toHaveCount(0);
+    await page.getByPlaceholder('Search references').fill('T137.407.11.041.00');
+    await expect(tiles(page)).toHaveCount(1);
+    await expect(count(page)).toHaveText(`1 of ${all} references`);
+    await clear(page).click();
+    await expect(tiles(page)).toHaveCount(started);
+    await expect(count(page)).toHaveText(`${all} references`);
+  });
+
+  test('keeps the picked country on the links of tiles added later', async ({ page }) => {
+    await page.goto('references/?country=Japan');
+    const started = await tiles(page).count();
+    await page.locator('[data-scroller]').evaluate((box) => box.scrollTo({ top: box.scrollHeight }));
+    await expect.poll(() => tiles(page).count()).toBeGreaterThan(started);
+    expect(new Set(await field(tiles(page), 'origin'))).toEqual(new Set(['Japan']));
+    await expect(tiles(page).last().locator('a')).toHaveAttribute('href', /\?country=Japan$/);
   });
 });
