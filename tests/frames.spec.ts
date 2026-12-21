@@ -302,6 +302,7 @@ test.describe('The frames at any width', () => {
         await page.goto(path);
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), path).toBeLessThanOrEqual(0);
         for (const name of await heads(page).all()) expect((await name.boundingBox())!.width, path).toBeGreaterThan(34);
+        for (const level of await nav(page).locator('.head .level').all()) await expect(level, path).toBeVisible();
         // The chip never sits on a tab.
         const clash = await page.evaluate(() => {
           const chip = document.querySelector('[data-country-chip]')?.getBoundingClientRect();
