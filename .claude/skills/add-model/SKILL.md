@@ -47,5 +47,8 @@ maker's product data stay scripted.
    `ref` holds the maker's product name instead, and the brand file needs
    `unnumberedReferences: true`.
 
+If you added makers' photos, run `npm run photos:clear`, which finds the cut-out
+ones (they float over a gray glow when enlarged).
+
 Then run `npm run check` and `npm run build`. If anything in the brand's file
 changed, say so in the PR.
