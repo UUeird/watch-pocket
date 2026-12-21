@@ -1,5 +1,6 @@
 name: "CD-40"
 line: casio/databank
+style: everyday
 sources:
   - https://world.casio.com/corporate/history/chapter02/
   - https://world.casio.com/corporate/history/chapter03/

@@ -1,5 +1,6 @@
 name: "DB-1000"
 line: casio/databank
+style: everyday
 sources:
   - https://world.casio.com/corporate/history/chapter02/
 references:

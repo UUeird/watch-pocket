@@ -1,5 +1,6 @@
 name: "DBC-32"
 line: casio/databank
+style: everyday
 sources:
   - https://en.wikipedia.org/wiki/Casio_Databank
 references:

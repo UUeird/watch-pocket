@@ -1,5 +1,6 @@
 name: "FKT-100L"
 line: casio/databank
+style: everyday
 sources:
   - https://world.casio.com/corporate/history/chapter03/
   - https://world.casio.com/corporate/history/chapter04/
