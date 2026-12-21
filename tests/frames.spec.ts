@@ -169,6 +169,9 @@ test.describe('The frames on a phone', () => {
     const [group, brand] = await Promise.all([0, 1].map(async (index) => (await nav(page).locator('.head').nth(index).boundingBox())!));
     expect(brand.y).toBe(group.y);
     expect(brand.x).toBeGreaterThan(group.x + group.width - 1);
+    // Each says what kind of thing it is.
+    await expect(nav(page).locator('.head .level')).toHaveText(['Group', 'Brand']);
+    for (const level of await nav(page).locator('.head .level').all()) await expect(level).toBeVisible();
   });
 
   test('open the details in a sheet over the grid, which closes every way a sheet does', async ({ page }) => {
