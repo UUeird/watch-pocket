@@ -1,15 +1,22 @@
 ---
 import Info from '../components/Info.astro';
 import { href } from '../lib/catalog';
+import { siteImage, type Preview } from '../lib/preview';
 
 interface Props {
   title?: string;
   // The home page shows the logo's name on phones too.
   home?: boolean;
+  // What a shared link to the page shows, where it has more to say than the site's own name and card.
+  preview?: Preview;
 }
 
-const { title, home } = Astro.props;
+const { title, home, preview } = Astro.props;
 const pageTitle = title ? `${title} · WatchPocket` : 'WatchPocket';
+const description = preview?.description ?? "The names and corporations behind the world's watch brands.";
+const image = preview?.image ?? siteImage;
+// Apps need whole addresses. In dev they stay on the dev server, so a page can be checked before it's published.
+const absolute = (path: string) => new URL(path, import.meta.env.DEV ? Astro.url : Astro.site).href;
 ---
 
 <!doctype html>
@@ -17,8 +24,18 @@ const pageTitle = title ? `${title} · WatchPocket` : 'WatchPocket';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="The names and corporations behind the world's watch brands." />
+    <meta name="description" content={description} />
     <title>{pageTitle}</title>
+    <meta property="og:site_name" content="WatchPocket" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={preview?.title ?? title ?? 'WatchPocket'} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={absolute(Astro.url.pathname)} />
+    <meta property="og:image" content={absolute(image.src)} />
+    {image.width && <meta property="og:image:width" content={String(image.width)} />}
+    {image.height && <meta property="og:image:height" content={String(image.height)} />}
+    <meta property="og:image:alt" content={image.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={href('/apple-touch-icon.png')} />
   </head>
