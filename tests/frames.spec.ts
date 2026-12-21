@@ -111,15 +111,54 @@ test.describe('The frames on a phone', () => {
 
   const chip = (page: Page) => page.locator('[data-country-chip]');
 
-  test('name the levels on one line and fold the details under the grid', async ({ page }) => {
+  test('name the levels on one line', async ({ page }) => {
     await page.goto('brands/omega/');
     const [group, brand] = await Promise.all([0, 1].map(async (index) => (await nav(page).locator('.head').nth(index).boundingBox())!));
     expect(brand.y).toBe(group.y);
     expect(brand.x).toBeGreaterThan(group.x + group.width - 1);
+  });
+
+  test('open the details in a sheet over the grid, which closes every way a sheet does', async ({ page }) => {
+    await page.goto('brands/omega/');
     const about = page.getByRole('button', { name: 'About Omega' });
+    const sheet = page.getByRole('dialog', { name: 'About Omega' });
+    const grid = (await page.locator('#lines').boundingBox())!;
+    const settled = () => sheet.evaluate((each) => Promise.all(each.getAnimations().map((animation) => animation.finished)));
     await expect(page.getByText('Owned by')).toBeHidden();
-    await about.click();
-    await expect(page.getByText('Owned by')).toBeVisible();
+
+    const closings = [
+      () => sheet.getByRole('button', { name: 'Close' }).click(),
+      () => page.keyboard.press('Escape'),
+      () => page.mouse.click(195, 30),
+      async () => {
+        const top = (await sheet.boundingBox())!.y + 20;
+        await page.mouse.move(195, top);
+        await page.mouse.down();
+        await page.mouse.move(195, top + 150, { steps: 4 });
+        await page.mouse.up();
+      },
+    ];
+    for (const close of closings) {
+      await about.click();
+      await expect(sheet.getByText('Owned by')).toBeVisible();
+      await settled();
+      const box = (await sheet.boundingBox())!;
+      expect(box.y + box.height).toBeCloseTo(800, 0);
+      expect(box.y).toBeGreaterThan(100);
+      // The grid stays as it was behind it.
+      expect(await page.locator('#lines').boundingBox()).toEqual(grid);
+      await close();
+      await expect(sheet).toBeHidden();
+      await expect(about).toBeFocused();
+    }
+  });
+
+  test('put the details back beside the grid when the window widens', async ({ page }) => {
+    await page.goto('brands/omega/');
+    await page.getByRole('button', { name: 'About Omega' }).click();
+    await page.setViewportSize({ width: 1400, height: 850 });
+    await expect(page.getByRole('dialog')).toBeHidden();
+    await expect(page.getByRole('complementary', { name: 'About Omega' }).getByText('Owned by')).toBeVisible();
   });
 
   test('leave most of the window to the grid, however deep the page', async ({ page }) => {
