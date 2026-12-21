@@ -119,7 +119,10 @@ test.describe('Model photos', () => {
       ['brands/rolex/gmt-master-ii/gmt-master-ii/16710/', 'rgb(255, 255, 255)'],
     ]) {
       await page.goto(path);
-      await page.locator('.model-photo figure:visible .zoom').click();
+      const photo = page.locator('.model-photo figure:visible .zoom');
+      // On the page it has the same glow behind it, or the same plate.
+      await expect(photo.locator('img'), path).toHaveCSS('background-image', plate === 'rgb(255, 255, 255)' ? 'none' : /radial-gradient/);
+      await photo.click();
       await expect(page.locator('[data-lightbox] img'), path).toHaveCSS('background-color', plate);
     }
   });
