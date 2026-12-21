@@ -70,10 +70,26 @@ test.describe('The frames', () => {
     // The model's old address leads here too.
     await page.goto('brands/tissot/carson/carson-premium-40mm-quartz/');
     await expect(page).toHaveURL(/\/carson-premium-40mm-quartz\/t122-423-11-033-00\/$/);
-    // A reference with others beside it says nothing of the sort, and its model is a way back up.
+    // A reference has its model's facts whether or not it is the only one, but says nothing of the sort, and its model is a way back up.
     await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
     await expect(page.locator('.lede')).not.toContainText('on record');
+    await expect(page.locator('.facts dt', { hasText: 'Style' })).toBeVisible();
     await expect(heads(page).filter({ hasText: 'Moonwatch' })).toHaveAttribute('href', /moonwatch-professional\/$/);
+  });
+
+  test('pass through a line with one model on record, whose page carries the facts of the line', async ({ page }) => {
+    // Tissot's Visodate line has one model, with several references.
+    for (const path of ['brands/tissot/visodate/', 'brands/tissot/visodate/all/models/']) {
+      await page.goto(path);
+      await expect(page).toHaveURL(/\/visodate\/visodate-39mm-powermatic-80\/$/);
+    }
+    await expect(heads(page).filter({ hasText: /^\s*Visodate\s*$/ })).not.toHaveAttribute('href');
+    await expect(page.locator('.strip')).toContainText('the only Visodate model on record');
+    await expect(page.locator('.strip')).toContainText('A classic dress watch');
+    // Citizen's Regent has one model with one reference, so its address goes all the way.
+    await page.goto('brands/citizen/regent/');
+    await expect(page.locator('.lede')).toContainText('The only Regent reference on record');
+    await expect(page).toHaveURL(/\/regent\/regent\/[^/]+\/$/);
   });
 
   test('join each tab to its own frame with no gap', async ({ page }) => {

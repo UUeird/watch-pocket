@@ -3,7 +3,7 @@ import ModelPhoto from '../../../../components/ModelPhoto.astro';
 import Sources from '../../../../components/Sources.astro';
 import Catalog from '../../../../layouts/Catalog.astro';
 import { href, label, loadCatalog, type Brand, type Line, type Model } from '../../../../lib/catalog';
-import { defaultView, onlyReference, openModel } from '../../../../lib/frames';
+import { defaultView, onlyModel, onlyReference, openModel } from '../../../../lib/frames';
 
 export async function getStaticPaths() {
   const { brands, lines, models } = await loadCatalog(null);
@@ -26,7 +26,10 @@ const catalog = await loadCatalog(Astro.request);
 // With one reference on record there is nothing to choose from, so the model's address goes to it.
 if (onlyReference(catalog, model)) return Astro.redirect(openModel(catalog, model), 301);
 const place = { level: 'models' as const, model, line, brand };
-const { name, sources, style, theme } = model.data;
+const { name, style, theme } = model.data;
+// A line's only model carries the line's facts too, since the line has no page of its own.
+const alone = onlyModel(catalog, line) !== undefined;
+const sources = [...new Set([...model.data.sources, ...(alone ? line.data.sources : [])])];
 const collaborators = model.data.collaborators.map(({ id }) => catalog.brands.find((candidate) => candidate.id === id)!);
 const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
 ---
@@ -38,6 +41,7 @@ const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slic
       <h1>{name}</h1>
       <p class="lede">
         {['Model', style, theme].filter(Boolean).map((part) => capitalize(label(part!))).join(' · ')}
+        {alone && ` · the only ${line.data.name} model on record`}
         {
           collaborators.map((collaborator) => (
             <>
@@ -50,6 +54,7 @@ const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slic
     </div>
     <ModelPhoto model={model} brandName={brand.data.name} />
   </div>
+  {alone && line.data.description && <p>{line.data.description}</p>}
   <p>No references recorded yet.</p>
   <Sources sources={sources} />
 </Catalog>
