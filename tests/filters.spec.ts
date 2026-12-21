@@ -50,7 +50,7 @@ test.describe('Brands filters', () => {
     await filter(page, 'segment', 'haute');
     const rows = visibleRows(page, 'brands');
     expect(await rows.count()).toBeGreaterThan(0);
-    // A brand's nation of origin is the flag behind its tile, titled with the nation.
+    // A brand's tile is titled with its nation of origin.
     expect(new Set(await rows.evaluateAll((tiles) => tiles.map((tile) => tile.getAttribute('title'))))).toEqual(
       new Set(['Switzerland']),
     );

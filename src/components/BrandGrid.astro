@@ -1,11 +1,10 @@
 ---
-// Brands as tiles: each logo and name on the flag of the brand's nation.
+// Brands as tiles: each logo on its plate, with the name under it.
 import BrandLogo from './BrandLogo.astro';
 import Filters from './Filters.astro';
 import Scroller from './Scroller.astro';
 import { brandStatus, controlNames, formatStake, initials, label, loadCatalog, type Brand } from '../lib/catalog';
 import { openBrand } from '../lib/frames';
-import { flagBackgrounds, flagId } from '../lib/flag-art';
 import { measuresOf, metrics } from '../lib/metrics';
 
 interface Props {
@@ -49,8 +48,6 @@ for (const brand of brands) {
   const letter = letterOf(brand.data.name);
   if (!firstOf.has(letter)) firstOf.set(letter, `brand-${brand.id}`);
 }
-// The flags the tiles' name bands are set on, each inlined once for the whole page.
-const flagStyles = flagBackgrounds(brands.flatMap((brand) => (brand.data.origin ? [brand.data.origin] : [])));
 const options = (values: string[]) => values.map((value) => ({ value, label: label(value) }));
 ---
 
@@ -112,10 +109,9 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
             data-makes={makes.join('|')}
             data-status={brandStatus(brand)}
             data-founded={decadeOf(brand)}
-            data-flag={origin && flagId(origin)}
             title={origin}
           >
-            <BrandLogo record={brand} width={128} height={56} class="plate" bare>
+            <BrandLogo record={brand} width={128} height={56} class="plate">
               <span class="monogram" aria-hidden="true">
                 {initials(brand.data.name)}
               </span>
@@ -138,8 +134,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     }
   </ul>
 </Scroller>
-
-<style is:inline set:html={flagStyles}></style>
 
 <script is:inline type="application/json" id="sort-values" set:html={JSON.stringify(sortValues).replace(/</g, '\\u003c')} />
 
@@ -326,24 +320,17 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     }
   }
 
-  /* A tile: the logo across the top, both on the brand's nation's flag, which fills the
-     tile under a wash of its color, with a glow around the logo and the name. The name's link covers the whole tile. */
+  /* A tile: the logo on its plate across the top, the name under it. The name's link covers the whole tile. */
   .grid li {
     position: relative;
     display: flex;
     flex-direction: column;
     gap: 4px;
-    /* Shaped like most flags, 3:2, so the flag behind keeps close to its own proportions. */
     aspect-ratio: 3 / 2;
     padding: 8px 8px 0;
     box-sizing: border-box;
-    background-color: var(--surface);
-    background-image: linear-gradient(var(--wash), var(--wash)), var(--flag, none);
-    /* The flag fills the tile at its own proportions, cropped a little top and bottom where it is taller than 3:2. */
-    background-position: center;
-    background-size: cover;
+    background: var(--surface);
     border: 1px solid var(--line);
-    --wash: color-mix(in srgb, var(--surface) 82%, transparent);
     border-radius: 6px;
     transition: border-color 0.15s;
     scroll-margin-top: 8px;
@@ -375,8 +362,7 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     outline: none;
   }
 
-  /* The logo as large as the tile allows: on its fill (see src/lib/logo.ts) where its file brings a background, and
-     otherwise straight on the flag (see BrandLogo's `bare`). */
+  /* The logo as large as the tile allows, on its fill (see src/lib/logo.ts). */
   .grid :global(.plate) {
     display: flex;
     align-items: center;
@@ -388,11 +374,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     border-radius: 4px;
   }
 
-  /* A glow of the tile's color lifts a logo's plate off the flag; a logo without one has a glow of its own. */
-  .grid :global(.plate:not(.bare)) {
-    box-shadow: 0 0 10px 3px color-mix(in srgb, var(--surface) 85%, transparent);
-  }
-
   /* A brand with no logo that reads here shows its initials in place of one. */
   .monogram {
     display: flex;
@@ -402,14 +383,12 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     height: 44px;
     font-family: Georgia, serif;
     font-size: 1rem;
-    background: var(--surface);
     letter-spacing: 0.04em;
     color: #6b6860;
     border: 1px solid #d4d0c6;
     border-radius: 50%;
   }
 
-  /* The name's band: the flag covering it, under a wash of the tile's color so the name reads in either scheme. */
   .foot {
     display: flex;
     align-items: center;
@@ -426,8 +405,6 @@ const options = (values: string[]) => values.map((value) => ({ value, label: lab
     text-align: center;
     text-decoration: none;
     overflow-wrap: anywhere;
-    /* A glow of the tile's color keeps the name clear of the flag's stripes. */
-    text-shadow: 0 0 2px var(--surface), 0 0 6px var(--surface), 0 0 10px var(--surface);
   }
 
   /* A group's stake in a brand it holds only part of. */
