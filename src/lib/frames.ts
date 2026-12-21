@@ -305,9 +305,10 @@ export const framesFor = (catalog: Catalog, place?: Place, open?: View) => {
     }
   };
   // Levels between the item and the one shown keep their frames (all of Omega's lines, holding all their models,
-  // holding the references), so the nesting never skips a level.
+  // holding the references), so the nesting never skips a level. Over the whole catalog that starts at brands: most
+  // brands belong to no group, so a group's frame is only drawn around what one really holds.
   const between = (view: View): Level[] =>
-    isLevel(view) ? ancestorsOf(view).filter((level) => !place || (place.level !== 'countries' && ancestorsOf(level).includes(place.level))) : [];
+    isLevel(view) ? ancestorsOf(view).filter((level) => (!place ? level !== 'groups' : place.level !== 'countries' && ancestorsOf(level).includes(place.level))) : [];
   const passed = open ? between(open) : [];
   const views = open ? viewsOf(catalog, contents, place) : [];
   if (open && !views.includes(open)) views.push(open);

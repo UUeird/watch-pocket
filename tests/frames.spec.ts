@@ -16,6 +16,22 @@ test.describe('The frames', () => {
     await expect(page.locator('#brands > li').first()).toBeVisible();
   });
 
+  test("draw a group's frame only around what a group holds", async ({ page }) => {
+    const frames = () => page.locator('[data-frames] :is(.nest, .panel)').evaluateAll((all) => all.map((each) => (each as HTMLElement).dataset.level));
+    // Most brands are independent, so over the whole catalog Groups stands beside Brands.
+    for (const [path, levels] of [
+      ['', ['brands']],
+      ['ownership-groups/', ['groups']],
+      ['references/', ['brands', 'lines', 'models', 'references']],
+      ['movements/', ['brands', 'movements']],
+      ['ownership-groups/swatch-group/', ['groups', 'brands']],
+      ['brands/omega/', ['groups', 'brands', 'lines']],
+    ] as const) {
+      await page.goto(path);
+      expect(await frames(), path).toEqual(levels);
+    }
+  });
+
   test('name everything that holds a reference, each a way back up', async ({ page }) => {
     await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
     await expect(heads(page)).toHaveText([/Swatch Group/, /Omega/, /Speedmaster/, /Moonwatch Professional/, /311\.30\.42\.30\.01\.005/]);
@@ -166,6 +182,21 @@ test.describe('The frames on a phone', () => {
     expect((await page.locator('#references').boundingBox())!.y).toBeLessThan(260);
     // The page's own name is in view at the end of the line.
     await expect(heads(page).last()).toBeInViewport({ ratio: 1 });
+  });
+
+  test('fade a line of tabs or names at the ends with more past them', async ({ page }) => {
+    const tabs = nav(page).locator('.tabs');
+    await page.goto('ownership-groups/');
+    await expect(tabs).toHaveClass(/more-right/);
+    await expect(tabs).not.toHaveClass(/more-left/);
+    await tabs.evaluate((line) => line.scrollTo({ left: line.scrollWidth }));
+    await expect(tabs).toHaveClass(/more-left/);
+    await expect(tabs).not.toHaveClass(/more-right/);
+    // A deep page's line of names starts at its end; a short one fits, and has no fade.
+    await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
+    await expect(nav(page).locator('.path')).toHaveClass(/more-left/);
+    await page.goto('ownership-groups/swatch-group/');
+    await expect(nav(page).locator('.path')).not.toHaveClass(/more-/);
   });
 
   test('have tabs tall enough to tap, the open one joined to its panel', async ({ page }) => {

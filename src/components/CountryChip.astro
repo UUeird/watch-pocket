@@ -63,7 +63,7 @@ const list = (Object.entries(Astro.props.countries) as [CountryName, number][]).
   .chip.on {
     color: var(--text);
     border-color: var(--accent);
-    background: color-mix(in oklch, var(--accent) 18%, var(--bg));
+    background: color-mix(in oklab, var(--accent) 18%, var(--bg));
   }
 
   .face {
