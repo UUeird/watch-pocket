@@ -228,7 +228,7 @@ test.describe('Gender filter', () => {
 
   test('a model shows its references\' gender', async ({ page }) => {
     await page.goto('brands/tissot/lovely/lovely-round/compare/');
-    await expect(page.locator('table').first()).toContainText("Women's");
+    await expect(page.locator('.shared')).toContainText("Women's");
   });
 });
 

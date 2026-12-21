@@ -1,6 +1,7 @@
 ---
-// A model's references side by side, one to a row, under the facts any of them records. It scrolls both ways in its own
-// box, with the column labels and each reference's number staying in view.
+// A model's references side by side. What they all share is said once, above; the table, one reference to a row, holds
+// only the facts they differ in. It scrolls both ways in its own box, with the column labels and each reference's
+// number staying in view. On a phone, two picked references stand side by side instead, read from the same table.
 import { Image } from 'astro:assets';
 import {
   describeBezel,
@@ -30,13 +31,14 @@ const { model, brand } = Astro.props;
 const { references } = model.data;
 // The compare table's columns after the reference itself. `num` cells keep figures whole; `cap` capitalizes a fixed
 // vocabulary (`rose-gold`). A column no reference here has a value for is left out.
+// Name is only a maker's own ("James Bond Edition"); what else tells a reference apart has its columns.
 // Case material, Complication, Dial and Bracelet read plural only where some reference here offers more than one. A watch
 // with no complications leaves its cell empty.
 const plainOrMany = (one: string, many: string, count: (reference: Reference) => number) =>
   references.some((reference) => count(reference) > 1) ? many : one;
-const columns = (
+const recorded = (
   [
-    { name: 'Name', kind: '', value: (reference: Reference) => referenceName(reference, references) ?? '' },
+    { name: 'Name', kind: '', value: (reference: Reference) => reference.name ?? '' },
     { name: 'On sale', kind: 'num', value: (reference: Reference) => formatPeriods(reference.periods) },
     { name: 'Case', kind: 'num', value: (reference: Reference) => (reference.caseSize ? `${reference.caseSize} mm` : '') },
     { name: 'Lugs', kind: 'num', value: (reference: Reference) => (reference.lugWidth ? `${reference.lugWidth} mm` : '') },
@@ -51,12 +53,56 @@ const columns = (
     { name: plainOrMany('Bracelet', 'Bracelets', (reference) => reference.bracelets.length), kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
   ] as const
 ).filter(({ value }) => references.some((reference) => value(reference)));
+// A value only some references record isn't shared: the gaps are part of the comparison.
+const isShared = ({ name, value }: (typeof recorded)[number]) => name !== 'Name' && references.every((reference) => value(reference) === value(references[0]));
+const shared = recorded.filter(isShared);
+const columns = recorded.filter((column) => !isShared(column));
+// What a reference is called in the phone's menus.
+const optionOf = (reference: Reference) => [reference.ref, describeNicknames(reference) || referenceName(reference, references)].filter(Boolean).join(' · ');
 // Each reference's first photo of its own, small.
 const thumbOf = (reference: Reference) => referencePhotos(model, reference, brand.data.name)[0];
 const showThumbs = references.some((reference) => thumbOf(reference));
 ---
 
+{
+  shared.length > 0 && (
+    <div class="shared">
+      <p>{references.length === 2 ? 'Same for both' : `Same for all ${references.length}`}</p>
+      <dl>
+        {shared.map(({ name, kind, value }) => (
+          <div>
+            <dt>{name}</dt>
+            <dd class={kind}>{value(references[0])}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  )
+}
 <Scroller class="compare">
+  <div class="pair" data-pair>
+    <div class="picks">
+      {
+        [0, 1].map((side) => (
+          <div class="pick">
+            <a class="photo" tabindex="-1" aria-hidden="true"></a>
+            <select aria-label={side === 0 ? 'First reference' : 'Second reference'} autocomplete="off">
+              {references.map((reference, index) => (
+                <option value={index} selected={index === side}>{optionOf(reference)}</option>
+              ))}
+            </select>
+            <a class="open"></a>
+          </div>
+        ))
+      }
+    </div>
+    <dl class="differences" aria-live="polite"></dl>
+    <p class="alike" hidden>Nothing on record tells these two apart.</p>
+    <details class="same">
+      <summary></summary>
+      <dl></dl>
+    </details>
+  </div>
   <table>
     <thead>
       <tr>
@@ -75,7 +121,7 @@ const showThumbs = references.some((reference) => thumbOf(reference));
                   const photo = thumbOf(reference);
                   if (!photo) return null;
                   return 'file' in photo ? (
-                    <Image class="fill" src={photo.file} alt="" width={96} />
+                    <Image class="fill" src={photo.file} alt="" widths={[96, 360]} sizes="(max-width: 640px) 45vw, 48px" />
                   ) : (
                     <img src={photo.src} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />
                   );
@@ -145,4 +191,247 @@ const showThumbs = references.some((reference) => thumbOf(reference));
   .thumb :global(img.fill) {
     object-fit: cover;
   }
+
+  .shared {
+    display: flex;
+    flex: none;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 20px;
+    padding: 2px 4px 4px;
+    font-size: 0.875rem;
+  }
+
+  .shared p {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .shared dl {
+    display: contents;
+  }
+
+  .shared div {
+    display: flex;
+    gap: 6px;
+  }
+
+  dt {
+    color: var(--muted);
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  .shared dd.cap::first-letter,
+  .pair :global(dd.cap::first-letter) {
+    text-transform: uppercase;
+  }
+
+  .pair {
+    display: none;
+  }
+
+  @media (max-width: 640px) {
+    table,
+    .shared {
+      display: none;
+    }
+
+    .pair {
+      display: block;
+      padding-bottom: 16px;
+    }
+
+    .picks,
+    .differences > :global(div) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 10px;
+    }
+
+    .pick {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .photo {
+      display: block;
+      aspect-ratio: 1;
+      overflow: hidden;
+      background: #ffffff;
+      border-radius: 6px;
+    }
+
+    .photo:empty {
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      text-decoration: none;
+      background: var(--surface);
+    }
+
+    .photo:empty::after {
+      content: 'No photo yet';
+    }
+
+    .photo :global(img) {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .photo :global(img.fill) {
+      object-fit: cover;
+    }
+
+    /* 16px, or iOS zooms the page in as the menu opens. */
+    select {
+      box-sizing: border-box;
+      width: 100%;
+      height: 44px;
+      padding: 0 28px 0 10px;
+      font: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      text-overflow: ellipsis;
+      color: var(--text);
+      background: var(--surface)
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23ece9e2' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4.5l3 3 3-3'/%3E%3C/svg%3E")
+        no-repeat right 9px center / 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      appearance: none;
+    }
+
+    /* The number in full, since the menu may cut it short. */
+    .open {
+      padding: 2px 2px 10px;
+      font-size: 0.875rem;
+      overflow-wrap: anywhere;
+    }
+
+    .pair dl {
+      margin: 0;
+    }
+
+    /* Each fact's label runs over its two values. */
+    .differences > :global(div) {
+      padding: 10px 2px;
+      border-top: 1px solid var(--line);
+    }
+
+    .differences :global(dt) {
+      grid-column: 1 / -1;
+      margin-bottom: 2px;
+      color: var(--muted);
+      font-size: 0.8125rem;
+    }
+
+    .pair :global(dd) {
+      min-width: 0;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .pair :global(dd.none) {
+      color: var(--muted);
+    }
+
+    .alike {
+      margin: 0;
+      padding: 12px 2px;
+      border-top: 1px solid var(--line);
+    }
+
+    .same {
+      padding: 10px 2px;
+      color: var(--muted);
+      font-size: 0.875rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .same summary {
+      padding: 4px 0;
+      cursor: pointer;
+    }
+
+    .same dl > :global(div) {
+      display: grid;
+      grid-template-columns: 8.5em minmax(0, 1fr);
+      gap: 10px;
+      padding: 4px 0;
+    }
+
+    .same :global(dd) {
+      color: var(--text);
+    }
+  }
 </style>
+
+<script>
+  // The phone's two watches, filled in from the table's rows and the facts above it.
+  type Fact = { name: string; kind: string; values: string[] };
+  const pair = document.querySelector<HTMLElement>('[data-pair]');
+  if (pair) {
+    const table = pair.parentElement!.querySelector('table')!;
+    const heads = [...table.tHead!.rows[0].cells];
+    const rows = [...table.tBodies[0].rows];
+    const text = (element: Element) => element.textContent!.trim();
+    const picks = [...pair.querySelectorAll<HTMLElement>('.pick')];
+    const menus = picks.map((pick) => pick.querySelector('select')!);
+    const shared: Fact[] = [...document.querySelectorAll('.shared dl > div')].map((fact) => {
+      const value = fact.querySelector('dd')!;
+      return { name: text(fact.querySelector('dt')!), kind: value.className, values: [text(value)] };
+    });
+    const list = (facts: Fact[]) =>
+      facts.map(({ name, kind, values }) => {
+        const row = document.createElement('div');
+        const term = document.createElement('dt');
+        term.textContent = name;
+        row.append(term);
+        for (const value of values) {
+          const cell = document.createElement('dd');
+          cell.className = value ? kind : 'none';
+          cell.textContent = value || '–';
+          row.append(cell);
+        }
+        return row;
+      });
+
+    const show = () => {
+      const chosen = menus.map((menu) => rows[Number(menu.value)]);
+      picks.forEach((pick, side) => {
+        const link = chosen[side].querySelector<HTMLAnchorElement>('.ref a')!;
+        for (const each of pick.querySelectorAll('a')) each.href = link.href;
+        pick.querySelector('.open')!.textContent = text(link);
+        const image = chosen[side].querySelector('.thumb img')?.cloneNode() as HTMLImageElement | undefined;
+        image?.removeAttribute('loading');
+        pick.querySelector('.photo')!.replaceChildren(...(image ? [image] : []));
+      });
+      // The one picked beside it can't be picked again.
+      menus.forEach((menu, side) => {
+        for (const option of menu.options) option.disabled = option.value === menus[1 - side].value;
+      });
+      const facts = heads.flatMap((head, index): Fact[] => {
+        const cells = chosen.map((row) => row.cells[index]);
+        if (cells[0].matches('.thumb, .ref')) return [];
+        return [{ name: text(head), kind: cells[0].className, values: cells.map(text) }];
+      });
+      const differ = facts.filter(({ values: [one, other] }) => one !== other);
+      const same = [...shared, ...facts.filter(({ values: [one, other] }) => one && one === other)].map((fact) => ({ ...fact, values: [fact.values[0]] }));
+      pair.querySelector('.differences')!.replaceChildren(...list(differ));
+      pair.querySelector<HTMLElement>('.alike')!.hidden = differ.length > 0;
+      pair.querySelector<HTMLElement>('.same')!.hidden = same.length === 0;
+      pair.querySelector('.same summary')!.textContent = `Same on both (${same.length})`;
+      pair.querySelector('.same dl')!.replaceChildren(...list(same));
+    };
+    for (const menu of menus) menu.addEventListener('change', show);
+    show();
+  }
+</script>
