@@ -1,6 +1,7 @@
 ---
 // The Country chip, at the right end of the tabs: narrows every list to brands from one country (src/lib/country-filter.ts).
-// Closed, it's a quiet button; with a country on, it shows the flag and name, with an × to take it off.
+// Closed, it's a quiet button; with a country on, it shows the flag and name, with an × to take it off. On a phone it
+// joins the filters' line as just a globe or a flag (see Filters.astro).
 import { countrySlug, href } from '../lib/catalog';
 import type { CountryName } from '../lib/countries';
 import Flag from './Flag.astro';
@@ -17,7 +18,7 @@ const list = (Object.entries(Astro.props.countries) as [CountryName, number][]).
   <button type="button" class="face" aria-haspopup="dialog" aria-expanded="false" aria-controls="country-menu">
     <span class="any">
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25"></circle><path d="M2.75 10h14.5M10 2.75c2.4 2 3.6 4.4 3.6 7.25s-1.2 5.25-3.6 7.25c-2.4-2-3.6-4.4-3.6-7.25S7.6 4.75 10 2.75z"></path></svg>
-      All countries
+      <span class="words">All countries</span>
     </span>
     <span class="picked" hidden></span>
   </button>
@@ -247,19 +248,58 @@ const list = (Object.entries(Astro.props.countries) as [CountryName, number][]).
     right: 16px;
   }
 
-  /* On a phone it shares the line with the way back out, or has one of its own where there's none. */
+  /* On a phone, a page with no filters to join (the founding chart) keeps it over the tabs, clear of the open one's panel. */
   @media (max-width: 900px) {
     .chip {
-      align-self: flex-end;
-      margin-bottom: 4px;
+      order: -1;
     }
 
-    :global(.all) ~ .chip {
-      position: absolute;
-      top: -4px;
-      right: 0;
-      height: 26px;
+    :global(.filters) .chip {
+      order: 0;
     }
+
+    :global(.with-info) .chip {
+      position: relative;
+      right: auto;
+    }
+  }
+
+  /* In the filters' line it is as tall as the Filter button beside it, and shows only its picture. */
+  :global(.filters) .chip {
+    height: 36px;
+    margin-left: 0;
+    border-radius: 6px;
+  }
+
+  :global(.filters) .chip:not(.on) {
+    color: var(--text);
+    background: var(--bg);
+    border-color: var(--line);
+  }
+
+  :global(.filters) .chip .face {
+    justify-content: center;
+    min-width: 38px;
+  }
+
+  :global(.filters) .chip .face::after {
+    display: none;
+  }
+
+  :global(.filters) .chip .off {
+    min-width: 32px;
+  }
+
+  :global(.filters) .chip .menu {
+    z-index: 10;
+  }
+
+  :global(.filters) .chip :is(.words, .picked > span:last-child) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 </style>
 

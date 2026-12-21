@@ -152,6 +152,14 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
       border-radius: 10px;
     }
 
+    /* Only the frame around the panel is drawn: the line of names over the tabs already shows the rest. */
+    .nest:has(.nest) {
+      padding: 0;
+      background: none;
+      border: 0;
+      --fade-color: var(--bg);
+    }
+
     .panel {
       padding: 8px 6px;
     }

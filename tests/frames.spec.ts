@@ -109,14 +109,49 @@ test.describe('The Country chip', () => {
 test.describe('The frames on a phone', () => {
   test.use({ viewport: { width: 390, height: 800 } });
 
-  test('stack the levels as bands and fold the details under the grid', async ({ page }) => {
+  const chip = (page: Page) => page.locator('[data-country-chip]');
+
+  test('name the levels on one line and fold the details under the grid', async ({ page }) => {
     await page.goto('brands/omega/');
     const [group, brand] = await Promise.all([0, 1].map(async (index) => (await nav(page).locator('.head').nth(index).boundingBox())!));
-    expect(brand.y).toBeGreaterThan(group.y + group.height - 1);
+    expect(brand.y).toBe(group.y);
+    expect(brand.x).toBeGreaterThan(group.x + group.width - 1);
     const about = page.getByRole('button', { name: 'About Omega' });
     await expect(page.getByText('Owned by')).toBeHidden();
     await about.click();
     await expect(page.getByText('Owned by')).toBeVisible();
+  });
+
+  test('leave most of the window to the grid, however deep the page', async ({ page }) => {
+    await page.goto('brands/omega/seamaster/diver-300m/');
+    expect((await page.locator('#references').boundingBox())!.y).toBeLessThan(260);
+    // The page's own name is in view at the end of the line.
+    await expect(heads(page).last()).toBeInViewport({ ratio: 1 });
+  });
+
+  test('have tabs tall enough to tap, the open one joined to its panel', async ({ page }) => {
+    for (const path of ['', 'ownership-groups/', 'chart/', 'brands/omega/seamaster/diver-300m/']) {
+      await page.goto(path);
+      for (const each of await nav(page).locator('.tab').all()) expect((await each.boundingBox())!.height, path).toBeGreaterThanOrEqual(40);
+      const open = (await nav(page).locator('.tab.open').boundingBox())!;
+      const panel = (await page.locator('[data-frames] .panel').boundingBox())!;
+      expect(open.y + open.height - panel.y, path).toBeCloseTo(2, 0);
+    }
+  });
+
+  test('put the Country chip beside the Filter button, back in the tabs when the window widens', async ({ page }) => {
+    await page.goto('');
+    const [button, face] = await Promise.all([page.locator('.filter-button'), chip(page)].map(async (each) => (await each.boundingBox())!));
+    expect(face.y).toBeCloseTo(button.y, 0);
+    await chip(page).locator('.face').click();
+    const menu = (await chip(page).getByRole('dialog').boundingBox())!;
+    expect(menu.x).toBeGreaterThanOrEqual(0);
+    expect(menu.x + menu.width).toBeLessThanOrEqual(390);
+    await page.locator('[data-country-chip] .option[data-country="Japan"]').click();
+    await expect(page).toHaveURL(/country=Japan/);
+    await expect(page.locator('#brands > li:not([hidden])').first()).toHaveAttribute('data-origin', 'Japan');
+    await page.setViewportSize({ width: 1400, height: 850 });
+    await expect(nav(page).locator('[data-country-chip]')).toContainText('Japan');
   });
 
   test('never scroll the page sideways', async ({ page }) => {

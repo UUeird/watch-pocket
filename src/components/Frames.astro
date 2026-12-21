@@ -29,16 +29,16 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 <div class:list={['frames', { 'with-info': aside }]} data-frames style={`--info-at:${(aside?.at ?? 0) + 1};--depth:${levels.length};--heads:${heads.length}`}>
   <nav class="row" aria-label="Catalog">
     {heads.length > 0 && <a class="all" href={href(all || '/brands/')}>‹ All</a>}
-    {
+    {heads.length > 0 && <div class="path">{
       heads.map((head, index) => (
-        <span class="head" data-level={head.level} style={`--i:${index}`}>
+        <span class="head" data-level={head.level} style={`--i:${index};--chars:${head.name.length}`}>
           <span class="level">{levelNames[head.level]}</span>
           <a class="name" href={head.href} title={head.name} aria-current={index === heads.length - 1 ? (Astro.url.pathname === head.href ? 'page' : 'true') : undefined}>
             {head.name}
           </a>
         </span>
       ))
-    }
+    }</div>}
     {
       tabs.length > 0 && (
         <div class="tabs">
@@ -150,6 +150,11 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     text-decoration: none;
   }
 
+  /* The heads stand in the row itself; on a phone they have a line of their own. */
+  .path {
+    display: contents;
+  }
+
   .tabs {
     display: flex;
     flex: none;
@@ -158,7 +163,6 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     margin-left: 6px;
   }
 
-  .all + .tabs,
   .tabs:first-child {
     margin-left: 0;
   }
@@ -279,56 +283,95 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     }
   }
 
-  /* Phones and narrow windows: the nesting runs down the page. The frames' tabs stack as bands, each as wide as its frame, then the
-     views, the open one dropping into the panel; the frames keep only a 2px band at each side. */
+  /* Phones and narrow windows: what holds the page is one line of colored names, over a line of tabs tall enough to
+     tap. Only two frames are drawn, the open tab's panel and the one around it (see FrameNest.astro), so the tabs all
+     stand at one height, and the open one reaches down through the outer frame's edge into the panel. */
   @media (max-width: 900px) {
     .frames {
       --g: 2px;
+      --tab-h: 40px;
+      --reach: calc(min(var(--depth), 1) * var(--step));
     }
 
     .row,
     .with-info .row {
-      flex-direction: column;
-      align-items: stretch;
-      gap: 3px;
+      flex-wrap: wrap;
+      gap: 6px 4px;
       padding: 0;
     }
 
-    .level {
-      display: block !important;
-    }
-
+    .all,
     .head {
-      height: var(--tab-h);
-      margin: 0 calc(var(--i) * var(--step));
-      padding-bottom: 0;
-      border-bottom: var(--ring) solid var(--c);
-      border-radius: 8px;
+      height: 36px;
     }
 
     .all {
-      height: auto;
-      padding: 0 0 6px;
+      padding: 0 8px 0 4px;
     }
 
-    /* Up by the step of the frames with a band above, which already show those levels. The row scrolls
-       sideways when its tabs don't fit; its padding holds the open tab's drop, so the scroll doesn't clip it. */
-    .tabs {
-      --hold: calc(var(--depth) * var(--step) + var(--ring));
-      order: 1;
-      gap: 3px;
-      margin: calc(3px - var(--heads) * var(--step)) 0 calc(-1 * var(--hold)) calc(var(--depth) * var(--step) + 4px) !important;
-      padding: 0 8px var(--hold) 0;
+    .row:not(:has(.tabs)) {
+      padding-bottom: 6px;
+    }
+
+    /* The names above shorten, to about seven letters, to make room for the last, the page's own; what still doesn't
+       fit scrolls sideways. */
+    .path {
+      display: flex;
+      flex: 1;
+      gap: 4px;
+      min-width: 0;
       overflow-x: auto;
       scrollbar-width: none;
     }
 
-    .tab {
-      gap: 4px;
-      padding-inline: 7px;
-      font-size: 0.75rem;
+    .head {
+      position: relative;
+      box-sizing: border-box;
+      min-width: calc(min(var(--chars), 7) * 0.72em + 22px);
+      margin: 0;
+      padding: 0 9px;
+      font-size: 0.875rem;
+      border-bottom: var(--ring) solid var(--c);
+      border-radius: 8px;
     }
 
+    .head:last-child {
+      flex-shrink: 0;
+      max-width: 75%;
+    }
+
+    /* The whole of it can be tapped, not just the name. */
+    .name::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+    }
+
+    /* The row scrolls sideways when its tabs don't fit; its padding holds the open tab's reach, so the scroll doesn't
+       clip it. */
+    .tabs {
+      flex: 0 0 100%;
+      box-sizing: border-box;
+      margin: 0 0 calc(-1 * (var(--reach) + var(--ring)));
+      padding: 0 8px calc(var(--reach) + var(--ring)) calc(var(--reach) + 6px);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tab,
+    .tab.open {
+      box-sizing: border-box;
+      height: var(--tab-h);
+      margin: 0;
+      padding: 0 11px;
+      font-size: 0.875rem;
+    }
+
+    .tab.open {
+      height: calc(var(--tab-h) + var(--reach) + var(--ring));
+      margin-bottom: calc(-1 * (var(--reach) + var(--ring)));
+      padding-bottom: calc(var(--reach) + var(--ring));
+    }
   }
 </style>
 
@@ -347,6 +390,10 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   };
   draw();
   document.addEventListener('country:changed', draw);
+
+  // On a phone the way down to this page is one line, which starts at its end, on the page's own item.
+  const path = document.querySelector<HTMLElement>('[data-frames] .path');
+  if (path) path.scrollLeft = path.scrollWidth;
 
   // On a narrow window the row of views scrolls sideways; the open one starts in view.
   const open = document.querySelector<HTMLElement>('[data-frames] .tab.open');

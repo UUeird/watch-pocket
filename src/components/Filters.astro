@@ -82,6 +82,19 @@ const findFrom = 12;
     <button type="button" class="clear" data-clear aria-label="Clear filters" hidden>Clear</button>
   </div>
 </form>
+<script is:inline>
+  // On a phone the Country chip leaves the tabs for this line, before the page is first drawn.
+  (() => {
+    const chip = document.querySelector('[data-country-chip]');
+    if (!chip) return;
+    const line = document.currentScript.previousElementSibling;
+    const tabs = chip.parentElement;
+    const narrow = matchMedia('(max-width: 900px)');
+    const place = () => (narrow.matches ? line.querySelector('.summary').before(chip) : tabs.append(chip));
+    place();
+    narrow.addEventListener('change', place);
+  })();
+</script>
 
 <p class="empty" data-empty-for={target} hidden>Nothing matches these filters.</p>
 
@@ -375,7 +388,9 @@ const findFrom = 12;
   /* On a phone the search box and the Filter button share one line: the box takes what the button leaves, and its
      placeholder is cut short rather than pushing the button down. The count, where it stays here, goes under them. */
   @media (max-width: 640px) {
-    .titled [data-count] {
+    /* Until something is filtered out, the open tab already says how many there are. */
+    .titled [data-count],
+    .filters:not(.narrowed) .summary {
       display: none;
     }
 
@@ -433,7 +448,7 @@ const findFrom = 12;
     const clear = form.querySelector<HTMLButtonElement>('[data-clear]')!;
     const empty = document.querySelector<HTMLElement>(`[data-empty-for="${target}"]`)!;
     const button = form.querySelector<HTMLButtonElement>('.filter-button');
-    const menu = form.querySelector<HTMLElement>('.menu');
+    const menu = form.querySelector<HTMLElement>('.picker .menu');
     // The menu's scrollbar shows only while it scrolls, as the page's does (src/lib/scroll-ui.ts).
     if (menu) attachScroll(menu);
     const steps = [...form.querySelectorAll<HTMLElement>('.step')];
@@ -460,6 +475,7 @@ const findFrom = 12;
       const shown = matched.size;
       const filtering = q !== '' || chosen.size > 0 || country !== '';
       for (const group of groups) group.hidden = filtering && !group.querySelector('[data-q]:not([hidden])');
+      form.classList.toggle('narrowed', filtering);
       count.textContent = filtering ? `${shown} of ${total} ${form.dataset.noun}` : `${total} ${form.dataset.noun}`;
       if (titleCount) titleCount.textContent = filtering ? `${shown} of ${total}` : `${total}`;
       // The chip has its own way off, so Clear is for the box's own filters.
