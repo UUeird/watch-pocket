@@ -10,7 +10,7 @@ import SourceLinks from './SourceLinks.astro';
 import Sources from './Sources.astro';
 import WebsiteBadge from './WebsiteBadge.astro';
 import { openModel } from '../lib/frames';
-import { brandStatus, controlNames, formatPeriods, formatStake, href, label, loadCatalog, ownerHref, type Brand } from '../lib/catalog';
+import { brandStatus, controlNames, formatHeld, formatPeriods, formatStake, href, label, loadCatalog, ownerHref, type Brand } from '../lib/catalog';
 
 interface Props {
   brand: Brand;
@@ -48,39 +48,42 @@ const statusText =
   <Heading class="name">{name}</Heading>
   <span class:list={['status', status]}>{statusText}</span>
 </div>
-<p class="lede">
+<dl class="facts">
   {
     segment && (
-      <span class="group">
-        Segment:
-        <span class="badge segment">
-          <span aria-hidden="true">{segmentEmoji[segment]}</span>
-          <span class="cap">{label(segment)}</span>
-        </span>
-      </span>
+      <>
+        <dt>Segment</dt>
+        <dd class="badges">
+          <span class="badge segment">
+            <span aria-hidden="true">{segmentEmoji[segment]}</span>
+            <span class="cap">{label(segment)}</span>
+          </span>
+        </dd>
+      </>
     )
   }
   {
     website && (
-      <span class="group">
-        Website:
-        <WebsiteBadge url={website} />
-      </span>
+      <>
+        <dt>Website</dt>
+        <dd class="badges">
+          <WebsiteBadge url={website} />
+        </dd>
+      </>
     )
   }
   {
     makes.length > 0 && (
-      <span class="group makes">
-        Makes:
-        {makes.map((made) => (
-          <MakesBadge value={made} />
-        ))}
-      </span>
+      <>
+        <dt>Makes</dt>
+        <dd class="badges">
+          {makes.map((made) => (
+            <MakesBadge value={made} />
+          ))}
+        </dd>
+      </>
     )
   }
-</p>
-
-<dl class="facts">
   {
     (currentOwnership.length > 0 || independent) && (
       <>
@@ -202,8 +205,7 @@ const statusText =
           <tr>
             <th>Owner</th>
             {showStake && <th>Stake</th>}
-            <th>From</th>
-            <th>To</th>
+            <th>Held</th>
             {showBasis && <th>Basis</th>}
             {showOwnerSources && <th>Source</th>}
           </tr>
@@ -215,12 +217,11 @@ const statusText =
                 <a href={ownerHref(record.owner)}>{ownerName(record.owner)}</a>
               </td>
               {showStake && <td class="num">{formatStake(record.stake)}</td>}
-              <td class="num">{record.from ?? 'Unknown'}</td>
-              <td class="num">{record.to ?? 'Present'}</td>
+              <td class="num">{formatHeld(record)}</td>
               {showBasis && <td class="cap">{record.basis}</td>}
               {showOwnerSources && (
                 <td>
-                  <SourceLinks sources={record.sources} />
+                  <SourceLinks sources={record.sources} icons />
                 </td>
               )}
             </tr>
@@ -250,8 +251,7 @@ const statusText =
           <thead>
             <tr>
               <th>Licensee</th>
-              <th>From</th>
-              <th>To</th>
+              <th>Years</th>
               {showLicenseeSources && <th>Source</th>}
             </tr>
           </thead>
@@ -261,11 +261,10 @@ const statusText =
                 <td>
                   <a href={href(`/ownership-groups/${record.licensee.id}/`)}>{groupsById.get(record.licensee.id)?.data.name}</a>
                 </td>
-                <td class="num">{record.from ?? 'Unknown'}</td>
-                <td class="num">{record.to ?? 'Present'}</td>
+                <td class="num">{formatHeld(record)}</td>
                 {showLicenseeSources && (
                   <td>
-                    <SourceLinks sources={record.sources} />
+                    <SourceLinks sources={record.sources} icons />
                   </td>
                 )}
               </tr>
@@ -285,18 +284,11 @@ const statusText =
     flex-wrap: wrap;
     align-items: center;
     gap: 4px 12px;
-    margin-bottom: 8px;
+    margin-bottom: 14px;
   }
 
   .title-row .name {
     margin: 0;
-  }
-
-  .lede {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 12px;
   }
 
   /* The dot's color says the status at a glance: green trading, blue revived, amber dormant, gray defunct. */
@@ -333,11 +325,15 @@ const statusText =
     font-weight: 600;
   }
 
-  /* A label and its badges, kept together. */
-  .group {
-    display: inline-flex;
+  /* Lined up in the same two columns as the facts under them, a label level with the first line of its badges. */
+  .facts {
+    align-items: baseline;
+  }
+
+  .badges {
+    display: flex;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: baseline;
     gap: 6px;
   }
 

@@ -54,6 +54,9 @@ type Period = { from: number; to?: number };
 export const formatPeriods = (periods: Period[]) =>
   periods.map(({ from, to }) => `${from}–${to ?? 'present'}`).join(', ');
 
+// The years something was held, where either end may be unknown: `1927–present`, `?–2010`.
+export const formatHeld = ({ from, to }: { from?: number; to?: number }) => `${from ?? '?'}–${to ?? 'present'}`;
+
 // Line ids are `<brand>/<line>`, which is also the path under /brands/.
 export const lineHref = (line: Line) => href(`/brands/${line.id}/`);
 

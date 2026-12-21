@@ -3,9 +3,11 @@ import { sourceHost } from '../lib/catalog';
 
 interface Props {
   sources: string[];
+  // Each a chain-link icon that names its site to a screen reader or on hover, for a table's column.
+  icons?: boolean;
 }
 
-const { sources } = Astro.props;
+const { sources, icons = false } = Astro.props;
 // Each link is named by its site; a second page from the same site is numbered, so two never read the same.
 const seen = new Map<string, number>();
 const labels = sources.map((source) => {
@@ -17,10 +19,27 @@ const labels = sources.map((source) => {
 ---
 
 {
-  sources.map((source, index) => (
-    <>
-      {index > 0 && ', '}
-      <a href={source}>{labels[index]}</a>
-    </>
-  ))
+  sources.map((source, index) =>
+    icons ? (
+      <a class="icon" href={source} aria-label={`Source: ${labels[index]}`} title={labels[index]}>
+        <span aria-hidden="true">🔗</span>
+      </a>
+    ) : (
+      <>
+        {index > 0 && ', '}
+        <a href={source}>{labels[index]}</a>
+      </>
+    ),
+  )
 }
+
+<style>
+  /* Its padding makes it easier to tap without spacing out the row. */
+  .icon {
+    display: inline-block;
+    margin: -8px 0 -8px -8px;
+    padding: 8px;
+    line-height: 1;
+    text-decoration: none;
+  }
+</style>
