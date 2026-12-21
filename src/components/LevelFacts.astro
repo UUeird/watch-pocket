@@ -1,8 +1,8 @@
 ---
 // A line's or model's own facts, in a strip at the foot of its frame, under the grid of what it holds. Its name is
-// the page's heading.
+// the page's heading. A line's only model carries the line's facts too, since the line has no page of its own.
 import { formatPeriods, href, label, loadCatalog, plural, sharedMovementType, sourceHost } from '../lib/catalog';
-import type { Place } from '../lib/frames';
+import { onlyModel, type Place } from '../lib/frames';
 import Sources from './Sources.astro';
 
 interface Props {
@@ -10,10 +10,15 @@ interface Props {
 }
 
 const { place } = Astro.props;
-const { brands } = await loadCatalog(Astro.request);
+const catalog = await loadCatalog(Astro.request);
+const { brands } = catalog;
 const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
-const { name, website, sources } = place.level === 'lines' ? place.line.data : place.model.data;
-const description = place.level === 'lines' ? place.line.data.description : undefined;
+const { name } = place.level === 'lines' ? place.line.data : place.model.data;
+const line = place.level === 'lines' || onlyModel(catalog, place.line) ? place.line.data : undefined;
+const model = place.level === 'models' ? place.model.data : undefined;
+const website = model?.website ?? line?.website;
+const sources = [...new Set([...(model?.sources ?? []), ...(line?.sources ?? [])])];
+const description = line?.description;
 const parts =
   place.level === 'lines'
     ? (() => {
@@ -23,7 +28,10 @@ const parts =
       })()
     : (() => {
         const { style, theme, references } = place.model.data;
-        return [...['Model', style, theme].filter(Boolean).map((part) => capitalize(label(part!))), sharedMovementType(references), plural(references.length, 'reference')].filter(Boolean);
+        return [...['Model', style, theme].filter(Boolean).map((part) => capitalize(label(part!))), sharedMovementType(references), plural(references.length, 'reference'),
+          line && `the only ${line.name} model on record`,
+          line && line.periods.length > 0 && `line on sale ${formatPeriods(line.periods)}`,
+        ].filter(Boolean);
       })();
 const collaborators = place.level === 'models' ? place.model.data.collaborators.map(({ id }) => brands.find((brand) => brand.id === id)!) : [];
 ---
