@@ -55,6 +55,27 @@ test.describe('The frames', () => {
     await expect(nav(page).locator('.tab[aria-current]')).toContainText('Models');
   });
 
+  test('pass through a model with one reference on record, which says so', async ({ page }) => {
+    // Tissot's quartz Carson Premium 40mm has one reference; its line has several models.
+    await page.goto('brands/tissot/carson/');
+    await page.locator('#models a', { hasText: 'Carson Premium 40mm Quartz' }).click();
+    await expect(page).toHaveURL(/\/carson-premium-40mm-quartz\/t122-423-11-033-00\/$/);
+    await expect(page.locator('.lede')).toContainText('The only Carson Premium 40mm Quartz reference on record');
+    // The model is named among the frames but leads nowhere, and its facts and sources are here.
+    const model = heads(page).filter({ hasText: 'Carson Premium' });
+    await expect(model).toBeVisible();
+    await expect(model).not.toHaveAttribute('href');
+    await expect(page.locator('.facts')).toContainText('Style');
+    await expect(page.locator('.sources')).toBeVisible();
+    // The model's old address leads here too.
+    await page.goto('brands/tissot/carson/carson-premium-40mm-quartz/');
+    await expect(page).toHaveURL(/\/carson-premium-40mm-quartz\/t122-423-11-033-00\/$/);
+    // A reference with others beside it says nothing of the sort, and its model is a way back up.
+    await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
+    await expect(page.locator('.lede')).not.toContainText('on record');
+    await expect(heads(page).filter({ hasText: 'Moonwatch' })).toHaveAttribute('href', /moonwatch-professional\/$/);
+  });
+
   test('join each tab to its own frame with no gap', async ({ page }) => {
     await page.goto('brands/omega/speedmaster/moonwatch-professional/');
     const gaps = await page.evaluate(() => {

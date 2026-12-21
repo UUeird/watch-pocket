@@ -33,9 +33,13 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       heads.map((head, index) => (
         <span class:list={['head', { short: head.name.length <= 9 }]} data-level={head.level} style={`--i:${index}`}>
           <span class="level">{levelNames[head.level]}</span>
-          <a class="name" href={head.href} title={head.name} aria-current={index === heads.length - 1 ? (Astro.url.pathname === head.href ? 'page' : 'true') : undefined}>
-            {head.name}
-          </a>
+          {head.href ? (
+            <a class="name" href={head.href} title={head.name} aria-current={index === heads.length - 1 ? (Astro.url.pathname === head.href ? 'page' : 'true') : undefined}>
+              {head.name}
+            </a>
+          ) : (
+            <span class="name" title={head.name}>{head.name}</span>
+          )}
         </span>
       ))
     }</div>}
@@ -216,6 +220,11 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     white-space: nowrap;
   }
 
+  /* One that isn't a link: a model whose only reference this is. */
+  span.name {
+    color: color-mix(in oklab, var(--text) 65%, var(--bg));
+  }
+
   .tab {
     flex: none;
     gap: 6px;
@@ -240,7 +249,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   }
 
   @media (hover: hover) {
-    .name:hover,
+    a.name:hover,
     .all:hover {
       color: var(--c, var(--accent));
     }

@@ -1,9 +1,11 @@
 ---
 import ModelPhoto from '../../../../../components/ModelPhoto.astro';
+import Sources from '../../../../../components/Sources.astro';
 import Catalog from '../../../../../layouts/Catalog.astro';
 import {
   describeBezel,
   genderLabel,
+  href,
   describeMovement,
   describeComplications,
   describeBracelet,
@@ -17,6 +19,7 @@ import {
   referenceName,
   refSlug,
 } from '../../../../../lib/catalog';
+import { onlyReference } from '../../../../../lib/frames';
 
 export async function getStaticPaths() {
   const { references } = await loadCatalog(null);
@@ -27,7 +30,12 @@ export async function getStaticPaths() {
 }
 
 const { reference, model, line, brand } = Astro.props;
-const { brands, movementsById } = await loadCatalog(Astro.request);
+const catalog = await loadCatalog(Astro.request);
+const { brands, movementsById } = catalog;
+// A model with one reference has no page of its own, so this one says so and carries the model's facts and sources.
+const only = onlyReference(catalog, model) !== undefined;
+const { style, theme, sources } = model.data;
+const collaborators = only ? model.data.collaborators.map(({ id }) => brands.find((brand) => brand.id === id)!) : [];
 // The calibre's own record, where the reference names one: the movement then links to its page.
 const calibre = reference.calibre && movementsById.get(reference.calibre.id);
 const calibreMaker = calibre && brands.find((candidate) => candidate.id === calibre.data.brand.id)?.data.name;
@@ -54,6 +62,8 @@ const facts: [string, string | string[] | undefined, boolean?][] = [
   [complications?.length === 1 ? 'Complication' : 'Complications', describeComplications(complications), true],
   [dials.length > 1 ? 'Dials' : 'Dial', dials.map(describeDial).join(', '), true],
   [bracelets.length > 1 ? 'Bracelets' : 'Bracelet', bracelets.map(describeBracelet).join(', '), true],
+  ['Style', only && style ? label(style) : undefined, true],
+  ['Theme', only && theme ? label(theme) : undefined, true],
 ];
 const shown = facts.filter(([, value]) => (Array.isArray(value) ? value.length > 0 : value));
 ---
@@ -62,7 +72,7 @@ const shown = facts.filter(([, value]) => (Array.isArray(value) ? value.length >
   <div class="head">
     <div class="title">
       <h1>{ref}</h1>
-      <p class="lede">{[describeNicknames(reference), referenceName(reference, model.data.references), 'Reference'].filter(Boolean).join(' · ')}{periods.length > 0 && (discontinued ? ' · discontinued' : ' · current')}</p>
+      <p class="lede">{[describeNicknames(reference), referenceName(reference, model.data.references), only ? `The only ${model.data.name} reference on record` : 'Reference'].filter(Boolean).join(' · ')}{periods.length > 0 && (discontinued ? ' · discontinued' : ' · current')}</p>
     </div>
     <div class="photo">
       <ModelPhoto model={model} brandName={brand.data.name} reference={reference} />
@@ -85,9 +95,22 @@ const shown = facts.filter(([, value]) => (Array.isArray(value) ? value.length >
             </>
           ))
         }
+        {
+          collaborators.length > 0 && (
+            <>
+              <dt>Made with</dt>
+              <dd>
+                {collaborators.map((collaborator) => (
+                  <span class="line"><a href={href(`/brands/${collaborator.id}/`)}>{collaborator.data.name}</a></span>
+                ))}
+              </dd>
+            </>
+          )
+        }
       </dl>
     </div>
   </div>
+  {only && <Sources sources={sources} />}
 </Catalog>
 
 <style>

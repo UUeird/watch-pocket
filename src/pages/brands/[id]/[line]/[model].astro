@@ -3,7 +3,7 @@ import ModelPhoto from '../../../../components/ModelPhoto.astro';
 import Sources from '../../../../components/Sources.astro';
 import Catalog from '../../../../layouts/Catalog.astro';
 import { href, label, loadCatalog, type Brand, type Line, type Model } from '../../../../lib/catalog';
-import { defaultView } from '../../../../lib/frames';
+import { defaultView, onlyReference, openModel } from '../../../../lib/frames';
 
 export async function getStaticPaths() {
   const { brands, lines, models } = await loadCatalog(null);
@@ -23,6 +23,8 @@ interface Props {
 
 const { model, line, brand } = Astro.props;
 const catalog = await loadCatalog(Astro.request);
+// With one reference on record there is nothing to choose from, so the model's address goes to it.
+if (onlyReference(catalog, model)) return Astro.redirect(openModel(catalog, model), 301);
 const place = { level: 'models' as const, model, line, brand };
 const { name, sources, style, theme } = model.data;
 const collaborators = model.data.collaborators.map(({ id }) => catalog.brands.find((candidate) => candidate.id === id)!);
