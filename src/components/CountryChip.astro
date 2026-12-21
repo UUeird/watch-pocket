@@ -234,6 +234,9 @@ const list = (Object.entries(Astro.props.countries) as [CountryName, number][]).
     margin-top: 4px;
     padding: 8px 8px 4px;
     font-size: 0.75rem;
+    line-height: 1.4;
+    /* Links in a nav stay on one line (Base.astro); this one is longer than the menu is wide. */
+    white-space: normal;
     border-top: 1px solid var(--line);
   }
 
