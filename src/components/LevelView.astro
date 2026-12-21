@@ -6,7 +6,6 @@ import {
   formatPeriods,
   genderLabel,
   genderMatches,
-  href,
   label,
   loadCatalog,
   movementHref,
@@ -15,7 +14,7 @@ import {
   refHref,
   type Brand,
 } from '../lib/catalog';
-import { contentsOf, openLine, viewNames, type Place, type View } from '../lib/frames';
+import { contentsOf, openLine, openModel, viewNames, type Place, type View } from '../lib/frames';
 import { linePhotos, modelPhotos, movementPhotos, referencePhotos } from '../lib/tile-photos';
 import { heldBy, ownerSection } from '../lib/timeline';
 import BrandGrid from './BrandGrid.astro';
@@ -110,7 +109,7 @@ const models = (): List => {
       const { references, style, theme } = model.data;
       const line = catalog.lines.find((candidate) => candidate.id === model.data.line.id)!;
       return {
-        href: href(`/brands/${model.id}/`),
+        href: openModel(catalog, model),
         title: model.data.name,
         detail: join([acrossBrands && brand.data.name, plural(references.length, 'reference'), years(references.flatMap((reference) => reference.periods))]),
         photos: modelPhotos(model, brand.data.name),

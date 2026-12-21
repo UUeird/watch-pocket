@@ -9,6 +9,7 @@ import { segmentEmoji } from '../lib/segments';
 import SourceLinks from './SourceLinks.astro';
 import Sources from './Sources.astro';
 import WebsiteBadge from './WebsiteBadge.astro';
+import { openModel } from '../lib/frames';
 import { brandStatus, controlNames, formatPeriods, formatStake, href, label, loadCatalog, ownerHref, type Brand } from '../lib/catalog';
 
 interface Props {
@@ -19,7 +20,8 @@ interface Props {
 
 const { brand, subject = true } = Astro.props;
 const Heading = subject ? 'h1' : 'h2';
-const { brands, groupsById, ownerName, ownersAbove, brandControl, holdingsOf, collaborationsOf } = await loadCatalog(Astro.request);
+const catalog = await loadCatalog(Astro.request);
+const { brands, groupsById, ownerName, ownersAbove, brandControl, holdingsOf, collaborationsOf } = catalog;
 const self = { collection: 'brands' as const, id: brand.id };
 const holdings = holdingsOf(self);
 const collaborations = collaborationsOf(brand.id);
@@ -182,7 +184,7 @@ const statusText =
       <ul>
         {collaborations.map((model) => (
           <li>
-            <a href={href(`/brands/${model.id}/`)}>{model.data.name}</a> (with {brandName(model.id)})
+            <a href={openModel(catalog, model)}>{model.data.name}</a> (with {brandName(model.id)})
           </li>
         ))}
       </ul>

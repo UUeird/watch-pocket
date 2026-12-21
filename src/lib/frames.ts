@@ -214,23 +214,43 @@ const viewHref = (catalog: Catalog, view: View, place?: Place) => {
   return view === 'compare' ? `${placeHref(place)}compare/` : `${placeHref(place)}all/${view}/`;
 };
 
+// A model's one reference, where it has just one on record. The model then has no page of its own: its tile and its old
+// address lead to the reference, which says it is the only one and carries the model's facts.
+export const onlyReference = (catalog: Catalog, model: Model): Reference | undefined => {
+  const entries = indexOf(catalog).references.get(model.id) ?? [];
+  return entries.length === 1 ? entries[0].reference : undefined;
+};
+export const openModel = (catalog: Catalog, model: Model) => {
+  const only = onlyReference(catalog, model);
+  return only ? refHref(model, only) : href(`/brands/${model.id}/`);
+};
+
+// A line's one model, where it has just one on record. The line then has no page of its own either: its tile and its old
+// address lead to the model (or on to that model's one reference), which carries the line's facts.
+export const onlyModel = (catalog: Catalog, line: Line): Model | undefined => {
+  const models = indexOf(catalog).models.get(line.id) ?? [];
+  return models.length === 1 ? models[0] : undefined;
+};
+
 // Where a brand's or line's tile goes. A level holding just one item is passed through (Apple goes straight to its one
 // line, Apple Watch), so no page is a grid of a single tile. A brand with calibres or a timeline stays itself, since
-// those are only reached from its own page.
+// those are only reached from its own page. So does one whose whole catalog is a single reference, or its details would
+// be passed by too.
 export const openLine = (catalog: Catalog, line: Line) => {
-  const models = indexOf(catalog).models.get(line.id) ?? [];
-  return models.length === 1 ? href(`/brands/${models[0].id}/`) : lineHref(line);
+  const only = onlyModel(catalog, line);
+  return only ? openModel(catalog, only) : lineHref(line);
 };
 export const openBrand = (catalog: Catalog, brand: Brand) => {
   const place: Place = { level: 'brands', brand };
-  const { lines, movements } = contentsOf(catalog, place);
-  return lines.length === 1 && movements.length === 0 && !hasTimeline(catalog, place) ? openLine(catalog, lines[0]) : placeHref(place);
+  const { lines, movements, references } = contentsOf(catalog, place);
+  return lines.length === 1 && references.length !== 1 && movements.length === 0 && !hasTimeline(catalog, place) ? openLine(catalog, lines[0]) : placeHref(place);
 };
 
 export interface Head {
   level: Place['level'];
   name: string;
-  href: string;
+  // None for a line with one model or a model with one reference, which has no page to go back up to.
+  href?: string;
 }
 export interface Tab {
   view: View;
@@ -256,9 +276,11 @@ const headsOf = (catalog: Catalog, place?: Place): Head[] => {
   const heads = [...above(catalog.ownersAbove({ collection: 'brands', id: brand.id })), own({ level: 'brands', brand }, brand.data.name)];
   if (place.level === 'movements') return [...heads, own(place, place.movement.data.name)];
   if (place.level === 'brands') return heads;
-  heads.push(own({ level: 'lines', line: place.line, brand }, place.line.data.name));
-  if (place.level === 'lines') return heads;
-  heads.push(own({ level: 'models', model: place.model, line: place.line, brand }, place.model.data.name));
+  const line = own({ level: 'lines', line: place.line, brand }, place.line.data.name);
+  if (place.level === 'lines') return [...heads, line];
+  heads.push(onlyModel(catalog, place.line) ? { ...line, href: undefined } : line);
+  const model = own({ level: 'models', model: place.model, line: place.line, brand }, place.model.data.name);
+  heads.push(onlyReference(catalog, place.model) ? { ...model, href: undefined } : model);
   return place.level === 'models' ? heads : [...heads, own(place, place.reference.ref)];
 };
 

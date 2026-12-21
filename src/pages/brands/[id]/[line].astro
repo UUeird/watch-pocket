@@ -1,7 +1,7 @@
 ---
 import Catalog from '../../../layouts/Catalog.astro';
 import { formatPeriods, loadCatalog, type Brand, type Line } from '../../../lib/catalog';
-import { defaultView } from '../../../lib/frames';
+import { defaultView, onlyModel, openLine } from '../../../lib/frames';
 
 export async function getStaticPaths() {
   const { brands, lines } = await loadCatalog(null);
@@ -17,11 +17,14 @@ interface Props {
 }
 
 const { line, brand } = Astro.props;
+const catalog = await loadCatalog(Astro.request);
+// With one model on record there is nothing to choose from, so the line's address goes to it.
+if (onlyModel(catalog, line)) return Astro.redirect(openLine(catalog, line), 301);
 const place = { level: 'lines' as const, line, brand };
 const { name, description, periods, website } = line.data;
 ---
 
-<Catalog title={`${brand.data.name} ${name}`} place={place} open={defaultView(await loadCatalog(Astro.request), place)}>
+<Catalog title={`${brand.data.name} ${name}`} place={place} open={defaultView(catalog, place)}>
   {/* Only for a line with no models recorded; otherwise its facts run under their grid. */}
   <h1>{name}</h1>
   <p class="lede">Product line{periods.length > 0 && ` · on sale ${formatPeriods(periods)}`}</p>
