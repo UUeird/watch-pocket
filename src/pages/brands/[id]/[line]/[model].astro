@@ -1,42 +1,17 @@
 ---
-import Breadcrumb from '../../../../components/Breadcrumb.astro';
 import ModelPhoto from '../../../../components/ModelPhoto.astro';
-import Base from '../../../../layouts/Base.astro';
 import Sources from '../../../../components/Sources.astro';
-import Tiles from '../../../../components/Tiles.astro';
-import { Image } from 'astro:assets';
-import { referencePhotos } from '../../../../lib/tile-photos';
-import {
-  describeBezel,
-  genderLabel,
-  describeMovement,
-  sharedMovementType,
-  describeComplications,
-  describeBracelet,
-  describeDial,
-  describeNicknames,
-  formatPeriods,
-  href,
-  label,
-  loadCatalog,
-  plural,
-  referenceName,
-  refHref,
-  sourceHost,
-  type Brand,
-  type Line,
-  type Model,
-  type Reference,
-} from '../../../../lib/catalog';
+import Catalog from '../../../../layouts/Catalog.astro';
+import { href, label, loadCatalog, type Brand, type Line, type Model } from '../../../../lib/catalog';
+import { defaultView } from '../../../../lib/frames';
 
 export async function getStaticPaths() {
   const { brands, lines, models } = await loadCatalog(null);
-  const byId = new Map(brands.map((brand) => [brand.id, brand]));
   return models.map((model) => {
     const [id, lineSlug, modelSlug] = model.id.split('/');
     const brand = brands.find((candidate) => candidate.id === id)!;
     const line = lines.find((candidate) => candidate.id === model.data.line.id)!;
-    return { params: { id, line: lineSlug, model: modelSlug }, props: { model, line, brand, collaborators: model.data.collaborators.map(({ id }) => byId.get(id)!) } };
+    return { params: { id, line: lineSlug, model: modelSlug }, props: { model, line, brand } };
   });
 }
 
@@ -44,48 +19,23 @@ interface Props {
   model: Model;
   line: Line;
   brand: Brand;
-  collaborators: Brand[];
 }
 
-const { model, line, brand, collaborators } = Astro.props;
-const { name, references, sources, website, style, theme } = model.data;
+const { model, line, brand } = Astro.props;
+const catalog = await loadCatalog(Astro.request);
+const place = { level: 'models' as const, model, line, brand };
+const { name, sources, style, theme } = model.data;
+const collaborators = model.data.collaborators.map(({ id }) => catalog.brands.find((candidate) => candidate.id === id)!);
 const capitalize = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
-// The compare table's columns after the reference itself. `num` cells keep figures whole; `cap` capitalizes a fixed
-// vocabulary (`rose-gold`). A column no reference here has a value for is left out.
-// Metal, Complication, Dial and Bracelet read plural only where some reference here offers more than one. A watch
-// with no complications leaves its cell empty.
-const plainOrMany = (one: string, many: string, count: (reference: Reference) => number) =>
-  references.some((reference) => count(reference) > 1) ? many : one;
-const columns = (
-  [
-    { name: 'Name', kind: '', value: (reference: Reference) => referenceName(reference, references) ?? '' },
-    { name: 'On sale', kind: 'num', value: (reference: Reference) => formatPeriods(reference.periods) },
-    { name: 'Case', kind: 'num', value: (reference: Reference) => (reference.caseSize ? `${reference.caseSize} mm` : '') },
-    { name: 'Lugs', kind: 'num', value: (reference: Reference) => (reference.lugWidth ? `${reference.lugWidth} mm` : '') },
-    { name: 'Gender', kind: '', value: (reference: Reference) => (reference.gender ? genderLabel(reference.gender) : '') },
-    { name: plainOrMany('Metal', 'Metals', (reference) => reference.metals.length), kind: 'cap', value: (reference: Reference) => reference.metals.map(label).join(', ') },
-    { name: 'Case colors', kind: 'cap', value: (reference: Reference) => reference.caseColors.map(describeDial).join(', ') },
-    { name: 'Bezel', kind: 'cap', value: (reference: Reference) => describeBezel(reference.bezel) },
-    { name: 'Crystal', kind: 'cap', value: (reference: Reference) => reference.crystal },
-    { name: 'Movement', kind: 'num', value: (reference: Reference) => describeMovement(reference) },
-    { name: plainOrMany('Complication', 'Complications', (reference) => reference.complications?.length ?? 0), kind: 'cap', value: (reference: Reference) => describeComplications(reference.complications) ?? '' },
-    { name: plainOrMany('Dial', 'Dials', (reference) => reference.dials.length), kind: 'cap', value: (reference: Reference) => reference.dials.map(describeDial).join(', ') },
-    { name: plainOrMany('Bracelet', 'Bracelets', (reference) => reference.bracelets.length), kind: 'cap', value: (reference: Reference) => reference.bracelets.map(describeBracelet).join(', ') },
-  ] as const
-).filter(({ value }) => references.some((reference) => value(reference)));
-// Each reference's first photo of its own, small.
-const thumbOf = (reference: Reference) => referencePhotos(model, reference, brand.data.name)[0];
-const showThumbs = references.some((reference) => thumbOf(reference));
 ---
 
-<Base title={`${brand.data.name} ${name}`}>
-  <Breadcrumb brand={brand} line={line} />
+<Catalog title={`${brand.data.name} ${name}`} place={place} open={defaultView(catalog, place)}>
+  {/* Only for a model with no references recorded, which shows its own photos; otherwise its facts run under their grid. */}
   <div class="head">
     <div>
       <h1>{name}</h1>
       <p class="lede">
-        {[...['Model', style, theme].filter(Boolean).map((part) => capitalize(label(part!))), sharedMovementType(references)].filter(Boolean).join(' · ')} ·{' '}
-        {plural(references.length, 'reference')}
+        {['Model', style, theme].filter(Boolean).map((part) => capitalize(label(part!))).join(' · ')}
         {
           collaborators.map((collaborator) => (
             <>
@@ -95,89 +45,12 @@ const showThumbs = references.some((reference) => thumbOf(reference));
           ))
         }
       </p>
-      {
-        references.length > 0 && website && (
-          <p class="maker">
-            <a href={website} target="_blank" rel="noopener">
-              See it on {sourceHost(website)} <span aria-hidden="true">↗</span>
-              <span class="visually-hidden">(opens in a new tab)</span>
-            </a>
-          </p>
-        )
-      }
     </div>
-    {/* With references, their grid shows the watches; the gallery is kept for a model that has none recorded. */}
-    {references.length === 0 && <ModelPhoto model={model} brandName={brand.data.name} />}
+    <ModelPhoto model={model} brandName={brand.data.name} />
   </div>
-
-  <h2>References</h2>
-  {references.length === 0 && <p>No references recorded yet.</p>}
-  {
-    references.length > 0 && (
-      <Tiles
-        label="References"
-        brandName={brand.data.name}
-        tiles={references.map((reference) => ({
-          href: refHref(model, reference),
-          title: reference.ref,
-          // A brand without reference numbers names its references, so their model numbers (Apple's A2986) take the
-          // number's place under the name.
-          detail: [
-            brand.data.unnumberedReferences ? reference.modelNumbers.map(({ number }) => number).join(', ') : '',
-            describeNicknames(reference),
-            // A named reference already says what sets it apart, so the generated name would repeat it.
-            brand.data.unnumberedReferences ? '' : referenceName(reference, references, { withSize: false }),
-            formatPeriods(reference.periods),
-          ]
-            .filter(Boolean)
-            .join(' · '),
-          badge: reference.caseSize ? `${reference.caseSize}mm` : undefined,
-          photos: referencePhotos(model, reference, brand.data.name),
-        }))}
-      />
-    )
-  }
-  {references.length > 0 && <h3>Compare references</h3>}
-  <div class="table-wrap" hidden={references.length === 0}>
-    <table>
-      <thead>
-        <tr>
-          {showThumbs && <th><span class="visually-hidden">Photo</span></th>}
-          <th>Reference</th>
-          {columns.map(({ name }) => <th>{name}</th>)}
-        </tr>
-      </thead>
-      <tbody>
-        {
-          references.map((reference) => (
-            <tr>
-              {showThumbs && (
-                <td class="thumb">
-                  {(() => {
-                    const photo = thumbOf(reference);
-                    if (!photo) return null;
-                    return 'file' in photo ? (
-                      <Image class="fill" src={photo.file} alt="" width={96} />
-                    ) : (
-                      <img src={photo.src} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />
-                    );
-                  })()}
-                </td>
-              )}
-              <td class:list={{ num: !brand.data.unnumberedReferences }}>
-                <a href={refHref(model, reference)}>{reference.ref}</a>
-                {reference.nicknames.length > 0 && <span class="nickname">{describeNicknames(reference)}</span>}
-              </td>
-              {columns.map(({ value, kind }) => <td class={kind}>{value(reference)}</td>)}
-            </tr>
-          ))
-        }
-      </tbody>
-    </table>
-  </div>
-
+  <p>No references recorded yet.</p>
   <Sources sources={sources} />
-</Base>
+</Catalog>
 
 <style>
   /* The photo sits beside the model's name on a wide screen, and under it on a narrow one. */
@@ -194,38 +67,5 @@ const showThumbs = references.some((reference) => thumbOf(reference));
     margin-bottom: 0;
   }
 
-  .maker {
-    margin: 8px 0 0;
-    font-size: 0.875rem;
-  }
 
-  .visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-
-  /* A small photo of each reference at the start of its row, on white like the tiles. */
-  .thumb {
-    width: 48px;
-    padding-top: 4px;
-    padding-bottom: 4px;
-  }
-
-  .thumb :global(img) {
-    display: block;
-    width: 48px;
-    height: 48px;
-    object-fit: contain;
-    background: #ffffff;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-  }
-
-  .thumb :global(img.fill) {
-    object-fit: cover;
-  }
 </style>

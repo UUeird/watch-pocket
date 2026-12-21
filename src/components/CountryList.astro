@@ -1,0 +1,59 @@
+---
+// Brands by country of origin, the most first.
+import Scroller from './Scroller.astro';
+import Flag from './Flag.astro';
+import { countryHref, loadCatalog } from '../lib/catalog';
+import { countries as countryInfo } from '../lib/countries';
+
+const { brands } = await loadCatalog(Astro.request);
+const counts = new Map<keyof typeof countryInfo, number>();
+for (const brand of brands) {
+  if (brand.data.origin) counts.set(brand.data.origin, (counts.get(brand.data.origin) ?? 0) + 1);
+}
+const countries = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+const unrecorded = brands.filter((brand) => !brand.data.origin);
+---
+
+<Scroller>
+  <table>
+    <thead>
+      <tr>
+        <th>Country of origin</th>
+        <th>Brands</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        countries.map(([country, count]) => (
+          <tr>
+            <td>
+              <span class="flag-slot"><Flag country={country} /></span>
+              <a href={countryHref(country)}>{country}</a>
+            </td>
+            <td class="num">{count}</td>
+          </tr>
+        ))
+      }
+      <tr>
+        <td>
+          <span class="flag-slot" />
+          Not recorded
+        </td>
+        <td class="num">{unrecorded.length}</td>
+      </tr>
+    </tbody>
+  </table>
+</Scroller>
+
+<style>
+  /* The labels stick to the list's own box. */
+  thead th {
+    top: 0;
+  }
+
+  /* Fixed width keeps the names aligned on rows with no flag. */
+  .flag-slot {
+    display: inline-block;
+    width: 1.75em;
+  }
+</style>

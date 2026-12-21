@@ -1,0 +1,39 @@
+---
+// Every page of the catalog: the site header over the nested frames (src/components/Frames.astro). With an open view the
+// page shows that list, chart or comparison; without one the slot is the item itself.
+import Frames from '../components/Frames.astro';
+import LevelView from '../components/LevelView.astro';
+import PageTitle from '../components/PageTitle.astro';
+import { viewNames, type Place, type View } from '../lib/frames';
+import Base from './Base.astro';
+
+interface Props {
+  // The browser tab's title. The home page has none of its own.
+  title?: string;
+  place?: Place;
+  open?: View;
+}
+
+const { title, place, open } = Astro.props;
+// The site-wide lists, each with the heading and note it shows in the header.
+const titles: Partial<Record<View, { title: string; lede: string; count?: string }>> = {
+  groups: { title: 'Ownership groups', lede: 'Groups and corporations, with the brands each currently holds.', count: 'group-cards' },
+  brands: { title: 'Watch brands', lede: "The names and corporations behind the world's timepieces.", count: 'brands' },
+  lines: { title: 'Lines', lede: 'Every product line on record, the collections a brand sells under one name.', count: 'lines' },
+  models: { title: 'Models', lede: 'Every model on record, each one named design within a line.', count: 'models' },
+  references: { title: 'References', lede: 'Every reference number on record, across all brands.', count: 'references' },
+  movements: { title: 'Movements', lede: "Calibres made by movement makers and fitted to other brands' watches.", count: 'movements' },
+  charts: { title: 'Charts', lede: 'The catalog as a whole, drawn across every brand.' },
+  countries: { title: 'Countries', lede: 'Brands by country of origin: where each was founded, whoever owns it or makes it today.' },
+};
+const heading = !place && open ? titles[open] : undefined;
+// An item's other views say which they are.
+const pageTitle = title && place && Astro.url.pathname.match(/\/(all\/[a-z]+|compare)\/?$/) && open ? `${title} ${viewNames[open].toLowerCase()}` : title;
+---
+
+<Base title={pageTitle} home={Astro.url.pathname === import.meta.env.BASE_URL}>
+  {heading && <PageTitle slot="title" {...heading} />}
+  <Frames place={place} open={open}>
+    {open ? <LevelView place={place} view={open} /> : <slot />}
+  </Frames>
+</Base>

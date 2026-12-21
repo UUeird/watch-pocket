@@ -67,9 +67,10 @@ test.describe('Model photos', () => {
   test('a model with references shows them, not a gallery, each with its photo and credit', async ({ page }) => {
     await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/');
     await expect(page.locator('.model-photo')).toHaveCount(0);
-    await expect(page.locator('td.thumb img')).toHaveCount(2);
     await page.getByText('Photo credits').click();
     await expect(page.locator('details.credits')).toContainText('116710BLNR');
+    await page.getByRole('navigation', { name: 'Catalog' }).getByRole('link', { name: 'Compare' }).click();
+    await expect(page.locator('td.thumb img')).toHaveCount(2);
   });
 
   test('the enlarged photo grows out of the page photo and shrinks back into it, by any way of closing', async ({ page }) => {

@@ -1,0 +1,26 @@
+---
+import Catalog from '../../../../../layouts/Catalog.astro';
+import { loadCatalog, type Brand, type Line, type Model } from '../../../../../lib/catalog';
+
+export async function getStaticPaths() {
+  const { brands, lines, models } = await loadCatalog(null);
+  return models
+    .filter((model) => model.data.references.length > 1)
+    .map((model) => {
+      const [id, lineSlug, modelSlug] = model.id.split('/');
+      const brand = brands.find((candidate) => candidate.id === id)!;
+      const line = lines.find((candidate) => candidate.id === model.data.line.id)!;
+      return { params: { id, line: lineSlug, model: modelSlug }, props: { model, line, brand } };
+    });
+}
+
+interface Props {
+  model: Model;
+  line: Line;
+  brand: Brand;
+}
+
+const { model, line, brand } = Astro.props;
+---
+
+<Catalog title={`${brand.data.name} ${model.data.name}`} place={{ level: 'models', model, line, brand }} open="compare" />

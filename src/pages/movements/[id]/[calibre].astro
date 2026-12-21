@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import Base from '../../../layouts/Base.astro';
+import Catalog from '../../../layouts/Catalog.astro';
 import Sources from '../../../components/Sources.astro';
 import Tiles from '../../../components/Tiles.astro';
 import { referencePhotos } from '../../../lib/tile-photos';
@@ -54,7 +54,7 @@ const facts: [string, string | undefined][] = [
 ];
 ---
 
-<Base title={`${maker.data.name} ${name}`}>
+<Catalog title={`${maker.data.name} ${name}`} place={{ level: 'movements', movement, brand: maker }}>
   <h1>{maker.data.name} {name}</h1>
   <p class="lede">Movement</p>
   {description && <p class="description">{description}</p>}
@@ -146,7 +146,7 @@ const facts: [string, string | undefined][] = [
   }
 
   <Sources sources={sources} />
-</Base>
+</Catalog>
 
 <style>
   /* On a wide screen the photo sits to the right of the facts; on a narrow one it comes first. */

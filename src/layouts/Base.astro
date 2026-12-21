@@ -4,36 +4,12 @@ import { href } from '../lib/catalog';
 
 interface Props {
   title?: string;
+  // The home page shows the logo's name on phones too.
+  home?: boolean;
 }
 
-const { title } = Astro.props;
+const { title, home } = Astro.props;
 const pageTitle = title ? `${title} · WatchPocket` : 'WatchPocket';
-const sections = [
-  { path: '/countries/', name: 'Countries' },
-  { path: '/ownership-groups/', name: 'Ownership Groups' },
-  { path: '/brands/', name: 'Brands' },
-  { path: '/lines/', name: 'Lines' },
-  { path: '/models/', name: 'Models' },
-  { path: '/references/', name: 'References' },
-  { path: '/movements/', name: 'Movements' },
-  { path: '/chart/', name: 'Charts' },
-  // The Docs stay off the published site (see astro.config.mjs), so they're only linked where they're built.
-  ...(import.meta.env.SHOW_DOCS ? [{ path: '/docs/', name: 'Docs' }] : []),
-];
-// The section a page belongs to is marked in the nav: the page itself, or "true" for a page within it. Lines, models and
-// references have their pages under their brand's (/brands/<brand>/<line>/<model>/<ref>/), so those belong to the
-// section for what they are, by depth, not to Brands.
-const here = Astro.url.pathname.replace(/\/?$/, '/');
-const underBrands = ['/brands/', '/lines/', '/models/', '/references/'];
-const depth = here.startsWith(href('/brands/')) ? here.slice(href('/brands/').length).split('/').filter(Boolean).length : 0;
-const section = depth > 0 ? underBrands[Math.min(depth, underBrands.length) - 1] : undefined;
-const home = here === href('/');
-const current = (path: string) => {
-  const target = href(path);
-  if (here === target) return 'page';
-  if (section) return path === section ? 'true' : undefined;
-  return here.startsWith(target) ? 'true' : undefined;
-};
 ---
 
 <!doctype html>
@@ -53,12 +29,13 @@ const current = (path: string) => {
         <Info text="Sample data only. Not yet verified." label="About this data" />
       </span>
       <slot name="title" />
-      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"></path></svg>
-      </button>
-      <nav id="site-nav">
-        {sections.map(({ path, name }) => <a href={href(path)} aria-current={current(path)}>{name}</a>)}
-      </nav>
+      {/* The Docs stay off the published site (see astro.config.mjs), so they're only linked where they're built. Everything
+          else is reached through the frames (src/components/Frames.astro). */}
+      {import.meta.env.SHOW_DOCS && (
+        <nav class="site-links" aria-label="Site">
+          <a href={href('/docs/')} aria-current={Astro.url.pathname.startsWith(href('/docs/')) ? 'true' : undefined}>Docs</a>
+        </nav>
+      )}
     </header>
     <main>
       <slot />
@@ -73,58 +50,11 @@ const current = (path: string) => {
   // bottom while there's more page past them (src/lib/scroll-ui.ts).
   attachPageScroll();
 
-  // On narrow screens the nav folds into a tray under the header, opened by the menu button.
-  const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle')!;
-  const setOpen = (open: boolean) => {
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
-  };
-  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
-  addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-      setOpen(false);
-      toggle.focus();
-    }
-  });
-
-  // Column labels stick just under the site header, so they need its height, which changes as the nav wraps.
+  // Whatever sticks under the site header needs its height, which changes as it wraps.
   const header = document.querySelector('header')!;
   new ResizeObserver(() => {
     document.documentElement.style.setProperty('--header-height', `${header.offsetHeight}px`);
   }).observe(header);
-
-  // A scrolling wrapper holds the labels inside it, so a table that fits drops the scrollbar and its labels stick to the page.
-  // One that still has to scroll sideways has its labels slid down to sit under the header as the page scrolls past it.
-  // The slide is a scroll-driven animation, which keeps pace with the scroll; this only measures where it starts and how far it goes.
-  // Browsers without those animations get the slide from a scroll listener, a frame behind.
-  const driven = CSS.supports('animation-timeline: scroll()');
-  const wraps = [...document.querySelectorAll<HTMLElement>('.table-wrap')];
-  const measure = () => {
-    for (const wrap of wraps) {
-      if (wrap.classList.contains('fits')) continue;
-      const table = wrap.querySelector('table')!;
-      // Measured from the labels, not the table: the table's collapsed top border puts them half a pixel lower.
-      const start = table.tHead!.getBoundingClientRect().top + scrollY - header.offsetHeight;
-      const room = table.offsetHeight - table.tHead!.offsetHeight;
-      wrap.style.setProperty('--lift-start', `${start}px`);
-      wrap.style.setProperty('--lift-end', `${start + room}px`);
-      wrap.style.setProperty('--lift-room', `${room}px`);
-      if (!driven) wrap.style.setProperty('--lift', `${Math.min(Math.max(scrollY - start, 0), room)}px`);
-    }
-  };
-  for (const wrap of wraps) {
-    const table = wrap.querySelector('table')!;
-    new ResizeObserver(() => {
-      wrap.classList.remove('fits');
-      wrap.classList.toggle('fits', table.offsetWidth <= wrap.clientWidth);
-      measure();
-    }).observe(wrap);
-  }
-  // Anything above a table that grows or shrinks moves where its slide starts. Not every such change resizes the
-  // page, so it's measured again as the page scrolls too, which also drives the slide where there are no animations.
-  new ResizeObserver(measure).observe(document.body);
-  addEventListener('load', measure);
-  addEventListener('scroll', measure, { passive: true });
 </script>
 
 <style is:global>
@@ -272,8 +202,8 @@ const current = (path: string) => {
     align-items: baseline;
     justify-content: space-between;
     gap: 8px 24px;
-    padding-top: 24px;
-    padding-bottom: 16px;
+    padding-top: 12px;
+    padding-bottom: 10px;
     border-bottom: 1px solid var(--line);
   }
 
@@ -295,11 +225,8 @@ const current = (path: string) => {
     height: 1.1em;
   }
 
-  #site-nav {
+  .site-links {
     order: 2;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
   }
 
   nav a {
@@ -315,15 +242,6 @@ const current = (path: string) => {
   main {
     padding-top: 24px;
     padding-bottom: 48px;
-  }
-
-  /* A list page with filters starts closer under the header, so more of the list shows. */
-  main:has([data-filters]) {
-    padding-top: 12px;
-  }
-
-  .menu-toggle {
-    display: none;
   }
 
   @media (max-width: 640px) {
@@ -343,10 +261,6 @@ const current = (path: string) => {
       padding-top: 16px;
     }
 
-    main:has([data-filters]) {
-      padding-top: 8px;
-    }
-
     header:not(.home) .wordmark .name {
       position: absolute;
       width: 1px;
@@ -356,62 +270,9 @@ const current = (path: string) => {
       white-space: nowrap;
     }
 
-    .menu-toggle {
-      order: 1;
-    }
-
     .brandline {
       align-items: center;
       gap: 4px;
-    }
-
-    .menu-toggle {
-      display: grid;
-      place-items: center;
-      width: 40px;
-      height: 40px;
-      margin-right: -8px;
-      padding: 0;
-      color: var(--text);
-      background: none;
-      border: 0;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    .menu-toggle svg {
-      width: 22px;
-      height: 22px;
-      fill: none;
-      stroke: currentColor;
-      stroke-width: 1.75;
-      stroke-linecap: round;
-    }
-
-    .menu-toggle:focus-visible {
-      outline: 2px solid var(--muted);
-    }
-
-    #site-nav {
-      display: none;
-      flex-basis: 100%;
-      flex-direction: column;
-      gap: 0;
-      margin-top: 4px;
-      border-top: 1px solid var(--line);
-    }
-
-    .menu-toggle[aria-expanded='true'] + #site-nav {
-      display: flex;
-    }
-
-    #site-nav a {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    #site-nav a:last-child {
-      border-bottom: 0;
     }
 
     h1 {
@@ -498,37 +359,6 @@ const current = (path: string) => {
     overflow-x: auto;
   }
 
-  .table-wrap.fits {
-    overflow-x: visible;
-  }
-
-  /* A table too wide for the window scrolls sideways, so its labels are slid down by script rather than stuck. */
-  .table-wrap:not(.fits) thead th {
-    position: relative;
-    top: 0;
-    translate: 0 var(--lift, 0);
-  }
-
-  /* The timeline goes through a custom property so the minifier can't fold it into the `animation` shorthand, which
-     browsers reject when it carries a timeline, dropping the whole animation. */
-  @supports (animation-timeline: scroll()) {
-    .table-wrap:not(.fits) thead th {
-      --lift-timeline: scroll(root block);
-      animation: lift linear both;
-      animation-timeline: var(--lift-timeline);
-      animation-range: var(--lift-start, 0) var(--lift-end, 0);
-    }
-  }
-
-  @keyframes lift {
-    from {
-      translate: 0 0;
-    }
-    to {
-      translate: 0 var(--lift-room, 0);
-    }
-  }
-
   table {
     width: 100%;
     border-collapse: collapse;
@@ -573,11 +403,12 @@ const current = (path: string) => {
     letter-spacing: 0.04em;
   }
 
-  /* The column labels stay in view under the site header; their rule is a shadow, since collapsed borders don't travel with them. */
+  /* The column labels stay in view at the top of the box the table scrolls in; their rule is a shadow, since collapsed
+     borders don't travel with them. */
   thead th {
     position: sticky;
-    top: var(--header-height, 0);
-    z-index: 9;
+    top: 0;
+    z-index: 2;
     background: var(--surface);
     border-bottom: none;
     box-shadow: inset 0 -1px 0 var(--line);

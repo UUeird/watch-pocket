@@ -19,7 +19,8 @@ const guides = [
   <p>
     The site is organized from the top down: <a href={href('/ownership-groups/')}>Ownership Groups</a> own{' '}
     <a href={href('/brands/')}>Brands</a>, a brand has lines and models, and a model has its{' '}
-    <a href={href('/references/')}>References</a>. Each page's breadcrumb trail leads back up that chain to the group at the top.
+    <a href={href('/references/')}>References</a>. Every page sits inside a frame for each thing that holds it, and the
+    frames' tabs lead back up that chain to the group at the top.
     Each group's page, and the page of any brand that owns others, draws a timeline of the brands it has held, with a band for as
     long as each owner held it. <a href={href('/chart/')}>Charts</a> holds charts across the whole catalog, such as brands founded by
     decade.

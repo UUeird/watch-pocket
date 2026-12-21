@@ -21,7 +21,7 @@ test.describe('Dial and Bracelet labels', () => {
   });
 
   test("a model's table is plural where any reference in it has more than one", async ({ page }) => {
-    await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/');
+    await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/compare/');
     const heads = page.locator('table').first().locator('th');
     await expect(heads.filter({ hasText: /^Dial$/ })).toHaveCount(1);
     await expect(heads.filter({ hasText: /^Bracelets$/ })).toHaveCount(1);

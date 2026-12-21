@@ -5,7 +5,8 @@
 // does Backspace in an empty box. Each filter holds one value at a time, and filters combine.
 // Each item carries `data-q` (lowercase search text) and one `data-<name>` per filter, holding one value or several
 // joined with "|". An item with a `data-id` is counted once however often it appears, and a container marked
-// `data-filter-group` (a card) hides while filtering leaves none of its items showing.
+// `data-filter-group` (a card) hides while filtering leaves none of its items showing. An item with a `data-origin` is
+// also narrowed by the Country chip, where the page has one (src/lib/country-filter.ts).
 interface Filter {
   name: string;
   label: string;
@@ -22,7 +23,8 @@ interface Props {
 }
 
 const { target, noun, placeholder, filters } = Astro.props;
-const shown = filters.filter((filter) => filter.options.length > 0);
+// A filter every item shares a value of narrows nothing.
+const shown = filters.filter((filter) => filter.options.length > 1);
 // A filter with more values than this gets a box to narrow them.
 const findFrom = 12;
 ---
@@ -80,6 +82,19 @@ const findFrom = 12;
     <button type="button" class="clear" data-clear aria-label="Clear filters" hidden>Clear</button>
   </div>
 </form>
+<script is:inline>
+  // On a phone the Country chip leaves the tabs for this line, before the page is first drawn.
+  (() => {
+    const chip = document.querySelector('[data-country-chip]');
+    if (!chip) return;
+    const line = document.currentScript.previousElementSibling;
+    const tabs = chip.parentElement;
+    const narrow = matchMedia('(max-width: 900px)');
+    const place = () => (narrow.matches ? line.querySelector('.summary').before(chip) : tabs.append(chip));
+    place();
+    narrow.addEventListener('change', place);
+  })();
+</script>
 
 <p class="empty" data-empty-for={target} hidden>Nothing matches these filters.</p>
 
@@ -89,11 +104,7 @@ const findFrom = 12;
     flex-wrap: wrap;
     align-items: center;
     gap: 8px 12px;
-    margin-bottom: 8px;
-    padding: 8px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 8px;
+    flex: none;
   }
 
   .visually-hidden {
@@ -111,7 +122,7 @@ const findFrom = 12;
     flex-wrap: wrap;
     align-items: center;
     gap: 4px 6px;
-    min-height: 40px;
+    min-height: 36px;
     padding: 4px 8px 4px 36px;
     box-sizing: border-box;
     position: relative;
@@ -128,7 +139,7 @@ const findFrom = 12;
 
   .search svg {
     position: absolute;
-    top: 20px;
+    top: 17px;
     left: 12px;
     width: 16px;
     height: 16px;
@@ -147,7 +158,7 @@ const findFrom = 12;
   .search input {
     flex: 1 1 8em;
     min-width: 8em;
-    height: 30px;
+    height: 26px;
     padding: 0;
     font: inherit;
     color: var(--text);
@@ -166,7 +177,7 @@ const findFrom = 12;
     align-items: center;
     gap: 2px;
     max-width: 100%;
-    height: 28px;
+    height: 26px;
     padding: 0 2px 0 10px;
     box-sizing: border-box;
     font-size: 0.8125rem;
@@ -219,7 +230,7 @@ const findFrom = 12;
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    height: 40px;
+    height: 36px;
     padding: 0 14px;
     font: inherit;
     color: var(--text);
@@ -377,12 +388,10 @@ const findFrom = 12;
   /* On a phone the search box and the Filter button share one line: the box takes what the button leaves, and its
      placeholder is cut short rather than pushing the button down. The count, where it stays here, goes under them. */
   @media (max-width: 640px) {
-    .titled [data-count] {
+    /* Until something is filtered out, the open tab already says how many there are. */
+    .titled [data-count],
+    .filters:not(.narrowed) .summary {
       display: none;
-    }
-
-    .filters {
-      padding: 6px;
     }
 
     .search {
@@ -417,14 +426,18 @@ const findFrom = 12;
 </style>
 
 <script>
+  import { activeCountry } from '../lib/country-filter';
+  import { longList, type Row } from '../lib/long-list';
   import { attachScroll } from '../lib/scroll-ui';
 
   for (const form of document.querySelectorAll<HTMLFormElement>('[data-filters]')) {
     const target = form.dataset.target!;
-    const rows = [...document.querySelectorAll<HTMLElement>(`#${target} [data-q]`)];
+    // A long list has only some of its tiles in the page; it knows them all, and draws those left showing itself.
+    const long = longList(document.getElementById(target));
+    const rows: Row[] = long?.rows ?? [...document.querySelectorAll<HTMLElement>(`#${target} [data-q]`)];
     const groups = [...document.querySelectorAll<HTMLElement>(`#${target} [data-filter-group]`)];
     // The same brand can sit in several cards; it counts once, as shown if any of its places is.
-    const key = (row: HTMLElement) => row.dataset.id ?? row;
+    const key = (row: Row) => row.dataset.id ?? row;
     const total = new Set(rows.map(key)).size;
     const search = form.querySelector<HTMLInputElement>('input[name="q"]')!;
     const pills = form.querySelector<HTMLElement>('[data-pills]')!;
@@ -435,7 +448,7 @@ const findFrom = 12;
     const clear = form.querySelector<HTMLButtonElement>('[data-clear]')!;
     const empty = document.querySelector<HTMLElement>(`[data-empty-for="${target}"]`)!;
     const button = form.querySelector<HTMLButtonElement>('.filter-button');
-    const menu = form.querySelector<HTMLElement>('.menu');
+    const menu = form.querySelector<HTMLElement>('.picker .menu');
     // The menu's scrollbar shows only while it scrolls, as the page's does (src/lib/scroll-ui.ts).
     if (menu) attachScroll(menu);
     const steps = [...form.querySelectorAll<HTMLElement>('.step')];
@@ -448,20 +461,25 @@ const findFrom = 12;
 
     const apply = () => {
       const q = search.value.trim().toLowerCase();
-      const matched = new Set<HTMLElement | string>();
+      const country = activeCountry();
+      const matched = new Set<Row | string>();
       for (const row of rows) {
         const match =
           row.dataset.q!.includes(q) &&
+          (!country || row.dataset.origin === country) &&
           [...chosen].every(([name, value]) => (row.dataset[name] ?? '').split('|').includes(value));
         row.hidden = !match;
         if (match) matched.add(key(row));
       }
+      long?.draw();
       const shown = matched.size;
-      const filtering = q !== '' || chosen.size > 0;
+      const filtering = q !== '' || chosen.size > 0 || country !== '';
       for (const group of groups) group.hidden = filtering && !group.querySelector('[data-q]:not([hidden])');
+      form.classList.toggle('narrowed', filtering);
       count.textContent = filtering ? `${shown} of ${total} ${form.dataset.noun}` : `${total} ${form.dataset.noun}`;
       if (titleCount) titleCount.textContent = filtering ? `${shown} of ${total}` : `${total}`;
-      clear.hidden = !filtering;
+      // The chip has its own way off, so Clear is for the box's own filters.
+      clear.hidden = q === '' && chosen.size === 0;
       empty.hidden = shown > 0;
       // Anything else drawn from the same rows, such as a chart, redraws from what is left showing.
       document.dispatchEvent(new CustomEvent('filters:applied', { detail: { target } }));
@@ -596,6 +614,7 @@ const findFrom = 12;
       }
     });
     search.addEventListener('input', apply);
+    document.addEventListener('country:changed', apply);
     clear.addEventListener('click', () => {
       chosen.clear();
       search.value = '';

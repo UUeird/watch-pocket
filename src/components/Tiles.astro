@@ -1,9 +1,20 @@
 ---
 // A grid of tiles for lines, models or references: a photo on top and a label that is always shown under it.
 // A tile with several photos cycles through them while pointed at or focused. One with none shows a plain watch.
-import { Image } from 'astro:assets';
+import { getImage, Image } from 'astro:assets';
+import { batch, type TileData } from '../lib/long-list';
 import type { TilePhoto } from '../lib/tile-photos';
 import PhotoCredits from './PhotoCredits.astro';
+
+export interface Tile {
+  href: string;
+  title: string;
+  detail?: string;
+  badge?: string;
+  photos: TilePhoto[];
+  brandName?: string;
+  data?: Record<`data-${string}`, string | undefined>;
+}
 
 interface Props {
   label: string;
@@ -11,26 +22,50 @@ interface Props {
   // (on a movement's page, say) names its own.
   brandName: string;
   // `badge` is a short fact pinned to the photo's top right corner, such as a reference's case size.
-  tiles: { href: string; title: string; detail?: string; badge?: string; photos: TilePhoto[]; brandName?: string }[];
+  // `data` is what the filters over the grid search and match (see Filters.astro).
+  tiles: Tile[];
+  // The grid's id, for the filters over it.
+  id?: string;
   // `small` packs more tiles to a row, for a long list of watches that are only being pointed to.
   size?: 'small';
   // What a tile with no photo shows: a plain watch, or for a movement a drawing of one.
   placeholder?: 'watch' | 'movement';
 }
 
-const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
+const { label, brandName, tiles, id, size, placeholder = 'watch' } = Astro.props;
+// A long list shows one photo a tile, and starts with its first tiles: the rest are data the page builds tiles from as
+// they are scrolled to (src/lib/long-list.ts), in the shape of the empty tile in the <template>.
+const long = tiles.length > 400;
+const inPage = long ? tiles.slice(0, batch).map((tile) => ({ ...tile, photos: tile.photos.slice(0, 1) })) : tiles;
+const own = { widths: [240, 480], sizes: '240px', loading: 'lazy' as const };
+const photoAttributes = async (photo: TilePhoto): Promise<Record<string, string>> => {
+  if (!('file' in photo)) return { referrerpolicy: 'no-referrer', src: photo.src, alt: photo.alt };
+  const { src, srcSet, attributes } = await getImage({ src: photo.file, alt: photo.alt, ...own });
+  const all = { class: 'fill', ...attributes, srcset: srcSet.attribute, src };
+  return Object.fromEntries(Object.entries(all).filter(([, value]) => value != null).map(([name, value]) => [name, String(value)]));
+};
+const waiting: TileData[] = await Promise.all(
+  (long ? tiles.slice(batch) : []).map(async ({ href, title, detail, badge, photos, data = {} }) => ({
+    href,
+    title,
+    detail: detail || undefined,
+    badge,
+    photo: photos[0] && (await photoAttributes(photos[0])),
+    data: Object.fromEntries(Object.entries(data).flatMap(([name, value]) => (value ? [[name.replace('data-', ''), value]] : []))),
+  })),
+);
 ---
 
-<ul class:list={["tiles", size]} aria-label={label}>
+<ul class:list={['tiles', size]} id={id} aria-label={label} data-long={long ? '' : undefined}>
   {
-    tiles.map(({ href, title, detail, badge, photos }) => (
-      <li>
+    inPage.map(({ href, title, detail, badge, photos, data }) => (
+      <li {...data}>
         <a href={href} data-cycle={photos.length > 1 ? '' : undefined}>
           <span class="frame">
             {badge && <span class="badge">{badge}</span>}
             {photos.map((photo, index) =>
               'file' in photo ? (
-                <Image class="fill" src={photo.file} alt={index === 0 ? photo.alt : ''} widths={[240, 480]} sizes="240px" loading="lazy" hidden={index > 0} />
+                <Image class="fill" src={photo.file} alt={index === 0 ? photo.alt : ''} {...own} hidden={index > 0} />
               ) : (
                 <img
                   src={photo.src}
@@ -42,27 +77,7 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
                 />
               ),
             )}
-            {placeholder === 'movement' ? (
-              <svg class="blank" viewBox="0 0 48 48" aria-hidden="true">
-                <circle cx="24" cy="24" r="20" />
-                <path d="M44 22h2v4h-2" />
-                <path d="M9 17c6-8 18-9 24-3l-6 7c-3-3-9-3-12 1z" />
-                <circle cx="17" cy="30" r="6" />
-                <path d="M17 24v12M11 30h12" />
-                <circle cx="17" cy="30" r="1.5" />
-                <circle cx="32" cy="29" r="5" stroke-dasharray="1.6 1.6" />
-                <circle cx="32" cy="29" r="1.2" />
-                <circle cx="25" cy="38" r="2.5" stroke-dasharray="1.2 1.2" />
-                <circle cx="22" cy="14" r="1" />
-                <circle cx="30" cy="16" r="1" />
-              </svg>
-            ) : (
-              <svg class="blank" viewBox="0 0 48 48" aria-hidden="true">
-                <path d="M18 4h12l2 9M18 4l-2 9M18 44h12l2-9M18 44l-2-9" />
-                <circle cx="24" cy="24" r="12" />
-                <path d="M24 17v7l5 3" />
-              </svg>
-            )}
+            <span class:list={['blank', placeholder]} />
           </span>
           <span class="label">
             <strong>{title}</strong>
@@ -73,13 +88,34 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
     ))
   }
 </ul>
+{
+  long && (
+    <>
+      <template data-tile>
+        <li>
+          <a>
+            <span class="frame">
+              <span class="badge" />
+              <span class:list={['blank', placeholder]} />
+            </span>
+            <span class="label">
+              <strong />
+              <span class="detail" />
+            </span>
+          </a>
+        </li>
+      </template>
+      <script is:inline type="application/json" data-tiles set:html={JSON.stringify(waiting).replace(/</g, '\\u003c')} />
+    </>
+  )
+}
 <PhotoCredits items={tiles.map(({ title, photos, brandName: own }) => ({ title, brandName: own ?? brandName, photos }))} />
 
 <style>
   .tiles {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 16px;
+    gap: 10px;
     margin: 0 0 32px;
     padding: 0;
     list-style: none;
@@ -104,6 +140,16 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
 
   .small .detail {
     font-size: 0.75rem;
+  }
+
+  /* Tiles far out of view aren't laid out until they near it, which keeps the longest lists quick. */
+  .tiles li {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 220px;
+  }
+
+  .tiles li[hidden] {
+    display: none;
   }
 
   .tiles a {
@@ -214,14 +260,18 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
     white-space: nowrap;
   }
 
-  /* Shown only where no photo is left in the frame. */
+  /* A drawn watch, or movement, shown only where no photo is left in the frame. Kept in the stylesheet, since a list
+     can hold thousands. */
   .blank {
     width: 40%;
-    fill: none;
-    stroke: #b9b5ab;
-    stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-linejoin: round;
+    aspect-ratio: 1;
+    background: #b9b5ab;
+    mask: var(--drawing) center / contain no-repeat;
+    --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 4h12l2 9M18 4l-2 9M18 44h12l2-9M18 44l-2-9'/%3E%3Ccircle cx='24' cy='24' r='12'/%3E%3Cpath d='M24 17v7l5 3'/%3E%3C/svg%3E");
+  }
+
+  .blank.movement {
+    --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='24' cy='24' r='20'/%3E%3Cpath d='M44 22h2v4h-2M9 17c6-8 18-9 24-3l-6 7c-3-3-9-3-12 1zM17 24v12M11 30h12'/%3E%3Ccircle cx='17' cy='30' r='6'/%3E%3Ccircle cx='17' cy='30' r='1.5'/%3E%3Ccircle cx='32' cy='29' r='5' stroke-dasharray='1.6 1.6'/%3E%3Ccircle cx='32' cy='29' r='1.2'/%3E%3Ccircle cx='25' cy='38' r='2.5' stroke-dasharray='1.2 1.2'/%3E%3Ccircle cx='22' cy='14' r='1'/%3E%3Ccircle cx='30' cy='16' r='1'/%3E%3C/svg%3E");
   }
 
   .frame:has(img) .blank {
@@ -241,6 +291,7 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
   }
 
   strong {
+    overflow-wrap: anywhere;
     font-size: 0.9375rem;
     font-weight: 600;
     line-height: 1.25;
@@ -253,6 +304,10 @@ const { label, brandName, tiles, size, placeholder = 'watch' } = Astro.props;
 </style>
 
 <script>
+  import { longList } from '../lib/long-list';
+
+  for (const list of document.querySelectorAll<HTMLElement>('.tiles[data-long]')) longList(list);
+
   // A tile with several photos steps through them while pointed at or focused, then returns to the first.
   // Each photo is loaded and decoded before it is shown, so the frame never flashes empty.
   const still = matchMedia('(prefers-reduced-motion: reduce)');

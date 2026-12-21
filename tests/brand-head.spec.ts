@@ -1,16 +1,15 @@
 import { expect, test } from '@playwright/test';
 
 test.describe("A brand page's head", () => {
-  test('puts its country on the logo when it has one', async ({ page }) => {
+  test('gives its country of origin among its facts, not on the logo', async ({ page }) => {
     await page.goto('brands/adidas/');
-    const country = page.locator('.logo-head .country-badge');
-    await expect(country).toHaveAccessibleName('Nation of origin: Germany');
-    await expect(country).not.toContainText('Germany');
+    await expect(page.locator('.logo-head .country-badge')).toHaveCount(0);
+    await expect(page.locator('.facts dt', { hasText: 'Origin' }).locator('+ dd')).toHaveText(/Germany/);
   });
 
-  test('puts its country beside its name when it has no logo', async ({ page }) => {
+  test('gives its country of origin among its facts when it has no logo', async ({ page }) => {
     await page.goto('brands/tourby/');
-    await expect(page.locator('.title-row .country-badge')).toHaveAccessibleName('Nation of origin: Germany');
+    await expect(page.locator('.facts dt', { hasText: 'Origin' }).locator('+ dd')).toHaveText(/Germany/);
     await expect(page.locator('.lede .website-badge')).toHaveText(/tourbywatches\.com/);
   });
 

@@ -1,12 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Holdings from '../../components/Holdings.astro';
-import Logo from '../../components/Logo.astro';
-import Sources from '../../components/Sources.astro';
-import Timeline from '../../components/Timeline.astro';
-import { describeControl, href, loadCatalog, type Group } from '../../lib/catalog';
-import { countries } from '../../lib/countries';
-import { heldBy, ownerSection } from '../../lib/timeline';
+import GroupInfo from '../../components/GroupInfo.astro';
+import Catalog from '../../layouts/Catalog.astro';
+import { loadCatalog, type Group } from '../../lib/catalog';
+import { defaultView } from '../../lib/frames';
 
 export async function getStaticPaths() {
   const { groups } = await loadCatalog(null);
@@ -18,145 +14,9 @@ interface Props {
 }
 
 const { group } = Astro.props;
-const { brands, groups, groupsById, holdingsOf, licensesOf, ownerName } = await loadCatalog(Astro.request);
-const subsidiaries = groups.filter((other) => other.data.parent?.id === group.id);
-const { name, country, founded, dissolved, website, parent, sources } = group.data;
-const { flag } = countries[country];
-const owner = { collection: 'groups' as const, id: group.id };
-const holdings = holdingsOf(owner);
-const current = holdings.filter((record) => record.to === undefined);
-const former = holdings.filter((record) => record.to !== undefined);
-const licenses = licensesOf(group.id);
-// The group's timeline: every brand it has held, now or before, and those held through its brands, with a row
-// marking each dated purchase it made itself.
-const timeline = ownerSection(name, heldBy(owner, brands), ownerName);
-const purchases = holdings.filter((record) => record.from !== undefined).map(({ brand, from, to }) => ({ brand, from: from!, to }));
+const place = { level: 'groups' as const, group };
 ---
 
-<Base title={name}>
-  <Logo name={name} record={group} />
-  <h1>{name}</h1>
-  <p class="lede">{describeControl(group)}</p>
-
-  <dl class="facts">
-    <dt>Country</dt>
-    <dd>{flag && <span aria-hidden="true">{flag} </span>}{country}</dd>
-    {
-      founded && (
-        <>
-          <dt>Founded</dt>
-          <dd>{founded}</dd>
-        </>
-      )
-    }
-    {
-      dissolved && (
-        <>
-          <dt>Dissolved</dt>
-          <dd>{dissolved}</dd>
-        </>
-      )
-    }
-    {
-      parent && (
-        <>
-          <dt>Parent</dt>
-          <dd>
-            <a href={href(`/ownership-groups/${parent.id}/`)}>{groupsById.get(parent.id)?.data.name}</a>
-          </dd>
-        </>
-      )
-    }
-    {
-      website && (
-        <>
-          <dt>Website</dt>
-          <dd>
-            <a href={website}>{website}</a>
-          </dd>
-        </>
-      )
-    }
-  </dl>
-
-  {
-    subsidiaries.length > 0 && (
-      <>
-        <h2>Companies owned</h2>
-        <ul>
-          {subsidiaries.map((subsidiary) => (
-            <li>
-              <a href={href(`/ownership-groups/${subsidiary.id}/`)}>{subsidiary.data.name}</a>
-            </li>
-          ))}
-        </ul>
-      </>
-    )
-  }
-
-  {holdings.length === 0 && (
-    <>
-      <h2>Brands</h2>
-      <p>No brands on record.</p>
-    </>
-  )}
-  {
-    current.length > 0 && (
-      <>
-        <h2>Brands</h2>
-        <Holdings owner={owner} only="current" />
-      </>
-    )
-  }
-  {
-    former.length > 0 && (
-      <>
-        <h2>Formerly held</h2>
-        <p class="section-note">
-          {dissolved !== undefined
-            ? `Brands ${name} held before it was dissolved in ${dissolved}, and the years it held each.`
-            : `Brands ${name} once held and has since sold, closed or lost, and the years it held each.`}
-        </p>
-        <Holdings owner={owner} only="former" />
-      </>
-    )
-  }
-
-  {
-    timeline.rows.length > 0 && (
-      <>
-        <h2>Timeline</h2>
-        <p class="section-note">
-          Each brand's life from its founding to today. A band runs for as long as each owner held it; hover a band for its
-          owner and years.
-        </p>
-        <Timeline section={timeline} purchases={purchases} />
-      </>
-    )
-  }
-
-  {
-    licenses.length > 0 && (
-      <>
-        <h2>Brands made under license</h2>
-        <ul>
-          {licenses.map((brand) => (
-            <li>
-              <a href={href(`/brands/${brand.id}/`)}>{brand.data.name}</a>
-            </li>
-          ))}
-        </ul>
-      </>
-    )
-  }
-
-  <Sources sources={sources} />
-</Base>
-
-<style>
-  .section-note {
-    margin: -4px 0 12px;
-    color: var(--muted);
-    font-size: 0.875rem;
-  }
-</style>
+<Catalog title={group.data.name} place={place} open={defaultView(await loadCatalog(Astro.request), place)}>
+  <GroupInfo group={group} />
+</Catalog>
