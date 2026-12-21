@@ -122,6 +122,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     --g: 4px;
     --step: calc(var(--ring) + var(--g));
     --tab-h: 30px;
+    --head-h: 40px;
     --info-w: 320px;
     display: flex;
     flex: 1;
@@ -154,7 +155,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     display: flex;
     flex: none;
     align-items: center;
-    height: var(--tab-h);
+    height: var(--head-h);
     padding: 0 6px;
     color: var(--muted);
     font-size: 0.8125rem;
@@ -176,6 +177,13 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 
   .tabs:first-child {
     margin-left: 0;
+  }
+
+  /* Beside the taller names, the tabs still stand on their frames' edges. */
+  @media (min-width: 901px) {
+    .path + .tabs {
+      margin-top: calc(var(--head-h) - var(--tab-h));
+    }
   }
 
   /* A tab stands the same short height above its own frame's edge, so the tabs step down a band per level. One that
@@ -202,24 +210,33 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     padding-bottom: var(--ring);
   }
 
+  /* What kind of thing it is, small and gray over its name, so the color needn't be known by heart. */
   .head {
     flex: 0 1 auto;
-    gap: 8px;
-    min-width: 0;
+    flex-direction: column;
+    gap: 1px;
+    align-items: flex-start;
+    justify-content: center;
+    box-sizing: border-box;
+    height: calc(var(--head-h) + var(--ring));
     background: color-mix(in oklab, var(--c) 22%, var(--bg));
   }
 
   .level {
     flex: none;
-    color: var(--c);
-    font-size: 0.6875rem;
+    color: var(--muted);
+    font-size: 0.625rem;
+    line-height: 1.1;
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
 
   .name {
+    max-width: 100%;
     overflow: hidden;
     color: var(--text);
+    font-size: 0.9375rem;
+    line-height: 1.2;
     font-weight: 600;
     text-decoration: none;
     text-overflow: ellipsis;
@@ -273,14 +290,13 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   }
 
   /* As the window narrows, the tabs give up what they can spare so every name still reads: the counts on the tabs behind
-     the open one, then the level names, which the colors already tell. */
+     the open one, then some of their padding. */
   .head {
     min-width: 76px;
   }
 
   @media (max-width: 1240px) {
-    .tab:not(.open) .n,
-    .with-info .level {
+    .tab:not(.open) .n {
       display: none;
     }
   }
@@ -288,10 +304,6 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   @media (max-width: 1080px) {
     .frames {
       --info-w: 270px;
-    }
-
-    .level {
-      display: none;
     }
 
     .tab {
@@ -341,11 +353,6 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 
     .head {
       position: relative;
-      flex-direction: column;
-      gap: 1px;
-      align-items: flex-start;
-      justify-content: center;
-      box-sizing: border-box;
       min-width: calc(7 * 0.72em + 22px);
       margin: 0;
       padding: 0 9px;
@@ -365,18 +372,8 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       max-width: 75%;
     }
 
-    /* What kind of thing it is, small and gray over its name, so the color needn't be known by heart. */
-    .level,
-    .with-info .level {
-      display: block;
-      color: var(--muted);
-      font-size: 0.625rem;
-      line-height: 1.1;
-    }
-
-    .head .name {
-      max-width: 100%;
-      line-height: 1.2;
+    .name {
+      font-size: inherit;
     }
 
     /* The whole of it can be tapped, not just the name. */
