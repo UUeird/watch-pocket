@@ -31,7 +31,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     {heads.length > 0 && <a class="all" href={href(all || '/brands/')}>‹ All</a>}
     {heads.length > 0 && <div class="path">{
       heads.map((head, index) => (
-        <span class="head" data-level={head.level} style={`--i:${index};--chars:${head.name.length}`}>
+        <span class:list={['head', { short: head.name.length <= 9 }]} data-level={head.level} style={`--i:${index}`}>
           <span class="level">{levelNames[head.level]}</span>
           <a class="name" href={head.href} title={head.name} aria-current={index === heads.length - 1 ? (Astro.url.pathname === head.href ? 'page' : 'true') : undefined}>
             {head.name}
@@ -67,7 +67,8 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 </div>
 
 <style is:global>
-  /* One color per level, worn by its frame and its tab. */
+  /* One color per level, worn by its frame and its tab. Tints of it are mixed in oklab: in oklch, Safari turns each hue
+     toward the page's own near-black brown, which leaves every level the same brown. */
   [data-level='groups'] { --c: oklch(0.7 0.12 300); }
   [data-level='brands'] { --c: oklch(0.72 0.1 235); }
   [data-level='lines'] { --c: oklch(0.75 0.11 160); }
@@ -195,7 +196,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     flex: 0 1 auto;
     gap: 8px;
     min-width: 0;
-    background: color-mix(in oklch, var(--c) 22%, var(--bg));
+    background: color-mix(in oklab, var(--c) 22%, var(--bg));
   }
 
   .level {
@@ -218,17 +219,17 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   .tab {
     flex: none;
     gap: 6px;
-    color: color-mix(in oklch, var(--c) 70%, var(--text));
+    color: color-mix(in oklab, var(--c) 70%, var(--text));
     font-size: 0.875rem;
     text-decoration: none;
-    background: color-mix(in oklch, var(--c) 9%, var(--bg));
-    border-color: color-mix(in oklch, var(--c) 35%, var(--bg));
+    background: color-mix(in oklab, var(--c) 9%, var(--bg));
+    border-color: color-mix(in oklab, var(--c) 35%, var(--bg));
   }
 
   .tab.open {
     color: var(--text);
     font-weight: 600;
-    background: color-mix(in oklch, var(--c) 26%, var(--bg));
+    background: color-mix(in oklab, var(--c) 26%, var(--bg));
     border-color: var(--c);
   }
 
@@ -245,7 +246,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     }
 
     .tab:not(.open):hover {
-      background: color-mix(in oklch, var(--c) 18%, var(--bg));
+      background: color-mix(in oklab, var(--c) 18%, var(--bg));
     }
   }
 
@@ -327,7 +328,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     .head {
       position: relative;
       box-sizing: border-box;
-      min-width: calc(min(var(--chars), 7) * 0.72em + 22px);
+      min-width: calc(7 * 0.72em + 22px);
       margin: 0;
       padding: 0 9px;
       font-size: 0.875rem;
@@ -335,8 +336,14 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       border-radius: 8px;
     }
 
+    .head.short {
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
     .head:last-child {
       flex-shrink: 0;
+      min-width: 0;
       max-width: 75%;
     }
 
@@ -358,6 +365,22 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       scrollbar-width: none;
     }
 
+    /* Each line fades out at an end with more past it, as the scrolling boxes do at their top and bottom. */
+    .path,
+    .tabs {
+      --left: 0px;
+      --right: 0px;
+      mask-image: linear-gradient(to right, transparent, #000 var(--left), #000 calc(100% - var(--right)), transparent);
+    }
+
+    .more-left {
+      --left: 28px;
+    }
+
+    .more-right {
+      --right: 28px;
+    }
+
     .tab,
     .tab.open {
       box-sizing: border-box;
@@ -377,6 +400,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 
 <script>
   import { activeCountry, carryCountry } from '../lib/country-filter';
+  import { edges } from '../lib/scroll-ui';
 
   // The tabs count what the Country chip leaves, and every link keeps its country.
   const tabs = [...document.querySelectorAll<HTMLElement>('[data-frames] .tab[data-countries]')];
@@ -399,4 +423,17 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   const open = document.querySelector<HTMLElement>('[data-frames] .tab.open');
   const row = open?.parentElement;
   if (open && row) row.scrollLeft = open.offsetLeft - (row.clientWidth - open.offsetWidth) / 2;
+
+  // Marks which ends of either line have more past them, for the fades.
+  for (const line of [path, row]) {
+    if (!line) continue;
+    const mark = () => {
+      const { above: left, below: right } = edges(line.scrollLeft, line.scrollWidth, line.clientWidth);
+      line.classList.toggle('more-left', left);
+      line.classList.toggle('more-right', right);
+    };
+    line.addEventListener('scroll', mark, { passive: true });
+    new ResizeObserver(mark).observe(line);
+    mark();
+  }
 </script>

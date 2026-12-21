@@ -184,6 +184,21 @@ test.describe('The frames on a phone', () => {
     await expect(heads(page).last()).toBeInViewport({ ratio: 1 });
   });
 
+  test('fade a line of tabs or names at the ends with more past them', async ({ page }) => {
+    const tabs = nav(page).locator('.tabs');
+    await page.goto('ownership-groups/');
+    await expect(tabs).toHaveClass(/more-right/);
+    await expect(tabs).not.toHaveClass(/more-left/);
+    await tabs.evaluate((line) => line.scrollTo({ left: line.scrollWidth }));
+    await expect(tabs).toHaveClass(/more-left/);
+    await expect(tabs).not.toHaveClass(/more-right/);
+    // A deep page's line of names starts at its end; a short one fits, and has no fade.
+    await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
+    await expect(nav(page).locator('.path')).toHaveClass(/more-left/);
+    await page.goto('ownership-groups/swatch-group/');
+    await expect(nav(page).locator('.path')).not.toHaveClass(/more-/);
+  });
+
   test('have tabs tall enough to tap, the open one joined to its panel', async ({ page }) => {
     for (const path of ['', 'ownership-groups/', 'chart/', 'brands/omega/seamaster/diver-300m/']) {
       await page.goto(path);

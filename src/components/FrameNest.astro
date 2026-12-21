@@ -78,20 +78,20 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
 
   .nest {
     padding: var(--g);
-    background: color-mix(in oklch, var(--c) 22%, var(--bg));
+    background: color-mix(in oklab, var(--c) 22%, var(--bg));
     border-radius: 12px;
-    --fade-color: color-mix(in oklch, var(--c) 22%, var(--bg));
+    --fade-color: color-mix(in oklab, var(--c) 22%, var(--bg));
   }
 
   /* Boxes inside take the frame's tint: the filters, tiles and tables keep their own rules and just read these. */
   .panel {
     gap: 8px;
     padding: 10px;
-    background: color-mix(in oklch, var(--c) 26%, var(--bg));
+    background: color-mix(in oklab, var(--c) 26%, var(--bg));
     border-radius: 10px;
-    --fade-color: color-mix(in oklch, var(--c) 26%, var(--bg));
-    --surface: color-mix(in oklch, var(--c) 10%, var(--bg));
-    --line: color-mix(in oklch, var(--c) 36%, var(--bg));
+    --fade-color: color-mix(in oklab, var(--c) 26%, var(--bg));
+    --surface: color-mix(in oklab, var(--c) 10%, var(--bg));
+    --line: color-mix(in oklab, var(--c) 36%, var(--bg));
   }
 
   .inner {
@@ -130,13 +130,13 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
     padding: 0 0 env(safe-area-inset-bottom);
     overflow: hidden;
     color: var(--text);
-    background: color-mix(in oklch, var(--c) 22%, var(--bg));
+    background: color-mix(in oklab, var(--c) 22%, var(--bg));
     border: var(--ring) solid var(--c);
     border-bottom: 0;
     border-radius: 16px 16px 0 0;
     translate: 0 100%;
     transition: translate 0.25s ease-out, display 0.25s allow-discrete, overlay 0.25s allow-discrete;
-    --fade-color: color-mix(in oklch, var(--c) 22%, var(--bg));
+    --fade-color: color-mix(in oklab, var(--c) 22%, var(--bg));
   }
 
   .sheet[open] {
@@ -191,7 +191,7 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
     left: calc(50% - 20px);
     width: 40px;
     height: 4px;
-    background: color-mix(in oklch, var(--c) 60%, var(--bg));
+    background: color-mix(in oklab, var(--c) 60%, var(--bg));
     border-radius: 999px;
   }
 
