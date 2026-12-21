@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-// Metal, Complication, Dial and Bracelet read plural only where there is more than one.
+// Case material, Complication, Dial and Bracelet read plural only where there is more than one.
 test.describe('Dial and Bracelet labels', () => {
   test('a reference with one dial and two bracelets says Dial and Bracelets', async ({ page }) => {
     await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');
@@ -9,9 +9,9 @@ test.describe('Dial and Bracelet labels', () => {
     await expect(page.getByText('Dials', { exact: true })).toHaveCount(0);
   });
 
-  test('a reference with one metal and two complications says Metal and Complications', async ({ page }) => {
+  test('a reference with one case material and two complications says Case material and Complications', async ({ page }) => {
     await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');
-    await expect(page.getByText('Metal', { exact: true })).toBeVisible();
+    await expect(page.getByText('Case material', { exact: true })).toBeVisible();
     await expect(page.getByText('Complications', { exact: true })).toBeVisible();
   });
 

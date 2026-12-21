@@ -1,5 +1,6 @@
 name: "Pan4Timer Automatic"
 line: wolbrook/pan4timer
+style: travel
 sources:
   - https://wolbrook.com/products/pan4timer-automatic-watch
 references:

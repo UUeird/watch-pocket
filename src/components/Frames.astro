@@ -312,7 +312,7 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 
     .all,
     .head {
-      height: 36px;
+      height: 42px;
     }
 
     .all {
@@ -336,6 +336,10 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
 
     .head {
       position: relative;
+      flex-direction: column;
+      gap: 1px;
+      align-items: flex-start;
+      justify-content: center;
       box-sizing: border-box;
       min-width: calc(7 * 0.72em + 22px);
       margin: 0;
@@ -354,6 +358,20 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       flex-shrink: 0;
       min-width: 0;
       max-width: 75%;
+    }
+
+    /* What kind of thing it is, small and gray over its name, so the color needn't be known by heart. */
+    .level,
+    .with-info .level {
+      display: block;
+      color: var(--muted);
+      font-size: 0.625rem;
+      line-height: 1.1;
+    }
+
+    .head .name {
+      max-width: 100%;
+      line-height: 1.2;
     }
 
     /* The whole of it can be tapped, not just the name. */

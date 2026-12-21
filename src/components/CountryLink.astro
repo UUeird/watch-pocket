@@ -5,15 +5,35 @@ import Flag from './Flag.astro';
 
 interface Props {
   country: CountryName;
+  // Just the flag, as the link, for a narrow column.
+  flagOnly?: boolean;
 }
 
-const { country } = Astro.props;
+const { country, flagOnly = false } = Astro.props;
 ---
 
-<span class="country"><Flag country={country} /> <a href={countryHref(country)}>{country}</a></span>
+{
+  flagOnly ? (
+    <a class="flag-link" href={countryHref(country)} aria-label={country} title={country}>
+      <Flag country={country} />
+    </a>
+  ) : (
+    <span class="country"><Flag country={country} /> <a href={countryHref(country)}>{country}</a></span>
+  )
+}
 
 <style>
   .country {
     white-space: nowrap;
+  }
+
+  /* Its padding makes it easier to tap without spacing out the row. */
+  .flag-link {
+    display: inline-block;
+    margin: -8px;
+    padding: 8px;
+    font-size: 1.125rem;
+    line-height: 1;
+    text-decoration: none;
   }
 </style>

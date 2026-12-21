@@ -30,7 +30,7 @@ const { model, brand } = Astro.props;
 const { references } = model.data;
 // The compare table's columns after the reference itself. `num` cells keep figures whole; `cap` capitalizes a fixed
 // vocabulary (`rose-gold`). A column no reference here has a value for is left out.
-// Metal, Complication, Dial and Bracelet read plural only where some reference here offers more than one. A watch
+// Case material, Complication, Dial and Bracelet read plural only where some reference here offers more than one. A watch
 // with no complications leaves its cell empty.
 const plainOrMany = (one: string, many: string, count: (reference: Reference) => number) =>
   references.some((reference) => count(reference) > 1) ? many : one;
@@ -41,7 +41,7 @@ const columns = (
     { name: 'Case', kind: 'num', value: (reference: Reference) => (reference.caseSize ? `${reference.caseSize} mm` : '') },
     { name: 'Lugs', kind: 'num', value: (reference: Reference) => (reference.lugWidth ? `${reference.lugWidth} mm` : '') },
     { name: 'Gender', kind: '', value: (reference: Reference) => (reference.gender ? genderLabel(reference.gender) : '') },
-    { name: plainOrMany('Metal', 'Metals', (reference) => reference.metals.length), kind: 'cap', value: (reference: Reference) => reference.metals.map(label).join(', ') },
+    { name: plainOrMany('Case material', 'Case materials', (reference) => reference.metals.length), kind: 'cap', value: (reference: Reference) => reference.metals.map(label).join(', ') },
     { name: 'Case colors', kind: 'cap', value: (reference: Reference) => reference.caseColors.map(describeDial).join(', ') },
     { name: 'Bezel', kind: 'cap', value: (reference: Reference) => describeBezel(reference.bezel) },
     { name: 'Crystal', kind: 'cap', value: (reference: Reference) => reference.crystal },

@@ -1,5 +1,6 @@
 name: "Casiotron QW02"
 line: casio/casiotron
+style: everyday
 sources:
   - https://world.casio.com/corporate/history/chapter01/
   - https://world.casio.com/corporate/history/chronology/
