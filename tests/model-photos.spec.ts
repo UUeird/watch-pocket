@@ -112,6 +112,21 @@ test.describe('Model photos', () => {
     expect((await lightbox.locator('img').boundingBox())!.width).toBeGreaterThan(400);
   });
 
+  test('an enlarged cut-out photo floats; one with a background or a pale shadow keeps its white plate', async ({ page }) => {
+    for (const [path, plate] of [
+      ['brands/hamilton/ventura/ventura-xxl-auto/h24625330/', 'rgba(0, 0, 0, 0)'],
+      ['brands/tissot/lovely/lovely-round/t058-009-11-031-00/', 'rgb(255, 255, 255)'],
+      ['brands/rolex/gmt-master-ii/gmt-master-ii/16710/', 'rgb(255, 255, 255)'],
+    ]) {
+      await page.goto(path);
+      const photo = page.locator('.model-photo figure:visible .zoom');
+      // On the page it has the same glow behind it, or the same plate.
+      await expect(photo.locator('img'), path).toHaveCSS('background-image', plate === 'rgb(255, 255, 255)' ? 'none' : /radial-gradient/);
+      await photo.click();
+      await expect(page.locator('[data-lightbox] img'), path).toHaveCSS('background-color', plate);
+    }
+  });
+
   test('with reduced motion the photo opens and closes at once', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('brands/rolex/gmt-master-ii/gmt-master-ii/16710/');

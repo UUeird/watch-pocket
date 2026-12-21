@@ -46,6 +46,7 @@ npm run photos:add -- rolex/gmt-master-ii/gmt-master-ii "File:Rolex GMT Master I
 npm run photos:add -- <model id> "File:<title>" --ref 126710BLRO   # adds it to that reference instead
 npm run photos:add -- <model id> photo.jpg --source <url> --license "Press image, editorial use"
 npm run photos:official                    # refresh the brands' own photos from each model's website
+npm run photos:clear                       # after adding makers' photos: find the cut-out ones, which float when enlarged
 ```
 
 Check each Commons candidate shows the right watch before adding it: searches turn up namesakes and near misses.

@@ -10,6 +10,7 @@
 //    and credited to them. If it fails to load, the figure removes itself and the link stands alone.
 import { Image, getImage } from 'astro:assets';
 import officialPhotos from '../data/official-photos.json';
+import { isClear } from '../lib/clear-photos';
 import { sourceHost, viewLabel, wholeFirst, type Model, type Reference } from '../lib/catalog';
 
 interface Props {
@@ -56,7 +57,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     <aside class="model-photo" data-gallery>
       {makers.map((official, index) => (
         <figure data-official-photo data-photo={count > 1 ? index : undefined} hidden={index > 0}>
-          <button type="button" class="zoom" data-zoom={official.src} data-alt={alt} aria-label={`Enlarge photo: ${alt}`}>
+          <button type="button" class="zoom" data-zoom={official.src} data-clear={isClear(official.src) || undefined} data-alt={alt} aria-label={`Enlarge photo: ${alt}`}>
             <img src={official.src} alt={count > 1 ? `${alt}, photo ${index + 1} of ${count}` : alt} loading={count > 1 && index === 0 ? undefined : 'lazy'} referrerpolicy="no-referrer" onerror="const figure = this.closest('figure'); figure.dataset.failed = ''; figure.dispatchEvent(new Event('photo-failed', { bubbles: true }))" />
             <span class="zoom-icon" aria-hidden="true"><Fragment set:html={zoomIcon} /></span>
           </button>
@@ -83,7 +84,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
       {count > 1 && (
         <div class="thumbs" role="group" aria-label="Photos">
           {makers.map((official, index) => (
-            <button type="button" data-show={index} data-official-thumb aria-pressed={index === 0 ? 'true' : 'false'} aria-label={`Show photo ${index + 1}`}>
+            <button type="button" data-show={index} data-official-thumb data-clear={isClear(official.src) || undefined} aria-pressed={index === 0 ? 'true' : 'false'} aria-label={`Show photo ${index + 1}`}>
               <img src={official.src} alt="" width="96" referrerpolicy="no-referrer" onerror="const figure = this.closest('[data-gallery]').querySelector(`figure[data-photo='${this.closest('button').dataset.show}']`); if (figure) { figure.dataset.failed = ''; figure.dispatchEvent(new Event('photo-failed', { bubbles: true })) }" />
             </button>
           ))}
@@ -102,7 +103,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
           </a>
         )
       }
-      <dialog class="lightbox" data-lightbox aria-label="Enlarged photo">
+      <dialog class="lightbox" data-lightbox tabindex="-1" aria-label="Enlarged photo">
         <img alt="" referrerpolicy="no-referrer" />
         <p class="caption" data-caption aria-live="polite"></p>
         {count > 1 && (
@@ -162,6 +163,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
       const zoom = zooms[current];
       large.src = zoom.dataset.zoom ?? '';
       large.alt = zoom.dataset.alt ?? '';
+      lightbox.classList.toggle('floating', zoom.dataset.clear !== undefined);
       const credit = zoom.closest('figure')?.querySelector('figcaption')?.innerHTML ?? '';
       caption.innerHTML = zooms.length > 1 ? `<span class="count">${current + 1} of ${zooms.length}</span> · ${credit}` : credit;
       const shown = zoom.closest<HTMLElement>('figure')?.dataset.photo;
@@ -202,6 +204,8 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
       ]);
       const from = pagePhoto()?.getBoundingClientRect();
       lightbox.showModal();
+      // Or the credit's link would take focus, and its outline with it.
+      lightbox.focus();
       if (still.matches) return;
       backdrop([{ opacity: 0 }, { opacity: 1 }], growMs);
       if (ready && from && from.width > 0 && large.getBoundingClientRect().width > 0) {
@@ -278,7 +282,7 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     width: 100%;
   }
 
-  /* Product shots are made for a light page, so each sits on a white plate in both color schemes. */
+  /* A photo with a background of its own, or a shadow made for a light page, sits on a white plate. */
   /* Sized to the photo's own shape, so a tall photo gets a narrower frame rather than white bars beside it. */
   figure img {
     display: block;
@@ -290,6 +294,16 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 6px;
+  }
+
+  /* One with nothing behind the watch sits on the glow it floats over when enlarged. */
+  [data-clear] img,
+  .thumbs [data-clear] {
+    background: radial-gradient(circle at 50% 45%, rgb(108 104 97), rgb(38 36 33) 85%);
+  }
+
+  .thumbs [data-clear] img {
+    background: none;
   }
 
   /* Shrinks to the photo, so the magnifier sits on the photo's own corner. */
@@ -346,13 +360,18 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     border-radius: 8px;
   }
 
+  .lightbox:focus {
+    outline: none;
+  }
+
   .lightbox[open] {
     display: flex;
     flex-direction: column;
   }
 
   .lightbox::backdrop {
-    background: rgba(0, 0, 0, 0.8);
+    /* A soft gray light in the middle, so a black strap still shows its outline against it. */
+    background: radial-gradient(circle at 50% 45%, rgb(108 104 97), rgb(38 36 33) 70%);
     cursor: zoom-out;
   }
 
@@ -369,6 +388,11 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     border-radius: 8px 8px 0 0;
   }
 
+  /* A photo with nothing behind the watch floats, with no plate, and its credit under it. */
+  .floating img {
+    background: none;
+  }
+
   /* The credit sits on a dark strip under the photo, so its fixed colors read the same in both color schemes. */
   .caption {
     margin: 0;
@@ -377,6 +401,11 @@ const enlarged = await Promise.all(photos.map(({ file }) => getImage({ src: file
     color: #e6e6e6;
     background: #1f1f1f;
     border-radius: 0 0 8px 8px;
+  }
+
+  .floating .caption {
+    text-align: center;
+    background: none;
   }
 
   .caption :global(a) {
