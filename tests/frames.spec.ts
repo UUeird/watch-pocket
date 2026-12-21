@@ -16,6 +16,22 @@ test.describe('The frames', () => {
     await expect(page.locator('#brands > li').first()).toBeVisible();
   });
 
+  test("draw a group's frame only around what a group holds", async ({ page }) => {
+    const frames = () => page.locator('[data-frames] :is(.nest, .panel)').evaluateAll((all) => all.map((each) => (each as HTMLElement).dataset.level));
+    // Most brands are independent, so over the whole catalog Groups stands beside Brands.
+    for (const [path, levels] of [
+      ['', ['brands']],
+      ['ownership-groups/', ['groups']],
+      ['references/', ['brands', 'lines', 'models', 'references']],
+      ['movements/', ['brands', 'movements']],
+      ['ownership-groups/swatch-group/', ['groups', 'brands']],
+      ['brands/omega/', ['groups', 'brands', 'lines']],
+    ] as const) {
+      await page.goto(path);
+      expect(await frames(), path).toEqual(levels);
+    }
+  });
+
   test('name everything that holds a reference, each a way back up', async ({ page }) => {
     await page.goto('brands/omega/speedmaster/moonwatch-professional/311-30-42-30-01-005/');
     await expect(heads(page)).toHaveText([/Swatch Group/, /Omega/, /Speedmaster/, /Moonwatch Professional/, /311\.30\.42\.30\.01\.005/]);
