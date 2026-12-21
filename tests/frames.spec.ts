@@ -209,6 +209,27 @@ test.describe('The frames on a phone', () => {
     }
   });
 
+  test("fold a line's or model's facts into a bar, leaving the grid the room", async ({ page }) => {
+    for (const [path, name, fact] of [
+      ['brands/studio-underd0g/01series/01series-chronograph/', '01Series Chronograph', 'the only 01Series model on record'],
+      ['brands/omega/seamaster/', 'Seamaster', 'Product line'],
+    ]) {
+      await page.goto(path);
+      const sheet = page.getByRole('dialog', { name: `About ${name}` });
+      await expect(page.getByText(fact)).toBeHidden();
+      const panel = (await page.locator('[data-frames] .panel').boundingBox())!;
+      expect(panel.width, path).toBe(374);
+      expect(panel.height, path).toBeGreaterThan(520);
+      await page.getByRole('button', { name: `About ${name}` }).click();
+      await expect(sheet.getByText(fact)).toBeVisible();
+      await expect(sheet.getByRole('heading', { name })).toBeVisible();
+      await page.setViewportSize({ width: 1400, height: 850 });
+      await expect(sheet).toBeHidden();
+      await expect(page.getByText(fact)).toBeVisible();
+      await page.setViewportSize({ width: 390, height: 800 });
+    }
+  });
+
   test('put the details back beside the grid when the window widens', async ({ page }) => {
     await page.goto('brands/omega/');
     await page.getByRole('button', { name: 'About Omega' }).click();
