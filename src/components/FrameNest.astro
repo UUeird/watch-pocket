@@ -4,6 +4,7 @@
 import type { Head, Level, Place } from '../lib/frames';
 import BrandInfo from './BrandInfo.astro';
 import GroupInfo from './GroupInfo.astro';
+import InfoPanel from './InfoPanel.astro';
 import LevelFacts from './LevelFacts.astro';
 import Scroller from './Scroller.astro';
 
@@ -43,23 +44,17 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
         <Astro.self levels={rest} panel={panel} sidebar={deeper(sidebar)} facts={deeper(facts)}>
           <slot />
         </Astro.self>
-        {under && <LevelFacts place={under} />}
+        {under && (
+          <InfoPanel class="foot" name={under.level === 'lines' ? under.line.data.name : under.model.data.name}>
+            <LevelFacts place={under} />
+          </InfoPanel>
+        )}
       </div>
       {beside && (
-        <aside class="info" data-info-panel aria-label={`About ${name}`}>
-          <button type="button" class="info-toggle" aria-haspopup="dialog">
-            About {name}
-          </button>
-          <Scroller class="info-body">
-            {beside.level === 'groups' && <GroupInfo group={beside.group} subject={sidebar!.subject} />}
-            {beside.level === 'brands' && <BrandInfo brand={beside.brand} subject={sidebar!.subject} />}
-          </Scroller>
-          <dialog class="sheet" tabindex="-1" aria-label={`About ${name}`}>
-            <div class="grip">
-              <button type="button" class="close" aria-label="Close">×</button>
-            </div>
-          </dialog>
-        </aside>
+        <InfoPanel class="info" name={name!}>
+          {beside.level === 'groups' && <GroupInfo group={beside.group} subject={sidebar!.subject} />}
+          {beside.level === 'brands' && <BrandInfo brand={beside.brand} subject={sidebar!.subject} />}
+        </InfoPanel>
       )}
     </div>
   )
@@ -107,7 +102,7 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
     gap: var(--g);
   }
 
-  .info {
+  .nest > :global(.info) {
     display: flex;
     flex: none;
     flex-direction: column;
@@ -115,150 +110,38 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
     min-height: 0;
   }
 
-  .info-toggle {
-    display: none;
-  }
-
-  /* On a phone the details open in a sheet that slides up over the page, in the frame's color. */
-  .sheet {
-    flex-direction: column;
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 640px;
-    max-height: 85dvh;
-    margin: auto auto 0;
-    padding: 0 0 env(safe-area-inset-bottom);
-    overflow: hidden;
-    color: var(--text);
-    background: color-mix(in oklab, var(--c) 22%, var(--bg));
-    border: var(--ring) solid var(--c);
-    border-bottom: 0;
-    border-radius: 16px 16px 0 0;
-    translate: 0 100%;
-    transition: translate 0.25s ease-out, display 0.25s allow-discrete, overlay 0.25s allow-discrete;
-    --fade-color: color-mix(in oklab, var(--c) 22%, var(--bg));
-  }
-
-  .sheet:focus {
-    outline: none;
-  }
-
-  .sheet[open] {
-    display: flex;
-    translate: 0 var(--pulled, 0px);
-  }
-
-  .sheet.pulling {
-    transition: none;
-  }
-
-  .sheet::backdrop {
-    background: rgb(0 0 0 / 0.6);
-    opacity: 0;
-    transition: opacity 0.25s, display 0.25s allow-discrete, overlay 0.25s allow-discrete;
-  }
-
-  .sheet[open]::backdrop {
-    opacity: 1;
-  }
-
-  @starting-style {
-    .sheet[open] {
-      translate: 0 100%;
-    }
-
-    .sheet[open]::backdrop {
-      opacity: 0;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .sheet,
-    .sheet::backdrop {
-      transition: none;
-    }
-  }
-
-  /* The sheet's top edge: a handle to pull it down by, and a button that closes it. */
-  .grip {
-    position: relative;
-    display: flex;
-    flex: none;
-    justify-content: flex-end;
-    touch-action: none;
-  }
-
-  .grip::before {
-    content: '';
-    position: absolute;
-    top: 8px;
-    left: calc(50% - 20px);
-    width: 40px;
-    height: 4px;
-    background: color-mix(in oklab, var(--c) 60%, var(--bg));
-    border-radius: 999px;
-  }
-
-  .close {
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    font: inherit;
-    font-size: 1.5rem;
-    line-height: 1;
-    color: var(--text);
-    background: none;
-    border: 0;
-    cursor: pointer;
-  }
-
-  .info-toggle:focus-visible,
-  .close:focus-visible {
-    outline: 2px solid var(--text);
-    outline-offset: -4px;
-    border-radius: 8px;
-  }
-
-  /* As tall as the details, up to the sheet's limit, and scrolling past that. */
-  .sheet :global(.info-body) {
-    display: flex;
-    flex: 0 1 auto;
-    flex-direction: column;
-  }
-
-  .sheet :global(.info-body > [data-scroller]) {
-    height: auto;
-    min-height: 0;
-    padding: 0 16px 24px;
-    font-size: 1rem;
-  }
-
-  .info :global([data-scroller]) {
+  .nest > :global(.info) :global([data-scroller]) {
     padding: 10px 8px 16px 12px;
     font-size: 0.875rem;
   }
 
-  .info :global(h1),
-  .info :global(h2:first-of-type.name) {
+  .nest > :global(.info) :global(h1),
+  .nest > :global(.info) :global(h2:first-of-type.name) {
     margin: 8px 0 4px;
     font-size: 1.5rem;
   }
 
-  .info :global(h2) {
+  .nest > :global(.info) :global(h2) {
     margin: 20px 0 6px;
     font-size: 1rem;
   }
 
-  .info :global(dl.facts) {
+  .nest > :global(.info) :global(dl.facts) {
     gap: 4px 16px;
   }
 
-  .info :global(.table-wrap table) {
+  .nest > :global(.info) :global(.table-wrap table) {
     font-size: 0.8125rem;
   }
 
-  .info :global(.table-wrap :is(th, td)) {
+  .nest > :global(.info) :global(.table-wrap :is(th, td)) {
     padding: 5px 8px;
+  }
+
+  /* A line's or model's facts, as tall as they are. */
+  .inner > :global(.foot),
+  .inner > :global(.foot) > :global(.info-body) {
+    flex: none;
   }
 
   /* An item with nothing under it: its own page fills its frame. */
@@ -271,8 +154,9 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
       border-radius: 10px;
     }
 
-    /* Only the frame around the panel is drawn: the line of names over the tabs already shows the rest. */
-    .nest:has(.nest) {
+    /* Only the innermost box is drawn, the open tab's panel or else the item's own frame, which leaves the grid the
+       width: the line of names over the tabs already shows the rest. */
+    .nest:has(.nest, .panel) {
       padding: 0;
       background: none;
       border: 0;
@@ -285,32 +169,11 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
 
     .has-info {
       flex-direction: column;
+      gap: 0;
     }
 
-    .info {
+    .nest > :global(.info) {
       width: auto;
-    }
-
-    .info-toggle {
-      display: block;
-      min-height: 40px;
-      padding: 0 8px;
-      font: inherit;
-      font-size: 0.875rem;
-      text-align: left;
-      color: var(--text);
-      background: none;
-      border: 0;
-      cursor: pointer;
-    }
-
-    .info-toggle::after {
-      content: ' ▴';
-      color: var(--muted);
-    }
-
-    .info > :global(.info-body) {
-      display: none;
     }
 
     :global(.own) > :global([data-scroller]) {
@@ -318,55 +181,3 @@ const name = beside && (beside.level === 'groups' ? beside.group.data.name : bes
     }
   }
 </style>
-
-<script>
-  // On a phone the details fold into a bar under the grid, which opens them in a sheet over the page. They are the same
-  // element either way, moved into the sheet while it is open.
-  const narrow = matchMedia('(max-width: 900px)');
-  for (const info of document.querySelectorAll<HTMLElement>('[data-info-panel]')) {
-    const body = info.querySelector<HTMLElement>('.info-body')!;
-    const sheet = info.querySelector<HTMLDialogElement>('.sheet')!;
-    const grip = sheet.querySelector<HTMLElement>('.grip')!;
-
-    info.querySelector('.info-toggle')!.addEventListener('click', () => {
-      sheet.style.removeProperty('--pulled');
-      sheet.append(body);
-      sheet.showModal();
-      // Or the first button inside would take focus, and its outline with it.
-      sheet.focus();
-    });
-    sheet.querySelector('.close')!.addEventListener('click', () => sheet.close());
-    // A tap outside the sheet lands on the dialog itself, whose contents cover all of it.
-    sheet.addEventListener('click', (event) => {
-      if (event.target === sheet) sheet.close();
-    });
-    narrow.addEventListener('change', () => {
-      if (narrow.matches) return;
-      sheet.close();
-      info.prepend(body);
-    });
-
-    // Pulled down by its top edge, the sheet follows the finger, and closes if let go far enough down.
-    let from: number | undefined;
-    const pulled = (event: PointerEvent) => Math.max(0, event.clientY - from!);
-    grip.addEventListener('pointerdown', (event) => {
-      if ((event.target as Element).closest('.close')) return;
-      from = event.clientY;
-      grip.setPointerCapture(event.pointerId);
-      sheet.classList.add('pulling');
-    });
-    grip.addEventListener('pointermove', (event) => {
-      if (from !== undefined) sheet.style.setProperty('--pulled', `${pulled(event)}px`);
-    });
-    const release = (event: PointerEvent) => {
-      if (from === undefined) return;
-      const far = event.type === 'pointerup' && pulled(event) > 80;
-      from = undefined;
-      sheet.classList.remove('pulling');
-      if (far) sheet.close();
-      else sheet.style.removeProperty('--pulled');
-    };
-    grip.addEventListener('pointerup', release);
-    grip.addEventListener('pointercancel', release);
-  }
-</script>

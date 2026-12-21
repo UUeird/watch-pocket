@@ -26,7 +26,7 @@ const openTab = tabs.find((tab) => tab.open);
 const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab) => tab.view === 'brands')!.countries : undefined);
 ---
 
-<div class:list={['frames', { 'with-info': aside }]} data-frames style={`--info-at:${(aside?.at ?? 0) + 1};--depth:${levels.length};--heads:${heads.length}`}>
+<div class:list={['frames', { 'with-info': aside }]} data-frames style={`--info-at:${(aside?.at ?? 0) + 1};--heads:${heads.length}`}>
   <nav class="row" aria-label="Catalog">
     {heads.length > 0 && <a class="all" href={href(all || '/brands/')}>‹ All</a>}
     {heads.length > 0 && <div class="path">{
@@ -105,6 +105,12 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     min-height: 0;
     padding-top: 10px;
     padding-bottom: 12px;
+  }
+
+  @media (max-width: 640px) {
+    body:has([data-frames]) > main {
+      padding-inline: 8px;
+    }
   }
 </style>
 
@@ -294,13 +300,12 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
   }
 
   /* Phones and narrow windows: what holds the page is one line of colored names, over a line of tabs tall enough to
-     tap. Only two frames are drawn, the open tab's panel and the one around it (see FrameNest.astro), so the tabs all
-     stand at one height, and the open one reaches down through the outer frame's edge into the panel. */
+     tap. Only the open tab's panel is drawn (see FrameNest.astro), so the tabs all stand at one height, and the open
+     one reaches down through the panel's edge. */
   @media (max-width: 900px) {
     .frames {
       --g: 2px;
       --tab-h: 40px;
-      --reach: calc(min(var(--depth), 1) * var(--step));
     }
 
     .row,
@@ -381,13 +386,13 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
       inset: 0;
     }
 
-    /* The row scrolls sideways when its tabs don't fit; its padding holds the open tab's reach, so the scroll doesn't
+    /* The row scrolls sideways when its tabs don't fit; its padding holds the open tab's foot, so the scroll doesn't
        clip it. */
     .tabs {
       flex: 0 0 100%;
       box-sizing: border-box;
-      margin: 0 0 calc(-1 * (var(--reach) + var(--ring)));
-      padding: 0 8px calc(var(--reach) + var(--ring)) calc(var(--reach) + 6px);
+      margin: 0 0 calc(-1 * var(--ring));
+      padding: 0 8px var(--ring) 6px;
       overflow-x: auto;
       scrollbar-width: none;
     }
@@ -418,9 +423,9 @@ const chip = openTab?.countries ?? (!place && open === 'charts' ? tabs.find((tab
     }
 
     .tab.open {
-      height: calc(var(--tab-h) + var(--reach) + var(--ring));
-      margin-bottom: calc(-1 * (var(--reach) + var(--ring)));
-      padding-bottom: calc(var(--reach) + var(--ring));
+      height: calc(var(--tab-h) + var(--ring));
+      margin-bottom: calc(-1 * var(--ring));
+      padding-bottom: var(--ring);
     }
   }
 </style>

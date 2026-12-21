@@ -1,5 +1,6 @@
 ---
-// A line's or model's own facts, in a strip at the foot of its frame, under the grid of what it holds. Its name is
+// A line's or model's own facts, in a strip at the foot of its frame, under the grid of what it holds, or on a phone in the sheet
+// that opens from there (InfoPanel.astro). Its name is
 // the page's heading. A line's only model carries the line's facts too, since the line has no page of its own.
 import { formatPeriods, href, label, loadCatalog, plural, sharedMovementType, sourceHost } from '../lib/catalog';
 import { onlyModel, type Place } from '../lib/frames';
@@ -97,5 +98,35 @@ const collaborators = place.level === 'models' ? place.model.data.collaborators.
   .strip :global(.footnote ul) {
     max-height: 30vh;
     overflow: auto;
+  }
+
+  /* In the sheet there is room for all of it. */
+  @media (max-width: 900px) {
+    .strip {
+      padding: 0;
+      font-size: 1rem;
+    }
+
+    .line {
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    .description {
+      max-height: none;
+      margin-top: 12px;
+    }
+
+    .strip :global(.footnote) {
+      margin-top: 12px;
+    }
+
+    .strip :global(.footnote ul) {
+      max-height: none;
+    }
   }
 </style>
